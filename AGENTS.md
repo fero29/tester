@@ -33,6 +33,8 @@ Lokálna adresa je **http://test.localhost** na počítači s Dockerom, záložn
 
 Na bežnú správu použi `./tools/manage.sh local up|down|status` (vyber jednu akciu). `up` zahŕňa prípravu aj build. Variant `lan` používa oddelené kópie a `.env.lan`, bez AI a tunela, predvolene `0.0.0.0:8081`; `LAN_BIND_ADDRESS` a `LAN_PORT` umožňujú zvoliť rozhranie a port. Prístup z iných zariadení závisí od siete/firewallu. LAN spustenie vyžaduje zadanie sprístupniť web v sieti; bežné opravy overuj cez `local`. Verejný variant `public` spúšťaj iba pri výslovnom pokyne na nasadenie. `down` zachová dáta a konfiguráciu; nič neinštalujeme do systémového DNS, `/etc/hosts` ani služieb hostiteľa. Skript odvodzuje cesty od projektu a UID/GID od aktuálneho používateľa. `TESTER_PROJECT_NAME` je výnimka pre izolované overenie; nepoužívaj rovnaký názov pre rôzne dátové sady. Doména/tunnel zostávajú v Cloudflare, súkromné `.env*` a dátové adresáre sa pri presune prenášajú samostatne, nikdy sa nezapekajú do image. Režimy dáta automaticky nesynchronizujú.
 
+**Nespúšťaj zbytočne viac inštancií.** Z `tester-local` a `tester-lan` beží naraz najviac jedna. Pred spustením jednej over `docker ps` a druhú zastav cez `./tools/manage.sh local|lan down`; dáta a konfigurácia zostanú. Po úspešnom `tools/deploy.sh server` zastav lokálnu aj LAN inštanciu, ak bežia rovnakú verziu ako server, a nové spustenie urob až na pokyn. Kontajnery `tester-checks` po kontrolách nenechávaj bežať.
+
 Z koreňa projektu, Docker Compose v2.24.4+:
 
 ```bash
