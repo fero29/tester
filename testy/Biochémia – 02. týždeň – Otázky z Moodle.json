@@ -1,0 +1,92 @@
+[
+  {
+    "title": "Biochémia – 02. týždeň – Otázky z Moodle",
+    "description": "Otázky zo zozbieraných Moodle testov (iné ako v týždenných testoch). Kľúč je overený v skriptách; kde sa líši od kľúča študentov, vysvetlenie to uvádza.",
+    "year": 2,
+    "category": "Biochémia",
+    "sortOrder": 2.3,
+    "generator": "work/biochemia-moodle/build.py",
+    "questions": [
+      {
+        "id": "bioM-011-004",
+        "question": "Sekundárnym aktívnym transportom sa transportujú:",
+        "answers": [
+          "ióny vápnika do endoplazmatického retikula",
+          "aminokyseliny do enterocytov",
+          "glukóza do svalových buniek",
+          "glukóza do enterocytov"
+        ],
+        "correct": [
+          1,
+          3
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Sekundárnym aktívnym transportom spriahnutým s gradientom Na⁺ sa do enterocytov prenášajú glukóza (SGLT1), galaktóza a aminokyseliny; Ca²⁺ do ER pumpuje primárne aktívna SERCA a do svalu vstupuje glukóza uľahčenou difúziou cez GLUT 4 (Turecký I, s. 33–35).",
+            "byAnswer": [
+              "Nie – Ca²⁺ do ER/SR prenáša Ca²⁺-ATPáza (SERCA) primárnym aktívnym transportom.",
+              "Áno – aminokyseliny vstupujú do enterocytov s využitím gradientu Na⁺.",
+              "Nie – do svalových buniek vstupuje glukóza uľahčenou difúziou cez GLUT 4.",
+              "Áno – SGLT1 prenáša glukózu do enterocytu spolu s Na⁺."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "vela random zozbieranych otazok.pdf",
+          "page": 11,
+          "questionNumber": 4,
+          "textbookRefs": [
+            "Turecký I, s. 33 (2.2.1)",
+            "Turecký I, s. 34–35 (2.2.2)",
+            "Turecký I, s. 31 (GLUT 4)"
+          ],
+          "keyConfidence": "high"
+        },
+        "curriculum": {
+          "week": 2
+        }
+      },
+      {
+        "id": "bioM-016-041",
+        "question": "Najvyššia koncentrácia iónov vápnika v bunke je v:",
+        "answers": [
+          "endoplazmatickom retikule",
+          "peroxizómoch",
+          "jadre",
+          "cytoplazme"
+        ],
+        "correct": [
+          0
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Koncentrácia Ca²⁺ v cytosole je veľmi nízka (10⁻⁷–10⁻⁸ mol/l); Ca²⁺ sa hromadí v ER, odkiaľ po otvorení kanálov (IP₃) prúdi po koncentračnom spáde do cytoplazmy (Ďurfinová I, s. 22–23). Poznámka: Učebnica opisuje ER ako zásobník a tok Ca²⁺ z ER do cytoplazmy; mitochondrie (tiež zásobník) medzi možnosťami nie sú.",
+            "byAnswer": [
+              "Áno – ER je zásobníkom Ca²⁺ (SERCA ho tam pumpuje).",
+              "Nie – peroxizómy nie sú zásobníkom vápnika.",
+              "Nie – jadro nie je hlavným zásobníkom Ca²⁺.",
+              "Nie – v cytosole je Ca²⁺ udržiavaný na veľmi nízkej koncentrácii."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "vela random zozbieranych otazok.pdf",
+          "page": 16,
+          "questionNumber": 41,
+          "textbookRefs": [
+            "Ďurfinová I, s. 22–23 (2.1.2.3)",
+            "Turecký I, s. 33 (SERCA)"
+          ],
+          "keyConfidence": "medium"
+        },
+        "curriculum": {
+          "week": 2
+        }
+      }
+    ]
+  }
+]

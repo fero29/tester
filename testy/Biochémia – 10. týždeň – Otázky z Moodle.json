@@ -1,0 +1,133 @@
+[
+  {
+    "title": "Biochémia – 10. týždeň – Otázky z Moodle",
+    "description": "Otázky zo zozbieraných Moodle testov (iné ako v týždenných testoch). Kľúč je overený v skriptách; kde sa líši od kľúča študentov, vysvetlenie to uvádza.",
+    "year": 2,
+    "category": "Biochémia",
+    "sortOrder": 10.3,
+    "generator": "work/biochemia-moodle/build.py",
+    "studyMaterial": "biochemia-w10-citanie.html",
+    "questions": [
+      {
+        "id": "bioM-016-040",
+        "question": "Ktoré z uvedených zlúčenín sú potrebné pre nepriamu deamináciu aminokyselín:",
+        "answers": [
+          "glutamín",
+          "2-oxoglutarát",
+          "NAD⁺ ako koenzým transamináz",
+          "pyridoxalfosfát ako koenzým transamináz"
+        ],
+        "correct": [
+          1,
+          3
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Nepriama deaminácia = transaminácia na 2-oxoglutarát (koenzým pyridoxalfosfát) a následná oxidačná deaminácia glutamátu glutamátdehydrogenázou s NAD⁺; NAD⁺ nie je koenzým transamináz (Turecký I, s. 226–227).",
+            "byAnswer": [
+              "Nie – glutamín nie je súčasťou nepriamej deaminácie (vzniká až fixáciou NH₃).",
+              "Áno – 2-oxoglutarát je hlavný akceptor aminoskupiny.",
+              "Nie – NAD⁺ je koenzým glutamátdehydrogenázy, nie transamináz.",
+              "Áno – koenzýmom transamináz je pyridoxal-5'-fosfát."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "vela random zozbieranych otazok.pdf",
+          "page": 16,
+          "questionNumber": 40,
+          "textbookRefs": [
+            "Turecký I, s. 226–227 (8.2.1.1)"
+          ],
+          "keyConfidence": "high"
+        },
+        "curriculum": {
+          "week": 10
+        }
+      },
+      {
+        "id": "bioM-030-033",
+        "question": "K metabolickým funkciám obličky patrí:",
+        "answers": [
+          "aktivácia vitamínu D na 1,25-(OH)₂-cholekalciferol",
+          "syntéza kreatínu z guanidínacetátu",
+          "fosforylácia kreatínu enzýmom kreatínkináza",
+          "glukoneogenéza"
+        ],
+        "correct": [
+          0,
+          3
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "V obličke prebieha druhá hydroxylácia vitamínu D na kalcitriol, glukoneogenéza a syntéza guanidínacetátu; kreatín z neho vzniká metyláciou v pečeni a kreatínfosfát tvorí kreatínkináza vo svale (Turecký I, s. 104, 187, 243, 255).",
+            "byAnswer": [
+              "Áno – v obličke vzniká 1,25-(OH)₂-cholekalciferol (kalcitriol).",
+              "Nie – kreatín vzniká z guanidínacetátu metyláciou (SAM) v pečeni.",
+              "Nie – kreatín sa fosforyluje kreatínkinázou hlavne vo svale.",
+              "Áno – oblička je popri pečeni orgánom glukoneogenézy."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "vela random zozbieranych otazok.pdf",
+          "page": 30,
+          "questionNumber": 33,
+          "textbookRefs": [
+            "Turecký I, s. 187 (6.5.3)",
+            "Turecký I, s. 104",
+            "Turecký I, s. 243, 255 (kreatín)"
+          ],
+          "keyConfidence": "high"
+        },
+        "curriculum": {
+          "week": 10
+        }
+      },
+      {
+        "id": "bioM-030-035",
+        "question": "O priamej deaminácii aminokyselín platí:",
+        "answers": [
+          "vedie k tvorbe peroxidu vodíka účinkom oxidáz aminokyselín",
+          "deaminácia serínu využíva pyridoxalfosfát ako koenzým",
+          "umožňuje vznik ATP účinkom oxidáz aminokyselín",
+          "deaminácia glutamátu využíva koenzým NAD⁺"
+        ],
+        "correct": [
+          0,
+          1,
+          3
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Priama deaminácia zahŕňa oxidázy aminokyselín (FAD/FMN, vzniká H₂O₂, bez zisku ATP), deamináciu serínu a cysteínu (pyridoxalfosfát) a deamináciu glutamátu glutamátdehydrogenázou s NAD⁺ (Turecký I, s. 225–226).",
+            "byAnswer": [
+              "Áno – vodíky z FADH₂ oxidáz prechádzajú priamo na kyslík za vzniku H₂O₂.",
+              "Áno – seríndehydratáza má koenzým pyridoxal-5'-fosfát.",
+              "Nie – obídením terminálnej oxidácie oxidázy AK ATP netvoria.",
+              "Áno – koenzýmom glutamátdehydrogenázy je NAD⁺."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "vela random zozbieranych otazok.pdf",
+          "page": 30,
+          "questionNumber": 35,
+          "textbookRefs": [
+            "Turecký I, s. 225–226 (8.2.1.1)"
+          ],
+          "keyConfidence": "high"
+        },
+        "curriculum": {
+          "week": 10
+        }
+      }
+    ]
+  }
+]

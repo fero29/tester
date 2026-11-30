@@ -1,0 +1,135 @@
+[
+  {
+    "title": "Biochémia – 06. týždeň – Otázky z Moodle",
+    "description": "Otázky zo zozbieraných Moodle testov (iné ako v týždenných testoch). Kľúč je overený v skriptách; kde sa líši od kľúča študentov, vysvetlenie to uvádza.",
+    "year": 2,
+    "category": "Biochémia",
+    "sortOrder": 6.3,
+    "generator": "work/biochemia-moodle/build.py",
+    "questions": [
+      {
+        "id": "bioM-020-015",
+        "question": "Pri poklese glukózy v krvi:",
+        "answers": [
+          "sa v pečeni inhibujú regulačné enzýmy glykolýzy",
+          "sa z α-buniek Langerhansových ostrovčekov pankreasu začne vyplavovať glukagón",
+          "glukóza prechádza do krvi zo svalového glykogénu",
+          "pečeň využíva ako zdroj energie vyššie karboxylové kyseliny"
+        ],
+        "correct": [
+          0,
+          1,
+          3
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Pri hypoglykémii sa z α-buniek vyplavuje glukagón; ten v pečeni inhibuje regulačné enzýmy glykolýzy (tandemový enzým, pyruvátkináza) a aktivuje lipolýzu, takže VKK slúžia ako zdroj energie aj pečeni. Svalový glykogén glukózu do krvi neposkytuje (Turecký I, s. 109, 209). Poznámka: Moodle uznáva a, b. Možnosť d podporuje Turecký I, s. 209 (VKK pre pečeň pri prevahe glukagónu). Kľúč zo zozbieraných Moodle testov sa líši pri možnosti d.",
+            "byAnswer": [
+              "Áno – glukagón cez cAMP/PKA inhibuje v pečeni tandemový enzým (PFK-2) a pyruvátkinázu.",
+              "Áno – α-bunky vylučujú glukagón, ak je krv pretekajúca pankreasom hypoglykemická.",
+              "Nie – sval nemá glukóza-6-fosfatázu, svalový glykogén slúži len svalu.",
+              "Áno – uvoľnené VKK využíva pečeň (aj myokard a sval) ako zdroj energie, čím šetrí glukózu."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "vela random zozbieranych otazok.pdf",
+          "page": 20,
+          "questionNumber": 15,
+          "textbookRefs": [
+            "Turecký I, s. 209 (7.2.1)",
+            "Turecký I, s. 109",
+            "Turecký I, s. 210 (7.2.2)"
+          ],
+          "keyConfidence": "medium",
+          "crossCheck": "Kľúč zo zozbieraných Moodle testov sa líši pri možnosti d."
+        },
+        "curriculum": {
+          "week": 6
+        }
+      },
+      {
+        "id": "bioM-022-027",
+        "question": "Intravenózne podanie glukózy pri GTT sa robí pri:",
+        "answers": [
+          "narušenej funkcii pankreasu",
+          "diabetes mellitus",
+          "poruchách vstrebávania glukózy v tenkom čreve",
+          "ani pri jednom z uvedených stavov"
+        ],
+        "correct": [
+          2
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Ak má pacient poruchu vstrebávania glukózy z tráviaceho traktu, glukózový test sa robí po intravenóznom podaní glukózy (iGTT) (Ďurfinová I, s. 51).",
+            "byAnswer": [
+              "Nie – pri podozrení na poruchu glukózovej tolerancie sa robí oGTT.",
+              "Nie – diagnostika DM využíva glykémiu nalačno a oGTT.",
+              "Áno – pri malabsorpcii glukózy sa robí iGTT.",
+              "Nie – iGTT je indikovaný pri poruchách vstrebávania."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "vela random zozbieranych otazok.pdf",
+          "page": 22,
+          "questionNumber": 27,
+          "textbookRefs": [
+            "Ďurfinová I, s. 51 (7.1.2)"
+          ],
+          "keyConfidence": "high"
+        },
+        "curriculum": {
+          "week": 6
+        }
+      },
+      {
+        "id": "bioM-026-005",
+        "question": "Pri nedostatku inzulínu:",
+        "answers": [
+          "sú energetické požiadavky buniek citlivých na inzulín zabezpečené oxidáciou vyšších karboxylových kyselín",
+          "v krvnom riečisku môže hladina glukózy stúpnuť nad fyziologickú hodnotu",
+          "nemôže glukóza vstupovať do buniek CNS",
+          "dochádza k aktivácii lipolýzy"
+        ],
+        "correct": [
+          0,
+          1,
+          3
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Pri nedostatku inzulínu sa glukóza nedostáva do buniek s GLUT 4 a stúpa glykémia; aktivuje sa lipolýza a bunky citlivé na inzulín (sval, pečeň) využívajú VKK. Do buniek CNS vstupuje glukóza nezávisle od inzulínu (Turecký I, s. 76–77, 202).",
+            "byAnswer": [
+              "Áno – v pečeni aj v kostrovom svale sa zvyšuje oxidácia VKK.",
+              "Áno – bez inzulínu vzniká hyperglykémia.",
+              "Nie – transport glukózy do neurónov (GLUT 3, GLUT 1) nezávisí od inzulínu.",
+              "Áno – zvyšuje sa mobilizácia VKK z adipocytov."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "vela random zozbieranych otazok.pdf",
+          "page": 26,
+          "questionNumber": 5,
+          "textbookRefs": [
+            "Turecký I, s. 202 (6.10)",
+            "Turecký I, s. 76–77 (GLUT)",
+            "Turecký I, s. 128–129 (5.7)"
+          ],
+          "keyConfidence": "high"
+        },
+        "curriculum": {
+          "week": 6
+        }
+      }
+    ]
+  }
+]

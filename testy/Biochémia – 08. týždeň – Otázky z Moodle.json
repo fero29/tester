@@ -1,0 +1,292 @@
+[
+  {
+    "title": "Biochémia – 08. týždeň – Otázky z Moodle",
+    "description": "Otázky zo zozbieraných Moodle testov (iné ako v týždenných testoch). Kľúč je overený v skriptách; kde sa líši od kľúča študentov, vysvetlenie to uvádza.",
+    "year": 2,
+    "category": "Biochémia",
+    "sortOrder": 8.3,
+    "generator": "work/biochemia-moodle/build.py",
+    "studyMaterial": "biochemia-w08-citanie.html",
+    "questions": [
+      {
+        "id": "bioM-016-044",
+        "question": "Pri syntéze triacylglycerolov:",
+        "answers": [
+          "sa v tukovom tkanive využíva voľný glycerol",
+          "sú potrebné vyššie karboxylové kyseliny v aktívnej forme ako acyl-CoA",
+          "ako medziprodukt vzniká diacylglycerol",
+          "je potrebný enzým glycerolfosfátdehydrogenáza"
+        ],
+        "correct": [
+          1,
+          2
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Syntéza TAG vyžaduje acyl-CoA a glycerol-3-fosfát; cez kyselinu fosfatidovú vzniká 1,2-diacylglycerol a z neho TAG. Tukové tkanivo nemá glycerolkinázu, takže voľný glycerol nevyužije (Turecký I, s. 160–161, 201). ⚠ Na overenie u vyučujúceho: Možnosť d: podľa Turecký I, s. 160 vzniká glycerol-3-fosfát vo väčšine tkanív (aj v tukovom) práve glycerol-3-fosfátdehydrogenázou; ako všeobecné tvrdenie „je potrebný“ to nie je jednoznačné. Kľúč ponechaný podľa Moodle (b, c) – overiť u vyučujúceho.",
+            "byAnswer": [
+              "Nie – aktivita glycerolkinázy je v tukovom tkanive veľmi nízka, voľný glycerol sa tam nevyužíva.",
+              "Áno – VKK sa esterifikujú ako acyl-CoA.",
+              "Áno – medziproduktom je 1,2-diacylglycerol.",
+              "Nie – glycerolfosfátdehydrogenáza nie je nevyhnutná vo všetkých dráhach (pečeň môže použiť glycerolkinázu, enterocyt monoacylglycerolovú cestu)."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "vela random zozbieranych otazok.pdf",
+          "page": 16,
+          "questionNumber": 44,
+          "textbookRefs": [
+            "Turecký I, s. 160–162 (6.3.1)",
+            "Turecký I, s. 201 (6.9.2)"
+          ],
+          "keyConfidence": "low"
+        },
+        "curriculum": {
+          "week": 8
+        }
+      },
+      {
+        "id": "bioM-019-009",
+        "question": "Syntéza triacylglycerolov v enterocyte:",
+        "answers": [
+          "vychádza z glycerolu",
+          "vychádza z dihydroxyacetónfosfátu",
+          "je základom tvorby chylomikrónov",
+          "vychádza z monoacylglycerolu"
+        ],
+        "correct": [
+          2,
+          3
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "V enterocytoch sa TAG resyntetizujú monoacylglycerolovou cestou: 2-monoacylglycerol sa acyluje na diacylglycerol a potom na TAG, ktoré sa zabudujú do chylomikrónov; voľný glycerol prechádza do portálnej krvi (Turecký I, s. 162, 193). Poznámka: Moodle uvádza b, c. Podľa Turecký I, s. 162 je pre enterocyt charakteristická monoacylglycerolová cesta (d). Glycerolová cesta (z DHAP, resp. glycerolkinázou) je v sliznici čreva možná ako alternatíva (s. 160–161), preto a, b nie sú úplne vylúčené. Kľúč zo zozbieraných Moodle testov sa líši pri možnostiach b, d.",
+            "byAnswer": [
+              "Nie – voľný glycerol z čreva prechádza bez zmeny do portálnej krvi; charakteristická je monoacylglycerolová cesta.",
+              "Nie – v enterocyte sa TAG z exogénnych lipidov netvoria z dihydroxyacetónfosfátu.",
+              "Áno – vytvorené TAG sa zabudovávajú do chylomikrónov.",
+              "Áno – monoacylglycerolová cesta je charakteristická pre enterocyty."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "vela random zozbieranych otazok.pdf",
+          "page": 19,
+          "questionNumber": 9,
+          "textbookRefs": [
+            "Turecký I, s. 162 (monoacylglycerolová cesta)",
+            "Turecký I, s. 193 (6.7)"
+          ],
+          "keyConfidence": "medium",
+          "crossCheck": "Kľúč zo zozbieraných Moodle testov sa líši pri možnostiach b, d."
+        },
+        "curriculum": {
+          "week": 8
+        }
+      },
+      {
+        "id": "bioM-025-047",
+        "question": "ATP-citrátlyáza:",
+        "answers": [
+          "katalyzuje tvorbu acetyl-CoA v cytosole bunky",
+          "je aktivovaná fosforyláciou v prítomnosti inzulínu",
+          "nachádza sa v mitochondriách bunky",
+          "je enzým potrebný na oxidáciu vyšších karboxylových kyselín"
+        ],
+        "correct": [
+          0,
+          1
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "ATP-citrátlyáza v cytosole štiepi citrát z mitochondrie na acetyl-CoA a oxalacetát pre syntézu VKK; aktivuje ju inzulín (Turecký I, s. 149, 202, 204). Poznámka: Aktiváciu inzulínom uvádza Turecký I (s. 202, 204, 209); že ide o fosforyláciu, učebnica výslovne neuvádza (všeobecná znalosť, zhodné s Moodle).",
+            "byAnswer": [
+              "Áno – štiepením citrátu vzniká acetyl-CoA v cytosole.",
+              "Áno – inzulín ATP-citrátlyázu aktivuje (mechanizmom fosforylácie).",
+              "Nie – je to cytosolový enzým.",
+              "Nie – zúčastňuje sa syntézy VKK, nie ich oxidácie."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "vela random zozbieranych otazok.pdf",
+          "page": 25,
+          "questionNumber": 47,
+          "textbookRefs": [
+            "Turecký I, s. 149 (6.2.2.1)",
+            "Turecký I, s. 202, 204"
+          ],
+          "keyConfidence": "medium"
+        },
+        "curriculum": {
+          "week": 8
+        }
+      },
+      {
+        "id": "bioM-028-018",
+        "question": "Lipoproteínová lipáza:",
+        "answers": [
+          "štiepi triacylglyceroly v chylomikrónoch",
+          "vo svale a myokarde je aktivovaná adrenalínom",
+          "v adipocytoch je aktivovaná inzulínom",
+          "je hydroláza"
+        ],
+        "correct": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Lipoproteínová lipáza je hydroláza na endoteli kapilár, ktorá s kofaktorom apoC-II štiepi TAG v chylomikrónoch a VLDL; vo svale (vrátane myokardu) ju aktivuje adrenalín a glukagón, v tukovom tkanive inzulín (Turecký I, s. 164, 195).",
+            "byAnswer": [
+              "Áno – hydrolyzuje TAG chylomikrónov (aj VLDL).",
+              "Áno – svalovú LPL aktivuje adrenalín a glukagón.",
+              "Áno – v tukovom tkanive LPL aktivuje inzulín.",
+              "Áno – je to lipáza, teda hydroláza."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "vela random zozbieranych otazok.pdf",
+          "page": 28,
+          "questionNumber": 18,
+          "textbookRefs": [
+            "Turecký I, s. 164 (6.3.2.1)",
+            "Turecký I, s. 195 (tab. 6.4)"
+          ],
+          "keyConfidence": "high"
+        },
+        "curriculum": {
+          "week": 8
+        }
+      },
+      {
+        "id": "bioM-041-026",
+        "question": "Alosterickým aktivátorom acetyl-CoA karboxylázy je:",
+        "answers": [
+          "citrát",
+          "acetyl-CoA",
+          "inzulín",
+          "biotín"
+        ],
+        "correct": [
+          0
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Alosterickým aktivátorom acetyl-CoA-karboxylázy je citrát (a izocitrát); inzulín ju aktivuje defosforyláciou, nie alostericky (Turecký I, s. 158).",
+            "byAnswer": [
+              "Áno – citrát (a izocitrát) alostericky aktivuje acetyl-CoA-karboxylázu.",
+              "Nie – acetyl-CoA je substrát reakcie, nie alosterický aktivátor.",
+              "Nie – inzulín pôsobí kovalentnou modifikáciou (defosforyláciou) a indukciou enzýmu.",
+              "Nie – biotín je koenzým (prostetická skupina) karboxylázy."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "vela random zozbieranych otazok.pdf",
+          "page": 41,
+          "questionNumber": 26,
+          "textbookRefs": [
+            "Turecký I, s. 158–159"
+          ],
+          "keyConfidence": "high"
+        },
+        "curriculum": {
+          "week": 8
+        }
+      },
+      {
+        "id": "bioM-043-041",
+        "question": "O pôsobení hormónov na proces štiepenia TAG platí:",
+        "answers": [
+          "hormón, ktorý sa vyplavuje z β-buniek pankreasu, vedie k fosforylácii hormón-senzitívnej lipázy a tým k jej aktivácii",
+          "po pôsobení inzulínu dochádza k syntéze cAMP",
+          "glukagón priamo fosforyláciou inhibuje hormón-senzitívnu lipázu",
+          "hormón, ktorý sa vyplavuje z α-buniek pankreasu, aktivuje štiepenie TAG"
+        ],
+        "correct": [
+          3
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Lipolýzu aktivujú katecholamíny a glukagón cez cAMP a proteínkinázu A, ktorá HSL fosforyláciou aktivuje; inzulín zvyšuje aktivitu fosfodiesterázy (pokles cAMP) a cez proteínfosfatázu HSL defosforyluje a inaktivuje (Turecký I, s. 165–166).",
+            "byAnswer": [
+              "Nie – inzulín (β-bunky) vedie k defosforylácii a inaktivácii HSL.",
+              "Nie – inzulín aktivuje fosfodiesterázu, cAMP klesá.",
+              "Nie – glukagón cez cAMP a PKA HSL fosforyluje a tým aktivuje.",
+              "Áno – glukagón (α-bunky) aktivuje lipolýzu podobne ako adrenalín."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "vela random zozbieranych otazok.pdf",
+          "page": 43,
+          "questionNumber": 41,
+          "textbookRefs": [
+            "Turecký I, s. 165–166 (6.3.2.2)"
+          ],
+          "keyConfidence": "high"
+        },
+        "curriculum": {
+          "week": 8
+        }
+      },
+      {
+        "id": "bioM-047-019",
+        "question": "ATP-závislá citrátlyáza je aktívna:",
+        "answers": [
+          "pod účinkom glukagónu",
+          "pod účinkom inzulínu",
+          "vo fosforylovanej forme",
+          "v defosforylovanej forme"
+        ],
+        "correct": [
+          1,
+          2
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Inzulín zvyšuje aktivitu ATP-citrátlyázy a tým ponuku acetyl-CoA v cytosole pre syntézu VKK; pri prevahe glukagónu je neaktívna (Turecký I, s. 159, 210). Na rozdiel od acetyl-CoA-karboxylázy sa ATP-citrátlyáza aktivuje fosforyláciou (kináza Akt po inzulíne). Poznámka: Možnosti c, d: Turecký I uvádza len, že inzulín zvyšuje aktivitu ATP-citrátlyázy; mechanizmus fosforylácie je zo všeobecnej literatúry (Akt). Rovnako sú kľúčované otázky týždňa 7 o ATP-citrátlyáze.",
+            "byAnswer": [
+              "Nie – pri prevahe glukagónu je ATP-citrátlyáza neaktívna.",
+              "Áno – inzulín zvyšuje aktivitu ATP-citrátlyázy.",
+              "Áno – aktívna je fosforylovaná forma (fosforylácia po pôsobení inzulínu).",
+              "Nie – defosforylovaná forma je menej aktívna (opačne ako pri acetyl-CoA-karboxyláze)."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "vela random zozbieranych otazok.pdf",
+          "page": 47,
+          "questionNumber": 19,
+          "textbookRefs": [
+            "Turecký I, s. 159",
+            "Turecký I, s. 210"
+          ],
+          "keyConfidence": "medium"
+        },
+        "curriculum": {
+          "week": 8
+        }
+      }
+    ]
+  }
+]

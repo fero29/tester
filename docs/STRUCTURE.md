@@ -88,6 +88,8 @@ Testy `testy/Biochémia – WW. týždeň – Otázky s 8 možnosťami.json` (t�
 
 Overenie kľúčov pôvodných týždenných testov biochémie je v `work/biochemia-overenie/` (`BRIEF.md`, návrhy `out/tWW.json`, `apply.py` ich zapíše do `testy/Test – WW. týždeň.json` a do podmnožiny „Lipoproteíny bez porúch“: kľúč, `learning` a `source.keyCheck` s pôvodným kľúčom; krížová kontrola s Moodle kľúčmi z `vela random zozbieranych otazok.pdf` a s balíkom Anki `work/biochemia-anki/anki_items.json`). Pôvodné bajty sú v `.local/backups/weekly-before-verify/`.
 
+Testy `testy/Biochémia – WW. týždeň – Otázky z Moodle.json` generuje `work/biochemia-moodle/build.py` z overených `out_a.json`/`out_b.json` (Moodle otázky z `vela random zozbieranych otazok.pdf`, ktoré nie sú v iných testoch; zadanie v `BRIEF.md`).
+
 Stránky na čítanie biochémie `testy/assets/biochemia-wNN-citanie.html` (týždne 7–12) vznikajú v `work/biochemia-citanie/` (zadanie v `BRIEF.md`): výťah zo skrípt so stranami, vložené SVG z úloh na písanie a upozornenia na rozpory kľúčov. Generátory testov 8 možností a úloh na písanie im pridávajú `studyMaterial`.
 
 Úlohy na písanie biochémie pre týždne 7–12 a mimo týždňov majú prekreslené riešenia: `work/biochemia-kreativne/chem.py` kreslí vzorce a reakcie do SVG, zadania s odpoveďou, „Prečo“ a zdrojom sú v `work/biochemia-kreativne/v2/tasks_*.py` a `v2/build.py` (beží v dočasnom kontajneri s RDKit) zapisuje `testy/assets/bio-<kľúč>.svg` a príslušné testy `selfcheck`. Pokrýva všetky týždne 1–12, úlohy z kariet aj zo zošita (s. 42–61, prepis v `v2/notebook_tasks.json`); cukry a nukleotidy kreslí `Haworth`. Pôvodné strany `kreativne-sNN.jpg` už žiadny test nepoužíva, zostávajú v `testy/assets/` ako história.
