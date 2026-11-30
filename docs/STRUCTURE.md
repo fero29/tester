@@ -88,7 +88,7 @@ Testy `testy/Biochémia – WW. týždeň – Otázky s 8 možnosťami.json` (t�
 
 Overenie kľúčov pôvodných týždenných testov biochémie je v `work/biochemia-overenie/` (`BRIEF.md`, návrhy `out/tWW.json`, `apply.py` ich zapíše do `testy/Test – WW. týždeň.json` a do podmnožiny „Lipoproteíny bez porúch“: kľúč, `learning` a `source.keyCheck` s pôvodným kľúčom; krížová kontrola s Moodle kľúčmi z `vela random zozbieranych otazok.pdf` a s balíkom Anki `work/biochemia-anki/anki_items.json`). Pôvodné bajty sú v `.local/backups/weekly-before-verify/`.
 
-Testy `testy/Biochémia – WW. týždeň – Otázky z Moodle.json` generuje `work/biochemia-moodle/build.py` z overených `out_a.json`/`out_b.json` (Moodle otázky z `vela random zozbieranych otazok.pdf`, ktoré nie sú v iných testoch; zadanie v `BRIEF.md`).
+Testy `testy/Biochémia – WW. týždeň – Otázky z Moodle.json` generuje `work/biochemia-moodle/build.py` z overených `out_a.json`/`out_b.json` (Moodle otázky z `vela random zozbieranych otazok.pdf`, ktoré nie sú v iných testoch; zadanie v `BRIEF.md`). Z `out_skuska.json` (prepis `test skuskovy.pdf`) zostavuje test „Biochémia – Skúškové otázky (týždne 1–12)“; otázky mimo učiva týždňov 1–12 vynecháva.
 
 Stránky na čítanie biochémie `testy/assets/biochemia-wNN-citanie.html` (týždne 1–12) vznikajú v `work/biochemia-citanie/` (zadanie v `BRIEF.md`): výťah zo skrípt so stranami, vložené SVG z úloh na písanie a upozornenia na rozpory kľúčov. Generátory testov 8 možností a úloh na písanie im pridávajú `studyMaterial`.
 

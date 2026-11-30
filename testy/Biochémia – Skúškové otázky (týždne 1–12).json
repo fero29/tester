@@ -1,0 +1,2425 @@
+[
+  {
+    "title": "Biochémia – Skúškové otázky (týždne 1–12)",
+    "description": "Otázky z fotiek skúškových testov (T-8, SK-T10) a z rekonštrukcie testu č. 11, zoradené podľa týždňov. Kľúč je overený v skriptách; značky študenta na hárku nie sú kľúč.",
+    "year": 2,
+    "category": "Biochémia",
+    "sortOrder": 13.2,
+    "generator": "work/biochemia-moodle/build.py",
+    "questions": [
+      {
+        "id": "bioS-010-002",
+        "question": "Pre tvorbu ATP platí:",
+        "answers": [
+          "je potrebná tvorba gradientu protónov pre jeho vznik substrátovou fosforyláciou",
+          "oxidácia jedného acetyl-CoA umožní tvorbu 10 ATP v mitochondriách",
+          "substrátovou fosforyláciou vzniká v Krebsovom cykle 1 GTP",
+          "vo svale môže vznikať aj z kreatínfosfátu"
+        ],
+        "correct": [
+          1,
+          2,
+          3
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "ATP vzniká oxidačnou fosforyláciou (potrebný protónový gradient) a substrátovou fosforyláciou (v Krebsovom cykle 1 GTP); oxidáciou acetyl-CoA vzniká 10 ATP, vo svale sa ATP rýchlo obnovuje z kreatínfosfátu (Turecký I, s. 45, 144).",
+            "byAnswer": [
+              "Nie – protónový gradient je potrebný pre oxidačnú, nie substrátovú fosforyláciu.",
+              "Áno – podľa súčasnej bilancie (NADH 2,5; FADH₂ 1,5) dáva acetyl-CoA 10 ATP (staršie údaje 12).",
+              "Áno – sukcinyl-CoA-syntetáza tvorí substrátovou fosforyláciou 1 GTP.",
+              "Áno – kreatínkináza prenáša fosfát z kreatínfosfátu na ADP."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "test skuskovy.pdf",
+          "page": 10,
+          "questionNumber": 2,
+          "examLabel": "T-8, otázka 2",
+          "textbookRefs": [
+            "Turecký I, s. 144",
+            "Turecký I, s. 45 (kreatínfosfát)"
+          ],
+          "keyConfidence": "high"
+        },
+        "curriculum": {
+          "week": 1
+        }
+      },
+      {
+        "id": "bioS-007-001",
+        "question": "O glukokortikoidoch možno povedať:",
+        "answers": [
+          "inhibujú tvorbu eikozanoidov",
+          "na proces novotvorby glukózy v pečeni nemajú vplyv",
+          "viažu sa na receptory lokalizované v cytosóle buniek",
+          "glukoneogenézu modulujú prostredníctvom fosforylácie enzýmov"
+        ],
+        "correct": [
+          0,
+          2
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Glukokortikoidy sú lipofilné hormóny s cytoplazmovými receptormi; indukujú syntézu enzýmov glukoneogenézy (nie fosforyláciou) a inhibujú tvorbu eikozanoidov (Ďurfinová I, s. 18–19; Turecký I, s. 106–107).",
+            "byAnswer": [
+              "Áno – inhibujú fosfolipázu A₂ a tým tvorbu eikozanoidov.",
+              "Nie – indukujú enzýmy glukoneogenézy.",
+              "Áno – receptor je v cytosóle, komplex prechádza do jadra.",
+              "Nie – pôsobia cez génovú expresiu, nie fosforyláciu."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "test skuskovy.pdf",
+          "page": 7,
+          "questionNumber": 1,
+          "examLabel": "T-8, otázka 33",
+          "textbookRefs": [
+            "Ďurfinová I, s. 18–19 (2.1.1)",
+            "Turecký I, s. 106–107"
+          ],
+          "keyConfidence": "high"
+        },
+        "curriculum": {
+          "week": 3
+        }
+      },
+      {
+        "id": "bioS-007-003",
+        "question": "Adrenalín v myokarde:",
+        "answers": [
+          "pôsobí na β₁-receptory",
+          "má pozitívne dromotropný účinok",
+          "má pozitívne inotropný účinok",
+          "znižuje aktivitu adenylátcyklázy"
+        ],
+        "correct": [
+          0,
+          1,
+          2
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Adrenalín v myokarde pôsobí cez β₁-receptory spriahnuté s Gs-proteínom, zvyšuje aktivitu adenylátcyklázy a cAMP; účinok je pozitívne inotropný, chronotropný aj dromotropný. Poznámka: Fyziologické účinky (dromo-/inotropia) podľa všeobecných poznatkov.",
+            "byAnswer": [
+              "Áno – v myokarde prevažujú β₁-receptory.",
+              "Áno – urýchľuje vedenie vzruchu (pozitívne dromotropný).",
+              "Áno – zvyšuje silu kontrakcie.",
+              "Nie – cez Gs adenylátcyklázu aktivuje."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "test skuskovy.pdf",
+          "page": 7,
+          "questionNumber": 3,
+          "examLabel": "T-8, otázka 35",
+          "textbookRefs": [
+            "Ďurfinová I, kap. 2 (receptory)"
+          ],
+          "keyConfidence": "medium"
+        },
+        "curriculum": {
+          "week": 3
+        }
+      },
+      {
+        "id": "bioS-016-004",
+        "question": "Pre α-adrenergné receptory neplatí:",
+        "answers": [
+          "sú spojené s Gs proteínmi",
+          "aktivujú adenylátcyklázu",
+          "sú spojené so zvýšením cAMP",
+          "sú väčšinou na postsynaptických bunkách"
+        ],
+        "correct": [
+          0,
+          1,
+          2
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "α₁-receptory sú spriahnuté s Gq (fosfolipáza C), α₂ s Gi (inhibícia adenylátcyklázy, pokles cAMP); α₁ sú prevažne postsynaptické. Poznámka: Rekonštrukcia z pamäti študenta, znenie mohlo byť v originálnom teste odlišné. Lokalizácia receptorov podľa všeobecných poznatkov.",
+            "byAnswer": [
+              "Áno (neplatí) – Gs majú β-receptory.",
+              "Áno (neplatí) – α₂ adenylátcyklázu inhibujú.",
+              "Áno (neplatí) – cAMP nezvyšujú.",
+              "Nie (platí) – väčšina (α₁) je postsynaptická."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "test skuskovy.pdf",
+          "page": 16,
+          "questionNumber": 4,
+          "examLabel": "TEST č. 11 (rekonštrukcia z pamäti)",
+          "textbookRefs": [
+            "Ďurfinová I, kap. 2 (receptory)"
+          ],
+          "keyConfidence": "medium"
+        },
+        "curriculum": {
+          "week": 3
+        }
+      },
+      {
+        "id": "bioS-022-008",
+        "question": "O glukokortikoidoch možno povedať:",
+        "answers": [
+          "inhibujú tvorbu eikozanoidov",
+          "indukujú enzýmy pre proces novotvorby glukózy v pečeni",
+          "viažu sa na receptory lokalizované na membráne buniek",
+          "glukoneogenézu modulujú prostredníctvom fosforylácie enzýmov"
+        ],
+        "correct": [
+          0,
+          1
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Glukokortikoidy sa viažu na intracelulárne (cytoplazmové) receptory, indukujú enzýmy glukoneogenézy a inhibujú tvorbu eikozanoidov; nepôsobia fosforyláciou enzýmov (Ďurfinová I, s. 18–19; Turecký I, s. 106–107).",
+            "byAnswer": [
+              "Áno – inhibujú tvorbu eikozanoidov.",
+              "Áno – indukujú enzýmy glukoneogenézy.",
+              "Nie – receptory sú intracelulárne.",
+              "Nie – pôsobia cez génovú expresiu."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "test skuskovy.pdf",
+          "page": 22,
+          "questionNumber": 8,
+          "examLabel": "SK-T10 (21-22), otázka 32",
+          "textbookRefs": [
+            "Ďurfinová I, s. 18–19",
+            "Turecký I, s. 106–107"
+          ],
+          "keyConfidence": "high"
+        },
+        "curriculum": {
+          "week": 3
+        }
+      },
+      {
+        "id": "bioS-023-002",
+        "question": "Adrenalín v myokarde:",
+        "answers": [
+          "zvyšuje aktivitu fosfolipázy C",
+          "pôsobí na β₁ receptory",
+          "zvyšuje aktivitu adenylátcyklázy",
+          "pôsobí pozitívne dromotropne"
+        ],
+        "correct": [
+          1,
+          2,
+          3
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Adrenalín v myokarde pôsobí cez β₁-receptory a Gs-proteín, zvyšuje aktivitu adenylátcyklázy a pôsobí pozitívne ino-, chrono- a dromotropne; fosfolipázu C aktivujú α₁-receptory. Poznámka: Fyziologické účinky podľa všeobecných poznatkov.",
+            "byAnswer": [
+              "Nie – PLC je efektor α₁-receptorov (Gq).",
+              "Áno – β₁-receptory.",
+              "Áno – Gs aktivuje adenylátcyklázu.",
+              "Áno – urýchľuje vedenie vzruchu."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "test skuskovy.pdf",
+          "page": 23,
+          "questionNumber": 2,
+          "examLabel": "SK-T10 (21-22), otázka 34",
+          "textbookRefs": [
+            "Ďurfinová I, kap. 2 (receptory)"
+          ],
+          "keyConfidence": "medium"
+        },
+        "curriculum": {
+          "week": 3
+        }
+      },
+      {
+        "id": "bioS-001-002",
+        "question": "Glukokináza:",
+        "answers": [
+          "má vyššiu Km ako hexokináza",
+          "má nižšiu Km ako hexokináza",
+          "nachádza sa v pečeni",
+          "je inhibovaná glukóza-6-fosfátom"
+        ],
+        "correct": [
+          0,
+          2
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Glukokináza je pečeňový enzým s vyššou Km (10 mM) ako hexokináza (0,2 mM) a na rozdiel od hexokinázy ju glukóza-6-fosfát neinhibuje (Turecký I, s. 78–79).",
+            "byAnswer": [
+              "Áno – Km 10 mM.",
+              "Nie – nižšiu Km má hexokináza.",
+              "Áno – je v pečeni (a β-bunkách).",
+              "Nie – G6P inhibuje hexokinázu, nie glukokinázu."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "test skuskovy.pdf",
+          "page": 1,
+          "questionNumber": 2,
+          "examLabel": "TEST č. 11 (rekonštrukcia z pamäti)",
+          "textbookRefs": [
+            "Turecký I, s. 78–79 (5.2.1)"
+          ],
+          "keyConfidence": "high"
+        },
+        "curriculum": {
+          "week": 4
+        }
+      },
+      {
+        "id": "bioS-001-004",
+        "question": "Čo neinhibuje fosfofruktokinázu 1:",
+        "answers": [
+          "ATP",
+          "citrát",
+          "NAD⁺",
+          "ADP"
+        ],
+        "correct": [
+          2,
+          3
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Alosterickými inhibítormi PFK‑1 sú ATP a citrát; ADP a AMP ju aktivujú, NAD⁺ nie je jej efektorom (Turecký I, s. 85).",
+            "byAnswer": [
+              "Nie – ATP je alosterický inhibítor.",
+              "Nie – citrát je alosterický inhibítor.",
+              "Áno – NAD⁺ PFK‑1 neinhibuje.",
+              "Áno – ADP pôsobí aktivačne."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "test skuskovy.pdf",
+          "page": 1,
+          "questionNumber": 4,
+          "examLabel": "TEST č. 11 (rekonštrukcia z pamäti)",
+          "textbookRefs": [
+            "Turecký I, s. 85"
+          ],
+          "keyConfidence": "high"
+        },
+        "curriculum": {
+          "week": 4
+        }
+      },
+      {
+        "id": "bioS-009-001",
+        "question": "Koenzým, oxidáciou ktorého môžeme získať 2,5 ATP, je tvorený v Krebsovom cykle:",
+        "answers": [
+          "v reakcii, ktorú katalyzuje izocitrátdehydrogenáza",
+          "v reakcii premeny sukcinátu",
+          "v 3 reakciách",
+          "v reakcii syntézy oxalacetátu"
+        ],
+        "correct": [
+          0,
+          2,
+          3
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Oxidáciou NADH vzniká 2,5 ATP. V Krebsovom cykle vzniká NADH v 3 reakciách: izocitrátdehydrogenáza, 2-oxoglutarátdehydrogenáza a malátdehydrogenáza (tvorí oxalacetát); pri premene sukcinátu vzniká FADH₂ (Turecký I, s. 144). Poznámka: Možnosť d: „syntéza oxalacetátu“ chápaná ako malátdehydrogenázová reakcia cyklu; ak by sa myslela pyruvátkarboxyláza, NADH nevzniká. Kľúč študenta v skúškovom teste sa líši pri možnosti d.",
+            "byAnswer": [
+              "Áno – izocitrátdehydrogenáza tvorí NADH.",
+              "Nie – sukcinátdehydrogenáza tvorí FADH₂ (1,5 ATP).",
+              "Áno – NADH vzniká v 3 reakciách cyklu.",
+              "Áno – malátdehydrogenáza tvorí oxalacetát a NADH."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "test skuskovy.pdf",
+          "page": 9,
+          "questionNumber": 1,
+          "examLabel": "T-8, otázka 9",
+          "textbookRefs": [
+            "Turecký I, s. 144"
+          ],
+          "keyConfidence": "medium",
+          "crossCheck": "Kľúč študenta v skúškovom teste sa líši pri možnosti d."
+        },
+        "curriculum": {
+          "week": 4
+        }
+      },
+      {
+        "id": "bioS-010-004",
+        "question": "Aktivácia glukózy je katalyzovaná:",
+        "answers": [
+          "v pečeni glukokinázou",
+          "v tukovom tkanive hexokinázou",
+          "enterokinázou",
+          "enzýmom vyžadujúcim ATP"
+        ],
+        "correct": [
+          0,
+          1,
+          3
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Glukózu fosforyluje za spotreby ATP hexokináza (väčšina tkanív vrátane tukového) a v pečeni glukokináza; enterokináza je proteáza aktivujúca trypsinogén (Turecký I, s. 78–79).",
+            "byAnswer": [
+              "Áno – v pečeni glukózu fosforyluje glukokináza.",
+              "Áno – v extrahepatálnych tkanivách (aj tukovom) pôsobí hexokináza.",
+              "Nie – enterokináza aktivuje trypsinogén, nefosforyluje glukózu.",
+              "Áno – hexokináza aj glukokináza spotrebúvajú ATP."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "test skuskovy.pdf",
+          "page": 10,
+          "questionNumber": 4,
+          "examLabel": "T-8, otázka 4",
+          "textbookRefs": [
+            "Turecký I, s. 78–79 (5.2.1)"
+          ],
+          "keyConfidence": "high"
+        },
+        "curriculum": {
+          "week": 4
+        }
+      },
+      {
+        "id": "bioS-010-005",
+        "question": "O energetike glykolýzy možno povedať:",
+        "answers": [
+          "nevyžaduje dodanie energie",
+          "na aktiváciu glukózy je potrebné ATP",
+          "v jej priebehu substrátovou fosforyláciou vznikajú 4 molekuly ATP",
+          "vyžaduje prítomnosť UTP"
+        ],
+        "correct": [
+          1,
+          2
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Glykolýza spotrebuje 2 ATP na aktiváciu (hexokináza, PFK‑1) a substrátovou fosforyláciou vytvorí 4 ATP, čistý zisk je 2 ATP; UTP nepotrebuje (Turecký I, s. 78–83).",
+            "byAnswer": [
+              "Nie – na aktiváciu glukózy a fruktóza-6-fosfátu sa spotrebujú 2 ATP.",
+              "Áno – hexokináza/glukokináza spotrebuje ATP.",
+              "Áno – fosfoglycerátkináza a pyruvátkináza dajú spolu 4 ATP na molekulu glukózy (čistý zisk 2).",
+              "Nie – UTP je potrebné pri syntéze glykogénu (UDP-glukóza), nie v glykolýze."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "test skuskovy.pdf",
+          "page": 10,
+          "questionNumber": 5,
+          "examLabel": "T-8, otázka 5",
+          "textbookRefs": [
+            "Turecký I, s. 78–83 (5.2)"
+          ],
+          "keyConfidence": "high"
+        },
+        "curriculum": {
+          "week": 4
+        }
+      },
+      {
+        "id": "bioS-019-004",
+        "question": "Ktorý výrok o glukóze je nesprávny:",
+        "answers": [
+          "je jediným zdrojom energie pre erytrocyt",
+          "vo vode je nerozpustná",
+          "možno ju syntetizovať aj z fruktózy",
+          "nemetabolizuje sa vo svale"
+        ],
+        "correct": [
+          1,
+          3
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Glukóza je vo vode dobre rozpustná, je jediným zdrojom energie erytrocytov, môže vznikať aj z fruktózy a sval ju intenzívne metabolizuje (Turecký I, s. 75–80). Poznámka: Rozpustnosť a premena fruktózy podľa všeobecných poznatkov.",
+            "byAnswer": [
+              "Nie (správny výrok) – erytrocyt bez mitochondrií využíva len glukózu.",
+              "Áno (nesprávny výrok) – glukóza je vo vode dobre rozpustná.",
+              "Nie (správny výrok) – fruktóza sa cez medziprodukty glykolýzy môže premeniť na glukózu.",
+              "Áno (nesprávny výrok) – sval glukózu metabolizuje (glykolýza, glykogén)."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "test skuskovy.pdf",
+          "page": 19,
+          "questionNumber": 4,
+          "examLabel": "SK-T10 (21-22), otázka 4",
+          "textbookRefs": [
+            "Turecký I, s. 75–80"
+          ],
+          "keyConfidence": "medium"
+        },
+        "curriculum": {
+          "week": 4
+        }
+      },
+      {
+        "id": "bioS-019-005",
+        "question": "Medzi vratné reakcie glykolýzy patrí:",
+        "answers": [
+          "premena glukóza-6-fosfátu na fruktóza-6-fosfát",
+          "premena fruktózy na fruktóza-6-fosfát",
+          "premena fruktóza-6-fosfátu na fruktóza-1,6-bisfosfát",
+          "reakcia katalyzovaná aldolázou"
+        ],
+        "correct": [
+          0,
+          3
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Nevratné sú v glykolýze reakcie hexokinázy, fosfofruktokinázy 1 a pyruvátkinázy; izomerácia glukóza-6-P ↔ fruktóza-6-P a aldolázová reakcia sú vratné (Turecký I, s. 78–83).",
+            "byAnswer": [
+              "Áno – fosfoglukoizomeráza katalyzuje vratnú reakciu.",
+              "Nie – fosforylácia fruktózy hexokinázou je nevratná.",
+              "Nie – PFK‑1 je nevratný regulačný krok.",
+              "Áno – aldolázová reakcia je vratná."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "test skuskovy.pdf",
+          "page": 19,
+          "questionNumber": 5,
+          "examLabel": "SK-T10 (21-22), otázka 5",
+          "textbookRefs": [
+            "Turecký I, s. 78–83 (5.2)"
+          ],
+          "keyConfidence": "high"
+        },
+        "curriculum": {
+          "week": 4
+        }
+      },
+      {
+        "id": "bioS-019-006",
+        "question": "Fosfoenolpyruvát:",
+        "answers": [
+          "obsahuje makroergickú enolfosfátovú väzbu",
+          "obsahuje dvojitú väzbu",
+          "vzniká v procese glykolýzy v nevratnej reakcii",
+          "vzniká účinkom fosfoenolpyruvátkarboxykinázy"
+        ],
+        "correct": [
+          0,
+          1,
+          3
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Fosfoenolpyruvát má makroergickú enolfosfátovú väzbu a dvojitú väzbu C=C; v glykolýze vzniká vratnou enolázovou reakciou, v glukoneogenéze ho tvorí fosfoenolpyruvátkarboxykináza (Turecký I, s. 45, 82, 104).",
+            "byAnswer": [
+              "Áno – enolfosfátová väzba je makroergická.",
+              "Áno – enolová forma obsahuje dvojitú väzbu.",
+              "Nie – enoláza katalyzuje vratnú reakciu.",
+              "Áno – PEPCK tvorí PEP z oxalacetátu."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "test skuskovy.pdf",
+          "page": 19,
+          "questionNumber": 6,
+          "examLabel": "SK-T10 (21-22), otázka 6",
+          "textbookRefs": [
+            "Turecký I, s. 45, 82, 104"
+          ],
+          "keyConfidence": "high"
+        },
+        "curriculum": {
+          "week": 4
+        }
+      },
+      {
+        "id": "bioS-001-007",
+        "question": "Aký substrát sa využíva pri glukoneogenéze:",
+        "answers": [
+          "leucín v pečeni",
+          "propionyl-CoA",
+          "laktát vo svale",
+          "glycerolfosfát"
+        ],
+        "correct": [
+          1,
+          3
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Substrátmi glukoneogenézy sú laktát (zo svalu, v pečeni), glycerol (glycerol-3-fosfát), glukogénne AK a propionyl-CoA; leucín je čisto ketogénny a sval glukoneogenézu nerobí (Turecký I, s. 104–106). ⚠ Na overenie u vyučujúceho: Rekonštrukcia z pamäti študenta, znenie mohlo byť v originálnom teste odlišné. Druhá verzia rekonštrukcie (s. 17 PDF) uvádza „laktát zo svalu“ – ten by bol správny.",
+            "byAnswer": [
+              "Nie – leucín je čisto ketogénny.",
+              "Áno – propionyl-CoA → sukcinyl-CoA → oxalacetát.",
+              "Nie – laktát sa využíva v pečeni, nie vo svale.",
+              "Áno – glycerol-3-fosfát → dihydroxyacetónfosfát."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "test skuskovy.pdf",
+          "page": 1,
+          "questionNumber": 7,
+          "examLabel": "TEST č. 11 (rekonštrukcia z pamäti)",
+          "textbookRefs": [
+            "Turecký I, s. 104–106 (5.4.3)",
+            "Turecký I, s. 257"
+          ],
+          "keyConfidence": "low"
+        },
+        "curriculum": {
+          "week": 5
+        }
+      },
+      {
+        "id": "bioS-001-008",
+        "question": "V reakcii katalyzovanej 6-fosfoglukonátdehydrogenázou vzniká:",
+        "answers": [
+          "ribóza-5-fosfát",
+          "xylulóza-5-fosfát",
+          "ribulóza-5-fosfát",
+          "izomér ribóza-5-fosfátu"
+        ],
+        "correct": [
+          2,
+          3
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "6-fosfoglukonátdehydrogenáza oxidačne dekarboxyluje 6-fosfoglukonát na ribulóza-5-fosfát, CO₂ a NADPH; ribulóza-5-fosfát je ketózový izomér ribóza-5-fosfátu (Turecký I, s. 95–96). Poznámka: Rekonštrukcia z pamäti študenta, znenie mohlo byť v originálnom teste odlišné.",
+            "byAnswer": [
+              "Nie – ribóza-5-fosfát vzniká až izomerázou.",
+              "Nie – xylulóza-5-fosfát vzniká epimerázou.",
+              "Áno – produktom je ribulóza-5-fosfát.",
+              "Áno – ribulóza-5-P je izomér ribóza-5-P."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "test skuskovy.pdf",
+          "page": 1,
+          "questionNumber": 8,
+          "examLabel": "TEST č. 11 (rekonštrukcia z pamäti)",
+          "textbookRefs": [
+            "Turecký I, s. 95–96 (5.3)"
+          ],
+          "keyConfidence": "medium"
+        },
+        "curriculum": {
+          "week": 5
+        }
+      },
+      {
+        "id": "bioS-010-006",
+        "question": "Glykogenín je:",
+        "answers": [
+          "polysacharid",
+          "oligosacharid",
+          "enzým, ktorý po glykozylácii slúži ako jadro, na ktorom začína syntéza glykogénu",
+          "bielkovina s glukozyltransferázovou aktivitou"
+        ],
+        "correct": [
+          2,
+          3
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Glykogenín je glykoproteín s glukozyltransferázovou aktivitou, ktorý sa autoglykozyluje (oligosacharid z 8 glukóz) a slúži ako jadro (primer) pre glykogénsyntázu (Turecký I, s. 109–111). Kľúč študenta v skúškovom teste sa líši pri možnosti a, d.",
+            "byAnswer": [
+              "Nie – je to bielkovina (glykoproteín), nie polysacharid.",
+              "Nie – oligosacharid na ňom len vzniká, sám je proteín.",
+              "Áno – po autoglykozylácii tvorí jadro, na ktoré glykogénsyntáza pripája glukózy.",
+              "Áno – má glukozyltransferázovú aktivitu (substrát UDP-glukóza)."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "test skuskovy.pdf",
+          "page": 10,
+          "questionNumber": 6,
+          "examLabel": "T-8, otázka 6",
+          "textbookRefs": [
+            "Turecký I, s. 109–111 (5.5)"
+          ],
+          "keyConfidence": "high",
+          "crossCheck": "Kľúč študenta v skúškovom teste sa líši pri možnosti a, d."
+        },
+        "curriculum": {
+          "week": 5
+        }
+      },
+      {
+        "id": "bioS-010-007",
+        "question": "Medzi regulačné enzýmy glukoneogenézy patrí:",
+        "answers": [
+          "pyruvátkarboxyláza",
+          "fosfofruktokináza II",
+          "hexokináza",
+          "aldoláza"
+        ],
+        "correct": [
+          0,
+          1
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Hlavnými regulačnými enzýmami glukoneogenézy sú pyruvátkarboxyláza, tandemový enzým (PFK‑2/fruktóza-2,6-bisfosfatáza) a glukóza-6-fosfatáza; hexokináza a aldoláza nie (Turecký I, s. 106).",
+            "byAnswer": [
+              "Áno – pyruvátkarboxyláza je regulačný enzým (aktivátor acetyl-CoA).",
+              "Áno – fosfofruktokináza 2 je súčasťou tandemového enzýmu, ktorý reguluje glukoneogenézu cez fruktóza-2,6-bisfosfát.",
+              "Nie – hexokináza je enzým glykolýzy.",
+              "Nie – aldoláza katalyzuje vratnú reakciu spoločnú pre oba smery."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "test skuskovy.pdf",
+          "page": 10,
+          "questionNumber": 7,
+          "examLabel": "T-8, otázka 7",
+          "textbookRefs": [
+            "Turecký I, s. 106 (5.4.5)",
+            "Turecký I, s. 87–89"
+          ],
+          "keyConfidence": "high"
+        },
+        "curriculum": {
+          "week": 5
+        }
+      },
+      {
+        "id": "bioS-010-008",
+        "question": "Pentózový cyklus je dôležitým zdrojom NADPH pre:",
+        "answers": [
+          "syntézu vyšších mastných kyselín",
+          "syntézu cholesterolu",
+          "syntézu laktátu",
+          "syntézu kyseliny tetrahydrolistovej"
+        ],
+        "correct": [
+          0,
+          1,
+          3
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Pentózový cyklus dodáva NADPH najmä pre syntézu mastných kyselín a cholesterolu; NADPH potrebuje aj dihydrofolátreduktáza pri tvorbe tetrahydrofolátu. Laktát vzniká redukciou NADH (Turecký I, s. 99). Poznámka: Možnosť d: tvorba THF dihydrofolátreduktázou s NADPH je zo všeobecných poznatkov; Turecký I ju v zozname spotrebiteľov NADPH neuvádza.",
+            "byAnswer": [
+              "Áno – syntéza VKK je najväčší spotrebiteľ NADPH.",
+              "Áno – v pečeni a kôre nadobličky je NADPH potrebné aj pre syntézu cholesterolu.",
+              "Nie – laktátdehydrogenáza využíva NADH.",
+              "Áno – redukcia dihydrofolátu na tetrahydrofolát využíva NADPH."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "test skuskovy.pdf",
+          "page": 10,
+          "questionNumber": 8,
+          "examLabel": "T-8, otázka 8",
+          "textbookRefs": [
+            "Turecký I, s. 99 (5.3.3)"
+          ],
+          "keyConfidence": "medium"
+        },
+        "curriculum": {
+          "week": 5
+        }
+      },
+      {
+        "id": "bioS-019-007",
+        "question": "Využitie glykogénových zásob pre udržiavanie glykémie umožňuje:",
+        "answers": [
+          "glukokináza",
+          "glukóza-6-fosfatáza",
+          "fosfofruktokináza 2",
+          "enzým lokalizovaný na endoplazmatickom retikule"
+        ],
+        "correct": [
+          1,
+          3
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Glykogén pečene udržiava glykémiu vďaka glukóza-6-fosfatáze lokalizovanej na endoplazmatickom retikule, ktorá uvoľní voľnú glukózu (Turecký I, s. 103, 115).",
+            "byAnswer": [
+              "Nie – glukokináza glukózu fosforyluje (vychytáva).",
+              "Áno – glukóza-6-fosfatáza uvoľní glukózu do krvi.",
+              "Nie – PFK‑2 reguluje glykolýzu/glukoneogenézu.",
+              "Áno – glukóza-6-fosfatáza je enzým ER."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "test skuskovy.pdf",
+          "page": 19,
+          "questionNumber": 7,
+          "examLabel": "SK-T10 (21-22), otázka 7",
+          "textbookRefs": [
+            "Turecký I, s. 103, 115"
+          ],
+          "keyConfidence": "high"
+        },
+        "curriculum": {
+          "week": 5
+        }
+      },
+      {
+        "id": "bioS-019-008",
+        "question": "Enzýmy potrebné pre syntézu glukózy v procese glukoneogenézy sa nachádzajú:",
+        "answers": [
+          "v cytosole",
+          "v mitochondriách",
+          "v endoplazmatickom retikule",
+          "v lyzozómoch"
+        ],
+        "correct": [
+          0,
+          1,
+          2
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Enzýmy glukoneogenézy sú v mitochondriách (pyruvátkarboxyláza), v cytosole (väčšina reakcií) a na ER (glukóza-6-fosfatáza); v lyzozómoch nie (Turecký I, s. 102–104).",
+            "byAnswer": [
+              "Áno – väčšina reakcií prebieha v cytosole.",
+              "Áno – pyruvátkarboxyláza je mitochondriová.",
+              "Áno – glukóza-6-fosfatáza je na ER.",
+              "Nie – lyzozómy enzýmy glukoneogenézy neobsahujú."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "test skuskovy.pdf",
+          "page": 19,
+          "questionNumber": 8,
+          "examLabel": "SK-T10 (21-22), otázka 8",
+          "textbookRefs": [
+            "Turecký I, s. 102–104 (5.4)"
+          ],
+          "keyConfidence": "high"
+        },
+        "curriculum": {
+          "week": 5
+        }
+      },
+      {
+        "id": "bioS-020-001",
+        "question": "Pentózový cyklus prebieha intenzívne v:",
+        "answers": [
+          "pečeni",
+          "erytrocytoch",
+          "tukovom tkanive",
+          "svalovom tkanive"
+        ],
+        "correct": [
+          0,
+          1,
+          2
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Intenzívny pentózový cyklus je v pečeni, tukovom tkanive, laktujúcej mliečnej žľaze, kôre nadobličky, gonádach a erytrocytoch (Turecký I, s. 99).",
+            "byAnswer": [
+              "Áno – pre syntézu VKK a cholesterolu.",
+              "Áno – NADPH pre glutatiónreduktázu.",
+              "Áno – pre syntézu VKK.",
+              "Nie – sval medzi tkanivá s intenzívnym pentózovým cyklom nepatrí."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "test skuskovy.pdf",
+          "page": 20,
+          "questionNumber": 1,
+          "examLabel": "SK-T10 (21-22), otázka 9",
+          "textbookRefs": [
+            "Turecký I, s. 99 (5.3.3)"
+          ],
+          "keyConfidence": "high"
+        },
+        "curriculum": {
+          "week": 5
+        }
+      },
+      {
+        "id": "bioS-023-001",
+        "question": "O glukagóne možno konštatovať:",
+        "answers": [
+          "v účinnej forme sa vylučuje z α-buniek pankreasu",
+          "označuje sa ako anabolický proteohormón",
+          "v pečeni aktivuje glykogenolýzu",
+          "mechanizmus jeho účinku je sprostredkovaný Gs-proteínom"
+        ],
+        "correct": [
+          0,
+          2,
+          3
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Glukagón sa vylučuje z α-buniek pankreasu, je katabolický hormón; cez receptor s Gs-proteínom a cAMP aktivuje v pečeni glykogenolýzu a glukoneogenézu (Turecký I, s. 118; Ďurfinová I, s. 46–47).",
+            "byAnswer": [
+              "Áno – α-bunky Langerhansových ostrovčekov.",
+              "Nie – je katabolický hormón.",
+              "Áno – aktivuje glykogénfosforylázu.",
+              "Áno – receptor je spriahnutý s Gs-proteínom."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "test skuskovy.pdf",
+          "page": 23,
+          "questionNumber": 1,
+          "examLabel": "SK-T10 (21-22), otázka 33",
+          "textbookRefs": [
+            "Turecký I, s. 118",
+            "Ďurfinová I, s. 46–47"
+          ],
+          "keyConfidence": "high"
+        },
+        "curriculum": {
+          "week": 6
+        }
+      },
+      {
+        "id": "bioS-009-004",
+        "question": "Acyl-CoA dehydrogenáza:",
+        "answers": [
+          "je lokalizovaná v cytosole",
+          "je lokalizovaná v mitochondriách",
+          "využíva ako koenzým FAD",
+          "využíva ako koenzým NADH"
+        ],
+        "correct": [
+          1,
+          2
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Acyl-CoA dehydrogenáza katalyzuje prvú dehydrogenáciu β-oxidácie v matrix mitochondrie, jej koenzýmom je FAD (Turecký I, s. 142–143).",
+            "byAnswer": [
+              "Nie – β-oxidácia prebieha v mitochondriách.",
+              "Áno – je mitochondriovým enzýmom.",
+              "Áno – koenzýmom je FAD.",
+              "Nie – NAD⁺ využíva až 3-hydroxyacyl-CoA dehydrogenáza."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "test skuskovy.pdf",
+          "page": 9,
+          "questionNumber": 4,
+          "examLabel": "T-8, otázka 12",
+          "textbookRefs": [
+            "Turecký I, s. 142–143 (6.2.1)"
+          ],
+          "keyConfidence": "high"
+        },
+        "curriculum": {
+          "week": 7
+        }
+      },
+      {
+        "id": "bioS-014-009",
+        "question": "Karnitínacyltransferáza I:",
+        "answers": [
+          "katalyzuje vznik acyl-CoA z acylkarnitínu",
+          "nachádza sa na vonkajšej strane vnútornej membrány mitochondrií",
+          "je inhibovaná malonyl-CoA",
+          "katalyzuje vznik acylkarnitínu z acyl-CoA"
+        ],
+        "correct": [
+          2,
+          3
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Karnitínacyltransferáza I je súčasťou vonkajšej mitochondriovej membrány, tvorí acylkarnitín z acyl-CoA a je inhibovaná malonyl-CoA; acyl-CoA z acylkarnitínu uvoľňuje CAT II na vnútornej strane vnútornej membrány (Turecký I, s. 141, 145). Kľúč študenta v skúškovom teste sa líši pri možnosti b.",
+            "byAnswer": [
+              "Nie – to robí CAT II v matrix.",
+              "Nie – CAT I je vo vonkajšej mitochondriovej membráne.",
+              "Áno – malonyl-CoA je hlavný inhibítor.",
+              "Áno – prenáša acyl z CoA na karnitín."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "test skuskovy.pdf",
+          "page": 14,
+          "questionNumber": 9,
+          "examLabel": "TEST č. 11 (rekonštrukcia z pamäti)",
+          "textbookRefs": [
+            "Turecký I, s. 141, 145"
+          ],
+          "keyConfidence": "high",
+          "crossCheck": "Kľúč študenta v skúškovom teste sa líši pri možnosti b."
+        },
+        "curriculum": {
+          "week": 7
+        }
+      },
+      {
+        "id": "bioS-020-002",
+        "question": "Aktivácia vyšších karboxylových kyselín:",
+        "answers": [
+          "prebieha v cytosóle buniek",
+          "jej medziproduktom je aminoacyladenylát",
+          "jej medziproduktom je látka s makroergickou väzbou",
+          "vyžaduje acetyl-CoA"
+        ],
+        "correct": [
+          0,
+          2
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Aktiváciu VKK katalyzuje acyl-CoA syntetáza na vonkajšej mitochondriovej membráne a ER za spotreby ATP; medziproduktom je acyladenylát s makroergickou acylfosfátovou väzbou; potrebný je CoA, nie acetyl-CoA (Turecký I, s. 45, 139). ⚠ Na overenie u vyučujúceho: Možnosť a: učebnica uvádza vonkajšiu mitochondriovú membránu a ER, nie „cytosól“; uznanie „v cytosóle buniek“ treba overiť.",
+            "byAnswer": [
+              "Áno – prebieha mimo mitochondriovej matrix (na vonkajšej membráne a ER, na strane cytosólu).",
+              "Nie – medziproduktom je acyladenylát; aminoacyladenylát vzniká pri aktivácii aminokyselín.",
+              "Áno – acyladenylát obsahuje makroergickú väzbu.",
+              "Nie – potrebný je koenzým A, nie acetyl-CoA."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "test skuskovy.pdf",
+          "page": 20,
+          "questionNumber": 2,
+          "examLabel": "SK-T10 (21-22), otázka 10",
+          "textbookRefs": [
+            "Turecký I, s. 139",
+            "Turecký I, s. 45"
+          ],
+          "keyConfidence": "low"
+        },
+        "curriculum": {
+          "week": 7
+        }
+      },
+      {
+        "id": "bioS-020-003",
+        "question": "Proces β-oxidácie VKK v jednom cykle:",
+        "answers": [
+          "obsahuje jednu oxidačno-redukčnú reakciu",
+          "obsahuje dve oxidačno-redukčné reakcie",
+          "obsahuje tri oxidačno-redukčné reakcie",
+          "vyžaduje FAD⁺ a NAD⁺"
+        ],
+        "correct": [
+          1,
+          3
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Jeden cyklus β-oxidácie má dve dehydrogenácie – acyl-CoA dehydrogenáza (FAD) a 3-hydroxyacyl-CoA dehydrogenáza (NAD⁺) (Turecký I, s. 142–143).",
+            "byAnswer": [
+              "Nie – oxidačno-redukčné reakcie sú dve.",
+              "Áno – dve dehydrogenácie.",
+              "Nie – hydratácia a tiolýza nie sú redoxné reakcie.",
+              "Áno – potrebné sú FAD a NAD⁺ (v zadaní nepresne „FAD⁺“)."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "test skuskovy.pdf",
+          "page": 20,
+          "questionNumber": 3,
+          "examLabel": "SK-T10 (21-22), otázka 11",
+          "textbookRefs": [
+            "Turecký I, s. 142–143 (6.2.1)"
+          ],
+          "keyConfidence": "high"
+        },
+        "curriculum": {
+          "week": 7
+        }
+      },
+      {
+        "id": "bioS-020-007",
+        "question": "Nález ktorého metabolitu v moči potvrdzuje, že pacient držal hladovku?",
+        "answers": [
+          "glukóza",
+          "acetón",
+          "β-hydroxybutyrát",
+          "cAMP"
+        ],
+        "correct": [
+          1,
+          2
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Pri hladovaní stúpa ketogenéza a ketolátky (acetoacetát, β-hydroxybutyrát, acetón) sa vylučujú močom (ketonúria); glukóza v moči je typická pre diabetes (Turecký I, s. 211–213).",
+            "byAnswer": [
+              "Nie – glykozúria nie je znakom hladovania.",
+              "Áno – acetón je ketolátka.",
+              "Áno – β-hydroxybutyrát je hlavná ketolátka.",
+              "Nie – cAMP nie je diagnostický ukazovateľ hladovania."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "test skuskovy.pdf",
+          "page": 20,
+          "questionNumber": 7,
+          "examLabel": "SK-T10 (21-22), otázka 15",
+          "textbookRefs": [
+            "Turecký I, s. 211–213 (7.3)"
+          ],
+          "keyConfidence": "high"
+        },
+        "curriculum": {
+          "week": 7
+        }
+      },
+      {
+        "id": "bioS-001-003",
+        "question": "Ktorý enzým nie je súčasťou syntézy VKK:",
+        "answers": [
+          "enoyl-CoA hydratáza",
+          "acyl-CoA dehydrogenáza",
+          "tioesteráza",
+          "ketoacylsyntáza"
+        ],
+        "correct": [
+          0,
+          1
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Syntáza VKK obsahuje ketoacylsyntázu, ketoacylreduktázu, dehydratázu, enoylreduktázu a tioesterázu; enoyl-CoA hydratáza a acyl-CoA dehydrogenáza sú enzýmy β-oxidácie (Turecký I, s. 142–143, 152–154). Kľúč študenta v skúškovom teste sa líši pri možnosti c.",
+            "byAnswer": [
+              "Áno (nie je súčasťou) – enzým β-oxidácie.",
+              "Áno (nie je súčasťou) – enzým β-oxidácie.",
+              "Nie – tioesteráza uvoľňuje palmitát zo syntázy.",
+              "Nie – β-ketoacylsyntáza katalyzuje kondenzáciu."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "test skuskovy.pdf",
+          "page": 1,
+          "questionNumber": 3,
+          "examLabel": "TEST č. 11 (rekonštrukcia z pamäti)",
+          "textbookRefs": [
+            "Turecký I, s. 142–143",
+            "Turecký I, s. 152–154"
+          ],
+          "keyConfidence": "high",
+          "crossCheck": "Kľúč študenta v skúškovom teste sa líši pri možnosti c."
+        },
+        "curriculum": {
+          "week": 8
+        }
+      },
+      {
+        "id": "bioS-009-002",
+        "question": "Zdrojom glycerol-3-fosfátu v adipocytoch je:",
+        "answers": [
+          "produkt reakcie, ktorý vzniká z 3-fosfoglyceraldehydu izomerázou",
+          "dihydroxyacetónfosfát",
+          "xylulóza-5-fosfát",
+          "ribulóza-5-fosfát"
+        ],
+        "correct": [
+          0,
+          1
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "V adipocytoch takmer chýba glycerolkináza, preto glycerol-3-fosfát vzniká redukciou dihydroxyacetónfosfátu z glykolýzy (DHAP vzniká z glyceraldehyd-3-fosfátu triózafosfátizomerázou) (Turecký I, s. 161, 201).",
+            "byAnswer": [
+              "Áno – je to dihydroxyacetónfosfát (produkt triózafosfátizomerázy).",
+              "Áno – DHAP sa redukuje glycerol-3-fosfátdehydrogenázou.",
+              "Nie – xylulóza-5-fosfát je medziprodukt pentózového cyklu.",
+              "Nie – ribulóza-5-fosfát je produkt oxidačnej časti pentózového cyklu."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "test skuskovy.pdf",
+          "page": 9,
+          "questionNumber": 2,
+          "examLabel": "T-8, otázka 10",
+          "textbookRefs": [
+            "Turecký I, s. 161, 201"
+          ],
+          "keyConfidence": "high"
+        },
+        "curriculum": {
+          "week": 8
+        }
+      },
+      {
+        "id": "bioS-009-005",
+        "question": "Ktorý výrok o syntéze vyšších karboxylových kyselín je nesprávny:",
+        "answers": [
+          "obsahuje fosfopanteteín",
+          "využíva acetyl-CoA ako substrát na predlžovanie reťazca",
+          "nachádza sa v mitochondriách",
+          "je inhibovaná cAMP-dependentnou fosforyláciou"
+        ],
+        "correct": [
+          2
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Syntéza VKK de novo prebieha v cytosóle na syntáze VKK s 4-fosfopanteteínom (ACP); acetyl-CoA je primer, reťazec sa predlžuje o zvyšky z malonyl-CoA. Acetyl-CoA-karboxylázu inhibuje fosforylácia proteínkinázou A (Turecký I, s. 150–159). ⚠ Na overenie u vyučujúceho: Možnosť b: pri syntéze de novo predlžuje reťazec malonyl-CoA (z acetyl-CoA), acetyl-CoA je len primer; mitochondriová elongácia (s. 155) však acetyl-CoA priamo využíva a prebieha v mitochondriách – b aj c sú tak sporné.",
+            "byAnswer": [
+              "Nie – výrok je správny: ACP syntázy obsahuje 4-fosfopanteteín.",
+              "Nie – výrok berieme ako správny: všetky C₂ jednotky pochádzajú z acetyl-CoA (priamo predlžuje malonyl-CoA vzniknutý z acetyl-CoA).",
+              "Áno – výrok je nesprávny: syntéza de novo prebieha v cytosóle.",
+              "Nie – výrok je správny: cAMP → PKA fosforyluje a inhibuje acetyl-CoA-karboxylázu."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "test skuskovy.pdf",
+          "page": 9,
+          "questionNumber": 5,
+          "examLabel": "T-8, otázka 13",
+          "textbookRefs": [
+            "Turecký I, s. 150–155 (6.2.2)",
+            "Turecký I, s. 159"
+          ],
+          "keyConfidence": "low"
+        },
+        "curriculum": {
+          "week": 8
+        }
+      },
+      {
+        "id": "bioS-009-007",
+        "question": "Pre aktiváciu lipoproteínovej lipázy je potrebná prítomnosť:",
+        "answers": [
+          "alkalickej fosfatázy",
+          "žlčových kyselín",
+          "apoproteínu CII",
+          "inzulínu"
+        ],
+        "correct": [
+          2
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Esenciálnym kofaktorom lipoproteínovej lipázy je apoproteín CII; inzulín zvyšuje aktivitu LPL v tukovom tkanive, ale vo svale ju inhibuje (Turecký I, s. 164). Poznámka: Možnosť d: inzulín aktivuje LPL v tukovom tkanive; berieme ju ako nesprávnu, lebo kofaktorom aktivácie je apoCII.",
+            "byAnswer": [
+              "Nie – alkalická fosfatáza s LPL nesúvisí.",
+              "Nie – žlčové kyseliny potrebuje pankreatická lipáza pri trávení.",
+              "Áno – apoCII je esenciálny aktivátor LPL.",
+              "Nie – inzulín LPL v tuku aktivuje (indukuje), nie je však podmienkou aktivity enzýmu."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "test skuskovy.pdf",
+          "page": 9,
+          "questionNumber": 7,
+          "examLabel": "T-8, otázka 15",
+          "textbookRefs": [
+            "Turecký I, s. 164"
+          ],
+          "keyConfidence": "medium"
+        },
+        "curriculum": {
+          "week": 8
+        }
+      },
+      {
+        "id": "bioS-020-004",
+        "question": "Acetyl-CoA karboxylázová reakcia vyžaduje:",
+        "answers": [
+          "acetyl-CoA",
+          "biotín",
+          "ATP",
+          "pyridoxal-5-fosfát"
+        ],
+        "correct": [
+          0,
+          1,
+          2
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Acetyl-CoA-karboxyláza karboxyluje acetyl-CoA (HCO₃⁻) na malonyl-CoA za spotreby ATP; koenzýmom je biotín (Turecký I, s. 150–151).",
+            "byAnswer": [
+              "Áno – substrát.",
+              "Áno – koenzým karboxylácie.",
+              "Áno – reakcia spotrebúva ATP.",
+              "Nie – PLP je koenzým transamináz a dekarboxyláz aminokyselín."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "test skuskovy.pdf",
+          "page": 20,
+          "questionNumber": 4,
+          "examLabel": "SK-T10 (21-22), otázka 12",
+          "textbookRefs": [
+            "Turecký I, s. 150–151"
+          ],
+          "keyConfidence": "high"
+        },
+        "curriculum": {
+          "week": 8
+        }
+      },
+      {
+        "id": "bioS-020-006",
+        "question": "Ktorý výrok o metabolizme lipidov nie je správny:",
+        "answers": [
+          "lipáza tukového tkaniva je aktivovaná defosforyláciou",
+          "glycerol uvoľnený počas lipolýzy je v adipocytoch fosforylovaný glycerolkinázou",
+          "počas hladovania sa zvyšuje oxidácia VKK vo svalovom tkanive",
+          "počas hladovania sa v pečeni tvoria z VKK vo väčšom množstve ketolátky"
+        ],
+        "correct": [
+          0,
+          1
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Hormón-senzitívna lipáza sa aktivuje fosforyláciou (PKA); adipocyty nemajú glycerolkinázu, glycerol odchádza do pečene. Pri hladovaní sval viac oxiduje VKK a pečeň tvorí ketolátky (Turecký I, s. 165–166, 201, 211).",
+            "byAnswer": [
+              "Áno (nesprávny výrok) – lipáza sa aktivuje fosforyláciou.",
+              "Áno (nesprávny výrok) – aktivita glycerolkinázy v tukovom tkanive je veľmi nízka.",
+              "Nie (správny výrok) – pri hladovaní sval využíva VKK.",
+              "Nie (správny výrok) – ketogenéza v pečeni stúpa."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "test skuskovy.pdf",
+          "page": 20,
+          "questionNumber": 6,
+          "examLabel": "SK-T10 (21-22), otázka 14",
+          "textbookRefs": [
+            "Turecký I, s. 165–166",
+            "Turecký I, s. 201",
+            "Turecký I, s. 211"
+          ],
+          "keyConfidence": "high"
+        },
+        "curriculum": {
+          "week": 8
+        }
+      },
+      {
+        "id": "bioS-002-007",
+        "question": "Čo zabezpečuje esterifikáciu cholesterolu v krvi:",
+        "answers": [
+          "ACAT",
+          "LCAT",
+          "enzým, ktorý využíva na esterifikáciu VKK z lecitínu",
+          "cholesterolesteráza"
+        ],
+        "correct": [
+          1,
+          2
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Cholesterol sa v krvi esterifikuje na HDL enzýmom LCAT, ktorý prenáša acyl z lecitínu; ACAT esterifikuje cholesterol vnútri buniek (Turecký I, s. 199–201).",
+            "byAnswer": [
+              "Nie – ACAT pôsobí intracelulárne.",
+              "Áno – LCAT.",
+              "Áno – LCAT využíva acyl lecitínu.",
+              "Nie – cholesterolesteráza estery hydrolyzuje."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "test skuskovy.pdf",
+          "page": 2,
+          "questionNumber": 7,
+          "examLabel": "TEST č. 11 (rekonštrukcia z pamäti)",
+          "textbookRefs": [
+            "Turecký I, s. 199–201"
+          ],
+          "keyConfidence": "high"
+        },
+        "curriculum": {
+          "week": 9
+        }
+      },
+      {
+        "id": "bioS-009-003",
+        "question": "Pre syntézu HMG-CoA v rámci syntézy cholesterolu potrebujeme:",
+        "answers": [
+          "acetyl-CoA",
+          "HMG-CoA syntázu",
+          "NADP⁺",
+          "ATP"
+        ],
+        "correct": [
+          0,
+          1
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "HMG-CoA vzniká z acetoacetyl-CoA a acetyl-CoA účinkom HMG-CoA syntázy; NADPH sa spotrebuje až v reakcii HMG-CoA reduktázy a ATP až pri fosforyláciách mevalonátu (Turecký I, s. 179–181).",
+            "byAnswer": [
+              "Áno – acetyl-CoA je jediný substrát (cez acetoacetyl-CoA).",
+              "Áno – HMG-CoA syntáza katalyzuje vznik HMG-CoA.",
+              "Nie – NADPH (nie NADP⁺) potrebuje až HMG-CoA reduktáza.",
+              "Nie – ATP sa spotrebúva až pri fosforylácii mevalonátu."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "test skuskovy.pdf",
+          "page": 9,
+          "questionNumber": 3,
+          "examLabel": "T-8, otázka 11",
+          "textbookRefs": [
+            "Turecký I, s. 179–181 (6.5.1)"
+          ],
+          "keyConfidence": "high"
+        },
+        "curriculum": {
+          "week": 9
+        }
+      },
+      {
+        "id": "bioS-009-006",
+        "question": "Pre hyperlipoproteinémiu typu I neplatí:",
+        "answers": [
+          "má číre sérum",
+          "má zníženú hladinu triacylglycerolov v sére",
+          "je dôsledkom chýbania LPL",
+          "je riziková z hľadiska vzniku akútnej pankreatitídy"
+        ],
+        "correct": [
+          0,
+          1
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Typ I (hyperchylomikronémia) je dôsledkom deficitu LPL: TAG sú výrazne zvýšené (> 11,4 mmol/l), plazma je zakalená so smotanovitou vrstvou chylomikrónov a hrozí akútna pankreatitída (Ďurfinová I, s. 74–76). Poznámka: Možnosť a: po odstátí je pod smotanovitou vrstvou plazma číra; výrok „má číre sérum“ ako celok neplatí. Pankreatitída podľa všeobecných poznatkov.",
+            "byAnswer": [
+              "Áno (neplatí) – sérum je chylózne, so smotanovitou vrstvou na povrchu.",
+              "Áno (neplatí) – TAG sú výrazne zvýšené, nie znížené.",
+              "Nie (platí) – príčinou je chýbanie LPL alebo apoCII.",
+              "Nie (platí) – vysoké TAG zvyšujú riziko akútnej pankreatitídy."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "test skuskovy.pdf",
+          "page": 9,
+          "questionNumber": 6,
+          "examLabel": "T-8, otázka 14",
+          "textbookRefs": [
+            "Ďurfinová I, s. 74–76 (9.2.7)"
+          ],
+          "keyConfidence": "medium"
+        },
+        "curriculum": {
+          "week": 9
+        }
+      },
+      {
+        "id": "bioS-020-005",
+        "question": "Najvyšší podiel fosfolipidov je v:",
+        "answers": [
+          "chylomikrónoch",
+          "VLDL",
+          "lipoproteínoch, ktoré sprostredkujú reverzibilný transport cholesterolu",
+          "HDL"
+        ],
+        "correct": [
+          2,
+          3
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Najvyšší podiel fosfolipidov majú HDL, ktoré sprostredkujú reverzný transport cholesterolu do pečene; chylomikróny a VLDL obsahujú hlavne TAG (Turecký I, s. 195, 199; Ďurfinová I, s. 64–65).",
+            "byAnswer": [
+              "Nie – chylomikróny obsahujú hlavne TAG.",
+              "Nie – VLDL obsahujú hlavne endogénne TAG.",
+              "Áno – HDL sprostredkujú (reverzný) transport cholesterolu.",
+              "Áno – HDL majú najvyšší podiel fosfolipidov."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "test skuskovy.pdf",
+          "page": 20,
+          "questionNumber": 5,
+          "examLabel": "SK-T10 (21-22), otázka 13",
+          "textbookRefs": [
+            "Turecký I, s. 195, 199",
+            "Ďurfinová I, s. 64–65"
+          ],
+          "keyConfidence": "high"
+        },
+        "curriculum": {
+          "week": 9
+        }
+      },
+      {
+        "id": "bioS-002-003",
+        "question": "Serín:",
+        "answers": [
+          "dekarboxyláciou z neho vzniká glycín",
+          "vzniká z neho glycín pôsobením serínhydroxymetyltransferázy",
+          "je substrátom pre vznik 18-uhlíkového aminoalkoholu sfingozínu",
+          "využíva sa na tvorbu serínfosfatidov"
+        ],
+        "correct": [
+          1,
+          2,
+          3
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Serín vzniká z 3-fosfoglycerátu; serínhydroxymetyltransferáza z neho tvorí glycín, dekarboxyláciou vzniká etanolamín; so palmitoyl-CoA tvorí sfingozín a je súčasťou serínfosfatidov (Turecký I, s. 243, 246).",
+            "byAnswer": [
+              "Nie – dekarboxyláciou vzniká etanolamín.",
+              "Áno – SHMT (PLP, THF).",
+              "Áno – serín + palmitoyl-CoA → 3-ketosfinganín → sfingozín.",
+              "Áno – fosfatidylserín."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "test skuskovy.pdf",
+          "page": 2,
+          "questionNumber": 3,
+          "examLabel": "TEST č. 11 (rekonštrukcia z pamäti)",
+          "textbookRefs": [
+            "Turecký I, s. 243",
+            "Turecký I, s. 246"
+          ],
+          "keyConfidence": "high"
+        },
+        "curriculum": {
+          "week": 10
+        }
+      },
+      {
+        "id": "bioS-008-001",
+        "question": "Prvým krokom nepriamej deaminácie aminokyselín je:",
+        "answers": [
+          "transaminácia umožňujúca preniesť aminoskupinu z aminokyseliny na oxokyselinu, napr. 2-oxoglutarát",
+          "reakcia, pre priebeh ktorej je nevyhnutný pyridoxal-5-fosfát",
+          "reakcia, ktorá je nevratná",
+          "reakcia, ktorej jeden z produktov je 2-oxokyselina"
+        ],
+        "correct": [
+          0,
+          1,
+          3
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Prvým krokom nepriamej deaminácie je vratná transaminácia (PLP) – aminoskupina sa prenesie na 2-oxoglutarát a z aminokyseliny vznikne 2-oxokyselina; druhým krokom je deaminácia glutamátu GDH (Turecký I, s. 226–227).",
+            "byAnswer": [
+              "Áno – transaminácia na 2-oxoglutarát za vzniku glutamátu.",
+              "Áno – transaminázy majú koenzým pyridoxal-5′-fosfát.",
+              "Nie – transaminácie sú vratné reakcie.",
+              "Áno – z aminokyseliny vzniká príslušná 2-oxokyselina."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "test skuskovy.pdf",
+          "page": 8,
+          "questionNumber": 1,
+          "examLabel": "T-8, otázka 17",
+          "textbookRefs": [
+            "Turecký I, s. 226–227 (8.2.1.1)",
+            "Turecký I, s. 239"
+          ],
+          "keyConfidence": "high"
+        },
+        "curriculum": {
+          "week": 10
+        }
+      },
+      {
+        "id": "bioS-008-002",
+        "question": "Pre D-aminokyseliny platí:",
+        "answers": [
+          "deamináciu katalyzujú oxidázy D-aminokyselín s koenzýmom FMN",
+          "deaminácia prebieha v cytosóle bunky",
+          "deaminácia prebieha v peroxizómoch",
+          "v reakcii vzniká oxokyselina, amoniak a peroxid vodíka"
+        ],
+        "correct": [
+          2,
+          3
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "D-aminokyseliny deaminujú D-oxidázy v peroxizómoch pečene a obličky za vzniku oxokyseliny, NH₃ a FADH₂, ktorý sa reoxiduje kyslíkom na H₂O₂ (Turecký I, s. 225). ⚠ Na overenie u vyučujúceho: Turecký I je nejednotný: s. 225 uvádza pre D-oxidázy FAD, s. 48 FMN. Kľúč pri možnosti a závisí od vyučujúceho.",
+            "byAnswer": [
+              "Nie – koenzýmom D-oxidáz je podľa s. 225 FAD (FMN majú L-oxidázy).",
+              "Nie – prebieha v peroxizómoch.",
+              "Áno – v peroxizómoch pečene a obličky.",
+              "Áno – vzniká oxokyselina, amoniak a peroxid vodíka."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "test skuskovy.pdf",
+          "page": 8,
+          "questionNumber": 2,
+          "examLabel": "T-8, otázka 18",
+          "textbookRefs": [
+            "Turecký I, s. 225 (8.2.1.1)",
+            "Turecký I, s. 48"
+          ],
+          "keyConfidence": "low"
+        },
+        "curriculum": {
+          "week": 10
+        }
+      },
+      {
+        "id": "bioS-008-003",
+        "question": "Dekarboxyláciou serínu vzniká:",
+        "answers": [
+          "látka, ktorej metyláciou vzniká cholín",
+          "serotonín",
+          "inhibičný neuromediátor",
+          "etanolamín"
+        ],
+        "correct": [
+          0,
+          3
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Dekarboxyláciou serínu (seríndekarboxyláza, PLP) vzniká etanolamín, ktorého trojnásobnou metyláciou (SAM) vzniká cholín (Turecký I, s. 246).",
+            "byAnswer": [
+              "Áno – etanolamín je prekurzor cholínu.",
+              "Nie – serotonín vzniká z tryptofánu.",
+              "Nie – inhibičný mediátor GABA vzniká dekarboxyláciou glutamátu.",
+              "Áno – vzniká etanolamín."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "test skuskovy.pdf",
+          "page": 8,
+          "questionNumber": 3,
+          "examLabel": "T-8, otázka 19",
+          "textbookRefs": [
+            "Turecký I, s. 246"
+          ],
+          "keyConfidence": "high"
+        },
+        "curriculum": {
+          "week": 10
+        }
+      },
+      {
+        "id": "bioS-008-005",
+        "question": "Dehydrogenáza kyseliny glutámovej:",
+        "answers": [
+          "v metabolizme aminokyselín nemá význam",
+          "má koenzým NAD⁺ resp. NADP⁺",
+          "na subcelulárnej úrovni je lokalizovaná v cytosóle bunky",
+          "zúčastňuje sa nepriamej deaminácie aminokyselín"
+        ],
+        "correct": [
+          1,
+          3
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Glutamátdehydrogenáza je mitochondriový enzým s NAD⁺ alebo NADP⁺, ústredný v metabolizme dusíka; je druhým krokom nepriamej deaminácie (Turecký I, s. 16, 226, 239).",
+            "byAnswer": [
+              "Nie – má ústredný význam v metabolizme aminokyselín.",
+              "Áno – využíva NAD⁺ resp. NADP⁺.",
+              "Nie – je lokalizovaná v matrix mitochondrie.",
+              "Áno – deaminuje glutamát v druhom kroku nepriamej deaminácie."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "test skuskovy.pdf",
+          "page": 8,
+          "questionNumber": 5,
+          "examLabel": "T-8, otázka 21",
+          "textbookRefs": [
+            "Turecký I, s. 16, 226, 239"
+          ],
+          "keyConfidence": "high"
+        },
+        "curriculum": {
+          "week": 10
+        }
+      },
+      {
+        "id": "bioS-008-006",
+        "question": "Aminokyselina esenciálna pre deti počas rastu:",
+        "answers": [
+          "sa tvorí v cykle tvorby močoviny",
+          "je ketogénna aminokyselina",
+          "v cytosóle periportálneho hepatocytu sa štiepi na močovinu a ornitín",
+          "obsahuje v molekule guanidínovú skupinu, ktorá sa využíva pre syntézu kreatínu"
+        ],
+        "correct": [
+          0,
+          2,
+          3
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Arginín je v období rastu esenciálny; tvorí sa v močovinovom cykle, cytosólová argináza periportálnych hepatocytov ho štiepi na močovinu a ornitín a jeho guanidínová skupina slúži na syntézu kreatínu (Turecký I, s. 232, 243, 254–255).",
+            "byAnswer": [
+              "Áno – arginín vzniká v cykle tvorby močoviny.",
+              "Nie – arginín je glukogénny.",
+              "Áno – argináza je cytosólová a ureogenéza je periportálna.",
+              "Áno – guanidínová skupina sa prenáša na glycín (guanidínacetát → kreatín)."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "test skuskovy.pdf",
+          "page": 8,
+          "questionNumber": 6,
+          "examLabel": "T-8, otázka 22",
+          "textbookRefs": [
+            "Turecký I, s. 232",
+            "Turecký I, s. 243",
+            "Turecký I, s. 254–255"
+          ],
+          "keyConfidence": "high"
+        },
+        "curriculum": {
+          "week": 10
+        }
+      },
+      {
+        "id": "bioS-009-008",
+        "question": "O esenciálnych aminokyselinách platí:",
+        "answers": [
+          "nie sme schopní si ich syntetizovať",
+          "v prípade dostatku glukózy si ich môžeme syntetizovať",
+          "pre proteosyntézu sú nevyhnutné",
+          "prijímame ich v potrave prostredníctvom živočíšnych bielkovín"
+        ],
+        "correct": [
+          0,
+          2,
+          3
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Esenciálne aminokyseliny si organizmus nevie syntetizovať a musí ich prijímať potravou; sú nevyhnutné pre proteosyntézu. Najbohatším zdrojom sú plnohodnotné živočíšne bielkoviny (Turecký I, s. 221, 240). Poznámka: Možnosť d: zdrojom sú aj rastlinné bielkoviny; výrok považujeme za pravdivý (nie výlučný).",
+            "byAnswer": [
+              "Áno – organizmus nemá enzýmy na ich syntézu.",
+              "Nie – nemôžeme ich syntetizovať ani pri dostatku glukózy.",
+              "Áno – bez nich proteosyntéza neprebieha.",
+              "Áno – prijímame ich potravou, hlavne v plnohodnotných živočíšnych bielkovinách."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "test skuskovy.pdf",
+          "page": 9,
+          "questionNumber": 8,
+          "examLabel": "T-8, otázka 16",
+          "textbookRefs": [
+            "Turecký I, s. 221 (tab. 8.1)",
+            "Turecký I, s. 240"
+          ],
+          "keyConfidence": "medium"
+        },
+        "curriculum": {
+          "week": 10
+        }
+      },
+      {
+        "id": "bioS-015-006",
+        "question": "Metionín:",
+        "answers": [
+          "je ketogénna aminokyselina",
+          "aktivuje sa s ATP a vytvára S-adenozylmetionín",
+          "po aktivácii sa podieľa na vzniku cholínu a kreatínu",
+          "používa sa pri syntéze dTMP z dUMP"
+        ],
+        "correct": [
+          1,
+          2
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Metionín je glukogénny (sukcinyl-CoA); s ATP tvorí S-adenozylmetionín, donor metylov pre syntézu kreatínu a cholínu. Metyl pre dTMP poskytuje N⁵,N¹⁰-metylén-THF (Turecký I, s. 246, 250–251, 290).",
+            "byAnswer": [
+              "Nie – metionín je glukogénny.",
+              "Áno – SAM.",
+              "Áno – SAM metyluje guanidínacetát a etanolamín.",
+              "Nie – donorom je N⁵,N¹⁰-metylén-THF."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "test skuskovy.pdf",
+          "page": 15,
+          "questionNumber": 6,
+          "examLabel": "TEST č. 11 (rekonštrukcia z pamäti)",
+          "textbookRefs": [
+            "Turecký I, s. 246, 250–251",
+            "Turecký I, s. 255",
+            "Turecký I, s. 290"
+          ],
+          "keyConfidence": "high"
+        },
+        "curriculum": {
+          "week": 10
+        }
+      },
+      {
+        "id": "bioS-020-008",
+        "question": "O neesenciálnych aminokyselinách platí:",
+        "answers": [
+          "môžeme si ich syntetizovať z medziproduktov metabolizmu glukózy",
+          "patrí k nim glycín, serín, tyrozín",
+          "patrí k nim alanín, ktorý je súčasť glukózo-alanínového cyklu",
+          "patrí k nim kyselina glutámová, ktorá je inhibičný neuromediátor CNS cicavcov"
+        ],
+        "correct": [
+          0,
+          1,
+          2
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Neesenciálne AK vznikajú z medziproduktov metabolizmu glukózy (alanín, serín, glycín…), tyrozín z fenylalanínu; alanín je súčasťou glukózo-alanínového cyklu. Glutamát je excitačný mediátor (Turecký I, s. 240). Poznámka: Možnosť b: tyrozín je podmienečne esenciálny; ako neesenciálny ho berie aj tabuľka Turecký I, s. 221.",
+            "byAnswer": [
+              "Áno – naviazaním NH₃ na oxokyseliny z metabolizmu cukrov.",
+              "Áno – tyrozín je neesenciálny (podmienečne esenciálny, vzniká z fenylalanínu).",
+              "Áno – alanín prenáša dusík zo svalu do pečene.",
+              "Nie – glutamát je excitačný neuromediátor."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "test skuskovy.pdf",
+          "page": 20,
+          "questionNumber": 8,
+          "examLabel": "SK-T10 (21-22), otázka 16",
+          "textbookRefs": [
+            "Turecký I, s. 240 (8.2.4)",
+            "Turecký I, s. 230"
+          ],
+          "keyConfidence": "medium"
+        },
+        "curriculum": {
+          "week": 10
+        }
+      },
+      {
+        "id": "bioS-021-001",
+        "question": "Oxidačná deaminácia glutamátu:",
+        "answers": [
+          "prebieha v cytosóle bunky",
+          "je katalyzovaná mitochondriálnou glutamátdehydrogenázou",
+          "produktom reakcie je amoniak, 2-oxoglutarát a NADP⁺",
+          "je druhým stupňom nepriamej deaminácie aminokyselín"
+        ],
+        "correct": [
+          1,
+          3
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Oxidačnú deamináciu glutamátu katalyzuje mitochondriová glutamátdehydrogenáza; vzniká NH₃, 2-oxoglutarát a NAD(P)H; je druhým krokom nepriamej deaminácie (Turecký I, s. 226, 239).",
+            "byAnswer": [
+              "Nie – prebieha v mitochondriách.",
+              "Áno – mitochondriová GDH.",
+              "Nie – produktom je redukovaný NAD(P)H, nie NADP⁺.",
+              "Áno – druhý krok nepriamej deaminácie."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "test skuskovy.pdf",
+          "page": 21,
+          "questionNumber": 1,
+          "examLabel": "SK-T10 (21-22), otázka 17",
+          "textbookRefs": [
+            "Turecký I, s. 226, 239"
+          ],
+          "keyConfidence": "high"
+        },
+        "curriculum": {
+          "week": 10
+        }
+      },
+      {
+        "id": "bioS-021-002",
+        "question": "Dekarboxylázy aminokyselín:",
+        "answers": [
+          "využívajú ako koenzým biotín",
+          "katalyzujú syntézu biologicky významných látok, ktoré patria medzi primárne amíny",
+          "využívajú ako koenzým pyridoxal-5-fosfát",
+          "katalyzujú tvorbu oxidu uhličitého a príslušného sekundárneho amínu"
+        ],
+        "correct": [
+          1,
+          2
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Dekarboxylázy aminokyselín majú koenzým pyridoxal-5′-fosfát a tvoria biogénne primárne amíny (histamín, GABA, etanolamín…) a CO₂ (Turecký I, s. 228, 246, 255).",
+            "byAnswer": [
+              "Nie – biotín je koenzým karboxyláz.",
+              "Áno – vznikajú biogénne primárne amíny.",
+              "Áno – koenzým PLP.",
+              "Nie – vznikajú primárne amíny."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "test skuskovy.pdf",
+          "page": 21,
+          "questionNumber": 2,
+          "examLabel": "SK-T10 (21-22), otázka 18",
+          "textbookRefs": [
+            "Turecký I, s. 228",
+            "Turecký I, s. 246, 255"
+          ],
+          "keyConfidence": "high"
+        },
+        "curriculum": {
+          "week": 10
+        }
+      },
+      {
+        "id": "bioS-021-003",
+        "question": "Valín a izoleucín:",
+        "answers": [
+          "vstupujú do metabolizmu cez sukcinyl-CoA",
+          "sú glukogénne aminokyseliny",
+          "patria medzi esenciálne aminokyseliny",
+          "sú rozvetvené aminokyseliny metabolizované prednostne v pečeni"
+        ],
+        "correct": [
+          0,
+          1,
+          2
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Valín je glukogénny, izoleucín glukogénny aj ketogénny; oba vstupujú cez propionyl-CoA a sukcinyl-CoA. Sú esenciálne rozvetvené AK metabolizované hlavne v kostrovom svale (Turecký I, s. 256–257). Poznámka: Možnosť b: izoleucín je glukogénny aj ketogénny; výrok berieme ako pravdivý. Kľúč študenta v skúškovom teste sa líši pri možnosti b.",
+            "byAnswer": [
+              "Áno – oba poskytujú sukcinyl-CoA.",
+              "Áno – oba majú glukogénnu zložku (izoleucín je aj ketogénny).",
+              "Áno – patria medzi esenciálne AK.",
+              "Nie – metabolizujú sa hlavne vo svale, v pečeni je transaminácia nízka."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "test skuskovy.pdf",
+          "page": 21,
+          "questionNumber": 3,
+          "examLabel": "SK-T10 (21-22), otázka 19",
+          "textbookRefs": [
+            "Turecký I, s. 256–257 (8.4.6)"
+          ],
+          "keyConfidence": "medium",
+          "crossCheck": "Kľúč študenta v skúškovom teste sa líši pri možnosti b."
+        },
+        "curriculum": {
+          "week": 10
+        }
+      },
+      {
+        "id": "bioS-021-004",
+        "question": "Označte nepravdivé tvrdenie o transaminázach:",
+        "answers": [
+          "katalyzujú nevratné reakcie",
+          "pri poškodení buniek ich aktivity v sére klesajú",
+          "patria medzi funkčné enzýmy krvnej plazmy",
+          "aktivita ALT stúpa v sére pri poškodení pečene"
+        ],
+        "correct": [
+          0,
+          1,
+          2
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Transaminázy katalyzujú vratné reakcie, sú bunkové (nie funkčné plazmatické) enzýmy a ich aktivita v sére pri poškodení buniek stúpa; ALT je marker poškodenia pečene (Turecký I, s. 239; Ďurfinová I, s. 82–83).",
+            "byAnswer": [
+              "Áno (nepravdivé) – reakcie sú vratné.",
+              "Áno (nepravdivé) – aktivita v sére stúpa.",
+              "Áno (nepravdivé) – sú to bunkové enzýmy.",
+              "Nie (pravdivé) – ALT stúpa pri poškodení hepatocytov."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "test skuskovy.pdf",
+          "page": 21,
+          "questionNumber": 4,
+          "examLabel": "SK-T10 (21-22), otázka 20",
+          "textbookRefs": [
+            "Turecký I, s. 239",
+            "Ďurfinová I, s. 82–83 (10.2)"
+          ],
+          "keyConfidence": "high"
+        },
+        "curriculum": {
+          "week": 10
+        }
+      },
+      {
+        "id": "bioS-025-001",
+        "question": "Pri vzniku oxidu dusnatého:",
+        "answers": [
+          "dochádza k štiepeniu arginínu na NO a ornitín",
+          "uplatňuje sa 5 koenzýmov – NAD⁺, tetrahydrobiopterín, FMN, FAD a hem",
+          "v závislosti od typu tkaniva sa využívajú 2 druhy NO syntáz",
+          "je potrebný vápnik"
+        ],
+        "correct": [
+          3
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "NO-syntáza tvorí z arginínu NO a citrulín; kofaktory sú NADPH, FAD, FMN, tetrahydrobiopterín a hem; konštitutívne izoformy (endotelová, neuronálna) potrebujú Ca²⁺/kalmodulín (Turecký I, s. 232, 255). ⚠ Na overenie u vyučujúceho: Kofaktory a izoformy NOS sú podľa všeobecných poznatkov (Turecký I ich neuvádza). Možnosť c je sporná: ak sa delia na konštitutívne a inducibilné, sú to 2 druhy. Kľúč študenta v skúškovom teste sa líši pri možnosti c.",
+            "byAnswer": [
+              "Nie – vzniká NO a citrulín, nie ornitín.",
+              "Nie – koenzýmom je NADPH, nie NAD⁺.",
+              "Nie – izoformy NO-syntázy sú tri (neuronálna, endotelová, inducibilná).",
+              "Áno – konštitutívne izoformy aktivuje Ca²⁺/kalmodulín."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "test skuskovy.pdf",
+          "page": 25,
+          "questionNumber": 1,
+          "examLabel": "SK-T10 (21-22), otázka 49",
+          "textbookRefs": [
+            "Turecký I, s. 232, 255"
+          ],
+          "keyConfidence": "low",
+          "crossCheck": "Kľúč študenta v skúškovom teste sa líši pri možnosti c."
+        },
+        "curriculum": {
+          "week": 10
+        }
+      },
+      {
+        "id": "bioS-003-003",
+        "question": "Syntéza močoviny prebieha:",
+        "answers": [
+          "v pečeni, kde sa nachádzajú všetky potrebné indukovateľné enzýmy",
+          "v pečeni a obličke",
+          "v periportálnych hepatocytoch",
+          "v perivenóznych hepatocytoch"
+        ],
+        "correct": [
+          0,
+          2
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Kompletnú výbavu enzýmov cyklu tvorby močoviny má len pečeň; enzýmy sú v periportálnych hepatocytoch, ich syntéza je indukovateľná (príjem bielkovín) (Turecký I, s. 232, 235; Turecký II, s. 93). Poznámka: Rekonštrukcia z pamäti študenta, znenie mohlo byť v originálnom teste odlišné.",
+            "byAnswer": [
+              "Áno – len pečeň má všetky enzýmy cyklu.",
+              "Nie – oblička tvorí len arginín.",
+              "Áno – periportálna zóna.",
+              "Nie – perivenózne je glutamínsyntetáza."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "test skuskovy.pdf",
+          "page": 3,
+          "questionNumber": 3,
+          "examLabel": "TEST č. 11 (rekonštrukcia z pamäti)",
+          "textbookRefs": [
+            "Turecký I, s. 232, 235",
+            "Turecký II, s. 93"
+          ],
+          "keyConfidence": "medium"
+        },
+        "curriculum": {
+          "week": 11
+        }
+      },
+      {
+        "id": "bioS-007-006",
+        "question": "V rámci pečeňového acinu je v periportálnej zóne vyššia aktivita:",
+        "answers": [
+          "glutaminázy",
+          "β-hydroxy-β-metylglutaryl-CoA syntázy pre syntézu cholesterolu",
+          "acetyl-CoA karboxylázy",
+          "glukóza-6-fosfatázy"
+        ],
+        "correct": [
+          0,
+          1,
+          3
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "V periportálnych hepatocytoch prevláda oxidačný metabolizmus, glukoneogenéza (glukóza-6-fosfatáza), ureogenéza a syntéza cholesterolu; lipogenéza (acetyl-CoA karboxyláza) a ketogenéza sú perivenózne (Turecký II, s. 92–93). Poznámka: Možnosť a: glutamináza nie je v texte zonality výslovne uvedená; odvodené zo spojenia s periportálnou ureogenézou. Kľúč študenta v skúškovom teste sa líši pri možnosti b.",
+            "byAnswer": [
+              "Áno – glutamináza dodáva NH₃ pre periportálnu ureogenézu.",
+              "Áno – syntéza cholesterolu je predominantne periportálna.",
+              "Nie – lipogenéza (ACC) je perivenózna.",
+              "Áno – glukóza-6-fosfatáza je periportálne."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "test skuskovy.pdf",
+          "page": 7,
+          "questionNumber": 6,
+          "examLabel": "T-8, otázka 38",
+          "textbookRefs": [
+            "Turecký II, s. 92–93 (2.7.1)"
+          ],
+          "keyConfidence": "medium",
+          "crossCheck": "Kľúč študenta v skúškovom teste sa líši pri možnosti b."
+        },
+        "curriculum": {
+          "week": 11
+        }
+      },
+      {
+        "id": "bioS-008-004",
+        "question": "O amoniaku platí:",
+        "answers": [
+          "je pre organizmus toxický v nanomolárnych koncentráciách",
+          "je transportovaný z periférnych tkanív do pečene prostredníctvom glutamátu",
+          "u ureotelných organizmov je vylučovaný vo forme močoviny",
+          "pri acidóze je obličkou vylučovaný ako amóniový katión"
+        ],
+        "correct": [
+          2,
+          3
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Amoniak je toxický v milimolárnych koncentráciách (fyziologicky do ~55 µmol/l); z periférie sa transportuje hlavne ako glutamín a alanín, u človeka sa vylučuje ako močovina a pri acidóze oblička vylučuje NH₄⁺ (Turecký I, s. 230, 240).",
+            "byAnswer": [
+              "Nie – toxický je v milimolárnych koncentráciách.",
+              "Nie – transportnou formou je glutamín (a alanín), nie glutamát.",
+              "Áno – človek je ureotelný organizmus.",
+              "Áno – pri acidóze sa zvyšuje vylučovanie NH₄⁺ obličkou (glutamináza)."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "test skuskovy.pdf",
+          "page": 8,
+          "questionNumber": 4,
+          "examLabel": "T-8, otázka 20",
+          "textbookRefs": [
+            "Turecký I, s. 230",
+            "Turecký I, s. 240 (8.3)",
+            "Turecký I, s. 106 (obličky)"
+          ],
+          "keyConfidence": "high"
+        },
+        "curriculum": {
+          "week": 11
+        }
+      },
+      {
+        "id": "bioS-021-005",
+        "question": "Genetické poruchy enzýmov cyklu tvorby močoviny:",
+        "answers": [
+          "vedú ku zvýšenej koncentrácii amoniaku v krvi",
+          "sa prejavujú príznakmi spojenými s hypoamonémiou",
+          "prejavujú sa už u novorodencov",
+          "v staršom veku sa prejavujú ako dôsledok acidózy"
+        ],
+        "correct": [
+          0,
+          2
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Poruchy enzýmov cyklu močoviny vedú k hyperamonémii, encefalopatii a alkalóze; ťažké formy sa prejavujú už u novorodencov (Turecký I, s. 240–241).",
+            "byAnswer": [
+              "Áno – hyperamonémia.",
+              "Nie – hladina amoniaku stúpa.",
+              "Áno – edém mozgu u novorodencov.",
+              "Nie – charakteristická je alkalóza."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "test skuskovy.pdf",
+          "page": 21,
+          "questionNumber": 5,
+          "examLabel": "SK-T10 (21-22), otázka 21",
+          "textbookRefs": [
+            "Turecký I, s. 240–241 (8.3, 8.3.1)"
+          ],
+          "keyConfidence": "high"
+        },
+        "curriculum": {
+          "week": 11
+        }
+      },
+      {
+        "id": "bioS-022-005",
+        "question": "Vitamín C je potrebný pre:",
+        "answers": [
+          "syntézu kolagénu z prokolagénu",
+          "enzým prolínhydroxylázu",
+          "deamináciu aminokyselín",
+          "syntézu noradrenalínu"
+        ],
+        "correct": [
+          1,
+          3
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Vitamín C je kofaktorom prolyl- a lyzylhydroxylázy pri syntéze kolagénu a dopamín-β-hydroxylázy pri syntéze noradrenalínu; deaminácie AK nepotrebuje. ⚠ Na overenie u vyučujúceho: Možnosť a: formulácia „syntéza kolagénu z prokolagénu“ je nejednoznačná; v Ďurfinovej neoverené, kľúč podľa všeobecných poznatkov. Kľúč študenta v skúškovom teste sa líši pri možnosti a.",
+            "byAnswer": [
+              "Nie – hydroxylácia prebieha na pro-α reťazcoch pred vznikom prokolagénu; premenu prokolagénu na kolagén zabezpečujú peptidázy.",
+              "Áno – prolínhydroxyláza potrebuje askorbát.",
+              "Nie – deaminácie AK vitamín C nepotrebujú.",
+              "Áno – dopamín-β-hydroxyláza využíva askorbát."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "test skuskovy.pdf",
+          "page": 22,
+          "questionNumber": 5,
+          "examLabel": "SK-T10 (21-22), otázka 29",
+          "textbookRefs": [
+            "Ďurfinová II, kap. 13 (vitamín C)"
+          ],
+          "keyConfidence": "low",
+          "crossCheck": "Kľúč študenta v skúškovom teste sa líši pri možnosti a."
+        },
+        "curriculum": {
+          "week": 12
+        }
+      },
+      {
+        "id": "bioS-022-006",
+        "question": "„Metylfolátová pasca“:",
+        "answers": [
+          "vzniká pri nedostatku vitamínu B₆",
+          "môže zapríčiniť pernicióznu anémiu",
+          "je následkom zníženého prenosu metylovej skupiny na homocysteín",
+          "vedie k poklesu voľnej kyseliny tetrahydrolistovej"
+        ],
+        "correct": [
+          1,
+          2,
+          3
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Pri nedostatku vitamínu B₁₂ sa metylová skupina z N⁵-metyl-THF neprenesie na homocysteín, folát sa „zachytí“ ako metyl-THF, klesá voľný THF a vzniká megaloblastová (perniciózna) anémia. Poznámka: Strany v Ďurfinovej II neoverené; kľúč podľa všeobecných poznatkov.",
+            "byAnswer": [
+              "Nie – vzniká pri nedostatku B₁₂, nie B₆.",
+              "Áno – deficit B₁₂ vedie k pernicióznej anémii.",
+              "Áno – metionínsyntáza (B₁₂) neprenáša metyl na homocysteín.",
+              "Áno – klesá dostupný tetrahydrofolát."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "test skuskovy.pdf",
+          "page": 22,
+          "questionNumber": 6,
+          "examLabel": "SK-T10 (21-22), otázka 30",
+          "textbookRefs": [
+            "Ďurfinová II, kap. 13 (B₁₂, folát)"
+          ],
+          "keyConfidence": "medium"
+        },
+        "curriculum": {
+          "week": 12
+        }
+      },
+      {
+        "id": "bioS-022-007",
+        "question": "Vitamín K:",
+        "answers": [
+          "sa nezúčastňuje v procesoch zrážania krvi",
+          "je koenzýmom γ-glutamylkarboxylázy",
+          "stimuluje v pečeni tvorbu a sekréciu protrombínu",
+          "produkujú ho aj črevné baktérie"
+        ],
+        "correct": [
+          1,
+          2,
+          3
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Vitamín K je kofaktorom γ-glutamylkarboxylázy, ktorá v pečeni posttranslačne karboxyluje protrombín a ďalšie faktory zrážania; tvoria ho aj črevné baktérie (K₂). Poznámka: Možnosť c: vitamín K neindukuje syntézu protrombínu, ale umožňuje jeho karboxyláciu; výrok berieme ako pravdivý.",
+            "byAnswer": [
+              "Nie – je nevyhnutný pre zrážanie krvi.",
+              "Áno – γ-glutamylkarboxyláza.",
+              "Áno – je potrebný pre tvorbu funkčného protrombínu v pečeni.",
+              "Áno – menachinóny tvorí črevná flóra."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "test skuskovy.pdf",
+          "page": 22,
+          "questionNumber": 7,
+          "examLabel": "SK-T10 (21-22), otázka 31",
+          "textbookRefs": [
+            "Ďurfinová II, kap. 13 (vitamín K)"
+          ],
+          "keyConfidence": "medium"
+        },
+        "curriculum": {
+          "week": 12
+        }
+      }
+    ]
+  }
+]
