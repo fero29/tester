@@ -8,6 +8,45 @@
   "sortOrder": 9.5,
   "questions": [
    {
+    "question": "Napíšte vzorec zložky obalu lipoproteínovej častice, ktorá obsahuje cholín.",
+    "solutionImages": [
+     "bio-nb-w09-lecitin-obal-lipoproteinu.svg"
+    ],
+    "solutionNote": "Odpoveď: Fosfatidylcholín (lecitín); cholín (červený) je viazaný esterovo na fosfát.\nPrečo: Obal lipoproteínov tvoria amfipatické fosfolipidy, voľný cholesterol a apoproteíny; fosfatidylcholín je zároveň zdrojom acylu pre LCAT v HDL.\nZdroj: Turecký I, s. 194 (obr. 6.49); Ďurfinová I, s. 63 (obr. 9.2); Ďurfinová I, s. 65\nPozor: Cholín obsahuje aj sfingomyelín, ktorý je tiež fosfolipidom obalu; očakávaná odpoveď (aj v zošite) je lecitín. Kvartérny dusík kreslený s nábojom N⁺(CH₃)₃ a fosfát ako P–OH (ako v tasks_w08_12).",
+    "source": {
+     "file": "Kreatívne otázky.pdf",
+     "variants": [
+      "zošit s. 42 č. 95"
+     ]
+    }
+   },
+   {
+    "question": "Napíšte vzorec zlúčeniny, ktorá je najviac zastúpenou lipidovou zložkou nascentných HDL₃.",
+    "solutionImages": [
+     "bio-nb-w09-hdl3-fosfolipid.svg"
+    ],
+    "solutionNote": "Odpoveď: Fosfolipidy – fosfatidylcholín (lecitín).\nPrečo: Nascentné HDL z pečene a tenkého čreva sú diskoidné častice z fosfolipidovej dvojvrstvy a apoA-I; neobsahujú ešte estery cholesterolu ani TAG. Lecitín je substrátom LCAT, ktorá z nich robí sférické HDL.\nZdroj: Ďurfinová I, s. 65; Turecký I, s. 199\nPozor: Zošit odpoveď neuvádza. Učebnice píšu len „fosfolipidy“ (Ďurfinová: nascentná forma = fosfolipidová dvojvrstva + apoA-I, z nej vzniká HDL₃); konkrétne lecitín je odvodený z toho, že je hlavným fosfolipidom a substrátom LCAT. Turecký uvádza v novovytvorených HDL aj neesterifikovaný cholesterol.",
+    "source": {
+     "file": "Kreatívne otázky.pdf",
+     "variants": [
+      "zošit s. 49 č. 94"
+     ]
+    }
+   },
+   {
+    "question": "Napíšte regulačnú reakciu endogénnej syntézy cholesterolu (reakciu katalyzovanú HMG-CoA reduktázou).",
+    "solutionImages": [
+     "bio-nb-w09-hmg-coa-reduktaza.svg"
+    ],
+    "solutionNote": "Odpoveď: HMG-CoA-reduktáza: HMG-CoA + 2 NADPH + 2 H⁺ → kyselina mevalonová + 2 NADP⁺ + CoA-SH.\nPrečo: Rýchlosť limitujúci krok syntézy cholesterolu v endoplazmatickom retikule; aktívna je defosforylovaná forma, enzým inhibuje cholesterol (aj z LDL) a statíny. Dvojstupňová redukcia tioesteru na primárny alkohol (CH₂OH, červená).\nZdroj: Turecký I, s. 178–179 (obr. 6.37)",
+    "source": {
+     "file": "Kreatívne otázky.pdf",
+     "variants": [
+      "zošit s. 42 č. 98"
+     ]
+    }
+   },
+   {
     "question": "Napíšte vzorec jednej zložky obalu lipoproteínových častíc.",
     "solutionImages": [
      "bio-w09-lipoprotein-shell-component.svg"

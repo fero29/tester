@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 527 309" width="527" height="309" font-family="DejaVu Sans, Arial, Helvetica, sans-serif"><rect width="100%" height="100%" fill="#fff"/>
+<text x="139.0" y="32.0" font-size="18.0" fill="#111" text-anchor="middle">CH₂</text>
+<path d="M159.86,26.05999999999999 H185.86" stroke="#d0021b" stroke-width="1.5"/>
+<text x="188.9" y="32.0" font-size="18.0" fill="#d0021b" text-anchor="start">O-CO-R₁</text>
+<path d="M139.04000000000002,37.03999999999999 V56.3" stroke="#111" stroke-width="1.5"/>
+<text x="139.0" y="73.4" font-size="18.0" fill="#111" text-anchor="middle">CH</text>
+<path d="M122.00000000000003,67.46 H96.00000000000003" stroke="#111" stroke-width="1.5"/>
+<text x="93.0" y="73.4" font-size="18.0" fill="#111" text-anchor="end">R₂-CO-O</text>
+<path d="M139.04000000000002,78.44 V97.69999999999999" stroke="#111" stroke-width="1.5"/>
+<text x="139.0" y="114.8" font-size="18.0" fill="#111" text-anchor="middle">CH₂</text>
+<path d="M159.86,108.85999999999999 H185.86" stroke="#d0021b" stroke-width="1.5"/>
+<text x="188.9" y="114.8" font-size="18.0" fill="#d0021b" text-anchor="start">O-CO-R₃</text>
+<text x="139.0" y="143.6" font-size="13.5" fill="#555" text-anchor="middle">triacylglycerol</text>
+<text x="289.1" y="71.2" font-size="18.0" fill="#111" text-anchor="middle">+</text>
+<text x="336.2" y="71.2" font-size="18.0" fill="#111" text-anchor="middle">2 H₂O</text>
+<path d="M18.0,213.79999999999998 H164.72999999999996 M155.72999999999996,208.79999999999998 L164.72999999999996,213.79999999999998 L155.72999999999996,218.79999999999998" fill="none" stroke="#111" stroke-width="1.6"/>
+<text x="91.4" y="204.8" font-size="13.5" fill="#111" text-anchor="middle" font-style="italic">pankreatická lipáza</text>
+<text x="91.4" y="236.3" font-size="13.5" fill="#111" text-anchor="middle">žlčové kyseliny</text>
+<text x="309.8" y="179.6" font-size="18.0" fill="#111" text-anchor="middle">CH₂</text>
+<path d="M330.59,173.66 H356.59" stroke="#d0021b" stroke-width="1.5"/>
+<text x="359.6" y="179.6" font-size="18.0" fill="#d0021b" text-anchor="start">OH</text>
+<path d="M309.77,184.64 V203.9" stroke="#111" stroke-width="1.5"/>
+<text x="309.8" y="221.0" font-size="18.0" fill="#111" text-anchor="middle">CH</text>
+<path d="M292.72999999999996,215.06 H266.72999999999996" stroke="#111" stroke-width="1.5"/>
+<text x="263.7" y="221.0" font-size="18.0" fill="#111" text-anchor="end">R₂-CO-O</text>
+<path d="M309.77,226.04 V245.29999999999998" stroke="#111" stroke-width="1.5"/>
+<text x="309.8" y="262.4" font-size="18.0" fill="#111" text-anchor="middle">CH₂</text>
+<path d="M330.59,256.46 H356.59" stroke="#d0021b" stroke-width="1.5"/>
+<text x="359.6" y="262.4" font-size="18.0" fill="#d0021b" text-anchor="start">OH</text>
+<text x="309.8" y="291.2" font-size="13.5" fill="#555" text-anchor="middle">2-monoacylglycerol</text>
+<text x="406.9" y="218.8" font-size="18.0" fill="#111" text-anchor="middle">+</text>
+<text x="470.4" y="200.3" font-size="18.0" fill="#d0021b" text-anchor="middle">R₁-COOH</text>
+<text x="470.4" y="241.7" font-size="18.0" fill="#d0021b" text-anchor="middle">R₃-COOH</text>
+<text x="470.4" y="270.5" font-size="13.5" fill="#555" text-anchor="middle">VKK</text>
+</svg>

@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 533 528" width="533" height="528" font-family="DejaVu Sans, Arial, Helvetica, sans-serif"><rect width="100%" height="100%" fill="#fff"/>
+<text x="63.1" y="32.0" font-size="18.0" fill="#d0021b" text-anchor="middle">COOH</text>
+<path d="M63.13999999999999,37.04 V56.30000000000001" stroke="#111" stroke-width="1.5"/>
+<text x="63.1" y="73.4" font-size="18.0" fill="#111" text-anchor="middle">C</text>
+<path d="M73.16,64.96000000000001 H99.16 M73.16,69.96000000000001 H99.16" stroke="#111" stroke-width="1.5"/>
+<text x="102.2" y="73.4" font-size="18.0" fill="#111" text-anchor="start">O</text>
+<path d="M63.13999999999999,78.44000000000001 V97.70000000000002" stroke="#111" stroke-width="1.5"/>
+<text x="63.1" y="114.8" font-size="18.0" fill="#111" text-anchor="middle">CH₂</text>
+<path d="M63.13999999999999,119.84 V139.1" stroke="#111" stroke-width="1.5"/>
+<text x="63.1" y="156.2" font-size="18.0" fill="#111" text-anchor="middle">CH₂</text>
+<path d="M63.13999999999999,161.23999999999998 V180.5" stroke="#111" stroke-width="1.5"/>
+<text x="63.1" y="197.6" font-size="18.0" fill="#111" text-anchor="middle">COOH</text>
+<text x="63.1" y="226.4" font-size="13.5" fill="#555" text-anchor="middle">2-oxoglutarát</text>
+<text x="135.4" y="112.6" font-size="18.0" fill="#111" text-anchor="middle">+</text>
+<text x="191.6" y="112.6" font-size="18.0" fill="#111" text-anchor="middle">HS-CoA</text>
+<path d="M246.48000000000002,107.6 H468.48 M459.48,102.6 L468.48,107.6 L459.48,112.6" fill="none" stroke="#111" stroke-width="1.6"/>
+<text x="357.5" y="98.6" font-size="13.5" fill="#111" text-anchor="middle" font-style="italic">2-oxoglutarátdehydrogenáza</text>
+<text x="357.5" y="130.1" font-size="13.5" fill="#111" text-anchor="middle">NAD⁺ → NADH + H⁺</text>
+<text x="65.1" y="262.4" font-size="18.0" fill="#111" text-anchor="middle">C</text>
+<path d="M55.040000000000006,253.96000000000004 H29.040000000000006 M55.040000000000006,258.96000000000004 H29.040000000000006" stroke="#111" stroke-width="1.5"/>
+<text x="26.0" y="262.4" font-size="18.0" fill="#111" text-anchor="end">O</text>
+<path d="M75.08,256.46000000000004 q1.625,-5 3.25,0 t3.25,0 q1.625,-5 3.25,0 t3.25,0 q1.625,-5 3.25,0 t3.25,0 q1.625,-5 3.25,0 t3.25,0" fill="none" stroke="#d0021b" stroke-width="1.6"/>
+<text x="104.1" y="262.4" font-size="18.0" fill="#d0021b" text-anchor="start">S-CoA</text>
+<path d="M65.06,267.44000000000005 V286.7" stroke="#111" stroke-width="1.5"/>
+<text x="65.1" y="303.8" font-size="18.0" fill="#111" text-anchor="middle">CH₂</text>
+<path d="M65.06,308.84000000000003 V328.09999999999997" stroke="#111" stroke-width="1.5"/>
+<text x="65.1" y="345.2" font-size="18.0" fill="#111" text-anchor="middle">CH₂</text>
+<path d="M65.06,350.24000000000007 V369.5" stroke="#111" stroke-width="1.5"/>
+<text x="65.1" y="386.6" font-size="18.0" fill="#111" text-anchor="middle">COOH</text>
+<text x="65.1" y="415.4" font-size="13.5" fill="#555" text-anchor="middle">sukcinyl-CoA</text>
+<text x="179.1" y="322.3" font-size="18.0" fill="#111" text-anchor="middle">+</text>
+<text x="218.1" y="322.3" font-size="18.0" fill="#111" text-anchor="middle">CO₂</text>
+<text x="14.0" y="446.1" font-size="14.4" fill="#111" text-anchor="start">Koenzýmy: TDP (tiamíndifosfát), kyselina lipoová, HS-CoA, FAD, NAD⁺</text>
+<text x="14.0" y="477.8" font-size="14.4" fill="#111" text-anchor="start">Inhibítory (⊖): ATP, NADH, sukcinyl-CoA</text>
+<text x="14.0" y="509.4" font-size="14.4" fill="#111" text-anchor="start">Aktivátory (⊕): AMP, ADP, NAD⁺</text>
+</svg>

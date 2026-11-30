@@ -1,0 +1,202 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 585 244" width="585" height="244" font-family="DejaVu Sans, Arial, Helvetica, sans-serif"><rect width="100%" height="100%" fill="#fff"/>
+<text x="86.7" y="32.0" font-size="18.0" fill="#111" text-anchor="middle">COOH</text>
+<path d="M86.66,37.04 V56.30000000000001" stroke="#111" stroke-width="1.5"/>
+<text x="86.7" y="73.4" font-size="18.0" fill="#111" text-anchor="middle">CH₂</text>
+<path d="M86.66,78.44000000000001 V97.70000000000002" stroke="#111" stroke-width="1.5"/>
+<text x="86.7" y="114.8" font-size="18.0" fill="#111" text-anchor="middle">N</text>
+<path d="M76.64,108.86 H50.64" stroke="#111" stroke-width="1.5"/>
+<text x="47.6" y="114.8" font-size="18.0" fill="#111" text-anchor="end">H₃C</text>
+<path d="M86.66,119.84 V139.1" stroke="#111" stroke-width="1.5"/>
+<text x="86.7" y="156.2" font-size="18.0" fill="#111" text-anchor="middle">C</text>
+<path d="M76.64,147.76 H50.64 M76.64,152.76 H50.64" stroke="#111" stroke-width="1.5"/>
+<text x="47.6" y="156.2" font-size="18.0" fill="#111" text-anchor="end">HN</text>
+<path d="M86.66,161.23999999999998 V180.5" stroke="#111" stroke-width="1.5"/>
+<text x="86.7" y="197.6" font-size="18.0" fill="#111" text-anchor="middle">NH</text>
+<path d="M103.69999999999999,191.66 q1.625,-5 3.25,0 t3.25,0 q1.625,-5 3.25,0 t3.25,0 q1.625,-5 3.25,0 t3.25,0 q1.625,-5 3.25,0 t3.25,0" fill="none" stroke="#d0021b" stroke-width="1.6"/>
+<text x="132.7" y="197.6" font-size="18.0" fill="#d0021b" text-anchor="start">PO₃H₂</text>
+<text x="86.7" y="226.4" font-size="13.5" fill="#555" text-anchor="middle">kreatínfosfát</text>
+<path d="M204.34,107.6 H297.34000000000003 M288.34000000000003,102.6 L297.34000000000003,107.6 L288.34000000000003,112.6" fill="none" stroke="#111" stroke-width="1.6"/>
+<text x="250.8" y="98.6" font-size="13.5" fill="#111" text-anchor="middle" font-style="italic">neenzýmovo</text>
+<svg x="317.3" y="32.6" version='1.1' baseProfile='full'
+              xmlns='http://www.w3.org/2000/svg'
+                      xmlns:rdkit='http://www.rdkit.org/xml'
+                      xmlns:xlink='http://www.w3.org/1999/xlink'
+                  xml:space='preserve'
+width='180px' height='150px' viewBox='0 0 180 150'>
+<!-- END OF HEADER -->
+<path class='bond-0 atom-0 atom-1' d='M 42.4,106.3 L 64.5,99.0' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-1 atom-1 atom-2' d='M 75.4,101.2 L 98.2,117.6' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-2 atom-2 atom-3' d='M 98.2,117.6 L 126.3,97.0' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-3 atom-3 atom-4' d='M 123.7,98.9 L 152.3,108.0' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-3 atom-3 atom-4' d='M 125.3,93.9 L 153.9,103.0' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-4 atom-3 atom-5' d='M 126.3,97.0 L 117.6,70.7' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-5 atom-5 atom-6' d='M 109.9,63.9 L 80.5,64.1' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-6 atom-6 atom-7' d='M 83.8,64.1 L 67.0,41.3' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-6 atom-6 atom-7' d='M 79.6,67.1 L 62.8,44.4' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-7 atom-6 atom-1' d='M 80.5,64.1 L 72.1,90.4' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path d='M 97.1,116.7 L 98.2,117.6 L 99.6,116.5' style='fill:none;stroke:#000000;stroke-width:1.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />
+<path d='M 124.9,98.0 L 126.3,97.0 L 125.8,95.6' style='fill:none;stroke:#000000;stroke-width:1.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />
+<path d='M 82.0,64.1 L 80.5,64.1 L 80.1,65.4' style='fill:none;stroke:#000000;stroke-width:1.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />
+<path class='atom-0' d='M 14.9 102.6
+L 16.5 102.6
+L 16.5 107.4
+L 22.3 107.4
+L 22.3 102.6
+L 23.8 102.6
+L 23.8 113.9
+L 22.3 113.9
+L 22.3 108.7
+L 16.5 108.7
+L 16.5 113.9
+L 14.9 113.9
+L 14.9 102.6
+' fill='#000000'/>
+<path class='atom-0' d='M 29.6 115.6
+Q 30.3 115.8, 30.7 116.3
+Q 31.0 116.8, 31.0 117.5
+Q 31.0 118.1, 30.7 118.6
+Q 30.4 119.1, 29.8 119.4
+Q 29.2 119.7, 28.5 119.7
+Q 27.7 119.7, 27.1 119.4
+Q 26.5 119.1, 26.0 118.5
+L 26.6 117.9
+Q 27.1 118.4, 27.5 118.6
+Q 27.9 118.8, 28.5 118.8
+Q 29.2 118.8, 29.6 118.5
+Q 30.0 118.1, 30.0 117.5
+Q 30.0 116.7, 29.6 116.4
+Q 29.1 116.1, 28.2 116.1
+L 27.7 116.1
+L 27.7 115.3
+L 28.1 115.3
+Q 29.0 115.3, 29.4 114.9
+Q 29.8 114.6, 29.8 113.9
+Q 29.8 113.4, 29.5 113.1
+Q 29.1 112.8, 28.5 112.8
+Q 27.9 112.8, 27.5 113.1
+Q 27.1 113.3, 26.8 113.8
+L 26.1 113.5
+Q 26.3 112.8, 27.0 112.4
+Q 27.6 112.0, 28.5 112.0
+Q 29.6 112.0, 30.2 112.5
+Q 30.9 113.0, 30.9 113.9
+Q 30.9 114.5, 30.6 114.9
+Q 30.2 115.4, 29.6 115.6
+' fill='#000000'/>
+<path class='atom-0' d='M 32.5 108.2
+Q 32.5 105.4, 33.8 103.9
+Q 35.1 102.4, 37.7 102.4
+Q 40.0 102.4, 41.2 104.1
+L 40.2 105.0
+Q 39.3 103.8, 37.7 103.8
+Q 35.9 103.8, 35.0 104.9
+Q 34.1 106.0, 34.1 108.2
+Q 34.1 110.5, 35.1 111.6
+Q 36.0 112.8, 37.8 112.8
+Q 39.1 112.8, 40.5 112.0
+L 41.0 113.2
+Q 40.4 113.6, 39.5 113.8
+Q 38.6 114.0, 37.6 114.0
+Q 35.1 114.0, 33.8 112.5
+Q 32.5 111.0, 32.5 108.2
+' fill='#000000'/>
+<path class='atom-1' d='M 67.4 91.6
+L 71.1 97.6
+Q 71.5 98.2, 72.1 99.2
+Q 72.7 100.3, 72.7 100.4
+L 72.7 91.6
+L 74.2 91.6
+L 74.2 102.9
+L 72.7 102.9
+L 68.7 96.3
+Q 68.2 95.6, 67.7 94.7
+Q 67.3 93.8, 67.1 93.5
+L 67.1 102.9
+L 65.6 102.9
+L 65.6 91.6
+L 67.4 91.6
+' fill='#000000'/>
+<path class='atom-4' d='M 154.3 107.6
+Q 154.3 104.9, 155.6 103.3
+Q 156.9 101.8, 159.5 101.8
+Q 162.0 101.8, 163.3 103.3
+Q 164.7 104.9, 164.7 107.6
+Q 164.7 110.3, 163.3 111.9
+Q 161.9 113.5, 159.5 113.5
+Q 157.0 113.5, 155.6 111.9
+Q 154.3 110.4, 154.3 107.6
+M 159.5 112.2
+Q 161.2 112.2, 162.1 111.0
+Q 163.1 109.9, 163.1 107.6
+Q 163.1 105.4, 162.1 104.2
+Q 161.2 103.1, 159.5 103.1
+Q 157.7 103.1, 156.8 104.2
+Q 155.9 105.3, 155.9 107.6
+Q 155.9 109.9, 156.8 111.0
+Q 157.7 112.2, 159.5 112.2
+' fill='#000000'/>
+<path class='atom-5' d='M 112.9 58.2
+L 116.6 64.2
+Q 116.9 64.8, 117.5 65.9
+Q 118.1 67.0, 118.1 67.0
+L 118.1 58.2
+L 119.7 58.2
+L 119.7 69.6
+L 118.1 69.6
+L 114.1 63.0
+Q 113.7 62.2, 113.2 61.3
+Q 112.7 60.5, 112.5 60.2
+L 112.5 69.6
+L 111.1 69.6
+L 111.1 58.2
+L 112.9 58.2
+' fill='#000000'/>
+<path class='atom-5' d='M 121.9 58.2
+L 123.4 58.2
+L 123.4 63.0
+L 129.2 63.0
+L 129.2 58.2
+L 130.7 58.2
+L 130.7 69.6
+L 129.2 69.6
+L 129.2 64.3
+L 123.4 64.3
+L 123.4 69.6
+L 121.9 69.6
+L 121.9 58.2
+' fill='#000000'/>
+<path class='atom-7' d='M 44.5 30.3
+L 46.1 30.3
+L 46.1 35.2
+L 51.9 35.2
+L 51.9 30.3
+L 53.4 30.3
+L 53.4 41.7
+L 51.9 41.7
+L 51.9 36.4
+L 46.1 36.4
+L 46.1 41.7
+L 44.5 41.7
+L 44.5 30.3
+' fill='#000000'/>
+<path class='atom-7' d='M 57.4 30.3
+L 61.1 36.3
+Q 61.5 36.9, 62.1 38.0
+Q 62.7 39.1, 62.7 39.1
+L 62.7 30.3
+L 64.2 30.3
+L 64.2 41.7
+L 62.7 41.7
+L 58.7 35.1
+Q 58.2 34.3, 57.7 33.5
+Q 57.2 32.6, 57.1 32.3
+L 57.1 41.7
+L 55.6 41.7
+L 55.6 30.3
+L 57.4 30.3
+' fill='#000000'/>
+</svg>
+<text x="407.3" y="202.4" font-size="13.5" fill="#555" text-anchor="middle">kreatinín</text>
+<text x="518.6" y="112.6" font-size="18.0" fill="#111" text-anchor="middle">+</text>
+<text x="555.4" y="112.6" font-size="18.0" fill="#111" text-anchor="middle">Pᵢ </text>
+</svg>

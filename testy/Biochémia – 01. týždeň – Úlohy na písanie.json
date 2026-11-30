@@ -1,238 +1,263 @@
 [
-  {
-    "title": "Biochémia – 01. týždeň – Úlohy na písanie",
-    "description": "Úlohy na písanie vzorcov a reakcií z kariet „Tvorivé otázky“ (otvorené otázky kontrolných testov). Napíš riešenie na papier a porovnaj ho s ručne písanou ukážkou spolužiaka; ukážka nie je oficiálny kľúč.",
-    "testType": "selfcheck",
-    "year": 2,
-    "category": "Biochémia",
-    "sortOrder": 1.5,
-    "questions": [
-      {
-        "question": "Napíšte vzorec látky s enolfosfátovou makroergickou väzbou.",
-        "solutionImages": [
-          "kreativne-s02.jpg"
-        ],
-        "solutionNote": "Ukážka riešenia variantu T: hľadaj úlohu č. 25. Ak na strane chýba, autor ukážky ju nevypracoval.",
-        "source": {
-          "file": "Kreatívne otázky.pdf",
-          "variant": "T",
-          "number": 25,
-          "page": 1,
-          "solutionPages": [
-            2
-          ]
-        }
-      },
-      {
-        "question": "Napíšte vzorec guanozínu.",
-        "solutionImages": [
-          "kreativne-s06.jpg"
-        ],
-        "solutionNote": "Ukážka riešenia variantu I: hľadaj úlohu č. 25. Ak na strane chýba, autor ukážky ju nevypracoval.",
-        "source": {
-          "file": "Kreatívne otázky.pdf",
-          "variant": "I",
-          "number": 25,
-          "page": 5,
-          "solutionPages": [
-            6
-          ]
-        }
-      },
-      {
-        "question": "Napíšte vzorec uridínu.",
-        "solutionImages": [
-          "kreativne-s08.jpg"
-        ],
-        "solutionNote": "Ukážka riešenia variantu A: hľadaj úlohu č. 25. Ak na strane chýba, autor ukážky ju nevypracoval.",
-        "source": {
-          "file": "Kreatívne otázky.pdf",
-          "variant": "A",
-          "number": 25,
-          "page": 7,
-          "solutionPages": [
-            8
-          ]
-        }
-      },
-      {
-        "question": "Napíšte vzorec látky s enolfosfátovou makroergickou väzbou.",
-        "solutionImages": [
-          "kreativne-s08.jpg"
-        ],
-        "solutionNote": "Ukážka riešenia variantu A: hľadaj úlohu č. 26. Ak na strane chýba, autor ukážky ju nevypracoval.",
-        "source": {
-          "file": "Kreatívne otázky.pdf",
-          "variant": "A",
-          "number": 26,
-          "page": 7,
-          "solutionPages": [
-            8
-          ]
-        }
-      },
-      {
-        "question": "Napíšte reakciu, v ktorej sa oxiduje laktát, uveďte názov enzýmu a koenzýmu.",
-        "solutionImages": [
-          "kreativne-s10.jpg",
-          "kreativne-s11.jpg"
-        ],
-        "solutionNote": "Ukážka riešenia variantu N: hľadaj úlohu č. 30. Ak na strane chýba, autor ukážky ju nevypracoval.",
-        "source": {
-          "file": "Kreatívne otázky.pdf",
-          "variant": "N",
-          "number": 30,
-          "page": 9,
-          "solutionPages": [
-            10,
-            11
-          ]
-        }
-      },
-      {
-        "question": "Napíšte vzorec látky s guanidínfosfátovou makroergickou väzbou.",
-        "solutionImages": [
-          "kreativne-s15.jpg"
-        ],
-        "solutionNote": "Ukážka riešenia variantu C: hľadaj úlohu č. 25. Ak na strane chýba, autor ukážky ju nevypracoval.",
-        "source": {
-          "file": "Kreatívne otázky.pdf",
-          "variant": "C",
-          "number": 25,
-          "page": 14,
-          "solutionPages": [
-            15
-          ]
-        }
-      },
-      {
-        "question": "Napíšte vzorec a názov látky s acylfosfátovou makroergickou väzbou.",
-        "solutionImages": [
-          "kreativne-s17.jpg"
-        ],
-        "solutionNote": "Ukážka riešenia variantu R: hľadaj úlohu č. 25. Ak na strane chýba, autor ukážky ju nevypracoval.",
-        "source": {
-          "file": "Kreatívne otázky.pdf",
-          "variant": "R",
-          "number": 25,
-          "page": 16,
-          "solutionPages": [
-            17
-          ]
-        }
-      },
-      {
-        "question": "Napíšte reakciu, ktorú katalyzuje kreatínkináza (nukleotidy skratkou).",
-        "solutionImages": [
-          "kreativne-s17.jpg"
-        ],
-        "solutionNote": "Ukážka riešenia variantu R: hľadaj úlohu č. 29. Ak na strane chýba, autor ukážky ju nevypracoval.",
-        "source": {
-          "file": "Kreatívne otázky.pdf",
-          "variant": "R",
-          "number": 29,
-          "page": 16,
-          "solutionPages": [
-            17
-          ]
-        }
-      },
-      {
-        "question": "Napíšte vzorec tymidínu.",
-        "solutionImages": [
-          "kreativne-s21.jpg"
-        ],
-        "solutionNote": "Ukážka riešenia variantu E: hľadaj úlohu č. 30. Ak na strane chýba, autor ukážky ju nevypracoval.",
-        "source": {
-          "file": "Kreatívne otázky.pdf",
-          "variant": "E",
-          "number": 30,
-          "page": 20,
-          "solutionPages": [
-            21
-          ]
-        }
-      },
-      {
-        "question": "Napíšte vzorec cytidínmonofosfátu.",
-        "solutionImages": [
-          "kreativne-s23.jpg"
-        ],
-        "solutionNote": "Ukážka riešenia variantu M: hľadaj úlohu č. 25. Ak na strane chýba, autor ukážky ju nevypracoval.",
-        "source": {
-          "file": "Kreatívne otázky.pdf",
-          "variant": "M",
-          "number": 25,
-          "page": 22,
-          "solutionPages": [
-            23
-          ]
-        }
-      },
-      {
-        "question": "Napíšte vzorec fosfoenolpyruvátu.",
-        "solutionImages": [
-          "kreativne-s25.jpg"
-        ],
-        "solutionNote": "Ukážka riešenia variantu O: hľadaj úlohu č. 25. Ak na strane chýba, autor ukážky ju nevypracoval.",
-        "source": {
-          "file": "Kreatívne otázky.pdf",
-          "variant": "O",
-          "number": 25,
-          "page": 24,
-          "solutionPages": [
-            25
-          ]
-        }
-      },
-      {
-        "question": "Napíšte vzorec zlúčeniny s difosfátovou makroergickou väzbou, ktorá je potrebná v proteosyntéze.",
-        "solutionImages": [
-          "kreativne-s27.jpg"
-        ],
-        "solutionNote": "Ukážka riešenia variantu P: hľadaj úlohu č. 25. Ak na strane chýba, autor ukážky ju nevypracoval.",
-        "source": {
-          "file": "Kreatívne otázky.pdf",
-          "variant": "P",
-          "number": 25,
-          "page": 26,
-          "solutionPages": [
-            27
-          ]
-        }
-      },
-      {
-        "question": "Napíšte vzorec ATP.",
-        "solutionImages": [
-          "kreativne-s33.jpg"
-        ],
-        "solutionNote": "Ukážka riešenia variantu F: hľadaj úlohu č. 25. Ak na strane chýba, autor ukážky ju nevypracoval.",
-        "source": {
-          "file": "Kreatívne otázky.pdf",
-          "variant": "F",
-          "number": 25,
-          "page": 32,
-          "solutionPages": [
-            33
-          ]
-        }
-      },
-      {
-        "question": "Napíšte vzorec adenozínu.",
-        "solutionImages": [
-          "kreativne-s41.jpg"
-        ],
-        "solutionNote": "Ukážka riešenia variantu L: hľadaj úlohu č. 25. Ak na strane chýba, autor ukážky ju nevypracoval.",
-        "source": {
-          "file": "Kreatívne otázky.pdf",
-          "variant": "L",
-          "number": 25,
-          "page": 40,
-          "solutionPages": [
-            41
-          ]
-        }
-      }
-    ]
-  }
+ {
+  "title": "Biochémia – 01. týždeň – Úlohy na písanie",
+  "description": "Úlohy na písanie vzorcov a reakcií z kariet „Tvorivé otázky“ (otvorené otázky kontrolných testov). Napíš riešenie na papier a porovnaj ho s prekresleným riešením podľa skrípt (Turecký, Ďurfinová): odpoveď, vzorce, „Prečo“ a strana v učebnici.",
+  "testType": "selfcheck",
+  "year": 2,
+  "category": "Biochémia",
+  "sortOrder": 1.5,
+  "questions": [
+   {
+    "question": "Napíšte vzorec látky s enolfosfátovou makroergickou väzbou.",
+    "solutionImages": [
+     "bio-w01-enolfosfat.svg"
+    ],
+    "solutionNote": "Odpoveď: Fosfoenolpyruvát (kyselina fosfoenolpyrohroznová): CH₂=C(–O~PO₃H₂)–COOH.\nPrečo: Enolfosfátová väzba = fosfát na OH skupine viazanej na uhlík s dvojitou väzbou; je energeticky najbohatšia (61 kJ/mol). PEP vzniká v glykolýze enolázou a pyruvátkináza z neho tvorí ATP substrátovou fosforyláciou.\nZdroj: Turecký I, s. 46–47 (obr. 3.1); Ďurfinová I, s. 25–26 (obr. 3.1)\nPozor: Fosfát je kreslený v kyselinovej forme (PO₃H₂) ako u Tureckého; Ďurfinová kreslí aniónovú formu.",
+    "source": {
+     "file": "Kreatívne otázky.pdf",
+     "variants": [
+      "T25",
+      "A26"
+     ]
+    }
+   },
+   {
+    "question": "Napíšte vzorec fosfoenolpyruvátu.",
+    "solutionImages": [
+     "bio-w01-fosfoenolpyruvat.svg"
+    ],
+    "solutionNote": "Odpoveď: CH₂=C(–O~PO₃H₂)–COOH; makroergická enolfosfátová väzba O~P na C2.\nPrečo: Makroergický je fosfát na enolovej –OH (C2), nie na karboxyle. Medziprodukt glykolýzy (enoláza z 2-fosfoglycerátu) a glukoneogenézy (PEP-karboxykináza).\nZdroj: Turecký I, s. 46–47 (obr. 3.1); Ďurfinová I, s. 25–26 (obr. 3.1)\nPozor: Fosfát je kreslený v kyselinovej forme (PO₃H₂) ako u Tureckého; Ďurfinová kreslí aniónovú formu.",
+    "source": {
+     "file": "Kreatívne otázky.pdf",
+     "variants": [
+      "O25"
+     ]
+    }
+   },
+   {
+    "question": "Napíšte vzorec látky s guanidínfosfátovou makroergickou väzbou.",
+    "solutionImages": [
+     "bio-w01-guanidinfosfat-kreatinfosfat.svg"
+    ],
+    "solutionNote": "Odpoveď: Kreatínfosfát: HOOC–CH₂–N(CH₃)–C(=NH)–NH~PO₃H₂.\nPrečo: Fosfát je viazaný na dusík guanidínovej skupiny (43 kJ/mol). Kreatínfosfát je rezerva energie vo svale – kreatínkináza z neho rýchlo regeneruje ATP.\nZdroj: Turecký I, s. 46–47 (obr. 3.1); Ďurfinová I, s. 25–26 (obr. 3.1)\nPozor: Fosfát je kreslený v kyselinovej forme (PO₃H₂) ako u Tureckého; Ďurfinová kreslí aniónovú formu.",
+    "source": {
+     "file": "Kreatívne otázky.pdf",
+     "variants": [
+      "C25"
+     ]
+    }
+   },
+   {
+    "question": "Napíšte vzorec a názov látky s acylfosfátovou makroergickou väzbou.",
+    "solutionImages": [
+     "bio-w01-acylfosfat-bisfosfoglycerat.svg"
+    ],
+    "solutionNote": "Odpoveď: Kyselina 1,3-bisfosfoglycerová (1,3-bisfosfoglycerát); makroergická je acylfosfátová väzba na C1, fosfát na C3 je obyčajný ester.\nPrečo: Acylfosfátová (karboxyfosfátová) väzba vzniká z karboxylu a fosfátu (49 kJ/mol). 1,3-BPG vzniká v glykolýze (glyceraldehyd-3-fosfátdehydrogenáza) a fosfoglycerátkináza z nej tvorí ATP. Ďalší príklad: karbamoylfosfát, acyladenyláty.\nZdroj: Turecký I, s. 46–47 (obr. 3.1); Ďurfinová I, s. 25–26 (obr. 3.1)\nPozor: Fosfát je kreslený v kyselinovej forme (PO₃H₂) ako u Tureckého; Ďurfinová kreslí aniónovú formu.",
+    "source": {
+     "file": "Kreatívne otázky.pdf",
+     "variants": [
+      "R25"
+     ]
+    }
+   },
+   {
+    "question": "Napíšte reakciu, ktorú katalyzuje kreatínkináza (nukleotidy skratkou).",
+    "solutionImages": [
+     "bio-w01-kreatinkinaza.svg"
+    ],
+    "solutionNote": "Odpoveď: Kreatínkináza (CK): kreatín + ATP ⇌ kreatínfosfát + ADP.\nPrečo: V pokoji sval ukladá energiu do kreatínfosfátu, pri práci sa reakcia obráti a regeneruje ATP. CK je v cytosóle (CKcyt) aj v mitochondrii (CKmit, medzimembránový priestor).\nZdroj: Ďurfinová I, s. 27 (obr. 3.2); Turecký I, s. 17, s. 47",
+    "source": {
+     "file": "Kreatívne otázky.pdf",
+     "variants": [
+      "R29"
+     ]
+    }
+   },
+   {
+    "question": "Napíšte názov látky, ktorá je substrátom kreatínkinázy v smere regenerácie ATP.",
+    "solutionImages": [
+     "bio-w01-kreatinkinaza-substrat.svg"
+    ],
+    "solutionNote": "Odpoveď: Kreatínfosfát (spolu s ADP): kreatínfosfát + ADP → kreatín + ATP.\nPrečo: Pri svalovej práci sa makroergicky viazaný fosfát kreatínfosfátu prenáša na ADP. Častá chyba je napísať kreatín – to je substrát opačného smeru (tvorby kreatínfosfátu).\nZdroj: Ďurfinová I, s. 27 (obr. 3.2)",
+    "source": {
+     "file": "Kreatívne otázky.pdf",
+     "variants": [
+      "zošit s. 44 č. 102"
+     ]
+    }
+   },
+   {
+    "question": "Napíšte reakciu, v ktorej sa oxiduje laktát, uveďte názov enzýmu a koenzýmu.",
+    "solutionImages": [
+     "bio-w01-laktatdehydrogenaza.svg"
+    ],
+    "solutionNote": "Odpoveď: Laktátdehydrogenáza (LD), koenzým NAD⁺: L-laktát + NAD⁺ ⇌ pyruvát + NADH + H⁺.\nPrečo: Reakcia je vratná a prebieha v cytosóle: pri anaeróbnej glykolýze sa pyruvát redukuje na laktát (regenerácia NAD⁺), v pečeni a srdci sa laktát oxiduje späť na pyruvát. Koenzým je NAD⁺, nie FAD.\nZdroj: Ďurfinová I, s. 15–17",
+    "source": {
+     "file": "Kreatívne otázky.pdf",
+     "variants": [
+      "N30"
+     ]
+    }
+   },
+   {
+    "question": "Napíšte vzorec ATP.",
+    "solutionImages": [
+     "bio-w01-atp.svg"
+    ],
+    "solutionNote": "Odpoveď: Adenozíntrifosfát: adenín – ribóza – P–O~P–O~P; dve makroergické fosfoanhydridové väzby.\nPrečo: Väzba ribóza–O–Pα je obyčajná fosfoesterová (nie makroergická); makroergické sú len dve difosfátové väzby medzi Pα~Pβ a Pβ~Pγ (30,5 kJ/mol).\nZdroj: Turecký I, s. 46 (obr. 3.1, ATP); Ďurfinová I, s. 25–26 (obr. 3.1)\nPozor: Fosfát je kreslený v kyselinovej forme (PO₃H₂) ako u Tureckého; Ďurfinová kreslí aniónovú formu.",
+    "source": {
+     "file": "Kreatívne otázky.pdf",
+     "variants": [
+      "F25"
+     ]
+    }
+   },
+   {
+    "question": "Napíšte vzorec zlúčeniny s difosfátovou makroergickou väzbou, ktorá je potrebná v proteosyntéze.",
+    "solutionImages": [
+     "bio-w01-gtp-proteosynteza.svg"
+    ],
+    "solutionNote": "Odpoveď: GTP (guanozíntrifosfát) – donor energie pri syntéze bielkovín (aj pri glukoneogenéze).\nPrečo: ATP je univerzálny donor energie, ale pri proteosyntéze (iniciácia, elongácia, translokácia) sa využíva GTP. Ten istý typ väzby: dve fosfoanhydridové väzby.\nZdroj: Turecký I, s. 47; Turecký I, s. 46 (obr. 3.1, ATP); Ďurfinová I, s. 25–26 (obr. 3.1)\nPozor: Pri aktivácii aminokyselín (aminoacyl-tRNA-syntetáza) sa spotrebúva ATP – zadanie s „difosfátovou väzbou v proteosyntéze“ podľa Tureckého (s. 47) mieri na GTP. Fosfát je kreslený v kyselinovej forme (PO₃H₂) ako u Tureckého; Ďurfinová kreslí aniónovú formu.",
+    "source": {
+     "file": "Kreatívne otázky.pdf",
+     "variants": [
+      "P25"
+     ]
+    }
+   },
+   {
+    "question": "Napíšte vzorec zlúčeniny, ktorá obsahuje guanín a fosfoanhydridovú makroergickú väzbu.",
+    "solutionImages": [
+     "bio-w01-gtp-guanin.svg"
+    ],
+    "solutionNote": "Odpoveď: GTP (guanozíntrifosfát); vyhovuje aj GDP (jedna fosfoanhydridová väzba).\nPrečo: Fosfoanhydridová = difosfátová väzba medzi dvoma fosfátmi; GMP ju nemá (iba fosfoester). Guanín: 2-amino-6-oxopurín.\nZdroj: Turecký I, s. 46 (obr. 3.1, ATP); Ďurfinová I, s. 25–26 (obr. 3.1)\nPozor: Zošit uvádza GTP; GDP je tiež správna odpoveď. Fosfát je kreslený v kyselinovej forme (PO₃H₂) ako u Tureckého; Ďurfinová kreslí aniónovú formu.",
+    "source": {
+     "file": "Kreatívne otázky.pdf",
+     "variants": [
+      "zošit s. 61 č. 8"
+     ]
+    }
+   },
+   {
+    "question": "Napíšte vzorec zlúčeniny s makroergickou fosfátovou väzbou, ktorá obsahuje cytozín.",
+    "solutionImages": [
+     "bio-w01-ctp.svg"
+    ],
+    "solutionNote": "Odpoveď: CTP (cytidíntrifosfát); vyhovuje aj CDP.\nPrečo: CTP sa využíva v metabolizme zložených lipidov (CDP-cholín, CDP-diacylglycerol). CMP nemá makroergickú väzbu.\nZdroj: Turecký I, s. 47; Turecký I, s. 46 (obr. 3.1, ATP); Ďurfinová I, s. 25–26 (obr. 3.1)\nPozor: Riešenie v zošite (s. 61) je CTP. Fosfát je kreslený v kyselinovej forme (PO₃H₂) ako u Tureckého; Ďurfinová kreslí aniónovú formu.",
+    "source": {
+     "file": "Kreatívne otázky.pdf",
+     "variants": [
+      "zošit s. 50 č. 7"
+     ]
+    }
+   },
+   {
+    "question": "Napíšte vzorec adenozínu.",
+    "solutionImages": [
+     "bio-w01-adenozin.svg"
+    ],
+    "solutionNote": "Odpoveď: Adenozín = adenín (6-aminopurín) + ribóza, β-N9-glykozidová väzba; bez fosfátu.\nPrečo: Nukleozid nemá fosfát (nukleotid áno). Pozor na zámenu s adenínom (samotná báza) a s AMP.\nZdroj: Turecký I, s. 46 (obr. 3.1, ATP); Ďurfinová I, s. 25–26 (obr. 3.1)\nPozor: Učebnice v rozsahu (Turecký I kap. 1–5, Ďurfinová I kap. 1–7) kreslia iba ATP/acetyl-CoA, nie samostatné nukleozidy; vzorec je štandardný (β-N-glykozidová väzba ribózy na N9 purínu / N1 pyrimidínu). Cukor je v Haworthovej projekcii (β-D-ribóza, báza hore na C1′), báza cez RDKit.",
+    "source": {
+     "file": "Kreatívne otázky.pdf",
+     "variants": [
+      "L25"
+     ]
+    }
+   },
+   {
+    "question": "Napíšte vzorec guanozínu.",
+    "solutionImages": [
+     "bio-w01-guanozin.svg"
+    ],
+    "solutionNote": "Odpoveď: Guanozín = guanín (2-amino-6-oxopurín) + ribóza, β-N9-glykozidová väzba.\nPrečo: Guanín má na C6 =O a na C2 –NH₂ (adenín má iba 6-NH₂). Nukleozid je bez fosfátu.\nZdroj: Turecký I, s. 46 (obr. 3.1, ATP); Ďurfinová I, s. 25–26 (obr. 3.1)\nPozor: Učebnice v rozsahu (Turecký I kap. 1–5, Ďurfinová I kap. 1–7) kreslia iba ATP/acetyl-CoA, nie samostatné nukleozidy; vzorec je štandardný (β-N-glykozidová väzba ribózy na N9 purínu / N1 pyrimidínu). Cukor je v Haworthovej projekcii (β-D-ribóza, báza hore na C1′), báza cez RDKit.",
+    "source": {
+     "file": "Kreatívne otázky.pdf",
+     "variants": [
+      "I25"
+     ]
+    }
+   },
+   {
+    "question": "Napíšte vzorec uridínu.",
+    "solutionImages": [
+     "bio-w01-uridin.svg"
+    ],
+    "solutionNote": "Odpoveď: Uridín = uracil (2,4-dioxopyrimidín) + ribóza, β-N1-glykozidová väzba.\nPrečo: Uracil je v RNA, v DNA ho nahrádza tymín (5-metyluracil). Pyrimidín sa viaže cez N1.\nZdroj: Turecký I, s. 46 (obr. 3.1, ATP); Ďurfinová I, s. 25–26 (obr. 3.1)\nPozor: Učebnice v rozsahu (Turecký I kap. 1–5, Ďurfinová I kap. 1–7) kreslia iba ATP/acetyl-CoA, nie samostatné nukleozidy; vzorec je štandardný (β-N-glykozidová väzba ribózy na N9 purínu / N1 pyrimidínu). Cukor je v Haworthovej projekcii (β-D-ribóza, báza hore na C1′), báza cez RDKit.",
+    "source": {
+     "file": "Kreatívne otázky.pdf",
+     "variants": [
+      "A25"
+     ]
+    }
+   },
+   {
+    "question": "Napíšte vzorec tymidínu.",
+    "solutionImages": [
+     "bio-w01-tymidin.svg"
+    ],
+    "solutionNote": "Odpoveď: Tymidín (2′-deoxytymidín) = tymín (5-metyluracil) + 2′-deoxyribóza, β-N1-glykozidová väzba.\nPrečo: Tymín je takmer výlučne v DNA, preto cukrom je 2′-deoxyribóza (na C2′ chýba –OH). Častá chyba: nakresliť ribózu alebo zabudnúť CH₃ na C5.\nZdroj: Turecký I, s. 46 (obr. 3.1, ATP); Ďurfinová I, s. 25–26 (obr. 3.1)\nPozor: Učebnice v rozsahu (Turecký I kap. 1–5, Ďurfinová I kap. 1–7) kreslia iba ATP/acetyl-CoA, nie samostatné nukleozidy; vzorec je štandardný (β-N-glykozidová väzba ribózy na N9 purínu / N1 pyrimidínu). Cukor je v Haworthovej projekcii (β-D-ribóza, báza hore na C1′), báza cez RDKit.",
+    "source": {
+     "file": "Kreatívne otázky.pdf",
+     "variants": [
+      "E30"
+     ]
+    }
+   },
+   {
+    "question": "Napíšte vzorec cytidínmonofosfátu.",
+    "solutionImages": [
+     "bio-w01-cmp.svg"
+    ],
+    "solutionNote": "Odpoveď: CMP = cytozín (4-amino-2-oxopyrimidín) + ribóza + fosfát na C5′ (fosfoesterová väzba).\nPrečo: Monofosfát nemá makroergickú väzbu – fosfoester ribóza–O–P nie je makroergický. Cytozín sa viaže cez N1.\nZdroj: Turecký I, s. 46 (obr. 3.1, ATP); Ďurfinová I, s. 25–26 (obr. 3.1)\nPozor: Učebnice v rozsahu (Turecký I kap. 1–5, Ďurfinová I kap. 1–7) kreslia iba ATP/acetyl-CoA, nie samostatné nukleozidy; vzorec je štandardný (β-N-glykozidová väzba ribózy na N9 purínu / N1 pyrimidínu). Cukor je v Haworthovej projekcii (β-D-ribóza, báza hore na C1′), báza cez RDKit. Fosfát je kreslený v kyselinovej forme (PO₃H₂) ako u Tureckého; Ďurfinová kreslí aniónovú formu.",
+    "source": {
+     "file": "Kreatívne otázky.pdf",
+     "variants": [
+      "M25"
+     ]
+    }
+   },
+   {
+    "question": "Napíšte vzorec koenzýmu, ktorý je akceptorom vodíka z NADH + H⁺ v terminálnej oxidácii.",
+    "solutionImages": [
+     "bio-w01-fmn-akceptor-nadh.svg"
+    ],
+    "solutionNote": "Odpoveď: FMN (flavínmononukleotid) – prostetická skupina NADH-ubichinónreduktázy (komplex I); redukuje sa na FMNH₂ (vodíky viaže N1 a N5, červené).\nPrečo: Z NADH sa 2 elektróny a protón (+ protón z matrix) prenášajú na FMN komplexu I, odtiaľ cez Fe-S centrá na ubichinón (CoQ). FAD je koenzým komplexu II (sukcinát), nie komplexu I.\nZdroj: Turecký I, s. 52 (obr. 3.3), s. 58\nPozor: Zošit riešenie neuvádza. Ak by sa myslel mobilný prenášač dýchacieho reťazca, odpoveďou by bol ubichinón (koenzým Q), ktorý preberá vodíky až z FMNH₂/Fe-S; priamym akceptorom z NADH je FMN. Fosfát kreslený v kyselinovej forme (obr. 3.3 aniónová).",
+    "source": {
+     "file": "Kreatívne otázky.pdf",
+     "variants": [
+      "zošit s. 52 č. 4"
+     ]
+    }
+   },
+   {
+    "question": "Napíšte prenos redukovaných ekvivalentov z cytosolu do mitochondrie prostredníctvom glycerolfosfátového člnku.",
+    "solutionImages": [
+     "bio-w01-glycerolfosfatovy-clnok-1.svg",
+     "bio-w01-glycerolfosfatovy-clnok-2.svg"
+    ],
+    "solutionNote": "Odpoveď: Cytosól: DHAP + NADH + H⁺ → glycerol-3-fosfát + NAD⁺ (cytosólová G3P-dehydrogenáza); mitochondria: glycerol-3-fosfát + FAD → DHAP + FADH₂ (mitochondriová G3P-dehydrogenáza) → CoQ.\nPrečo: NADH neprejde vnútornou membránou; ekvivalenty sa dostanú na FAD mitochondriového enzýmu (vonkajšia strana vnútornej membrány) a do reťazca vstupujú až na ubichinóne – preto iba 1,5 ATP.\nZdroj: Turecký I, s. 37–38 (obr. 2.10)",
+    "source": {
+     "file": "Kreatívne otázky.pdf",
+     "variants": [
+      "zošit s. 59 č. 126"
+     ]
+    }
+   },
+   {
+    "question": "Napíšte malát-aspartátový člnok.",
+    "solutionImages": [
+     "bio-w01-malat-aspartatovy-clnok-1.svg",
+     "bio-w01-malat-aspartatovy-clnok-2.svg",
+     "bio-w01-malat-aspartatovy-clnok-3.svg"
+    ],
+    "solutionNote": "Odpoveď: Cytosól: oxalacetát + NADH + H⁺ → malát + NAD⁺ (MDH); mitochondria: malát + NAD⁺ → oxalacetát + NADH + H⁺ (MDH); oxalacetát + glutamát → aspartát + 2-oxoglutarát (AST); v cytosóle spätná transaminácia regeneruje oxalacetát.\nPrečo: Oxalacetát membránou neprejde, preto sa vracia ako aspartát. Ekvivalenty končia na NAD⁺ v matrix → 2,5 ATP; člnok využíva najmä srdce a pečeň.\nZdroj: Turecký I, s. 38–39 (obr. 2.11)\nPozor: Zadanie v zošite je iba nadpis; formulácia doplnená. Kyseliny kreslené v COOH forme ako v obr. 2.11. Konkrétne prenášače (malát/2-oxoglutarát, glutamát/aspartát) Turecký nemenuje – v schéme je iba smer prechodu metabolitov.",
+    "source": {
+     "file": "Kreatívne otázky.pdf",
+     "variants": [
+      "zošit s. 45 č. 138"
+     ]
+    }
+   }
+  ]
+ }
 ]

@@ -8,6 +8,71 @@
   "sortOrder": 8.5,
   "questions": [
    {
+    "question": "Napíšte vzorec ceramidu.",
+    "solutionImages": [
+     "bio-nb-w08-ceramid.svg"
+    ],
+    "solutionNote": "Odpoveď: Ceramid = sfingozín s VKK viazanou amidovou väzbou na NH₂ skupine C2: HO–CH₂–CH(NH–CO–R)–CH(OH)–CH=CH–(CH₂)₁₂–CH₃.\nPrečo: Ceramid je spoločný základ všetkých sfingolipidov (sfingomyelín, cerebrozidy, gangliozidy); VKK je viazaná amidovo (červená), nie esterovo ako v glycerolipidoch. Primárna OH na C1 viaže fosforylcholín alebo sacharid.\nZdroj: Turecký I, s. 173–175 (obr. 6.33, 6.34)\nPozor: V zošite je iba nadpis „Ceramid“, formulácia zadania je doplnená. Trans-konfiguráciu dvojitej väzby obrázok nevyjadruje (ani Turecký ju vo vzorci nekreslí).",
+    "source": {
+     "file": "Kreatívne otázky.pdf",
+     "variants": [
+      "zošit s. 42 č. 96"
+     ]
+    }
+   },
+   {
+    "question": "Napíšte vzorec kyseliny linolénovej.",
+    "solutionImages": [
+     "bio-nb-w08-kyselina-linolenova.svg"
+    ],
+    "solutionNote": "Odpoveď: CH₃–(CH₂–CH=CH)₃–(CH₂)₇–COOH; 18:3, dvojité väzby cis-Δ⁹,¹²,¹⁵ (ω-3).\nPrečo: Esenciálna VKK (spolu s linolovou 18:2) – človek nevie zaviesť dvojitú väzbu za C9, preto musí byť v potrave (rastlinné oleje). Prvá dvojitá väzba od metylového konca je na C3 (ω-3).\nZdroj: Turecký I, s. 132 (tab. 6.2), s. 131\nPozor: V zošite je iba nečíslovaný nadpis pod úlohou 138; nie je isté, či ide o samostatnú úlohu. Polohy a cis-konfigurácia dvojitých väzieb (Δ⁹,¹²,¹⁵, ω-3) nie sú v tab. 6.2 výslovne uvedené – vyplývajú zo vzorca (α-linolénová); γ-linolénová (Δ⁶,⁹,¹²) by mala iný vzorec.",
+    "source": {
+     "file": "Kreatívne otázky.pdf",
+     "variants": [
+      "zošit s. 45 č. –"
+     ]
+    }
+   },
+   {
+    "question": "Napíšte vzorec kyseliny olejovej.",
+    "solutionImages": [
+     "bio-nb-w08-kyselina-olejova.svg"
+    ],
+    "solutionNote": "Odpoveď: CH₃–(CH₂)₇–CH=CH–(CH₂)₇–COOH; 18:1, cis-Δ⁹ (ω-9).\nPrečo: Najbežnejšia mononenasýtená VKK; človek ju syntetizuje desaturáciou kyseliny stearovej (Δ⁹-desaturáza), preto nie je esenciálna. Pozor na rozdiel oproti stearovej (18:0) a linolovej (18:2).\nZdroj: Turecký I, s. 132 (tab. 6.2)\nPozor: V zošite je iba nečíslovaný nadpis pod úlohou 138; nie je isté, či ide o samostatnú úlohu. Cis-konfiguráciu tab. 6.2 neuvádza.",
+    "source": {
+     "file": "Kreatívne otázky.pdf",
+     "variants": [
+      "zošit s. 45 č. –"
+     ]
+    }
+   },
+   {
+    "question": "Napíšte reakciu prebiehajúcu v adipocytoch pri nedostatočnom príjme glukózy, ktorá vedie k uvoľneniu substrátov pre tvorbu energie v pečeni, resp. kostrovom svale, a uveďte názov enzýmu.",
+    "solutionImages": [
+     "bio-nb-w08-lipolyza-hsl.svg"
+    ],
+    "solutionNote": "Odpoveď: Lipolýza: triacylglycerol + 3 H₂O → glycerol + 3 VKK; hormón-senzitívna lipáza (HSL), spolu s adipocytovou TAG-lipázou (ATGL) a monoacylglycerolovou lipázou.\nPrečo: Štiepenie prebieha postupne TAG → DAG → MAG → glycerol; HSL je regulovaná fosforyláciou (aktívna fosforylovaná forma – katecholamíny, glukagón; inzulín inhibuje). Nezamieňať s lipoproteínovou lipázou na endoteli kapilár.\nZdroj: Turecký I, s. 165–166 (6.3.2.2, regulácia lipolýzy)\nPozor: Turecký uvádza tri enzýmy (ATGL štiepi TAG → DAG, HSL hlavne DAG, MAG-lipáza MAG); zošit uvádza HSL pre celú reakciu – uznateľný je asi aj súhrnný zápis s HSL.",
+    "source": {
+     "file": "Kreatívne otázky.pdf",
+     "variants": [
+      "zošit s. 51 č. 123"
+     ]
+    }
+   },
+   {
+    "question": "Napíšte reakciu trávenia hlavnej lipidovej zložky potravy v tenkom čreve.",
+    "solutionImages": [
+     "bio-nb-w08-pankreaticka-lipaza.svg"
+    ],
+    "solutionNote": "Odpoveď: Pankreatická lipáza: triacylglycerol + 2 H₂O → 2-monoacylglycerol + 2 VKK (štiepi esterové väzby v polohe 1 a 3).\nPrečo: Hlavnou lipidovou zložkou potravy sú TAG; pankreatická lipáza (aktivovaná žlčovými kyselinami, ktoré tuk aj emulgujú) odštepuje len acyly z primárnych OH skupín, preto vzniká 2-MAG, nie glycerol (na rozdiel od LPL či lipolýzy v adipocytoch).\nZdroj: Turecký I, s. 193 (6.7)",
+    "source": {
+     "file": "Kreatívne otázky.pdf",
+     "variants": [
+      "zošit s. 53 č. 121"
+     ]
+    }
+   },
+   {
     "question": "Napíšte reakciu štiepenia tripalmitínu katalyzovanú lipoproteínovou lipázou.",
     "solutionImages": [
      "bio-w08-lpl-tripalmitin.svg"

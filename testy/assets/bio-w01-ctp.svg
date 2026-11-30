@@ -1,0 +1,158 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 751 247" width="751" height="247" font-family="DejaVu Sans, Arial, Helvetica, sans-serif"><rect width="100%" height="100%" fill="#fff"/>
+<path d="M594.7,88.6 L563.2,127.1" stroke="#111" stroke-width="1.6" stroke-linecap="round"/>
+<path d="M563.2,127.1 L486.2,127.1" stroke="#111" stroke-width="5.0" stroke-linecap="round"/>
+<path d="M486.2,127.1 L454.7,88.6" stroke="#111" stroke-width="1.6" stroke-linecap="round"/>
+<path d="M454.7,88.6 L516.7,57.6" stroke="#111" stroke-width="1.6" stroke-linecap="round"/>
+<path d="M532.8,57.6 L594.7,88.6" stroke="#111" stroke-width="1.6" stroke-linecap="round"/>
+<text x="524.7" y="59.9" font-size="18.0" fill="#111" text-anchor="middle">O</text>
+<path d="M594.7,88.6 L594.7,64.6" stroke="#111" stroke-width="1.6" stroke-linecap="round"/>
+<svg x="583.4" y="18.0" version='1.1' baseProfile='full'
+              xmlns='http://www.w3.org/2000/svg'
+                      xmlns:rdkit='http://www.rdkit.org/xml'
+                      xmlns:xlink='http://www.w3.org/1999/xlink'
+                  xml:space='preserve'
+width='150px' height='130px' viewBox='0 0 150 130'>
+<!-- END OF HEADER -->
+<path class='bond-0 atom-0 atom-1' d='M 111.5,104.7 L 90.4,92.5' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-1 atom-1 atom-2' d='M 90.4,92.5 L 64.0,107.7' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-2 atom-2 atom-3' d='M 64.0,107.7 L 37.6,92.4' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-2 atom-2 atom-3' d='M 64.0,102.4 L 42.2,89.7' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-3 atom-3 atom-4' d='M 37.6,92.4 L 37.7,68.6' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-4 atom-4 atom-5' d='M 32.4,58.8 L 13.0,47.6' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-5 atom-4 atom-6' d='M 43.0,58.8 L 64.1,46.7' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-6 atom-6 atom-7' d='M 66.4,48.0 L 66.4,23.1' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-6 atom-6 atom-7' d='M 61.8,48.0 L 61.9,23.1' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-7 atom-6 atom-8' d='M 64.1,46.7 L 85.2,58.9' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-8 atom-8 atom-1' d='M 90.5,68.7 L 90.4,92.5' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path class='bond-8 atom-8 atom-1' d='M 85.9,68.7 L 85.9,89.8' style='fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1' />
+<path d='M 65.3,106.9 L 64.0,107.7 L 62.7,106.9' style='fill:none;stroke:#000000;stroke-width:1.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />
+<path d='M 38.9,93.1 L 37.6,92.4 L 37.6,91.2' style='fill:none;stroke:#000000;stroke-width:1.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />
+<path d='M 63.1,47.3 L 64.1,46.7 L 65.2,47.3' style='fill:none;stroke:#000000;stroke-width:1.6px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-opacity:1;' />
+<path class='atom-0' d='M 114.3 102.1
+L 118.0 108.1
+Q 118.4 108.7, 119.0 109.8
+Q 119.5 110.8, 119.6 110.9
+L 119.6 102.1
+L 121.1 102.1
+L 121.1 113.4
+L 119.5 113.4
+L 115.5 106.9
+Q 115.1 106.1, 114.6 105.2
+Q 114.1 104.3, 114.0 104.1
+L 114.0 113.4
+L 112.5 113.4
+L 112.5 102.1
+L 114.3 102.1
+' fill='#000000'/>
+<path class='atom-0' d='M 123.2 102.1
+L 124.8 102.1
+L 124.8 106.9
+L 130.6 106.9
+L 130.6 102.1
+L 132.1 102.1
+L 132.1 113.4
+L 130.6 113.4
+L 130.6 108.2
+L 124.8 108.2
+L 124.8 113.4
+L 123.2 113.4
+L 123.2 102.1
+' fill='#000000'/>
+<path class='atom-0' d='M 134.3 113.0
+Q 134.6 112.3, 135.3 111.9
+Q 135.9 111.5, 136.8 111.5
+Q 137.9 111.5, 138.6 112.1
+Q 139.2 112.8, 139.2 113.8
+Q 139.2 115.0, 138.4 116.0
+Q 137.6 117.0, 135.9 118.2
+L 139.3 118.2
+L 139.3 119.1
+L 134.3 119.1
+L 134.3 118.4
+Q 135.7 117.4, 136.5 116.7
+Q 137.4 115.9, 137.8 115.3
+Q 138.2 114.6, 138.2 113.9
+Q 138.2 113.2, 137.8 112.8
+Q 137.4 112.4, 136.8 112.4
+Q 136.2 112.4, 135.8 112.6
+Q 135.4 112.9, 135.1 113.4
+L 134.3 113.0
+' fill='#000000'/>
+<path class='atom-4' d='M 35.2 56.2
+L 38.9 62.2
+Q 39.3 62.8, 39.9 63.9
+Q 40.5 65.0, 40.5 65.0
+L 40.5 56.2
+L 42.0 56.2
+L 42.0 67.6
+L 40.4 67.6
+L 36.5 61.0
+Q 36.0 60.2, 35.5 59.4
+Q 35.0 58.5, 34.9 58.2
+L 34.9 67.6
+L 33.4 67.6
+L 33.4 56.2
+L 35.2 56.2
+' fill='#000000'/>
+<path class='atom-5' d='' fill='#000000'/>
+<path class='atom-7' d='M 59.0 16.3
+Q 59.0 13.5, 60.3 12.0
+Q 61.7 10.5, 64.2 10.5
+Q 66.7 10.5, 68.0 12.0
+Q 69.4 13.5, 69.4 16.3
+Q 69.4 19.0, 68.0 20.6
+Q 66.7 22.1, 64.2 22.1
+Q 61.7 22.1, 60.3 20.6
+Q 59.0 19.0, 59.0 16.3
+M 64.2 20.9
+Q 65.9 20.9, 66.8 19.7
+Q 67.8 18.5, 67.8 16.3
+Q 67.8 14.0, 66.8 12.9
+Q 65.9 11.8, 64.2 11.8
+Q 62.4 11.8, 61.5 12.9
+Q 60.6 14.0, 60.6 16.3
+Q 60.6 18.6, 61.5 19.7
+Q 62.4 20.9, 64.2 20.9
+' fill='#000000'/>
+<path class='atom-8' d='M 88.0 56.3
+L 91.7 62.3
+Q 92.1 62.9, 92.6 64.0
+Q 93.2 65.1, 93.3 65.1
+L 93.3 56.3
+L 94.8 56.3
+L 94.8 67.7
+L 93.2 67.7
+L 89.2 61.1
+Q 88.8 60.3, 88.3 59.5
+Q 87.8 58.6, 87.7 58.3
+L 87.7 67.7
+L 86.2 67.7
+L 86.2 56.3
+L 88.0 56.3
+' fill='#000000'/>
+</svg>
+<path d="M594.7,88.6 L594.7,112.6" stroke="#111" stroke-width="1.6" stroke-linecap="round"/>
+<text x="594.7" y="127.9" font-size="18.0" fill="#111" text-anchor="middle">H</text>
+<path d="M563.2,127.1 L563.2,151.1" stroke="#111" stroke-width="1.6" stroke-linecap="round"/>
+<text x="563.2" y="166.4" font-size="18.0" fill="#111" text-anchor="middle">OH</text>
+<path d="M486.2,127.1 L486.2,151.1" stroke="#111" stroke-width="1.6" stroke-linecap="round"/>
+<text x="486.2" y="166.4" font-size="18.0" fill="#111" text-anchor="middle">OH</text>
+<path d="M454.7,88.6 L454.7,64.6" stroke="#111" stroke-width="1.6" stroke-linecap="round"/>
+<text x="454.7" y="60.6" font-size="18.0" fill="#111" text-anchor="middle">CH₂</text>
+<path d="M433.92,54.66222740925056 H407.92" stroke="#111" stroke-width="1.5"/>
+<text x="404.9" y="60.6" font-size="18.0" fill="#111" text-anchor="end">O</text>
+<path d="M387.88,54.66222740925056 H361.88" stroke="#111" stroke-width="1.5"/>
+<text x="358.9" y="60.6" font-size="18.0" fill="#111" text-anchor="end">PO(OH)</text>
+<path d="M291.8,54.66222740925056 H265.8" stroke="#111" stroke-width="1.5"/>
+<text x="262.8" y="60.6" font-size="18.0" fill="#111" text-anchor="end">O</text>
+<path d="M219.76,54.66222740925056 q1.625,-5 3.25,0 t3.25,0 q1.625,-5 3.25,0 t3.25,0 q1.625,-5 3.25,0 t3.25,0 q1.625,-5 3.25,0 t3.25,0" fill="none" stroke="#111" stroke-width="1.6"/>
+<text x="216.8" y="60.6" font-size="18.0" fill="#111" text-anchor="end">PO(OH)</text>
+<path d="M149.68,54.66222740925056 H123.68" stroke="#111" stroke-width="1.5"/>
+<text x="120.7" y="60.6" font-size="18.0" fill="#111" text-anchor="end">O</text>
+<path d="M77.63999999999999,54.66222740925056 q1.625,-5 3.25,0 t3.25,0 q1.625,-5 3.25,0 t3.25,0 q1.625,-5 3.25,0 t3.25,0 q1.625,-5 3.25,0 t3.25,0" fill="none" stroke="#111" stroke-width="1.6"/>
+<text x="74.6" y="60.6" font-size="18.0" fill="#111" text-anchor="end">H₂O₃P</text>
+<path d="M454.7,88.6 L454.7,112.6" stroke="#111" stroke-width="1.6" stroke-linecap="round"/>
+<text x="454.7" y="127.9" font-size="18.0" fill="#111" text-anchor="middle">H</text>
+<text x="524.7" y="197.4" font-size="13.5" fill="#555" text-anchor="middle">CTP (cytidíntrifosfát)</text>
+<text x="14.0" y="229.0" font-size="13.0" fill="#555" text-anchor="start">~ = makroergická fosfoanhydridová (difosfátová) väzba</text>
+</svg>

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 485 267" width="485" height="267" font-family="DejaVu Sans, Arial, Helvetica, sans-serif"><rect width="100%" height="100%" fill="#fff"/>
+<text x="42.1" y="32.0" font-size="18.0" fill="#d0021b" text-anchor="middle">COOH</text>
+<path d="M42.08,37.03999999999999 V56.3" stroke="#111" stroke-width="1.5"/>
+<text x="42.1" y="73.4" font-size="18.0" fill="#111" text-anchor="middle">C</text>
+<path d="M52.099999999999994,64.96 H78.1 M52.099999999999994,69.96 H78.1" stroke="#111" stroke-width="1.5"/>
+<text x="81.1" y="73.4" font-size="18.0" fill="#111" text-anchor="start">O</text>
+<path d="M42.08,78.44 V97.69999999999999" stroke="#111" stroke-width="1.5"/>
+<text x="42.1" y="114.8" font-size="18.0" fill="#111" text-anchor="middle">CH₃</text>
+<text x="42.1" y="143.6" font-size="13.5" fill="#555" text-anchor="middle">pyruvát</text>
+<text x="114.4" y="71.2" font-size="18.0" fill="#111" text-anchor="middle">+</text>
+<text x="170.5" y="71.2" font-size="18.0" fill="#111" text-anchor="middle">HS-CoA</text>
+<path d="M225.42000000000002,66.19999999999999 H467.42 M458.42,61.19999999999999 L467.42,66.19999999999999 L458.42,71.19999999999999" fill="none" stroke="#111" stroke-width="1.6"/>
+<text x="346.4" y="57.2" font-size="13.5" fill="#111" text-anchor="middle" font-style="italic">pyruvátdehydrogenázový komplex</text>
+<text x="346.4" y="88.7" font-size="13.5" fill="#111" text-anchor="middle">NAD⁺ → NADH + H⁺</text>
+<text x="65.1" y="179.6" font-size="18.0" fill="#111" text-anchor="middle">C</text>
+<path d="M55.040000000000006,171.16 H29.040000000000006 M55.040000000000006,176.16 H29.040000000000006" stroke="#111" stroke-width="1.5"/>
+<text x="26.0" y="179.6" font-size="18.0" fill="#111" text-anchor="end">O</text>
+<path d="M75.08,173.66 q1.625,-5 3.25,0 t3.25,0 q1.625,-5 3.25,0 t3.25,0 q1.625,-5 3.25,0 t3.25,0 q1.625,-5 3.25,0 t3.25,0" fill="none" stroke="#d0021b" stroke-width="1.6"/>
+<text x="104.1" y="179.6" font-size="18.0" fill="#d0021b" text-anchor="start">S-CoA</text>
+<path d="M65.06,184.64 V203.9" stroke="#111" stroke-width="1.5"/>
+<text x="65.1" y="221.0" font-size="18.0" fill="#111" text-anchor="middle">CH₃</text>
+<text x="65.1" y="249.8" font-size="13.5" fill="#555" text-anchor="middle">acetyl-CoA</text>
+<text x="179.1" y="198.1" font-size="18.0" fill="#111" text-anchor="middle">+</text>
+<text x="218.1" y="198.1" font-size="18.0" fill="#111" text-anchor="middle">CO₂</text>
+</svg>

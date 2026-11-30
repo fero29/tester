@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 510 401" width="510" height="401" font-family="DejaVu Sans, Arial, Helvetica, sans-serif"><rect width="100%" height="100%" fill="#fff"/>
+<text x="14.0" y="27.5" font-size="15.3" fill="#1a5fb4" text-anchor="start">2 · MITOCHONDRIA (vnútorná membrána)</text>
+<text x="77.0" y="64.8" font-size="18.0" fill="#111" text-anchor="middle">CH₂</text>
+<path d="M97.86499999999998,58.81999999999999 H123.86499999999998" stroke="#111" stroke-width="1.5"/>
+<text x="126.9" y="64.8" font-size="18.0" fill="#111" text-anchor="start">OH</text>
+<path d="M77.04499999999999,69.8 V89.06" stroke="#111" stroke-width="1.5"/>
+<text x="77.0" y="106.2" font-size="18.0" fill="#d0021b" text-anchor="middle">CH</text>
+<path d="M94.08499999999998,100.22 H120.08499999999998" stroke="#d0021b" stroke-width="1.5"/>
+<text x="123.1" y="106.2" font-size="18.0" fill="#d0021b" text-anchor="start">OH</text>
+<path d="M77.04499999999999,111.2 V130.46" stroke="#111" stroke-width="1.5"/>
+<text x="77.0" y="147.6" font-size="18.0" fill="#111" text-anchor="middle">CH₂</text>
+<path d="M97.86499999999998,141.62 H123.86499999999998" stroke="#111" stroke-width="1.5"/>
+<text x="126.9" y="147.6" font-size="18.0" fill="#111" text-anchor="start">O-PO₃H₂</text>
+<text x="77.0" y="176.4" font-size="13.5" fill="#555" text-anchor="middle">glycerol-3-fosfát</text>
+<text x="224.2" y="104.0" font-size="18.0" fill="#111" text-anchor="middle">+</text>
+<text x="262.9" y="104.0" font-size="18.0" fill="#111" text-anchor="middle">FAD</text>
+<path d="M18.0,246.55999999999997 H170.93999999999997 M161.93999999999997,241.55999999999997 L170.93999999999997,246.55999999999997 L161.93999999999997,251.55999999999997" fill="none" stroke="#111" stroke-width="1.6"/>
+<text x="94.5" y="237.6" font-size="13.5" fill="#111" text-anchor="middle" font-style="italic">glycerol-3-fosfát-</text>
+<text x="94.5" y="269.1" font-size="13.5" fill="#111" text-anchor="middle">dehydrogenáza (FAD)</text>
+<text x="271.4" y="212.4" font-size="18.0" fill="#111" text-anchor="middle">CH₂</text>
+<path d="M292.21999999999997,206.42 H318.21999999999997" stroke="#111" stroke-width="1.5"/>
+<text x="321.2" y="212.4" font-size="18.0" fill="#111" text-anchor="start">OH</text>
+<path d="M271.4,217.39999999999998 V236.66" stroke="#111" stroke-width="1.5"/>
+<text x="271.4" y="253.8" font-size="18.0" fill="#d0021b" text-anchor="middle">C</text>
+<path d="M281.41999999999996,245.32 H307.41999999999996 M281.41999999999996,250.32 H307.41999999999996" stroke="#d0021b" stroke-width="1.5"/>
+<text x="310.4" y="253.8" font-size="18.0" fill="#d0021b" text-anchor="start">O</text>
+<path d="M271.4,258.8 V278.05999999999995" stroke="#111" stroke-width="1.5"/>
+<text x="271.4" y="295.2" font-size="18.0" fill="#111" text-anchor="middle">CH₂</text>
+<path d="M292.21999999999997,289.21999999999997 H318.21999999999997" stroke="#111" stroke-width="1.5"/>
+<text x="321.2" y="295.2" font-size="18.0" fill="#111" text-anchor="start">O-PO₃H₂</text>
+<text x="271.4" y="324.0" font-size="13.5" fill="#555" text-anchor="middle">dihydroxyacetónfosfát</text>
+<text x="418.6" y="251.6" font-size="18.0" fill="#111" text-anchor="middle">+</text>
+<text x="468.0" y="251.6" font-size="18.0" fill="#111" text-anchor="middle">FADH₂</text>
+<text x="14.0" y="353.4" font-size="13.0" fill="#555" text-anchor="start">dihydroxyacetónfosfát sa vracia do cytosólu</text>
+<text x="14.0" y="383.3" font-size="13.0" fill="#555" text-anchor="start">FADH₂ → ubichinón → komplex III: 1,5 ATP / NADH</text>
+</svg>

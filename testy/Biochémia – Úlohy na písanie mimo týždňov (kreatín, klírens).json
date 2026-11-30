@@ -8,6 +8,19 @@
   "sortOrder": 13.5,
   "questions": [
    {
+    "question": "Napíšte reakciu tvorby kreatinínu.",
+    "solutionImages": [
+     "bio-nb-x-kreatinin-tvorba.svg"
+    ],
+    "solutionNote": "Odpoveď: Kreatínfosfát → kreatinín + Pᵢ (neenzýmovo, spontánnou cyklizáciou vo svale).\nPrečo: Kreatinín vzniká rovnomerne podľa množstva svalovej hmoty a vylučuje sa obličkami (glomerulárna filtrácia), preto sa používa na odhad funkcie obličiek (klírens kreatinínu).\nZdroj: Ďurfinová I, s. 92–93 (obr. 12.2); Turecký I, s. 254–255\nPozor: Ďurfinová kreslí P ako krúžok Ⓟ; tu PO₃H₂. V menšej miere vzniká kreatinín aj z kreatínu odštiepením H₂O (obr. 12.2, bodkovaná šípka). Kreatinín v imino forme ako v obr. 12.2.",
+    "source": {
+     "file": "Kreatívne otázky.pdf",
+     "variants": [
+      "zošit s. 53 č. 119"
+     ]
+    }
+   },
+   {
     "question": "Napíšte reakciu, ktorú katalyzuje arginínglycíntransamidináza.",
     "solutionImages": [
      "bio-x-arginin-glycin-transamidinaza.svg"
@@ -107,7 +120,8 @@
     "source": {
      "file": "Kreatívne otázky.pdf",
      "variants": [
-      "D25"
+      "D25",
+      "zošit s. 43 č. 113"
      ]
     }
    },
