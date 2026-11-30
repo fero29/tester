@@ -42,7 +42,7 @@ Zdrojom pravdy pre kód aj testy je tento Git repozitár. Na serveri sa nič nee
    - Pokračuje iba po úspešnom `local` pre ten istý commit, s čistým pracovným stromom a pushnutým tagom.
    - Porovná server s `RELEASE.sha256` posledného nasadenia. Ručne zmenený súbor alebo nový test zo serverového editora/importu nasadenie zastaví; kópie sa stiahnu do `.local/server-changes/<čas>/`. Najprv ich preneste do repozitára (nový release) alebo vedome zamietnite.
    - Krátko zastaví web a uloží celý projektový adresár servera vrátane `data/` a `.env` do `~/tester-backups/<čas>-before-vX.Y.Z.tar.gz`, potom web znova spustí.
-   - Rozbalí release z `git archive` (s `RELEASE` a `RELEASE.sha256`), overí hashe a spustí `tools/manage.sh public up`. Súbory, ktoré nová verzia neobsahuje, iba vypíše; nemaže ich.
+   - Rozbalí release z `git archive` (s `RELEASE` a `RELEASE.sha256`), overí hashe a spustí `tools/manage.sh public up`. Súbory, ktoré nainštalovala predchádzajúca verzia a nová ich už neobsahuje (napr. zlúčené alebo premenované testy), zmaže a vypíše ako `removed-in-release (deleted)`; sú v zálohe z predchádzajúceho kroku. Iné súbory (`data/`, `.env`, testy mimo releasu) nemaže – tie zastaví už kontrola rozdielov.
    - Overí, že `https://test.frantisekmasiar.sk` hlási verziu tagu a poskytuje presne testy z releasu. Záznam uloží do `.local/deployments/<čas>-vX.Y.Z/` a release archív na server do `~/tester-releases/`.
 5. Kópiu serverových štatistík a záloh zápisov stiahne na požiadanie `./tools/deploy.sh fetch-data` do `.local/server-data/<čas>/`.
 

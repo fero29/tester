@@ -143,7 +143,8 @@ EOF
         die "Na serveri sa od posledného nasadenia zmenili súbory (zoznam a kópie: $changes). Najprv ich preneste do repozitára alebo zamietnite."
     fi
 
-    # 2.–4. Záloha, inštalácia a rebuild. Súbory odstránené z releasu sa iba vypíšu.
+    # 2.–4. Záloha, inštalácia a rebuild. Súbory, ktoré nainštaloval predchádzajúci release a nový ich
+    # už nemá, sa zmažú (drift check vyššie zaručuje, že sa odvtedy nezmenili; sú v zálohe).
     tar -czf "$record/release.tar.gz" -C "$staging" .
     remote "mkdir -p ~/tester-releases ~/tester-backups"
     scp -q -o BatchMode=yes "$record/release.tar.gz" "$server:tester-releases/$stamp-$tag.tar.gz"
@@ -163,7 +164,11 @@ echo "backup=$backup"
 old="$(mktemp)"; cp RELEASE.sha256 "$old"
 tar -xzf "$archive" -C "$dir"
 sha256sum -c --quiet RELEASE.sha256
-comm -23 <(cut -c67- "$old" | sort) <(cut -c67- RELEASE.sha256 | sort) | sed 's/^/removed-in-release (left in place): /'
+while IFS= read -r path; do
+    [[ -n "$path" && -f "$path" ]] || continue
+    rm -- "$path"
+    echo "removed-in-release (deleted): $path"
+done < <(comm -23 <(cut -c67- "$old" | sort) <(cut -c67- RELEASE.sha256 | sort))
 rm -f -- "$old"
 ./tools/manage.sh public up
 docker compose -p tester --profile public ps --format '{{.Name}} {{.Status}}'
