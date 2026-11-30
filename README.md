@@ -20,7 +20,7 @@ Nové podklady pred spracovaním a rozpracované veci vkladajte do [work/](work/
 - **🔬 Pokročilé predspracovanie** - OpenCV algoritmy pre lepšie rozpoznávanie
 - **📁 Import/Export testov** - JSON formát pre jednoduchú výmenu testov
 - **🎓 Ročníky a predmety** - Najprv výber ročníka, potom predmetu; každý ročník má vlastné predmety
-- **🧪 Biochémia v 2. ročníku** - 12 týždenných testov a test Na zaradenie (699 otázok); pre týždne 7–12 aj testy s 8 možnosťami (243 otázok) s vysvetleniami a stranou v učebnici
+- **🧪 Biochémia v 2. ročníku** - 12 týždenných testov a test Na zaradenie (699 otázok); pre týždne 1, 4–12 aj testy s 8 možnosťami (454 otázok) s vysvetleniami a stranou v učebnici
 - **✅ Viacero správnych odpovedí** - Podpora otázok s viacerými správnymi odpoveďami
 - **📊 Štatistiky a učenie** - Samostatné voľby pre započítanie výsledku a plánovanie opakovania
 - **⏱️ Časové limity** - 20/30/60 minút alebo bez limitu

@@ -1,0 +1,722 @@
+[
+  {
+    "title": "Biochémia – 06. týždeň – 8 možností: regulácia glykémie a diabetes",
+    "description": "Otázky so 8 možnosťami (a–h) zo zbierky „biochem 8 možnosti“; viac možností môže byť správnych. Kľúč a vysvetlenia sú overené v učebniciach Turecký: Lekárska biochémia I a Ďurfinová: Praktická a seminárna časť; zdroj so stranou je pri každej otázke.",
+    "year": 2,
+    "category": "Biochémia",
+    "sortOrder": 6.2,
+    "generator": "work/biochemia-8moznosti/build.py",
+    "questions": [
+      {
+        "id": "bio8c-155",
+        "question": "Orálny glukózový tolerančný test:",
+        "answers": [
+          "robí sa u každého pacienta s diabetes mellitus",
+          "nemusí sa robiť u každého pacienta s diabetes mellitus",
+          "sa nerobí ak glykémia nalačno je väčšia ako 8 mmol/l",
+          "sa nerobí ak glykémia nalačno je väčšia ako 6 mmol/l",
+          "vyžaduje podanie inzulínu pacientovi",
+          "je potrebné u pacienta s diabetom pravidelne opakovať",
+          "nerobíme u gravidných žien",
+          "robíme len u detí a adolescentov"
+        ],
+        "correct": [
+          1,
+          2
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "oGTT sa robí pri podozrení na poruchu regulácie glykémie, najmä pri opakovanej glykémii nalačno 5,6–6,9 mmol/l; pri glykémii nalačno ≥ 8 mmol/l (venózna plazma) je diagnóza DM daná a test sa nerobí. Podáva sa glukóza, nie inzulín; v gravidite sa robí s inými kritériami (Ďurfinová, s. 49–51, 54). Poznámka: Možnosť c: hranica 8 mmol/l platí pre venóznu plazmu (kapilárna krv 7 mmol/l, diagram obr. 7.3 uvádza ≥ 7); hodnotené ako pravdivé.",
+            "byAnswer": [
+              "Nie – u pacienta so zjavným DM (vysoká glykémia nalačno) sa nerobí.",
+              "Áno – nemusí sa robiť, ak je DM potvrdený glykémiou nalačno.",
+              "Áno – glykémia nalačno ≥ 8 mmol/l (plazma) už znamená DM, oGTT netreba.",
+              "Nie – oGTT je indikovaný práve pri glykémii nalačno 5,6–6,9 mmol/l.",
+              "Nie – pacientovi sa podáva glukóza (75 g), nie inzulín.",
+              "Nie – na sledovanie liečby sa používa glykémia a glykovaný hemoglobín, nie opakovaný oGTT.",
+              "Nie – v gravidite sa oGTT robí, len s inými kritériami.",
+              "Nie – robí sa u dospelých aj detí."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "cvicne otazky.pdf",
+          "questionNumber": 155,
+          "answerLabels": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "textbookRefs": [
+            "Ďurfinová, s. 48–51 (7.1.2, tab. 7.2–7.3)",
+            "Ďurfinová, s. 54 (obr. 7.3)"
+          ],
+          "keyConfidence": "medium",
+          "reviewNote": "Možnosť c: hranica 8 mmol/l platí pre venóznu plazmu (kapilárna krv 7 mmol/l, diagram obr. 7.3 uvádza ≥ 7); hodnotené ako pravdivé."
+        },
+        "curriculum": {
+          "week": 6
+        }
+      },
+      {
+        "id": "bio8c-156",
+        "question": "Pri vyhodnotení oGTT:",
+        "answers": [
+          "hodnotíme glykémiu v 60., 90. a 180. minúte po podaní glukózy",
+          "nález hodnotíme ako diabetes, ak hodnota v 60. minúte po podaní glukózy je viac ako 11 mmol/l",
+          "nález hodnotíme ako diabetes, ak hodnota v 120. minúte po podaní glukózy je viac ako 8 mmol/l",
+          "nález hodnotíme ako diabetes, ak hodnota v 120. minúte po podaní glukózy je viac ako 11 mmol/l",
+          "je najdôležitejšia glykémia pred podaním glukózy",
+          "je najdôležitejšia glykémia v 60. minúte po podaní glukózy",
+          "porušenej tolerancii glukózy hovoríme, ak glykémia v 120. minúte je viac ako 8 mmol/l ale menej ako 11 mmol/l",
+          "porušenej tolerancii glukózy hovoríme, ak glykémia nalačno je viac ako 8 mmol/l"
+        ],
+        "correct": [
+          3,
+          6
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Pri oGTT sa hodnotí glykémia nalačno a v 120. minúte: diabetes pri > 11,1 mmol/l v 120. min, porucha glukózovej tolerancie pri 7,8–11 mmol/l v 120. min a glykémii nalačno do 8 mmol/l (venózna plazma) (Ďurfinová, s. 51, 54). Poznámka: Hraničné hodnoty v možnostiach sú zaokrúhlené (8 vs. 7,8; 11 vs. 11,1 mmol/l); hodnotené podľa zmyslu. Kľúč autorov zbierky „Cvičné otázky“ sa líši pri možnosti b.",
+            "byAnswer": [
+              "Nie – odber je v 0. a 120. minúte.",
+              "Nie – podľa učebnice sa 60. minúta na diagnózu nepoužíva.",
+              "Nie – 8 mmol/l v 120. minúte zodpovedá poruche glukózovej tolerancie.",
+              "Áno – hodnota v 120. minúte > 11,1 mmol/l znamená diabetes.",
+              "Nie – rozhodujúce sú obe hodnoty, nalačno aj v 120. minúte.",
+              "Nie – 60. minúta nie je rozhodujúca.",
+              "Áno – 7,8 (≈ 8) až 11 mmol/l v 120. minúte = porucha glukózovej tolerancie.",
+              "Nie – glykémia nalačno nad 8 mmol/l znamená diabetes."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "cvicne otazky.pdf",
+          "questionNumber": 156,
+          "answerLabels": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "textbookRefs": [
+            "Ďurfinová, s. 51 (tab. 7.2–7.3)",
+            "Ďurfinová, s. 54 (obr. 7.3)"
+          ],
+          "keyConfidence": "medium",
+          "reviewNote": "Hraničné hodnoty v možnostiach sú zaokrúhlené (8 vs. 7,8; 11 vs. 11,1 mmol/l); hodnotené podľa zmyslu.",
+          "crossCheck": "Kľúč autorov zbierky „Cvičné otázky“ sa líši pri možnosti b."
+        },
+        "curriculum": {
+          "week": 6
+        }
+      },
+      {
+        "id": "bio8c-157",
+        "question": "Diabetes mellitus:",
+        "answers": [
+          "je podmienený absolútnym alebo relatívnym nedostatkom inzulínu",
+          "je prítomný u pacienta, ak má glykémiu nalačno viac ako 8 mmol/l",
+          "je každé zvýšenie glykémie nad 6 mmol/l",
+          "spôsobený relatívnym nedostatkom inzulínu označujeme ako diabetes mellitus I. typu",
+          "je sprevádzaný hypolipoproteinémiou",
+          "je sprevádzaný respiračnou acidózou",
+          "môže byť sprevádzaný polyúriou",
+          "môže byť sprevádzaný glykozúriou"
+        ],
+        "correct": [
+          0,
+          1,
+          6,
+          7
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Diabetes mellitus je podmienený absolútnym (1. typ) alebo relatívnym nedostatkom inzulínu/zníženou citlivosťou (2. typ); diagnózu dáva opakovaná glykémia nalačno > 8 mmol/l (venózna plazma). Sprevádza ho glykozúria s polyúriou, hyperlipoproteinémia a metabolická (keto)acidóza (Ďurfinová, s. 49–50, 74; Turecký I, s. 214). Poznámka: Možnosť a: formulácia „absolútny alebo relatívny nedostatok inzulínu“ je všeobecná; učebnica uvádza nedostatok inzulínu alebo jeho zníženú účinnosť (Ďurfinová, s. 50).",
+            "byAnswer": [
+              "Áno – DM vzniká absolútnym alebo relatívnym nedostatkom inzulínu.",
+              "Áno – opakovaná glykémia nalačno > 8 mmol/l v plazme stačí na diagnózu.",
+              "Nie – hyperglykémia nad referenčnú hodnotu môže mať aj iné príčiny (stres, kortikoidy…).",
+              "Nie – relatívny nedostatok inzulínu (znížená citlivosť) je typický pre 2. typ.",
+              "Nie – DM sprevádza hyperlipoproteinémia, nie hypolipoproteinémia.",
+              "Nie – vzniká metabolická (keto)acidóza, nie respiračná.",
+              "Áno – glykozúria vedie k osmotickej polyúrii.",
+              "Áno – pri prekročení obličkového prahu vzniká glykozúria."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "cvicne otazky.pdf",
+          "questionNumber": 157,
+          "answerLabels": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "textbookRefs": [
+            "Ďurfinová, s. 49–50 (7.1.2)",
+            "Ďurfinová, s. 74 (9.2.7)",
+            "Turecký I, s. 214 (ketoacidóza, DM 1. a 2. typu)"
+          ],
+          "keyConfidence": "medium",
+          "reviewNote": "Možnosť a: formulácia „absolútny alebo relatívny nedostatok inzulínu“ je všeobecná; učebnica uvádza nedostatok inzulínu alebo jeho zníženú účinnosť (Ďurfinová, s. 50)."
+        },
+        "curriculum": {
+          "week": 6
+        }
+      },
+      {
+        "id": "bio8c-158",
+        "question": "Hypoglykémia:",
+        "answers": [
+          "poškodzuje najmä pečeň",
+          "poškodzuje najmä CNS",
+          "môže byť príčinou kómy",
+          "je dôsledkom zníženej hladiny inzulínu",
+          "je dôsledkom zvýšenej hladiny inzulínu",
+          "nalačno je príznakom nadmernej tvorby inzulínu",
+          "môže byť dôsledkom ťažkého poškodenia pečene",
+          "môže byť u pacienta so zlyhaním kôry nadobličiek"
+        ],
+        "correct": [
+          1,
+          2,
+          4,
+          5,
+          6,
+          7
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Hypoglykémia poškodzuje najmä CNS a môže viesť ku kóme až smrti; vzniká pri nadbytku inzulínu (predávkovanie, inzulinóm – hypoglykémia nalačno), pri ťažkom poškodení pečene a pri nedostatku kontraregulačných hormónov (hypopituitarizmus, kortizol) (Ďurfinová, s. 45–46, 49, 53; Turecký I, s. 128). Poznámka: Možnosti e, f sú formulované absolútne („je dôsledkom“, „je príznakom“), hypoglykémia má aj iné príčiny; hodnotené ako pravdivé (typická príčina), zhodne s kľúčom autorov. Možnosť h: zlyhanie kôry nadobličiek učebnica výslovne neuvádza (len hypopituitarizmus, úlohu kortizolu v glukoneogenéze); kóma ako následok je všeobecná znalosť.",
+            "byAnswer": [
+              "Nie – hypoglykémia ohrozuje najmä CNS, nie pečeň.",
+              "Áno – CNS je odkázaný na glukózu.",
+              "Áno – ťažká hypoglykémia vedie ku kóme.",
+              "Nie – nízky inzulín vedie k hyperglykémii.",
+              "Áno – typickou príčinou je nadbytok inzulínu (predávkovanie, inzulinóm).",
+              "Áno – hypoglykémia nalačno je typickým prejavom nadmernej tvorby inzulínu (inzulinóm).",
+              "Áno – ťažké ochorenie pečene znižuje glykogenolýzu a glukoneogenézu.",
+              "Áno – nedostatok kortizolu znižuje glukoneogenézu."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "cvicne otazky.pdf",
+          "questionNumber": 158,
+          "answerLabels": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "textbookRefs": [
+            "Ďurfinová, s. 45–46 (7.1, 7.1.1)",
+            "Ďurfinová, s. 49, 53 (príčiny hypoglykémie)",
+            "Turecký I, s. 128 (5.7)"
+          ],
+          "keyConfidence": "medium",
+          "reviewNote": "Možnosti e, f sú formulované absolútne („je dôsledkom“, „je príznakom“), hypoglykémia má aj iné príčiny; hodnotené ako pravdivé (typická príčina), zhodne s kľúčom autorov. Možnosť h: zlyhanie kôry nadobličiek učebnica výslovne neuvádza (len hypopituitarizmus, úlohu kortizolu v glukoneogenéze); kóma ako následok je všeobecná znalosť."
+        },
+        "curriculum": {
+          "week": 6
+        }
+      },
+      {
+        "id": "bio8c-159",
+        "question": "Diabetes mellitus je sprevádzaný nasledovnými biochemickými zmenami:",
+        "answers": [
+          "hyperglykémia",
+          "hypoglykémia",
+          "hyperlipoproteinémia",
+          "hypertriacylglycerolémia",
+          "metabolická acidóza",
+          "ketonúria",
+          "urobilinogénúria",
+          "ikterus"
+        ],
+        "correct": [
+          0,
+          2,
+          3,
+          4,
+          5
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Diabetes mellitus sprevádza hyperglykémia, sekundárna hyperlipoproteinémia s hypertriacylglycerolémiou a pri nedostatku inzulínu ketogenéza s ketonúriou a metabolickou ketoacidózou; urobilinogenúria a ikterus k nemu nepatria (Ďurfinová, s. 49, 59, 69, 74; Turecký I, s. 214).",
+            "byAnswer": [
+              "Áno – hyperglykémia je základným nálezom.",
+              "Nie – hypoglykémia nie je prejavom DM (len komplikácia liečby).",
+              "Áno – DM je príčinou sekundárnej hyperlipoproteinémie.",
+              "Áno – DM je častou príčinou sekundárnej hypertriacylglycerolémie.",
+              "Áno – hromadenie ketolátok vedie k metabolickej acidóze.",
+              "Áno – ketonúria je dôležitým nálezom pri DM.",
+              "Nie – urobilinogenúria súvisí s poruchami pečene a hemolýzou.",
+              "Nie – ikterus nie je prejavom DM."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "cvicne otazky.pdf",
+          "questionNumber": 159,
+          "answerLabels": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "textbookRefs": [
+            "Ďurfinová, s. 49 (hyperglykémia)",
+            "Ďurfinová, s. 59 (8.1.2)",
+            "Ďurfinová, s. 69 (hypertriacylglycerolémia)",
+            "Ďurfinová, s. 74 (9.2.7)",
+            "Turecký I, s. 214"
+          ],
+          "keyConfidence": "high"
+        },
+        "curriculum": {
+          "week": 6
+        }
+      },
+      {
+        "id": "bio8c-160",
+        "question": "Ketonémia pri diabetes mellitus je podmienená:",
+        "answers": [
+          "zvýšenou hladinou kyseliny alfa-ketoglutárovej v sére",
+          "zvýšenou hladinou kyseliny mliečnej v sére",
+          "zvýšenou hladinou kyseliny beta-hydroxymaslovej v sére",
+          "zvýšenou mobilizáciou a oxidáciou tukov",
+          "nedostatkom inzulínu",
+          "zvýšenou hladinou kortizolu",
+          "zvýšenou degradáciou hemu",
+          "zvýšenou glykolýzou"
+        ],
+        "correct": [
+          2,
+          3,
+          4
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Ketonémia pri DM vzniká z nedostatku (alebo zníženého účinku) inzulínu: aktivovaná lipolýza a zvýšená β-oxidácia VKK vedú k nadprodukcii ketolátok (acetoacetát, β-hydroxybutyrát) v pečeni (Turecký I, s. 213–214).",
+            "byAnswer": [
+              "Nie – 2-oxoglutarát nie je ketolátka a jeho hladina nepodmieňuje ketonémiu.",
+              "Nie – laktát nie je ketolátka; ketonémia znamená vzostup acetoacetátu a β-hydroxybutyrátu.",
+              "Áno – β-hydroxybutyrát je hlavná ketolátka hromadiaca sa v krvi pri DM.",
+              "Áno – zvýšená lipolýza a oxidácia VKK dodáva acetyl-CoA na ketogenézu.",
+              "Áno – nedostatok inzulínu (relatívny nadbytok glukagónu) je príčinou nadmernej ketogenézy.",
+              "Nie – učebnica ako príčinu uvádza pomer glukagón/inzulín, nie vzostup kortizolu.",
+              "Nie – degradácia hemu s ketogenézou nesúvisí.",
+              "Nie – pri nedostatku inzulínu je utilizácia glukózy a glykolýza znížená."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "cvicne otazky.pdf",
+          "questionNumber": 160,
+          "answerLabels": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "textbookRefs": [
+            "Turecký I, s. 213–214 (7.3.2)"
+          ],
+          "keyConfidence": "high"
+        },
+        "curriculum": {
+          "week": 6
+        }
+      },
+      {
+        "id": "bio8c-161",
+        "question": "Pre diabetes mellitus je charakteristické:",
+        "answers": [
+          "zvýšená mobilizácia triacylglycerolov z tukového tkaniva",
+          "zvýšená glykogenolýza v pečeni",
+          "zvýšená glykogenéza v svalovom tkanive",
+          "zníženie aktivity pentózového cyklu",
+          "zvýšenie aktivity acetyl-CoA karboxylázy",
+          "zvýšenie syntézy vyšších karboxylových kyselín",
+          "zvýšenie aktivity citrátového cyklu",
+          "zvýšenie aktivity glukoneogenézy"
+        ],
+        "correct": [
+          0,
+          1,
+          3,
+          7
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Pri DM prevažuje účinok glukagónu: lipolýza, glykogenolýza a glukoneogenéza v pečeni sú zvýšené, kým syntéza glykogénu vo svale, pentózový cyklus a lipogenéza (acetyl-CoA karboxyláza) sú znížené (Turecký I, s. 213–214; Ďurfinová, s. 46–48).",
+            "byAnswer": [
+              "Áno – HSL v adipocytoch je aktívna a do krvi sa uvoľňuje veľa VKK.",
+              "Áno – relatívny nadbytok glukagónu stimuluje glykogenolýzu v pečeni.",
+              "Nie – syntézu glykogénu vo svale stimuluje inzulín; pri jeho nedostatku je znížená.",
+              "Áno – inzulín zvyšuje využitie glukózy v pentózovom cykle, pri DM je tento cyklus utlmený (aj nedostatok NADPH).",
+              "Nie – acetyl-CoA karboxyláza je pri nedostatku inzulínu neaktívna.",
+              "Nie – syntéza VKK je znížená (neaktívna ACC, málo NADPH).",
+              "Nie – využitie acetyl-CoA v citrátovom cykle je znížené pre nedostatok oxalacetátu.",
+              "Áno – glukoneogenéza je pri DM zvýšená (glukagón, kortizol)."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "cvicne otazky.pdf",
+          "questionNumber": 161,
+          "answerLabels": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "textbookRefs": [
+            "Turecký I, s. 213–214 (7.3.2)",
+            "Ďurfinová, s. 46–48 (7.1.1)"
+          ],
+          "keyConfidence": "high"
+        },
+        "curriculum": {
+          "week": 6
+        }
+      },
+      {
+        "id": "bio8c-162",
+        "question": "Pri realizácii oGTT:",
+        "answers": [
+          "podávame pacientovi 100 g glukózy",
+          "deťom podávame 1,75 g glukózy/kg telesnej hmotnosti",
+          "pacient dostáva glukózu v 0. a v 60. minúte",
+          "pacient by mal pred vyšetrením 24 hodín hladovať",
+          "pacient redukuje 3 dni pred vyšetrením sacharidy v potrave",
+          "pacient 24 hodín pred vyšetrením nekonzumuje alkohol",
+          "sa používa len kapilárna krv",
+          "je nutné vyšetriť aj glukózu v moči"
+        ],
+        "correct": [
+          1
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Pri oGTT dospelý vypije 75 g glukózy (deti 1,75 g/kg, max. 75 g); pacient 3 dni pred testom konzumuje bežnú stravu s >150 g sacharidov, lační 10–12 h, 8 h pred testom nepije alkohol; odber kapilárnej alebo venóznej krvi v 0. a 120. minúte (Ďurfinová, s. 51, tab. 7.2).",
+            "byAnswer": [
+              "Nie – dospelým sa podáva 75 g glukózy.",
+              "Áno – deťom sa podáva 1,75 g/kg telesnej hmotnosti (max. 75 g).",
+              "Nie – glukóza sa podá iba raz (po odbere v 0. minúte); odbery sú v 0. a 120. minúte.",
+              "Nie – vyžaduje sa 10–12-hodinové lačnenie, nie 24-hodinové hladovanie.",
+              "Nie – 3 dni pred testom má pacient bežnú stravu s viac ako 150 g sacharidov denne.",
+              "Nie – štandard predpisuje 8 hodín bez alkoholu a nikotínu, nie 24 hodín.",
+              "Nie – používa sa kapilárna aj venózna krv (plazma).",
+              "Nie – vyšetrenie glukózy v moči nie je súčasťou štandardného oGTT."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "cvicne otazky.pdf",
+          "questionNumber": 162,
+          "answerLabels": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "textbookRefs": [
+            "Ďurfinová, s. 51 (tab. 7.2, 7.3)"
+          ],
+          "keyConfidence": "high"
+        },
+        "curriculum": {
+          "week": 6
+        }
+      },
+      {
+        "id": "bio8c-163",
+        "question": "Na regulácii glykémie sa podieľa:",
+        "answers": [
+          "kortizol",
+          "adrenalín",
+          "kalcitonín",
+          "tyroxín",
+          "relaxín",
+          "testosterón",
+          "rastový hormón",
+          "glukagón"
+        ],
+        "correct": [
+          0,
+          1,
+          3,
+          6,
+          7
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Glykémiu znižuje iba inzulín; zvyšujú ju glukagón, adrenalín, kortizol, rastový hormón a hormóny štítnej žľazy (Turecký I, s. 129; Ďurfinová, s. 46–47).",
+            "byAnswer": [
+              "Áno – kortizol stimuluje glukoneogenézu a znižuje utilizáciu glukózy na periférii.",
+              "Áno – adrenalín stimuluje glykogenolýzu v pečeni.",
+              "Nie – kalcitonín reguluje metabolizmus vápnika, nie glykémiu.",
+              "Áno – hormóny štítnej žľazy stimulujú glukoneogenézu a glykogenolýzu.",
+              "Nie – relaxín sa na regulácii glykémie nepodieľa.",
+              "Nie – testosterón medzi hormóny regulujúce glykémiu nepatrí.",
+              "Áno – rastový hormón podporuje glykogenolýzu a znižuje utilizáciu glukózy na periférii.",
+              "Áno – glukagón je hlavný hyperglykemizujúci hormón postabsorpčného stavu."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "cvicne otazky.pdf",
+          "questionNumber": 163,
+          "answerLabels": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "textbookRefs": [
+            "Turecký I, s. 129 (tab. 5.4)",
+            "Ďurfinová, s. 46–47 (7.1.1)"
+          ],
+          "keyConfidence": "high"
+        },
+        "curriculum": {
+          "week": 6
+        }
+      },
+      {
+        "id": "bio8c-164",
+        "question": "Pri regulácii glykémie organizmus využíva:",
+        "answers": [
+          "glykogenolýzu",
+          "glukoneogenézu z bielkovín",
+          "glykogenézu",
+          "premenu glycidov na triacylglyceroly",
+          "premenu vyšších karboxylových kyselín na glukózu",
+          "tvorbu glukózy z aminokyselín",
+          "tvorbu ketolátok z vyšších karboxylových kyselín",
+          "indukciu Krebs-Henseleitovho cyklu"
+        ],
+        "correct": [
+          0,
+          1,
+          2,
+          3,
+          5
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Glykémiu zvyšuje glykogenolýza a glukoneogenéza (aj z aminokyselín zo štiepenia bielkovín), znižuje ju syntéza glykogénu a premena glukózy na TAG; VKK sa na glukózu premeniť nedajú (Ďurfinová, s. 45–46; Turecký I, s. 128). Poznámka: Možnosti g a h sú hraničné: ketolátky pri hypoglykémii čiastočne kryjú energiu mozgu a kortizol aktivuje aj močovinový cyklus (Ďurfinová, s. 46); kľúč ich hodnotí ako nie mechanizmy regulácie glykémie, zhodne s autormi.",
+            "byAnswer": [
+              "Áno – glykogenolýza v pečeni uvoľňuje glukózu do krvi.",
+              "Áno – kortizol stimuluje rozpad bielkovín a z aminokyselín vzniká glukóza glukoneogenézou.",
+              "Áno – inzulínom aktivovaná syntéza glykogénu znižuje glykémiu.",
+              "Áno – premena sacharidov na zásobné TAG je jedným z mechanizmov znižovania glykémie.",
+              "Nie – z VKK (acetyl-CoA) nemôže v ľudskom organizme vzniknúť glukóza.",
+              "Áno – glukoneogenéza z aminokyselín (alanín, glutamín) je zdrojom glukózy.",
+              "Nie – ketolátky šetria glukózu ako náhradný zdroj energie, ale ich tvorba nie je mechanizmom regulácie glykémie.",
+              "Nie – aktivácia močovinového cyklu je len dôsledkom katabolizmu aminokyselín, nie mechanizmus regulácie glykémie."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "cvicne otazky.pdf",
+          "questionNumber": 164,
+          "answerLabels": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "textbookRefs": [
+            "Ďurfinová, s. 45–46 (7.1.1)",
+            "Turecký I, s. 128 (5.7)"
+          ],
+          "keyConfidence": "medium",
+          "reviewNote": "Možnosti g a h sú hraničné: ketolátky pri hypoglykémii čiastočne kryjú energiu mozgu a kortizol aktivuje aj močovinový cyklus (Ďurfinová, s. 46); kľúč ich hodnotí ako nie mechanizmy regulácie glykémie, zhodne s autormi."
+        },
+        "curriculum": {
+          "week": 6
+        }
+      },
+      {
+        "id": "bio8c-165",
+        "question": "Zvýšená glykémia pri diabete podmieňuje vznik:",
+        "answers": [
+          "zníženej osmolality v sére",
+          "zníženia pH krvi (acidózu)",
+          "glykozúrie",
+          "osmotickej diurézy",
+          "oligúrie",
+          "ketoacidózy",
+          "zvýšenej syntézy glykogénu",
+          "útlmu sekrécie inzulínu"
+        ],
+        "correct": [
+          2,
+          3
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Hyperglykémia nad obličkovým prahom (~10 mmol/l) vyvoláva glykozúriu a osmotickú diurézu (polyúriu) a zvyšuje osmolalitu séra; ketoacidóza je dôsledkom nedostatku inzulínu a lipolýzy, nie samotnej hyperglykémie (Ďurfinová, s. 49–50).",
+            "byAnswer": [
+              "Nie – hyperglykémia osmolalitu séra zvyšuje (hyperosmolárne sérum).",
+              "Nie – acidóza pri DM vzniká z ketolátok, nie priamo z vysokej glykémie.",
+              "Áno – po prekročení obličkového prahu sa glukóza vylučuje močom.",
+              "Áno – glukóza v moči strháva vodu (osmotická diuréza, polyúria).",
+              "Nie – typická je polyúria, nie oligúria.",
+              "Nie – ketoacidózu podmieňuje nedostatok inzulínu a zvýšená lipolýza, nie hyperglykémia.",
+              "Nie – pri nedostatku inzulínu sa syntéza glykogénu nezvyšuje.",
+              "Nie – hyperglykémia sekréciu inzulínu stimuluje, neutlmuje."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "cvicne otazky.pdf",
+          "questionNumber": 165,
+          "answerLabels": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "textbookRefs": [
+            "Ďurfinová, s. 49–50 (7.1.2)",
+            "Turecký I, s. 214"
+          ],
+          "keyConfidence": "high"
+        },
+        "curriculum": {
+          "week": 6
+        }
+      },
+      {
+        "id": "bio8c-166",
+        "question": "Pre vyšetrenie a hodnotenie glykémie platí:",
+        "answers": [
+          "hladinu glukózy v krvi vyšetrujeme vždy nalačno",
+          "vyšetrenie glykémie po najedení nemá praktický význam",
+          "glykémia v plnej krvi je vyššia ako v plazme",
+          "glykémia vo venóznej krvi je vyššia ako v arteriálnej krvi",
+          "glykémia vo venóznej krvi je nižšia ako v arteriálnej krvi",
+          "fyziologická hodnota glykémie s vekom klesá",
+          "diabetik nalačno môže mať fyziologickú hodnotu glykémie",
+          "hyperglykémia je obvykle vždy sprevádzaná ketonémiou"
+        ],
+        "correct": [
+          4,
+          6
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Glykémia sa bežne stanovuje nalačno, ale aj postprandiálne (s udaním času od jedla); v celej krvi je nižšia ako v plazme a v kapilárnej/arteriálnej krvi vyššia ako vo venóznej; referenčné hodnoty s vekom stúpajú (Ďurfinová, s. 49, 51–52). Poznámka: Možnosť g je odvodená: učebnica uvádza, že východiskové hodnoty pri DM sú „často“ zvýšené a diagnózu možno stanoviť z 120. minúty oGTT (Ďurfinová, s. 51–52).",
+            "byAnswer": [
+              "Nie – glykémiu možno merať aj po jedle, treba však udať čas od príjmu potravy.",
+              "Nie – postprandiálna glykémia a glykemická krivka majú diagnostický význam.",
+              "Nie – v celej krvi je koncentrácia glukózy o niečo nižšia ako v plazme.",
+              "Nie – vo venóznej krvi je glykémia nižšia ako v arteriálnej/kapilárnej.",
+              "Áno – kapilárna a arteriálna krv má vyššiu glykémiu ako venózna.",
+              "Nie – podľa tab. 7.1 referenčné hodnoty glykémie s vekom stúpajú.",
+              "Áno – liečený alebo ľahší diabetik môže mať glykémiu nalačno vo fyziologickom rozmedzí (diagnózu potvrdí oGTT).",
+              "Nie – hyperglykémia nie je pravidelne sprevádzaná ketonémiou."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "cvicne otazky.pdf",
+          "questionNumber": 166,
+          "answerLabels": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "textbookRefs": [
+            "Ďurfinová, s. 49 (tab. 7.1), 51–52"
+          ],
+          "keyConfidence": "medium",
+          "reviewNote": "Možnosť g je odvodená: učebnica uvádza, že východiskové hodnoty pri DM sú „často“ zvýšené a diagnózu možno stanoviť z 120. minúty oGTT (Ďurfinová, s. 51–52)."
+        },
+        "curriculum": {
+          "week": 6
+        }
+      }
+    ]
+  }
+]
