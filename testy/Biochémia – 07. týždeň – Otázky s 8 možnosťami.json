@@ -1,0 +1,2469 @@
+[
+  {
+    "title": "Biochémia – 07. týždeň – 8 možností: β-oxidácia, acetyl-CoA a ketolátky",
+    "description": "Otázky so 8 možnosťami (a–h) zo zbierky „biochem 8 možnosti“; viac možností môže byť správnych. Kľúč a vysvetlenia sú overené v učebniciach Turecký: Lekárska biochémia I a Ďurfinová: Praktická a seminárna časť; zdroj so stranou je pri každej otázke.",
+    "year": 2,
+    "category": "Biochémia",
+    "sortOrder": 7.2,
+    "generator": "work/biochemia-8moznosti/build.py",
+    "questions": [
+      {
+        "id": "bio8-231",
+        "question": "O aktivácii kyseliny palmitovej pri beta-oxidácii platí:",
+        "answers": [
+          "ako substráty sú potrebné palmitoyl-CoA a ATP",
+          "reakcia prebieha vo vnútornej mitochondriovej membráne",
+          "reakcia prebieha v matrix mitochondrie",
+          "na aktiváciu sa spotrebuje energia 1 makroergickej väzby",
+          "na aktiváciu sa spotrebuje energia 2 makroergických väzieb",
+          "medziproduktom aktivácie je látka s acylfosfátovou makroergickou väzbou",
+          "produkt reakcie sa prenáša z mitochondrie do cytosolu difúziou",
+          "produkt aktivácie sa prenáša z cytosolu do mitochondrie pomocou karnitínu"
+        ],
+        "correct": [
+          4,
+          5,
+          7
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Palmitát sa aktivuje na vonkajšej mitochondriovej membráne (resp. ER) reakciou s CoA a ATP cez acyladenylát (acylfosfátová väzba); ATP sa štiepi na AMP + PPi, teda spotrebujú sa 2 makroergické väzby. Palmitoyl-CoA vstupuje do mitochondrie pomocou karnitínu (Turecký I, s. 139–141, 144).",
+            "byAnswer": [
+              "Nie – palmitoyl-CoA je produkt; substrátmi sú kyselina palmitová, CoA a ATP.",
+              "Nie – aktivácia prebieha na vonkajšej mitochondriovej membráne alebo membránach ER.",
+              "Nie – nie v matrix, ale mimo vnútornej membrány.",
+              "Nie – ATP sa štiepi na AMP a PPi, spotrebujú sa 2 väzby.",
+              "Áno – ATP → AMP + PPi a PPi sa hydrolyzuje; v bilancii sa počítajú 2 ATP.",
+              "Áno – acyladenylát obsahuje makroergickú acylfosfátovú väzbu.",
+              "Nie – acyl-CoA sa prenáša opačne a nie difúziou.",
+              "Áno – acyl sa prenáša do mitochondrie ako acylkarnitín."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "biochem 8 možnosti.pdf",
+          "questionNumber": 231,
+          "page": 24,
+          "answerLabels": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "textbookRefs": [
+            "Turecký I, s. 139–141 (aktivácia a transport VKK)",
+            "Turecký I, s. 144 (2 ATP na aktiváciu)",
+            "Seminárna časť (staršie vyd.), s. 22 – acylfosfátová väzba v acyladenyláte"
+          ],
+          "keyConfidence": "high"
+        },
+        "curriculum": {
+          "week": 7
+        }
+      },
+      {
+        "id": "bio8-232",
+        "question": "Pri aktivácii karboxylových kyselín pri beta-oxidácii:",
+        "answers": [
+          "ako substráty sú potrebné acyl-CoA a ATP",
+          "reakcia prebieha v cytosole bunky",
+          "reakcia je katalyzovaná karnitínacyltransferázou",
+          "reakcia je katalyzovaná acyl-CoA syntázou",
+          "vytvorený acyl-CoA voľne prechádza do mitochondrie uľahčenou difúziou",
+          "spotrebuje sa energia dvoch makroergických väzieb",
+          "ako medziprodukt vzniká acyl-adenylát s obsahom difosfátovej makroergickej väzby",
+          "ako medziprodukt vzniká látka s obsahom makroergickej acylfosfátovej makroergickej väzby"
+        ],
+        "correct": [
+          1,
+          3,
+          5,
+          7
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Aktiváciu katalyzujú acyl-CoA syntázy na cytosólovej strane vonkajšej mitochondriovej membrány/ER; cez acyladenylát (acylfosfátová väzba) vzniká acyl-CoA za spotreby 2 makroergických väzieb ATP. Acyl-CoA neprejde vnútornou membránou, potrebuje karnitín (Turecký I, s. 139–141). ⚠ Na overenie u vyučujúceho: b) Turecký I lokalizuje aktiváciu „na vonkajšej mitochondriovej membráne, resp. membránach ER“ (s. 139), nie doslova v cytosole; kľúč berie b ako správnu (proces prebieha mimo mitochondrie, na cytosólovej strane membrán). Overiť zámer.",
+            "byAnswer": [
+              "Nie – acyl-CoA je produkt, substrátmi sú KK, CoA a ATP.",
+              "Áno – aktivácia prebieha mimo mitochondrie, na cytosólovej strane vonkajšej membrány mitochondrií a ER.",
+              "Nie – karnitínacyltransferáza zabezpečuje transport, nie aktiváciu.",
+              "Áno – aktiváciu katalyzujú acyl-CoA syntázy (napr. oktanoyl-, dodekanoyl-CoA-syntáza).",
+              "Nie – acyl-CoA neprechádza vnútornou mitochondriovou membránou.",
+              "Áno – ATP sa štiepi na AMP + PPi.",
+              "Nie – acyladenylát obsahuje acylfosfátovú, nie difosfátovú väzbu.",
+              "Áno – acyladenylát obsahuje makroergickú acylfosfátovú väzbu."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "biochem 8 možnosti.pdf",
+          "questionNumber": 232,
+          "page": 24,
+          "answerLabels": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "textbookRefs": [
+            "Turecký I, s. 139–141",
+            "Seminárna časť (staršie vyd.), s. 22"
+          ],
+          "keyConfidence": "low",
+          "reviewNote": "b) Turecký I lokalizuje aktiváciu „na vonkajšej mitochondriovej membráne, resp. membránach ER“ (s. 139), nie doslova v cytosole; kľúč berie b ako správnu (proces prebieha mimo mitochondrie, na cytosólovej strane membrán). Overiť zámer."
+        },
+        "curriculum": {
+          "week": 7
+        }
+      },
+      {
+        "id": "bio8-233",
+        "question": "Aktivácia karboxylovej kyseliny pri beta-oxidácii môže byť katalyzovaná:",
+        "answers": [
+          "acyl-CoA transferázou",
+          "oktanoyl-CoA syntázou lokalizovanou v mitochondriách",
+          "acyl-CoA syntázou lokalizovanou v membráne bunky",
+          "dodekanoyl-CoA syntázou v prípade karboxylových kyselín s krátkym reťazcom",
+          "dodekanoyl-CoA syntázou v prípade karboxylových kyselín s počtom uhlíkov C₁₀ – C₁₈",
+          "CoA-transferázou v prípade karboxylových kyselín s dlhým reťazcom",
+          "CoA transferázou v prípade karboxylových kyselín s krátkym reťazcom",
+          "enzýmom, ktorý ako zdroj energie vyžaduje špecificky UTP"
+        ],
+        "correct": [
+          1,
+          4,
+          6
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Aktiváciu katalyzujú acetyl-CoA-syntáza (C2–C3), oktanoyl-CoA-syntáza (C4–C12) a dodekanoyl-CoA-syntáza (C10–C20) za spotreby ATP; kyseliny s krátkym reťazcom môže aktivovať aj CoA-transferáza (sukcinyl-CoA) (Turecký I, s. 139). ⚠ Na overenie u vyučujúceho: a) „acyl-CoA transferáza“ nie je názov z textbooku (ten uvádza CoA-transferázu); kľúč berie a ako nesprávnu. b) Turecký I neuvádza lokalizáciu jednotlivých syntáz, aktiváciu kladie na vonkajšiu mitochondriovú membránu/ER; mitochondriová lokalizácia syntázy stredne dlhých KK je všeobecná znalosť – overiť.",
+            "byAnswer": [
+              "Nie – textbook uvádza CoA-transferázu (sukcinyl-CoA), nie „acyl-CoA transferázu“.",
+              "Áno – oktanoyl-CoA-syntáza aktivuje KK so stredne dlhým reťazcom a je mitochondriová.",
+              "Nie – aktivácia neprebieha v plazmatickej membráne bunky.",
+              "Nie – dodekanoyl-CoA-syntáza aktivuje dlhé reťazce C10–C20.",
+              "Áno – C10–C18 spadá do špecificity dodekanoyl-CoA-syntázy (C10–C20).",
+              "Nie – CoA-transferáza sa uplatňuje pri krátkych reťazcoch.",
+              "Áno – transferová reakcia so sukcinyl-CoA sa uplatňuje pri KK s krátkym reťazcom (napr. acetoacetát).",
+              "Nie – syntázy využívajú ATP."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "biochem 8 možnosti.pdf",
+          "questionNumber": 233,
+          "page": 24,
+          "answerLabels": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "textbookRefs": [
+            "Turecký I, s. 139 (aktivácia VKK)"
+          ],
+          "keyConfidence": "low",
+          "reviewNote": "a) „acyl-CoA transferáza“ nie je názov z textbooku (ten uvádza CoA-transferázu); kľúč berie a ako nesprávnu. b) Turecký I neuvádza lokalizáciu jednotlivých syntáz, aktiváciu kladie na vonkajšiu mitochondriovú membránu/ER; mitochondriová lokalizácia syntázy stredne dlhých KK je všeobecná znalosť – overiť."
+        },
+        "curriculum": {
+          "week": 7
+        }
+      },
+      {
+        "id": "bio8-234",
+        "question": "V procese aktivácie karboxylových kyselín pri beta-oxidácii:",
+        "answers": [
+          "vzniká ako medziprodukt acyl-CoA",
+          "vzniká ako medziprodukt acyl-adenylát",
+          "vzniká v medziprodukte makroergická acylfosfátová väzba",
+          "v koncovom produkte vzniká makroergická väzba, ktorá sa nachádza aj v molekule acetyl-CoA",
+          "dochádza k štiepeniu fosfodiesterovej väzby v ATP",
+          "dochádza k premene ATP na ADP",
+          "spotrebuje sa energia dvoch makroergických väzieb",
+          "využíva sa pôsobenie mitochondriového enzýmu"
+        ],
+        "correct": [
+          1,
+          2,
+          3,
+          6,
+          7
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Pri aktivácii vzniká medziprodukt acyladenylát (acylfosfátová väzba) a konečný produkt acyl-CoA s tioesterovou väzbou ako v acetyl-CoA; ATP sa mení na AMP + PPi (2 makroergické väzby). Enzým je na vonkajšej mitochondriovej membráne (Turecký I, s. 139–140). ⚠ Na overenie u vyučujúceho: h) Turecký I: aktivácia „na vonkajšej mitochondriovej membráne, resp. membránach ER“ – či ide o „mitochondriový enzým“, závisí od výkladu; kľúč berie h ako správnu (porovnaj 235 b). Overiť.",
+            "byAnswer": [
+              "Nie – acyl-CoA je konečný produkt, nie medziprodukt.",
+              "Áno – medziproduktom je enzým-acyladenylát.",
+              "Áno – acyladenylát obsahuje acylfosfátovú makroergickú väzbu.",
+              "Áno – acyl-CoA aj acetyl-CoA obsahujú makroergickú tioesterovú väzbu.",
+              "Nie – štiepi sa makroergická difosfátová (anhydridová) väzba ATP, nie fosfodiesterová.",
+              "Nie – ATP sa mení na AMP a pyrofosfát.",
+              "Áno – ATP → AMP + PPi, PPi sa hydrolyzuje.",
+              "Áno – acyl-CoA syntáza je viazaná na vonkajšiu mitochondriovú membránu."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "biochem 8 možnosti.pdf",
+          "questionNumber": 234,
+          "page": 24,
+          "answerLabels": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "textbookRefs": [
+            "Turecký I, s. 139–140",
+            "Seminárna časť (staršie vyd.), s. 21–22 (typy makroergických väzieb)"
+          ],
+          "keyConfidence": "low",
+          "reviewNote": "h) Turecký I: aktivácia „na vonkajšej mitochondriovej membráne, resp. membránach ER“ – či ide o „mitochondriový enzým“, závisí od výkladu; kľúč berie h ako správnu (porovnaj 235 b). Overiť."
+        },
+        "curriculum": {
+          "week": 7
+        }
+      },
+      {
+        "id": "bio8-235",
+        "question": "O aktivácii karboxylovej kyseliny pri beta-oxidácii platí:",
+        "answers": [
+          "prebieha na vnútornej membráne mitochondrií",
+          "prebieha na vonkajšej membráne mitochondrií",
+          "prebieha v matrix mitochondrie",
+          "vzniká pri nej produkt s obsahom makroergickej tioesterovej väzby",
+          "vzniká pri nej medziprodukt s obsahom makroergickej enolfosfátovej väzby",
+          "vstupuje do nej acetyl-CoA ako jeden zo substrátov reakcie",
+          "vstupuje do nej ATP, karboxylová kyselina a CoA ako substráty reakcie",
+          "vzniká NADH+H⁺"
+        ],
+        "correct": [
+          1,
+          3,
+          6
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Aktivácia VKK prebieha na vonkajšej mitochondriovej membráne: R–COOH + HS–CoA + ATP → acyl-CoA (tioester) + AMP + PPi; nejde o oxidačnú reakciu (Turecký I, s. 139).",
+            "byAnswer": [
+              "Nie – aktivácia prebieha na vonkajšej membráne.",
+              "Áno – K aktivácii VKK dochádza na vonkajšej mitochondriovej membráne.",
+              "Nie – v matrix prebieha β-oxidácia, nie aktivácia.",
+              "Áno – acyl-CoA obsahuje makroergickú tioesterovú väzbu.",
+              "Nie – medziprodukt acyladenylát má acylfosfátovú väzbu.",
+              "Nie – substrátom je CoA (HS-CoA), nie acetyl-CoA.",
+              "Áno – substrátmi sú KK, CoA a ATP.",
+              "Nie – aktivácia nie je dehydrogenácia."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "biochem 8 možnosti.pdf",
+          "questionNumber": 235,
+          "page": 24,
+          "answerLabels": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "textbookRefs": [
+            "Turecký I, s. 139"
+          ],
+          "keyConfidence": "high"
+        },
+        "curriculum": {
+          "week": 7
+        }
+      },
+      {
+        "id": "bio8-236",
+        "question": "O zlúčenine, ktorá umožňuje vstup acylu do mitochondrie možno povedať:",
+        "answers": [
+          "je to zlúčenina, na syntézu ktorej je potrebný lyzín",
+          "je to zlúčenina, na syntézu ktorej je potrebný metionín",
+          "zdrojom metylových skupín v jej molekule je metyltetrahydrofolát",
+          "je to látka, ktorá v ľudskom organizme nevzniká a musí byť dodávaná potravou",
+          "je to látka, ktorá obsahuje jednu metylovú skupinu",
+          "viaže zvyšok karboxylovej kyseliny acylfosfátovou väzbou",
+          "viaže zvyšok karboxylovej kyseliny esterovou väzbou",
+          "účinkom karnitínacyltransferázy vytvára acylkarnitín"
+        ],
+        "correct": [
+          0,
+          1,
+          6,
+          7
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Karnitín (3-hydroxy-4-N-trimetylaminomaslová kyselina) sa syntetizuje v pečeni a obličkách z lyzínu a metionínu (S-adenozylmetionín ako donor metylov); acyl viaže esterovo na OH skupinu za vzniku acylkarnitínu účinkom CAT (Turecký I, s. 140–141). Poznámka: g) esterová väzba v acylkarnitíne vyplýva zo štruktúry (3-hydroxy skupina), textbook ju výslovne nemenuje – všeobecná znalosť.",
+            "byAnswer": [
+              "Áno – kostra karnitínu pochádza z lyzínu.",
+              "Áno – metylové skupiny dodáva S-adenozylmetionín z metionínu.",
+              "Nie – donorom metylov je S-adenozylmetionín.",
+              "Nie – karnitín sa syntetizuje v pečeni a obličkách.",
+              "Nie – obsahuje trimetylamóniovú skupinu (tri metyly).",
+              "Nie – acylkarnitín je ester, nie acylfosfát.",
+              "Áno – acyl sa viaže na 3-OH skupinu karnitínu esterovou väzbou.",
+              "Áno – CAT I prenáša acyl z acyl-CoA na karnitín."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "biochem 8 možnosti.pdf",
+          "questionNumber": 236,
+          "page": 24,
+          "answerLabels": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "textbookRefs": [
+            "Turecký I, s. 140–141 (syntéza karnitínu, obr. 6.7, 6.8)"
+          ],
+          "keyConfidence": "medium",
+          "reviewNote": "g) esterová väzba v acylkarnitíne vyplýva zo štruktúry (3-hydroxy skupina), textbook ju výslovne nemenuje – všeobecná znalosť."
+        },
+        "curriculum": {
+          "week": 7
+        }
+      },
+      {
+        "id": "bio8-237",
+        "question": "Karnitínacyltransferáza je enzým, ktorý:",
+        "answers": [
+          "ako substráty využíva karnitín a vyššiu karboxylovú kyselinu",
+          "ako substráty využíva karnitín a acyl-CoA",
+          "katalyzuje prenos zvyšku karboxylovej kyseliny na COOH skupinu karnitínu",
+          "katalyzuje prenos zvyšku karboxylovej kyseliny na OH skupinu karnitínu",
+          "katalyzuje prenos acylkarnitínu do mitochondrie",
+          "na vonkajšej strane vnútornej mitochondriovej membrány katalyzuje vznik acyl-CoA",
+          "na vnútornej strane vnútornej mitochondriovej membrány prenáša zvyšok karboxylovej kyseliny z acylkarnitínu na CoA",
+          "na vonkajšej strane vnútornej mitochondriovej membrány je inhibovaný malonyl-CoA"
+        ],
+        "correct": [
+          1,
+          3,
+          6,
+          7
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "CAT I prenáša acyl z acyl-CoA na OH skupinu karnitínu (acylkarnitín) a je inhibovaná malonyl-CoA; CAT II na vnútornej strane vnútornej membrány vracia acyl na CoA. Transport cez membránu zabezpečuje translokáza (Turecký I, s. 141, 145). Poznámka: h) Turecký I (s. 141) opisuje CAT I ako súčasť vonkajšej mitochondriovej membrány, otázka ju umiestňuje na vonkajšiu stranu vnútornej membrány (staršie poňatie); kľúč berie h ako správnu podľa inhibície malonyl-CoA. d) väzba na OH – všeobecná znalosť.",
+            "byAnswer": [
+              "Nie – substrátom je aktivovaná KK (acyl-CoA), nie voľná KK.",
+              "Áno – CAT prenáša acyl z acyl-CoA na karnitín.",
+              "Nie – acyl sa viaže na OH, nie na COOH skupinu.",
+              "Áno – vzniká ester na 3-OH skupine karnitínu.",
+              "Nie – prenos acylkarnitínu cez membránu zabezpečuje karnitín-acylkarnitíntranslokáza.",
+              "Nie – CAT I na vonkajšej strane tvorí acylkarnitín, nie acyl-CoA.",
+              "Áno – CAT II v matrix uvoľňuje acyl z acylkarnitínu na CoA.",
+              "Áno – CAT I je alostericky inhibovaná malonyl-CoA."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "biochem 8 možnosti.pdf",
+          "questionNumber": 237,
+          "page": 24,
+          "answerLabels": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "textbookRefs": [
+            "Turecký I, s. 141 (obr. 6.8)",
+            "Turecký I, s. 145 (regulácia CAT I)"
+          ],
+          "keyConfidence": "medium",
+          "reviewNote": "h) Turecký I (s. 141) opisuje CAT I ako súčasť vonkajšej mitochondriovej membrány, otázka ju umiestňuje na vonkajšiu stranu vnútornej membrány (staršie poňatie); kľúč berie h ako správnu podľa inhibície malonyl-CoA. d) väzba na OH – všeobecná znalosť."
+        },
+        "curriculum": {
+          "week": 7
+        }
+      },
+      {
+        "id": "bio8-238",
+        "question": "O prenose aktivovanej karboxylovej kyseliny do mitochondrie platí:",
+        "answers": [
+          "aktivácia nie je potrebná, pretože k aktivácii karboxylových kyselín dochádza v mitochondriách",
+          "karboxylová kyselina sa transportuje do mitochondrie difúziou",
+          "aktivovaná karboxylová kyselina využíva na prenos aktívny transport",
+          "aktivovaná karboxylová kyselina vyžaduje na transport látku, na syntézu ktorej sa využíva lyzín",
+          "vyžaduje enzým acyl-CoA syntázu",
+          "vyžaduje pôsobenie karnitínacyltransferázy I na vnútornej strane vnútornej mitochondriovej membrány",
+          "vyžaduje pôsobenie karnitínacyltransferázy I na vonkajšej strane vnútornej mitochondriovej membrány",
+          "vyžaduje sa enzýmový systém prítomný v plazmatickej membráne bunky"
+        ],
+        "correct": [
+          3,
+          6
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Acyl-CoA neprejde vnútornou mitochondriovou membránou; prenáša sa ako acylkarnitín – karnitín (z lyzínu), CAT I na vonkajšej strane, translokáza a CAT II na vnútornej strane (Turecký I, s. 140–141). ⚠ Na overenie u vyučujúceho: g) Turecký I uvádza CAT I ako integrálnu súčasť vonkajšej mitochondriovej membrány, nie „vonkajšej strany vnútornej membrány“; kľúč berie g ako správnu oproti f (zámer otázky: CAT I je na vonkajšej strane). c) „aktívny transport“ – translokáza je antiport bez spotreby ATP (všeobecná znalosť), kľúč berie c ako nesprávnu.",
+            "byAnswer": [
+              "Nie – aktivácia prebieha mimo matrix a je nevyhnutná.",
+              "Nie – acyl-CoA neprechádza vnútornou membránou difúziou.",
+              "Nie – translokáza vymieňa acylkarnitín za karnitín (antiport), nespotrebúva ATP.",
+              "Áno – karnitín sa syntetizuje z lyzínu a metionínu.",
+              "Nie – acyl-CoA syntáza katalyzuje aktiváciu, nie prenos.",
+              "Nie – na vnútornej strane pôsobí CAT II.",
+              "Áno – CAT I pôsobí na vonkajšej strane (podľa Tureckého je súčasťou vonkajšej membrány).",
+              "Nie – systém je mitochondriový, nie v plazmatickej membráne."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "biochem 8 možnosti.pdf",
+          "questionNumber": 238,
+          "page": 24,
+          "answerLabels": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "textbookRefs": [
+            "Turecký I, s. 140–141 (obr. 6.8)"
+          ],
+          "keyConfidence": "low",
+          "reviewNote": "g) Turecký I uvádza CAT I ako integrálnu súčasť vonkajšej mitochondriovej membrány, nie „vonkajšej strany vnútornej membrány“; kľúč berie g ako správnu oproti f (zámer otázky: CAT I je na vonkajšej strane). c) „aktívny transport“ – translokáza je antiport bez spotreby ATP (všeobecná znalosť), kľúč berie c ako nesprávnu."
+        },
+        "curriculum": {
+          "week": 7
+        }
+      },
+      {
+        "id": "bio8-239",
+        "question": "V reakcii beta-oxidácie, ktorej produkt reakcie umožní v dýchacom reťazci vznik dvoch molekúl ATP:",
+        "answers": [
+          "je potrebný enzým acyl-CoA dehydrogenáza",
+          "je potrebný enzým acetyl-CoA dehydrogenáza",
+          "je potrebný enzým β-hydroxyacyl-CoA dehydrogenáza",
+          "je potrebný FAD ako koenzým",
+          "je potrebný NAD ako koenzým",
+          "je potrebný ten istý koenzým ako napr. v glykolýze",
+          "vzniká enoyl-CoA",
+          "vzniká látka, ktorá je substrátom β-ketotiolázy"
+        ],
+        "correct": [
+          0,
+          3,
+          6
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Zadanie opisuje FAD-dependentnú dehydrogenáciu: acyl-CoA-dehydrogenáza s FAD mení acyl-CoA na trans-2-enoyl-CoA. Podľa skrípt dáva FADH₂ 1,5 ATP; „2 ATP“ v zadaní je starší prepočet (Turecký I, s. 142, 144). Poznámka: Konvencia ATP: kľúč podľa Tureckého I (s. 144): NADH+H⁺ = 2,5 ATP, FADH₂ = 1,5 ATP, acetyl-CoA = 10 ATP, kyselina palmitová čistý zisk 106 ATP. Zbierka otázok počíta so starším prepočtom 3 / 2 / 12 ATP (palmitát 129 ATP); možnosti správne iba podľa staršieho prepočtu sú kľúčované ako nesprávne. Ďurfinová (2025, 1. časť) v kapitolách 6, 8 a 9 konkrétne hodnoty ATP na NADH/FADH₂ neuvádza; staršia Seminárna časť (s. 15) používa staršie hodnoty (36–38 ATP z glukózy). Stem „vznik dvoch molekúl ATP“ platí len podľa staršieho prepočtu (FADH₂ = 2); reakcia je napriek tomu jednoznačne identifikovaná, kľúč sa nemení.",
+            "byAnswer": [
+              "Áno – FAD-dependentná acyl-CoA-dehydrogenáza.",
+              "Nie – taký enzým v β-oxidácii nie je.",
+              "Nie – β-hydroxyacyl-CoA-dehydrogenáza využíva NAD⁺.",
+              "Áno – koenzýmom je FAD.",
+              "Nie – NAD⁺ využíva tretia reakcia.",
+              "Nie – v glykolýze je dehydrogenačným koenzýmom NAD⁺.",
+              "Áno – produktom je trans-2-enoyl-CoA.",
+              "Nie – substrát β-ketotiolázy (β-ketoacyl-CoA) vzniká v tretej reakcii."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "biochem 8 možnosti.pdf",
+          "questionNumber": 239,
+          "page": 24,
+          "answerLabels": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "textbookRefs": [
+            "Turecký I, s. 142 (obr. 6.9)",
+            "Turecký I, s. 144 (energetická bilancia)"
+          ],
+          "keyConfidence": "medium",
+          "reviewNote": "Konvencia ATP: kľúč podľa Tureckého I (s. 144): NADH+H⁺ = 2,5 ATP, FADH₂ = 1,5 ATP, acetyl-CoA = 10 ATP, kyselina palmitová čistý zisk 106 ATP. Zbierka otázok počíta so starším prepočtom 3 / 2 / 12 ATP (palmitát 129 ATP); možnosti správne iba podľa staršieho prepočtu sú kľúčované ako nesprávne. Ďurfinová (2025, 1. časť) v kapitolách 6, 8 a 9 konkrétne hodnoty ATP na NADH/FADH₂ neuvádza; staršia Seminárna časť (s. 15) používa staršie hodnoty (36–38 ATP z glukózy). Stem „vznik dvoch molekúl ATP“ platí len podľa staršieho prepočtu (FADH₂ = 2); reakcia je napriek tomu jednoznačne identifikovaná, kľúč sa nemení."
+        },
+        "curriculum": {
+          "week": 7
+        }
+      },
+      {
+        "id": "bio8-240",
+        "question": "Reakcia beta-oxidácie karboxylových kyselín, pri ktorej dochádza ku adícii vody:",
+        "answers": [
+          "je reakcia, ktorá umožní vznik 2 ATP v terminálnej oxidácii",
+          "je reakcia, ktorá umožní vznik 3 ATP v terminálnej oxidácii",
+          "ako substrát využíva trans-enoyl-CoA",
+          "ako substrát využíva cis-enoyl-CoA",
+          "ako substrát využíva produkt acyl-CoA syntázy",
+          "ako substrát využíva produkt acyl-CoA dehydrogenázy",
+          "vedie k tvorbe látky, na premenu ktorej je potrebný FAD",
+          "vedie k tvorbe látky, na premenu ktorej je potrebný NAD"
+        ],
+        "correct": [
+          2,
+          5,
+          7
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Hydratáciu katalyzuje enoyl-CoA-hydratáza: trans-2-enoyl-CoA (produkt acyl-CoA-dehydrogenázy) → L-3-hydroxyacyl-CoA, ktorý ďalej oxiduje NAD⁺-dependentná dehydrogenáza; sama hydratácia redukovaný koenzým netvorí (Turecký I, s. 142).",
+            "byAnswer": [
+              "Nie – hydratácia netvorí redukovaný koenzým (2 ATP by podľa staršieho prepočtu zodpovedalo FADH₂, podľa skrípt 1,5 ATP).",
+              "Nie – hydratácia netvorí redukovaný koenzým (3 ATP by podľa staršieho prepočtu zodpovedalo NADH, podľa skrípt 2,5 ATP).",
+              "Áno – substrátom je trans-2-enoyl-CoA.",
+              "Nie – substrátom je trans-izomér.",
+              "Nie – produktom acyl-CoA syntázy je acyl-CoA, substrát prvej dehydrogenácie.",
+              "Áno – trans-2-enoyl-CoA vzniká účinkom acyl-CoA-dehydrogenázy.",
+              "Nie – vzniknutý L-3-hydroxyacyl-CoA sa oxiduje s NAD⁺.",
+              "Áno – L-3-hydroxyacyl-CoA-dehydrogenáza využíva NAD⁺."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "biochem 8 možnosti.pdf",
+          "questionNumber": 240,
+          "page": 25,
+          "answerLabels": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "textbookRefs": [
+            "Turecký I, s. 142 (obr. 6.9)"
+          ],
+          "keyConfidence": "high"
+        },
+        "curriculum": {
+          "week": 7
+        }
+      },
+      {
+        "id": "bio8-241",
+        "question": "O reakcii beta-oxidácie karboxylových kyselín, ktorej produkt umožní v dýchacom reťazci vznik troch molekúl ATP platí:",
+        "answers": [
+          "ako substrát využíva enoyl-CoA",
+          "ako substrát využíva acyl-CoA",
+          "je to reakcia katalyzovaná enoylhydratázou",
+          "je to reakcia katalyzovaná β-hydroxyacyl-CoA dehydrogenázou",
+          "vyžaduje ako koenzým NAD",
+          "vyžaduje vodu ako jeden zo substrátov reakcie",
+          "vyžaduje ako koenzým FAD",
+          "reakcia je charakteristická napr. pre erytrocyty a tkanivo CNS"
+        ],
+        "correct": [
+          3,
+          4
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Zadanie opisuje NAD⁺-dependentnú dehydrogenáciu: L-3-hydroxyacyl-CoA-dehydrogenáza mení L-3-hydroxyacyl-CoA na β-ketoacyl-CoA. Podľa skrípt dáva NADH+H⁺ 2,5 ATP; „3 ATP“ v zadaní je starší prepočet. β-oxidácia neprebieha v erytrocytoch ani v mozgu (Turecký I, s. 142, 144). Poznámka: Konvencia ATP: kľúč podľa Tureckého I (s. 144): NADH+H⁺ = 2,5 ATP, FADH₂ = 1,5 ATP, acetyl-CoA = 10 ATP, kyselina palmitová čistý zisk 106 ATP. Zbierka otázok počíta so starším prepočtom 3 / 2 / 12 ATP (palmitát 129 ATP); možnosti správne iba podľa staršieho prepočtu sú kľúčované ako nesprávne. Ďurfinová (2025, 1. časť) v kapitolách 6, 8 a 9 konkrétne hodnoty ATP na NADH/FADH₂ neuvádza; staršia Seminárna časť (s. 15) používa staršie hodnoty (36–38 ATP z glukózy). Stem „vznik troch molekúl ATP“ platí len podľa staršieho prepočtu (NADH = 3); reakcia je napriek tomu jednoznačne identifikovaná, kľúč sa nemení.",
+            "byAnswer": [
+              "Nie – enoyl-CoA je substrátom hydratácie.",
+              "Nie – acyl-CoA je substrátom FAD-dependentnej dehydrogenácie.",
+              "Nie – hydratácia netvorí redukovaný koenzým.",
+              "Áno – NAD⁺-dependentná β-hydroxyacyl-CoA-dehydrogenáza.",
+              "Áno – koenzýmom je NAD⁺.",
+              "Nie – voda je substrátom hydratácie.",
+              "Nie – FAD využíva acyl-CoA-dehydrogenáza.",
+              "Nie – β-oxidácia neprebieha v erytrocytoch (bez mitochondrií) ani v mozgu."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "biochem 8 možnosti.pdf",
+          "questionNumber": 241,
+          "page": 25,
+          "answerLabels": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "textbookRefs": [
+            "Turecký I, s. 142 (obr. 6.9)",
+            "Turecký I, s. 144 (lokalizácia β-oxidácie)"
+          ],
+          "keyConfidence": "medium",
+          "reviewNote": "Konvencia ATP: kľúč podľa Tureckého I (s. 144): NADH+H⁺ = 2,5 ATP, FADH₂ = 1,5 ATP, acetyl-CoA = 10 ATP, kyselina palmitová čistý zisk 106 ATP. Zbierka otázok počíta so starším prepočtom 3 / 2 / 12 ATP (palmitát 129 ATP); možnosti správne iba podľa staršieho prepočtu sú kľúčované ako nesprávne. Ďurfinová (2025, 1. časť) v kapitolách 6, 8 a 9 konkrétne hodnoty ATP na NADH/FADH₂ neuvádza; staršia Seminárna časť (s. 15) používa staršie hodnoty (36–38 ATP z glukózy). Stem „vznik troch molekúl ATP“ platí len podľa staršieho prepočtu (NADH = 3); reakcia je napriek tomu jednoznačne identifikovaná, kľúč sa nemení."
+        },
+        "curriculum": {
+          "week": 7
+        }
+      },
+      {
+        "id": "bio8-242",
+        "question": "O enzýmoch, ktoré katalyzujú dehydrogenačné reakcie beta-oxidácie karboxylových kyselín platí:",
+        "answers": [
+          "acyl-CoA dehydrogenáza ako koenzým využíva FAD",
+          "acyl-CoA dehydrogenáza využíva ako koenzým NAD",
+          "β-hydroxyacyl-CoA dehydrogenáza využíva ako koenzým NAD",
+          "jedným z týchto enzýmov je enoylhydratáza",
+          "koenzým β-hydroxyacyl-CoA dehydrogenázy umožní vznik 3 molekúl ATP",
+          "koenzým acyl-CoA dehydrogenázy prenáša vodíky do terminálnej oxidácie na koenzým Q",
+          "koenzým acyl-CoA dehydrogenázy prenáša vodíky do terminálnej oxidácie na FMN",
+          "koenzýmy dehydrogenačných reakcií v β-oxidácii sa nachádzajú aj v Krebsovom cykle"
+        ],
+        "correct": [
+          0,
+          2,
+          5,
+          7
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Acyl-CoA-dehydrogenáza využíva FAD (elektróny idú na koenzým Q), β-hydroxyacyl-CoA-dehydrogenáza NAD⁺; oba koenzýmy sú aj v Krebsovom cykle. NADH+H⁺ dáva podľa skrípt 2,5 ATP (podľa staršieho prepočtu 3 ATP) (Turecký I, s. 142, 144). Poznámka: Konvencia ATP: kľúč podľa Tureckého I (s. 144): NADH+H⁺ = 2,5 ATP, FADH₂ = 1,5 ATP, acetyl-CoA = 10 ATP, kyselina palmitová čistý zisk 106 ATP. Zbierka otázok počíta so starším prepočtom 3 / 2 / 12 ATP (palmitát 129 ATP); možnosti správne iba podľa staršieho prepočtu sú kľúčované ako nesprávne. Ďurfinová (2025, 1. časť) v kapitolách 6, 8 a 9 konkrétne hodnoty ATP na NADH/FADH₂ neuvádza; staršia Seminárna časť (s. 15) používa staršie hodnoty (36–38 ATP z glukózy). f/g) vstup elektrónov z FADH₂ na koenzým Q (cez ETF) a z NADH na FMN – všeobecná znalosť.",
+            "byAnswer": [
+              "Áno – FAD je prostetickou skupinou acyl-CoA-dehydrogenázy.",
+              "Nie – acyl-CoA-dehydrogenáza je flavoproteín.",
+              "Áno – L-3-hydroxyacyl-CoA-dehydrogenáza využíva NAD⁺.",
+              "Nie – enoylhydratáza katalyzuje hydratáciu, nie dehydrogenáciu.",
+              "Nie – NADH+H⁺ dáva podľa skrípt 2,5 ATP; 3 ATP platí len podľa staršieho prepočtu.",
+              "Áno – FADH₂ odovzdáva elektróny cez ETF na koenzým Q, obchádza komplex I.",
+              "Nie – na FMN (komplex I) odovzdáva vodíky NADH, nie FADH₂.",
+              "Áno – FAD (sukcinátdehydrogenáza) aj NAD⁺ sú koenzýmami Krebsovho cyklu."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "biochem 8 možnosti.pdf",
+          "questionNumber": 242,
+          "page": 25,
+          "answerLabels": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "textbookRefs": [
+            "Turecký I, s. 142, 144"
+          ],
+          "keyConfidence": "medium",
+          "reviewNote": "Konvencia ATP: kľúč podľa Tureckého I (s. 144): NADH+H⁺ = 2,5 ATP, FADH₂ = 1,5 ATP, acetyl-CoA = 10 ATP, kyselina palmitová čistý zisk 106 ATP. Zbierka otázok počíta so starším prepočtom 3 / 2 / 12 ATP (palmitát 129 ATP); možnosti správne iba podľa staršieho prepočtu sú kľúčované ako nesprávne. Ďurfinová (2025, 1. časť) v kapitolách 6, 8 a 9 konkrétne hodnoty ATP na NADH/FADH₂ neuvádza; staršia Seminárna časť (s. 15) používa staršie hodnoty (36–38 ATP z glukózy). f/g) vstup elektrónov z FADH₂ na koenzým Q (cez ETF) a z NADH na FMN – všeobecná znalosť."
+        },
+        "curriculum": {
+          "week": 7
+        }
+      },
+      {
+        "id": "bio8-243",
+        "question": "Pri odbúraní kyseliny palmitovej β-oxidáciou:",
+        "answers": [
+          "vzniká rovnaké množstvo NADH+H⁺, FADH₂ a acetyl-CoA",
+          "vzniká 7 NADH+H⁺, 7 FADH₂ a 8 acetyl-CoA",
+          "vzniká 8 NADH+H⁺, 8 FADH₂ a 7 acetyl-CoA",
+          "pri reoxidácii redukovaných koenzýmov β-oxidácie vzniká v terminálnej oxidácii 35 ATP",
+          "cyklus β-oxidácie prebehne 6 krát",
+          "cyklus β-oxidácie prebehne 8 krát",
+          "oxidáciou vytvoreného acetyl-CoA v Krebsovom cykle vzniká 24 NADH+H⁺ a 16 FADH₂",
+          "je celková energetická bilancia β-oxidácie 129 ATP"
+        ],
+        "correct": [
+          1
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Palmitát (C16) prejde 7 cyklami β-oxidácie: 8 acetyl-CoA, 7 FADH₂ a 7 NADH+H⁺. Redukované koenzýmy β-oxidácie dávajú 28 ATP a čistý zisk úplnej oxidácie je 106 ATP. Podľa staršieho prepočtu (NADH = 3, FADH₂ = 2) by to bolo 35 a 129 ATP; skriptá uvádzajú 28 a 106 ATP (Turecký I, s. 144). Poznámka: Konvencia ATP: kľúč podľa Tureckého I (s. 144): NADH+H⁺ = 2,5 ATP, FADH₂ = 1,5 ATP, acetyl-CoA = 10 ATP, kyselina palmitová čistý zisk 106 ATP. Zbierka otázok počíta so starším prepočtom 3 / 2 / 12 ATP (palmitát 129 ATP); možnosti správne iba podľa staršieho prepočtu sú kľúčované ako nesprávne. Ďurfinová (2025, 1. časť) v kapitolách 6, 8 a 9 konkrétne hodnoty ATP na NADH/FADH₂ neuvádza; staršia Seminárna časť (s. 15) používa staršie hodnoty (36–38 ATP z glukózy).",
+            "byAnswer": [
+              "Nie – vzniká 7 NADH, 7 FADH₂, ale 8 acetyl-CoA.",
+              "Áno – 7 cyklov dáva 7 NADH+H⁺, 7 FADH₂ a 8 acetyl-CoA.",
+              "Nie – čísla sú opačne.",
+              "Nie – podľa skrípt 7×2,5 + 7×1,5 = 28 ATP; 35 ATP vychádza len zo staršieho prepočtu.",
+              "Nie – cyklus prebehne 7-krát.",
+              "Nie – cyklus prebehne 7-krát (8 je počet acetyl-CoA).",
+              "Nie – 8 acetyl-CoA dá 24 NADH+H⁺, ale len 8 FADH₂.",
+              "Nie – čistý zisk úplnej oxidácie palmitátu je podľa skrípt 106 ATP; 129 ATP je starší prepočet (a nejde o samotnú β-oxidáciu)."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "biochem 8 možnosti.pdf",
+          "questionNumber": 243,
+          "page": 25,
+          "answerLabels": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "textbookRefs": [
+            "Turecký I, s. 144 (energetická bilancia β-oxidácie)"
+          ],
+          "keyConfidence": "medium",
+          "reviewNote": "Konvencia ATP: kľúč podľa Tureckého I (s. 144): NADH+H⁺ = 2,5 ATP, FADH₂ = 1,5 ATP, acetyl-CoA = 10 ATP, kyselina palmitová čistý zisk 106 ATP. Zbierka otázok počíta so starším prepočtom 3 / 2 / 12 ATP (palmitát 129 ATP); možnosti správne iba podľa staršieho prepočtu sú kľúčované ako nesprávne. Ďurfinová (2025, 1. časť) v kapitolách 6, 8 a 9 konkrétne hodnoty ATP na NADH/FADH₂ neuvádza; staršia Seminárna časť (s. 15) používa staršie hodnoty (36–38 ATP z glukózy)."
+        },
+        "curriculum": {
+          "week": 7
+        }
+      },
+      {
+        "id": "bio8-244",
+        "question": "Pri odbúraní palmitoyl-CoA β-oxidáciou:",
+        "answers": [
+          "celkový energetický zisk je 131 ATP, ktoré sa tvoria v Krebsovom cykle",
+          "celkový energetický zisk β-oxidácie je 129 ATP",
+          "na aktiváciu karboxylovej kyseliny sa spotrebujú dve makroergické väzby",
+          "na aktiváciu karboxylovej kyseliny sa spotrebuje jedna makroergická väzba",
+          "oxidáciou redukovaných koenzýmov vytvorených v β-oxidácii sa tvorí 35 ATP",
+          "vzniká 8 acetyl-CoA",
+          "oxidáciou vytvoreného acetyl-CoA v Krebsovom cykle sa tvorí 84 ATP",
+          "energia sa môže získavať aj substrátovou fosforyláciou"
+        ],
+        "correct": [
+          2,
+          5,
+          7
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Z palmitoyl-CoA vznikne 8 acetyl-CoA, 7 FADH₂ a 7 NADH+H⁺: podľa skrípt 28 ATP z koenzýmov β-oxidácie a 80 ATP z acetyl-CoA (108 ATP; čistý zisk z kyseliny palmitovej 106 ATP). Podľa staršieho prepočtu by to bolo 35 + 96 = 131 ATP (čistý 129). V Krebsovom cykle vzniká aj GTP substrátovou fosforyláciou; aktivácia stojí 2 makroergické väzby (Turecký I, s. 139, 144). Poznámka: Konvencia ATP: kľúč podľa Tureckého I (s. 144): NADH+H⁺ = 2,5 ATP, FADH₂ = 1,5 ATP, acetyl-CoA = 10 ATP, kyselina palmitová čistý zisk 106 ATP. Zbierka otázok počíta so starším prepočtom 3 / 2 / 12 ATP (palmitát 129 ATP); možnosti správne iba podľa staršieho prepočtu sú kľúčované ako nesprávne. Ďurfinová (2025, 1. časť) v kapitolách 6, 8 a 9 konkrétne hodnoty ATP na NADH/FADH₂ neuvádza; staršia Seminárna časť (s. 15) používa staršie hodnoty (36–38 ATP z glukózy). c) hovorí o aktivácii všeobecne, hoci stem začína palmitoyl-CoA. h) substrátová fosforylácia v Krebsovom cykle – všeobecná znalosť.",
+            "byAnswer": [
+              "Nie – väčšina ATP vzniká v dýchacom reťazci, nie v Krebsovom cykle.",
+              "Nie – podľa skrípt je čistý zisk z palmitátu 106 ATP (129 je starší prepočet) a samotná β-oxidácia dáva 28 ATP.",
+              "Áno – ATP → AMP + PPi, t. j. 2 makroergické väzby.",
+              "Nie – spotrebujú sa dve.",
+              "Nie – podľa skrípt 7×2,5 + 7×1,5 = 28 ATP; 35 ATP je starší prepočet.",
+              "Áno – 16-uhlíkový reťazec dá 8 acetyl-CoA.",
+              "Nie – 8 acetyl-CoA dá podľa skrípt 80 ATP (podľa staršieho prepočtu 96), nie 84.",
+              "Áno – v Krebsovom cykle vzniká GTP substrátovou fosforyláciou (sukcinyl-CoA-syntetáza)."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "biochem 8 možnosti.pdf",
+          "questionNumber": 244,
+          "page": 25,
+          "answerLabels": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "textbookRefs": [
+            "Turecký I, s. 139, 144"
+          ],
+          "keyConfidence": "medium",
+          "reviewNote": "Konvencia ATP: kľúč podľa Tureckého I (s. 144): NADH+H⁺ = 2,5 ATP, FADH₂ = 1,5 ATP, acetyl-CoA = 10 ATP, kyselina palmitová čistý zisk 106 ATP. Zbierka otázok počíta so starším prepočtom 3 / 2 / 12 ATP (palmitát 129 ATP); možnosti správne iba podľa staršieho prepočtu sú kľúčované ako nesprávne. Ďurfinová (2025, 1. časť) v kapitolách 6, 8 a 9 konkrétne hodnoty ATP na NADH/FADH₂ neuvádza; staršia Seminárna časť (s. 15) používa staršie hodnoty (36–38 ATP z glukózy). c) hovorí o aktivácii všeobecne, hoci stem začína palmitoyl-CoA. h) substrátová fosforylácia v Krebsovom cykle – všeobecná znalosť."
+        },
+        "curriculum": {
+          "week": 7
+        }
+      },
+      {
+        "id": "bio8-245",
+        "question": "O karnitíne možno povedať:",
+        "answers": [
+          "vyžaduje na syntézu jednu esenciálnu a jednu neesenciálnu aminokyselinu",
+          "vyžaduje na syntézu lyzín a arginín",
+          "vyžaduje na syntézu lyzín a metionín",
+          "je potrebný na prenos aktivovaného zvyšku karboxylovej kyseliny z cytosolu do mitochondrie",
+          "je potrebný na prenos aktivovaného zvyšku karboxylovej kyseliny z mitochondrie do cytosolu",
+          "reakciou s acyl-CoA vytvára acylkarnitín",
+          "je potrebný pri syntéze VKK",
+          "viaže karboxylovú kyselinu esterovou väzbou"
+        ],
+        "correct": [
+          2,
+          3,
+          5,
+          7
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Karnitín sa syntetizuje z dvoch esenciálnych aminokyselín lyzínu a metionínu; reakciou s acyl-CoA tvorí acylkarnitín (ester), ktorým sa acyl prenáša z cytosolu do mitochondrie na β-oxidáciu (Turecký I, s. 140–141). Poznámka: g) Turecký I (s. 149) uvádza ako menej významnú cestu aj prenos acetylu do cytosolu pomocou karnitínu (acetylkarnitín); „je potrebný“ preto kľúč berie ako nesprávne. h) esterová väzba – všeobecná znalosť.",
+            "byAnswer": [
+              "Nie – lyzín aj metionín sú esenciálne.",
+              "Nie – arginín sa na syntéze nezúčastňuje.",
+              "Áno – východiskom sú lyzín a metionín.",
+              "Áno – karnitín prenáša acyl z cytosolu do matrix.",
+              "Nie – prenos acylu na β-oxidáciu ide opačným smerom.",
+              "Áno – CAT I tvorí acylkarnitín z acyl-CoA a karnitínu.",
+              "Nie – syntéza VKK karnitín nevyžaduje; acetyl sa do cytosolu prenáša hlavne citrátom.",
+              "Áno – acyl je na OH skupinu karnitínu viazaný esterovo."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "biochem 8 možnosti.pdf",
+          "questionNumber": 245,
+          "page": 25,
+          "answerLabels": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "textbookRefs": [
+            "Turecký I, s. 140–141",
+            "Turecký I, s. 149 (prenos acetyl-CoA citrátom)"
+          ],
+          "keyConfidence": "medium",
+          "reviewNote": "g) Turecký I (s. 149) uvádza ako menej významnú cestu aj prenos acetylu do cytosolu pomocou karnitínu (acetylkarnitín); „je potrebný“ preto kľúč berie ako nesprávne. h) esterová väzba – všeobecná znalosť."
+        },
+        "curriculum": {
+          "week": 7
+        }
+      },
+      {
+        "id": "bio8-246",
+        "question": "Posledný štep, ktorý vzniká pri beta-oxidácii vyšších karboxylových kyselín s nepárnym počtom uhlíkov:",
+        "answers": [
+          "je formyl-CoA",
+          "je zvyšok trojuhlíkovej karboxylovej kyseliny viazaný na CoA",
+          "obsahuje vo svojej molekule makroergickú tioesterovú väzbu",
+          "je látka, ktorá vzniká štiepením acetoacetyl-CoA",
+          "na jeho ďalšiu premenu sú potrebné ako koenzýmy biotín a vitamín B₁₂",
+          "medziproduktom jeho premeny je malonyl-CoA",
+          "je látka, ktorá sa premieňa na metylmalonyl-CoA",
+          "je látka, ktorá sa môže využiť na glukoneogenézu"
+        ],
+        "correct": [
+          1,
+          2,
+          4,
+          6,
+          7
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Pri β-oxidácii VKK s nepárnym počtom uhlíkov vzniká nakoniec propionyl-CoA, ktorý biotín-dependentná karboxyláza mení na metylmalonyl-CoA a B₁₂-dependentná mutáza na sukcinyl-CoA – ten je glukogénny (Turecký I, s. 143–144). Poznámka: h) glukogénnosť propionyl-CoA cez sukcinyl-CoA – všeobecná znalosť, textbook uvádza len vstup do Krebsovho cyklu.",
+            "byAnswer": [
+              "Nie – posledným štepom je propionyl-CoA.",
+              "Áno – propionyl-CoA je C3 kyselina viazaná na CoA.",
+              "Áno – acyl je na CoA viazaný makroergickou tioesterovou väzbou.",
+              "Nie – štiepením acetoacetyl-CoA vzniká acetyl-CoA.",
+              "Áno – propionyl-CoA-karboxyláza (biotín) a metylmalonyl-CoA-mutáza (B₁₂).",
+              "Nie – medziproduktom je metylmalonyl-CoA, nie malonyl-CoA.",
+              "Áno – karboxyláciou vzniká metylmalonyl-CoA.",
+              "Áno – cez sukcinyl-CoA a oxalacetát môže slúžiť na glukoneogenézu."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "biochem 8 možnosti.pdf",
+          "questionNumber": 246,
+          "page": 25,
+          "answerLabels": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "textbookRefs": [
+            "Turecký I, s. 143–144 (obr. 6.10)"
+          ],
+          "keyConfidence": "medium",
+          "reviewNote": "h) glukogénnosť propionyl-CoA cez sukcinyl-CoA – všeobecná znalosť, textbook uvádza len vstup do Krebsovho cyklu."
+        },
+        "curriculum": {
+          "week": 7
+        }
+      },
+      {
+        "id": "bio8-247",
+        "question": "Pri úplnej degradácii kyseliny stearovej:",
+        "answers": [
+          "vytvorí sa 9 acetyl-CoA",
+          "vzniká 8 NADH+H⁺ a 8 FADH₂",
+          "vzniká 9 NADH+H⁺ a 9 FADH₂",
+          "oxidáciou redukovaných koenzýmov β-oxidácie sa vytvára 40 ATP",
+          "celkový energetický zisk je 129 ATP",
+          "cyklus β-oxidácie prebehne 9 krát",
+          "cyklus β-oxidácie prebehne 8 krát",
+          "vzniká látka, ktorá sa môže využiť na glukoneogenézu"
+        ],
+        "correct": [
+          0,
+          1,
+          6
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Kyselina stearová (C18) prejde 8 cyklami β-oxidácie: 9 acetyl-CoA, 8 FADH₂ a 8 NADH+H⁺. Redukované koenzýmy dávajú podľa skrípt 32 ATP, čistý zisk je 90 + 32 − 2 = 120 ATP. Podľa staršieho prepočtu by to bolo 40 ATP a 146 ATP. Párna VKK netvorí glukogénny substrát (Turecký I, s. 143–144). Poznámka: Konvencia ATP: kľúč podľa Tureckého I (s. 144): NADH+H⁺ = 2,5 ATP, FADH₂ = 1,5 ATP, acetyl-CoA = 10 ATP, kyselina palmitová čistý zisk 106 ATP. Zbierka otázok počíta so starším prepočtom 3 / 2 / 12 ATP (palmitát 129 ATP); možnosti správne iba podľa staršieho prepočtu sú kľúčované ako nesprávne. Ďurfinová (2025, 1. časť) v kapitolách 6, 8 a 9 konkrétne hodnoty ATP na NADH/FADH₂ neuvádza; staršia Seminárna časť (s. 15) používa staršie hodnoty (36–38 ATP z glukózy). h) neglukogénnosť acetyl-CoA – všeobecná znalosť.",
+            "byAnswer": [
+              "Áno – 18 uhlíkov = 9 acetyl-CoA.",
+              "Áno – 8 cyklov dáva 8 NADH+H⁺ a 8 FADH₂.",
+              "Nie – cyklov je len 8.",
+              "Nie – podľa skrípt 8×2,5 + 8×1,5 = 32 ATP; 40 ATP vychádza len zo staršieho prepočtu.",
+              "Nie – podľa skrípt je čistý zisk zo stearátu 120 ATP (starší prepočet 146); 129 ATP je starší údaj pre palmitát.",
+              "Nie – cyklus prebehne 8-krát.",
+              "Áno – n/2 − 1 = 8 cyklov.",
+              "Nie – z párnej VKK vzniká len acetyl-CoA, ktorý na glukoneogenézu využiť nemožno."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "biochem 8 možnosti.pdf",
+          "questionNumber": 247,
+          "page": 25,
+          "answerLabels": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "textbookRefs": [
+            "Turecký I, s. 143–144"
+          ],
+          "keyConfidence": "medium",
+          "reviewNote": "Konvencia ATP: kľúč podľa Tureckého I (s. 144): NADH+H⁺ = 2,5 ATP, FADH₂ = 1,5 ATP, acetyl-CoA = 10 ATP, kyselina palmitová čistý zisk 106 ATP. Zbierka otázok počíta so starším prepočtom 3 / 2 / 12 ATP (palmitát 129 ATP); možnosti správne iba podľa staršieho prepočtu sú kľúčované ako nesprávne. Ďurfinová (2025, 1. časť) v kapitolách 6, 8 a 9 konkrétne hodnoty ATP na NADH/FADH₂ neuvádza; staršia Seminárna časť (s. 15) používa staršie hodnoty (36–38 ATP z glukózy). h) neglukogénnosť acetyl-CoA – všeobecná znalosť."
+        },
+        "curriculum": {
+          "week": 7
+        }
+      },
+      {
+        "id": "bio8-248",
+        "question": "Pri oxidácii kyseliny myristovej:",
+        "answers": [
+          "celkový energetický zisk je 112 ATP",
+          "oxidáciou redukovaných koenzýmov vytvorených v β-oxidácii sa vytvára 35 ATP",
+          "oxidáciou redukovaných koenzýmov vytvorených v β-oxidácii sa vytvára 30 ATP",
+          "v Krebsovom cykle vzniká 84 ATP",
+          "cyklus β-oxidácie prebehne 6 krát",
+          "cyklus β-oxidácie prebehne 7 krát",
+          "na aktiváciu kyseliny myristovej sa spotrebuje 1 makroergická väzba",
+          "na aktiváciu kyseliny myristovej sa spotrebujú 2 makroergické väzby"
+        ],
+        "correct": [
+          4,
+          7
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Kyselina myristová (C14) prejde 6 cyklami: 7 acetyl-CoA, 6 FADH₂, 6 NADH+H⁺. Podľa skrípt: 24 ATP z koenzýmov β-oxidácie + 70 ATP z acetyl-CoA − 2 ATP na aktiváciu = 92 ATP. Podľa staršieho prepočtu by to bolo 30 + 84 − 2 = 112 ATP; skriptá uvádzajú hodnoty 2,5 / 1,5 / 10 ATP (Turecký I, s. 139, 144). Poznámka: Konvencia ATP: kľúč podľa Tureckého I (s. 144): NADH+H⁺ = 2,5 ATP, FADH₂ = 1,5 ATP, acetyl-CoA = 10 ATP, kyselina palmitová čistý zisk 106 ATP. Zbierka otázok počíta so starším prepočtom 3 / 2 / 12 ATP (palmitát 129 ATP); možnosti správne iba podľa staršieho prepočtu sú kľúčované ako nesprávne. Ďurfinová (2025, 1. časť) v kapitolách 6, 8 a 9 konkrétne hodnoty ATP na NADH/FADH₂ neuvádza; staršia Seminárna časť (s. 15) používa staršie hodnoty (36–38 ATP z glukózy). Po prepočte podľa skrípt zostávajú správne len počet cyklov (6) a spotreba 2 makroergických väzieb.",
+            "byAnswer": [
+              "Nie – podľa skrípt je čistý zisk 92 ATP; 112 ATP vychádza zo staršieho prepočtu.",
+              "Nie – 35 ATP platí pre kyselinu palmitovú.",
+              "Nie – podľa skrípt 6×2,5 + 6×1,5 = 24 ATP; 30 ATP je starší prepočet.",
+              "Nie – 7 acetyl-CoA dá podľa skrípt 70 ATP; 84 ATP je starší prepočet (7×12).",
+              "Áno – 14/2 − 1 = 6 cyklov.",
+              "Nie – 7 je počet acetyl-CoA, nie cyklov.",
+              "Nie – spotrebujú sa 2 makroergické väzby (ATP → AMP).",
+              "Áno – ATP → AMP + PPi."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "biochem 8 možnosti.pdf",
+          "questionNumber": 248,
+          "page": 25,
+          "answerLabels": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "textbookRefs": [
+            "Turecký I, s. 139, 144"
+          ],
+          "keyConfidence": "medium",
+          "reviewNote": "Konvencia ATP: kľúč podľa Tureckého I (s. 144): NADH+H⁺ = 2,5 ATP, FADH₂ = 1,5 ATP, acetyl-CoA = 10 ATP, kyselina palmitová čistý zisk 106 ATP. Zbierka otázok počíta so starším prepočtom 3 / 2 / 12 ATP (palmitát 129 ATP); možnosti správne iba podľa staršieho prepočtu sú kľúčované ako nesprávne. Ďurfinová (2025, 1. časť) v kapitolách 6, 8 a 9 konkrétne hodnoty ATP na NADH/FADH₂ neuvádza; staršia Seminárna časť (s. 15) používa staršie hodnoty (36–38 ATP z glukózy). Po prepočte podľa skrípt zostávajú správne len počet cyklov (6) a spotreba 2 makroergických väzieb."
+        },
+        "curriculum": {
+          "week": 7
+        }
+      },
+      {
+        "id": "bio8-249",
+        "question": "Látka, ktorá je prenášačom acylového zvyšku vyššej karboxylovej kyseliny do mitochondrie:",
+        "answers": [
+          "je esenciálna pre ľudský organizmus",
+          "je zlúčenina, na syntézu ktorej je potrebný lyzín a arginín",
+          "je zlúčenina, na syntézu ktorej sa využíva lyzín a metionín",
+          "je zlúčenina, v ktorej zdrojom uhlíkov je metyltetrahydrofolát",
+          "viaže karboxylovú kyselinu esterovou väzbou",
+          "viaže karboxylovú kyselinu makroergickou acylfosfátovou väzbou",
+          "na jej syntézu je potrebná 1 esenciálna a 1 neesenciálna aminokyselina",
+          "obsahuje jednu CH₃ skupinu"
+        ],
+        "correct": [
+          2,
+          4
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Prenášačom acylu je karnitín, ktorý si organizmus syntetizuje (pečeň, obličky) z lyzínu a metionínu (cez S-adenozylmetionín); acyl viaže esterovo a obsahuje trimetylamóniovú skupinu (Turecký I, s. 140–141). Poznámka: e) esterová väzba v acylkarnitíne – všeobecná znalosť.",
+            "byAnswer": [
+              "Nie – karnitín sa v organizme syntetizuje.",
+              "Nie – substrátmi sú lyzín a metionín, nie arginín.",
+              "Áno – syntéza vychádza z lyzínu a metionínu.",
+              "Nie – metylové skupiny dodáva S-adenozylmetionín.",
+              "Áno – acylkarnitín je ester.",
+              "Nie – acylkarnitín nie je acylfosfát.",
+              "Nie – lyzín aj metionín sú esenciálne.",
+              "Nie – obsahuje tri metylové skupiny (trimetylamónium)."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "biochem 8 možnosti.pdf",
+          "questionNumber": 249,
+          "page": 25,
+          "answerLabels": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "textbookRefs": [
+            "Turecký I, s. 140–141"
+          ],
+          "keyConfidence": "medium",
+          "reviewNote": "e) esterová väzba v acylkarnitíne – všeobecná znalosť."
+        },
+        "curriculum": {
+          "week": 7
+        }
+      },
+      {
+        "id": "bio8-250",
+        "question": "O substráte reakcie, z ktorého v beta-oxidácii karboxylových kyselín vzniká acetyl-CoA platí:",
+        "answers": [
+          "je to acyl-CoA",
+          "je to β-keto-acyl-CoA",
+          "je to produkt β-hydroxyacyl-CoA dehydrogenázy",
+          "je to produkt β-ketotiolázy",
+          "je substrátom β-ketotiolázy",
+          "reakcia jeho tvorby umožní vznik 3 ATP",
+          "reakcia jeho štiepenia umožní tvorbu 3 ATP",
+          "reakcia jeho štiepenia vyžaduje vodu ako jeden zo substrátov reakcie"
+        ],
+        "correct": [
+          1,
+          2,
+          4
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Acetyl-CoA vzniká tiolytickým štiepením β-ketoacyl-CoA (produkt NAD⁺-dependentnej β-hydroxyacyl-CoA-dehydrogenázy) β-ketotiolázou za vstupu CoA-SH, nie vody. NADH+H⁺ z jeho tvorby dáva podľa skrípt 2,5 ATP (podľa staršieho prepočtu 3 ATP) (Turecký I, s. 142, 144). Poznámka: Konvencia ATP: kľúč podľa Tureckého I (s. 144): NADH+H⁺ = 2,5 ATP, FADH₂ = 1,5 ATP, acetyl-CoA = 10 ATP, kyselina palmitová čistý zisk 106 ATP. Zbierka otázok počíta so starším prepočtom 3 / 2 / 12 ATP (palmitát 129 ATP); možnosti správne iba podľa staršieho prepočtu sú kľúčované ako nesprávne. Ďurfinová (2025, 1. časť) v kapitolách 6, 8 a 9 konkrétne hodnoty ATP na NADH/FADH₂ neuvádza; staršia Seminárna časť (s. 15) používa staršie hodnoty (36–38 ATP z glukózy).",
+            "byAnswer": [
+              "Nie – acyl-CoA je substrátom prvej dehydrogenácie.",
+              "Áno – substrátom tiolázy je β-ketoacyl-CoA.",
+              "Áno – β-ketoacyl-CoA vzniká účinkom β-hydroxyacyl-CoA-dehydrogenázy.",
+              "Nie – produktmi tiolázy sú acetyl-CoA a skrátený acyl-CoA.",
+              "Áno – štiepi ho β-ketotioláza.",
+              "Nie – pri jeho tvorbe vzniká NADH+H⁺ = 2,5 ATP podľa skrípt; 3 ATP platí len podľa staršieho prepočtu.",
+              "Nie – tiolytické štiepenie netvorí redukovaný koenzým.",
+              "Nie – štiepenie je tiolytické, vstupuje CoA-SH, nie voda."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "biochem 8 možnosti.pdf",
+          "questionNumber": 250,
+          "page": 26,
+          "answerLabels": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "textbookRefs": [
+            "Turecký I, s. 142 (obr. 6.9)",
+            "Turecký I, s. 144"
+          ],
+          "keyConfidence": "medium",
+          "reviewNote": "Konvencia ATP: kľúč podľa Tureckého I (s. 144): NADH+H⁺ = 2,5 ATP, FADH₂ = 1,5 ATP, acetyl-CoA = 10 ATP, kyselina palmitová čistý zisk 106 ATP. Zbierka otázok počíta so starším prepočtom 3 / 2 / 12 ATP (palmitát 129 ATP); možnosti správne iba podľa staršieho prepočtu sú kľúčované ako nesprávne. Ďurfinová (2025, 1. časť) v kapitolách 6, 8 a 9 konkrétne hodnoty ATP na NADH/FADH₂ neuvádza; staršia Seminárna časť (s. 15) používa staršie hodnoty (36–38 ATP z glukózy)."
+        },
+        "curriculum": {
+          "week": 7
+        }
+      },
+      {
+        "id": "bio8-289",
+        "question": "Beta-oxidácia vyšších karboxylových kyselín:",
+        "answers": [
+          "je metabolický proces lokalizovaný prednostne do pečene",
+          "je ubikvitárny metabolický proces prebiehajúci vo väčšine buniek ľudského tela",
+          "vyžaduje aeróbne podmienky",
+          "môže prebiehať za anaeróbnych podmienok",
+          "je lokalizovaná v membránach endoplazmatického retikula",
+          "je dôležitým zdrojom energie v bunkách CNS",
+          "je dôležitým zdrojom energie v bunkách myokardu",
+          "býva znížená u pacientov s hyperfunkciou štítnej žľazy"
+        ],
+        "correct": [
+          1,
+          2,
+          6
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "β-oxidácia prebieha v mitochondriách väčšiny buniek, najintenzívnejšie v pečeni, kostrovom a srdcovom svale; neprebieha v erytrocytoch a mozgu. Redukované koenzýmy sa musia reoxidovať v dýchacom reťazci; hormóny štítnej žľazy indukujú CAT I a β-oxidáciu zvyšujú (Turecký I, s. 139, 144–145) Poznámka: Možnosť c je hodnotená ako správna z väzby na dýchací reťazec (všeobecná znalosť); učebnica explicitne „aeróbne podmienky“ neuvádza.",
+            "byAnswer": [
+              "Nie – prebieha vo väčšine buniek s mitochondriami, nielen v pečeni.",
+              "Áno – prebieha vo väčšine buniek, ktoré majú mitochondrie.",
+              "Áno – FADH₂ a NADH sa reoxidujú len v dýchacom reťazci (kyslík).",
+              "Nie – bez kyslíka sa koenzýmy nereoxidujú a proces sa zastaví.",
+              "Nie – β-oxidácia je lokalizovaná v mitochondriách.",
+              "Nie – v mozgu β-oxidácia neprebieha (VKK neprechádzajú hematoencefalickou bariérou).",
+              "Áno – srdcový sval je miestom intenzívnej β-oxidácie.",
+              "Nie – hormóny štítnej žľazy indukujú CAT I a β-oxidáciu zvyšujú."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "biochem 8 možnosti.pdf",
+          "questionNumber": 289,
+          "page": 30,
+          "answerLabels": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "textbookRefs": [
+            "Turecký I, s. 139, 144–145 (6.2.1.1)"
+          ],
+          "keyConfidence": "medium",
+          "reviewNote": "Možnosť c je hodnotená ako správna z väzby na dýchací reťazec (všeobecná znalosť); učebnica explicitne „aeróbne podmienky“ neuvádza."
+        },
+        "curriculum": {
+          "week": 7
+        }
+      },
+      {
+        "id": "bio8-290",
+        "question": "Karnitín:",
+        "answers": [
+          "je krátky peptid potrebný pre transport vyšších karboxylových kyselín",
+          "je nevyhnutný pre oxidáciu vyšších karboxylových kyselín v procese beta-oxidácie",
+          "pri jeho biosyntéze je potrebný cysteín",
+          "pri jeho biosyntéze je potrebný metionín",
+          "je rozpustný vo vode",
+          "zúčastňuje sa na syntéze ketolátok",
+          "nachádza sa len v pečeni",
+          "je súčasťou mechanizmu člnkov pri prenose redukovaných koenzýmov do mitochondrie"
+        ],
+        "correct": [
+          1,
+          3,
+          4
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Karnitín (3-hydroxy-4-N-trimetylaminomaslová kyselina) vzniká z lyzínu a metionínu (S-adenozylmetionín) v pečeni a obličkách a prenáša acyly cez vnútornú mitochondriovú membránu, preto je nevyhnutný pre β-oxidáciu VKK (Turecký I, s. 140–141) Poznámka: Možnosť e (rozpustnosť vo vode) podľa všeobecnej znalosti. Možnosť f: karnitín sa na ketogenéze podieľa len nepriamo (prísun VKK do mitochondrií) – hodnotené ako nesprávne, overiť zámer.",
+            "byAnswer": [
+              "Nie – nie je peptid, je derivát kyseliny maslovej (z lyzínu).",
+              "Áno – bez karnitínu sa acyl-CoA nedostane do matrix mitochondrie.",
+              "Nie – substrátmi sú lyzín a metionín, nie cysteín.",
+              "Áno – metionín (SAM) je donorom metylových skupín.",
+              "Áno – je to malá polárna (zwitteriónová) molekula rozpustná vo vode.",
+              "Nie – priamo sa na syntéze ketolátok nezúčastňuje, len umožňuje vstup VKK do mitochondrií.",
+              "Nie – tvorí sa v pečeni a obličkách, využíva sa najmä vo svaloch a myokarde.",
+              "Nie – redukované koenzýmy prenášajú malát-aspartátový a glycerolfosfátový člnok."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "biochem 8 možnosti.pdf",
+          "questionNumber": 290,
+          "page": 30,
+          "answerLabels": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "textbookRefs": [
+            "Turecký I, s. 140–141 (obr. 6.7, 6.8)"
+          ],
+          "keyConfidence": "medium",
+          "reviewNote": "Možnosť e (rozpustnosť vo vode) podľa všeobecnej znalosti. Možnosť f: karnitín sa na ketogenéze podieľa len nepriamo (prísun VKK do mitochondrií) – hodnotené ako nesprávne, overiť zámer."
+        },
+        "curriculum": {
+          "week": 7
+        }
+      },
+      {
+        "id": "bio8-291",
+        "question": "Beta-oxidácia vyšších karboxylových kyselín:",
+        "answers": [
+          "je aktivovaná vplyvom glukokortikoidov",
+          "vyžaduje fungujúcu terminálnu oxidáciu",
+          "je narušená pri rozpojení terminálnej oxidácie a oxidačnej fosforylácie",
+          "je v svale obmedzená kvôli nízkej aktivite lipoproteínovej lipázy",
+          "vo svale prebieha hlavne pri kratších fyzických výkonoch vyššej intenzity",
+          "sa zintenzívňuje u športovcov vykonávajúcich vytrvalostné športy",
+          "sa zintenzívňuje u športovcov vykonávajúcich rýchlostné športy",
+          "v myokarde predstavuje minoritný zdroj energie"
+        ],
+        "correct": [
+          0,
+          1,
+          5
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "β-oxidácia potrebuje reoxidáciu FADH₂ a NADH v dýchacom reťazci; je hlavným zdrojom energie myokardu a svalu pri dlhodobej (vytrvalostnej) záťaži. Glukokortikoidy (ako aktivátory HSL) zvyšujú mobilizáciu a odbúranie TAG (Turecký I, s. 144, 202) ⚠ Na overenie u vyučujúceho: Možnosti a, c, d, e, f, g učebnica priamo nerieši (fyziológia záťaže, rozpojenie). Možnosť a: Turecký I uvádza glukokortikoidy ako aktivátory HSL a odbúrania TAG, nie priamo β-oxidácie – overiť. Kľúč je založený prevažne na všeobecnej znalosti.",
+            "byAnswer": [
+              "Áno – glukokortikoidy aktivujú HSL a zvyšujú odbúranie TAG, tým aj ponuku VKK na β-oxidáciu.",
+              "Áno – FADH₂ a NADH sa musia reoxidovať v dýchacom reťazci.",
+              "Nie – rozpojenie zastaví tvorbu ATP, ale reoxidácia koenzýmov (a teda β-oxidácia) pokračuje.",
+              "Nie – sval má LPL a VKK z lipoproteínov využíva.",
+              "Nie – pri krátkych intenzívnych výkonoch prevažuje anaeróbna glykolýza.",
+              "Áno – pri dlhodobej aeróbnej záťaži sú VKK hlavným palivom.",
+              "Nie – rýchlostné športy využívajú hlavne glukózu a kreatínfosfát.",
+              "Nie – v myokarde je β-oxidácia hlavným zdrojom energie."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "biochem 8 možnosti.pdf",
+          "questionNumber": 291,
+          "page": 30,
+          "answerLabels": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "textbookRefs": [
+            "Turecký I, s. 144–145 (6.2.1.1)",
+            "Turecký I, s. 202 (6.9.2, 6.10)"
+          ],
+          "keyConfidence": "low",
+          "reviewNote": "Možnosti a, c, d, e, f, g učebnica priamo nerieši (fyziológia záťaže, rozpojenie). Možnosť a: Turecký I uvádza glukokortikoidy ako aktivátory HSL a odbúrania TAG, nie priamo β-oxidácie – overiť. Kľúč je založený prevažne na všeobecnej znalosti."
+        },
+        "curriculum": {
+          "week": 7
+        }
+      },
+      {
+        "id": "bio8-296",
+        "question": "Proces beta-oxidácie vyšších karboxylových kyselín:",
+        "answers": [
+          "prebieha intenzívnejšie pri zvýšenej plazmatickej hladine tyroxínu",
+          "prebieha intenzívnejšie pri zvýšenej plazmatickej hladine rastového hormónu",
+          "prebieha intenzívnejšie pri zvýšenej plazmatickej hladine inzulínu",
+          "vyžaduje dostatočné množstvo redukovaného koenzýmu FAD",
+          "je schopný metabolizovať len vyššie karboxylové kyseliny s párnym počtom uhlíkov",
+          "zahŕňa reakciu tioklastického štiepenia reťazca vyššej karboxylovej kyseliny",
+          "môže produkovať propionyl-CoA",
+          "pre svoj priebeh vyžaduje vitamín B₁₂"
+        ],
+        "correct": [
+          0,
+          1,
+          5,
+          6
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "β-oxidáciu zintenzívňujú hormóny štítnej žľazy (indukcia CAT I) a rastový hormón, inzulín ju tlmí; cyklus končí tioklastickým štiepením, vyžaduje oxidovaný FAD a pri nepárnych VKK vzniká propionyl-CoA, ktorého ďalšia premena (nie β-oxidácia) vyžaduje B₁₂ (Turecký I, s. 139, 144–145, 202)",
+            "byAnswer": [
+              "Áno – hormóny štítnej žľazy indukujú CAT I.",
+              "Áno – rastový hormón zvyšuje oxidáciu VKK.",
+              "Nie – inzulín β-oxidáciu tlmí (malonyl-CoA inhibuje CAT I).",
+              "Nie – potrebný je oxidovaný FAD, redukovaný FADH₂ je produktom.",
+              "Nie – odbúrava aj VKK s nepárnym počtom uhlíkov.",
+              "Áno – posledným krokom je tioklastické štiepenie β-ketotiolázou.",
+              "Áno – z VKK s nepárnym počtom uhlíkov vzniká propionyl-CoA.",
+              "Nie – B₁₂ treba až na premenu metylmalonyl-CoA na sukcinyl-CoA."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "biochem 8 možnosti.pdf",
+          "questionNumber": 296,
+          "page": 30,
+          "answerLabels": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "textbookRefs": [
+            "Turecký I, s. 139, 144–145 (6.2.1.1)",
+            "Turecký I, s. 202 (6.10)"
+          ],
+          "keyConfidence": "high"
+        },
+        "curriculum": {
+          "week": 7
+        }
+      },
+      {
+        "id": "bio8-511",
+        "question": "AcetylCoA:",
+        "answers": [
+          "predstavuje aktívnu formu acetoacetátu",
+          "je spoločným intermediátom metabolizmu základných živín",
+          "jeho utilizáciou sa tvorí len nepatrné množstvo energie",
+          "sa v mitochondriách zúčastňuje so sukcinylCoA syntézy karboxylových kyselín",
+          "môže vznikať z viacerých zdrojov",
+          "vstupuje aj do Krebsovho-Henseleitovho cyklu reakciou s karbamoylfosfátom",
+          "v cytozole vzniká z karboxylových kyselín aj za anaeróbnych podmienok",
+          "tvorí sa z ketogénnych aminokyselín priamo ich metabolizovaním"
+        ],
+        "correct": [
+          1,
+          4,
+          7
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Acetyl-CoA je aktívna forma kyseliny octovej a spoločný medziprodukt metabolizmu cukrov, tukov aj aminokyselín; vzniká z viacerých zdrojov, z ketogénnych aminokyselín priamo. β-oxidácia prebieha v mitochondriách a vyžaduje kyslík. (Turecký I, s. 204–206)",
+            "byAnswer": [
+              "Nie – acetyl-CoA je aktívny acetát, aktívnou formou acetoacetátu je acetoacetyl-CoA.",
+              "Áno – je spoločným intermediátom metabolizmu cukrov, tukov a aminokyselín.",
+              "Nie – jeho oxidáciou v Krebsovom cykle získava organizmus hlavnú časť energie.",
+              "Nie – VKK sa syntetizujú v cytozole z acetyl-CoA a malonyl-CoA; sukcinyl-CoA sa na tom nepodieľa.",
+              "Áno – vzniká z glukózy (pyruvátu), z VKK, glycerolu aj z aminokyselín.",
+              "Nie – s karbamoylfosfátom reaguje ornitín, nie acetyl-CoA.",
+              "Nie – β-oxidácia VKK prebieha v mitochondriách a je podmienená prítomnosťou kyslíka.",
+              "Áno – ketogénne aminokyseliny sa menia na acetyl-CoA priamo ich metabolizovaním."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "biochem 8 možnosti.pdf",
+          "questionNumber": 511,
+          "page": 53,
+          "answerLabels": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "textbookRefs": [
+            "Turecký I, s. 204–206 (7.1)"
+          ],
+          "keyConfidence": "high"
+        },
+        "curriculum": {
+          "week": 7
+        }
+      },
+      {
+        "id": "bio8-512",
+        "question": "AcetoacetylCoA-tioláza:",
+        "answers": [
+          "katalyzuje vznik aktívneho acetátu z acetoacetylCoA pri extrahepatálnej utilizácii ketolátok",
+          "je aktivita zúčastňujúca sa syntézy acetylCoA počas biosyntézy cholesterolu",
+          "jej absencia je príčinou toho, že utilizácia ketolátok v pečeni neprebieha",
+          "je zodpovedná za prenos karboxylových kyselín z cytozolu do mitochondrie",
+          "zabezpečuje priamu premenu acetoacetylCoA na kyselinu mevalónovú",
+          "v priebehu beta-oxidácie štiepi ketoacylCoA",
+          "je súčasťou pyruvátdehydrogenázového komplexu",
+          "pri syntéze ketolátok v pečeni katalyzuje tvorbu glutarylCoA"
+        ],
+        "correct": [
+          0
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Acetoacetyl-CoA-tioláza štiepi pri ketolýze acetoacetyl-CoA na 2 acetyl-CoA. Pečeň ketolátky neutilizuje pre chýbajúcu CoA-transferázu, tiolázu má. (Turecký I, s. 211–213) ⚠ Na overenie u vyučujúceho: Možnosť f: v β-oxidácii štiepi 3-ketoacyl-CoA β-ketotioláza (Turecký s. 142); posledný cyklus β-oxidácie štiepi aj acetoacetyl-CoA, takže autor mohol f považovať za správnu. Možnosť b je nejednoznačne formulovaná (tioláza sa podieľa na syntéze cholesterolu, ale acetyl-CoA netvorí). Kľúč overiť u vyučujúceho.",
+            "byAnswer": [
+              "Áno – pri extrahepatálnej utilizácii ketolátok štiepi acetoacetyl-CoA na 2 acetyl-CoA.",
+              "Nie – pri syntéze cholesterolu tioláza acetyl-CoA spotrebúva (kondenzuje 2 acetyl-CoA), netvorí ho.",
+              "Nie – pečeň má vysokú aktivitu tiolázy; ketolátky neutilizuje pre chýbajúcu sukcinyl-CoA-transferázu.",
+              "Nie – prenos VKK do mitochondrie zabezpečuje karnitínový systém.",
+              "Nie – z acetoacetyl-CoA vzniká najprv HMG-CoA a až HMG-CoA-reduktáza tvorí mevalonát.",
+              "Nie – v β-oxidácii štiepi 3-ketoacyl-CoA acetyl-CoA-acetyltransferáza (β-ketotioláza), uvádzaná ako samostatný enzým.",
+              "Nie – PDH komplex tvoria pyruvátdehydrogenáza, dihydrolipoyltransacetyláza a dihydrolipoyldehydrogenáza.",
+              "Nie – v pečeni tvorí acetoacetyl-CoA; HMG-CoA (hydroxymetylglutaryl-CoA) tvorí HMG-CoA-syntáza."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "biochem 8 možnosti.pdf",
+          "questionNumber": 512,
+          "page": 53,
+          "answerLabels": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "textbookRefs": [
+            "Turecký I, s. 211–213 (7.3)",
+            "Turecký I, s. 142 (6.2.1.1)"
+          ],
+          "keyConfidence": "low",
+          "reviewNote": "Možnosť f: v β-oxidácii štiepi 3-ketoacyl-CoA β-ketotioláza (Turecký s. 142); posledný cyklus β-oxidácie štiepi aj acetoacetyl-CoA, takže autor mohol f považovať za správnu. Možnosť b je nejednoznačne formulovaná (tioláza sa podieľa na syntéze cholesterolu, ale acetyl-CoA netvorí). Kľúč overiť u vyučujúceho."
+        },
+        "curriculum": {
+          "week": 7
+        }
+      },
+      {
+        "id": "bio8-513",
+        "question": "K metabolickým možnostiam utilizácie acetylCoA patria:",
+        "answers": [
+          "syntéza látok ketónovej povahy v mitochondriách pečene",
+          "reakčný mechanizmus de novo tvorby purínových nukleotidov",
+          "syntéza VKK stimulovaná inzulínom",
+          "biosyntéza hlavného mediátora sympatika",
+          "reakcia s intermediátom vzniknutým oxidáciou malátu",
+          "tvorba hydroxymetylglutarylCoA pri syntéze kyseliny mevalónovej",
+          "vznik cholinergného mediátora za katalýzy transferázy",
+          "biosyntéza cholesterolu"
+        ],
+        "correct": [
+          0,
+          2,
+          4,
+          5,
+          6,
+          7
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Acetyl-CoA sa využíva v Krebsovom cykle (kondenzácia s oxalacetátom), na syntézu ketolátok, VKK, cholesterolu (cez HMG-CoA) a na transacetylácie, napr. tvorbu acetylcholínu. (Turecký I, s. 204–205; Ďurfinová I, s. 56)",
+            "byAnswer": [
+              "Áno – v mitochondriách pečene vznikajú z acetyl-CoA ketolátky.",
+              "Nie – na syntézu purínov sa využívajú glycín, glutamín, aspartát, CO₂ a THF, nie acetyl-CoA.",
+              "Áno – inzulín aktivuje ATP-citrátlyázu a acetyl-CoA-karboxylázu, a tým syntézu VKK.",
+              "Nie – noradrenalín vzniká z tyrozínu bez účasti acetyl-CoA.",
+              "Áno – oxidáciou malátu vzniká oxalacetát, ktorý s acetyl-CoA tvorí citrát.",
+              "Áno – acetoacetyl-CoA a acetyl-CoA tvoria HMG-CoA, prekurzor mevalonátu.",
+              "Áno – acetylcholín vzniká z cholínu a acetyl-CoA účinkom cholínacetyltransferázy.",
+              "Áno – cholesterol sa syntetizuje z acetyl-CoA."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "biochem 8 možnosti.pdf",
+          "questionNumber": 513,
+          "page": 53,
+          "answerLabels": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "textbookRefs": [
+            "Turecký I, s. 204–205 (7.1)",
+            "Ďurfinová I, s. 56 (obr. 8.1)"
+          ],
+          "keyConfidence": "high"
+        },
+        "curriculum": {
+          "week": 7
+        }
+      },
+      {
+        "id": "bio8-514",
+        "question": "Ketogenéza:",
+        "answers": [
+          "je proces syntézy ketolátok v mitochondriách hepatocytov",
+          "ako výsledný produkt využíva betahydroxybetametylsukcinylCoA",
+          "prebieha výlučne za patologických podmienok",
+          "v jej priebehu dochádza aj k uvoľneniu voľného CoA",
+          "nemá výraznejší vplyv na acidobázickú homeostázu",
+          "je stimulovaná hormónom aktivujúcim HSL v adipocytoch",
+          "enzým jantarylCoA-transferáza je jej dôležitou súčasťou",
+          "prebieha najmä pri non-inzulíndependentnom diabete"
+        ],
+        "correct": [
+          0,
+          3,
+          5
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Ketogenéza prebieha v mitochondriách pečene z acetyl-CoA cez acetoacetyl-CoA a HMG-CoA; uvoľňuje sa pri nej CoA. Stimuluje ju glukagón, ktorý aktivuje aj HSL; hromadenie ketolátok vedie k acidóze. (Turecký I, s. 211–215) Poznámka: Možnosť h: Turecký (s. 214) uvádza zníženú citlivosť na inzulín pri DM 2. typu ako jednu z príčin; tvrdenie „najmä pri NIDDM“ hodnotené ako nesprávne podľa všeobecných znalostí (ketoacidóza je typická pre DM 1. typu).",
+            "byAnswer": [
+              "Áno – enzýmy syntézy ketolátok sú v mitochondriách pečene.",
+              "Nie – medziproduktom je β-hydroxy-β-metylglutaryl-CoA (HMG-CoA), nie sukcinyl-derivát.",
+              "Nie – ketolátky vznikajú aj fyziologicky (hladovanie, dlhá práca).",
+              "Áno – pri tiolázovej, HMG-CoA-syntázovej aj lyázovej reakcii sa uvoľňuje CoA, ktorý pečeň potrebuje na aktiváciu VKK.",
+              "Nie – nahromadené ketokyseliny vyvolávajú metabolickú acidózu.",
+              "Áno – glukagón aktivuje HSL v adipocytoch aj ketogenézu v pečeni.",
+              "Nie – sukcinyl-CoA-transferáza patrí k ketolýze v extrahepatálnych tkanivách, pečeň ju nemá.",
+              "Nie – výrazná ketogenéza (ketoacidóza) je typická najmä pre inzulíndependentný diabetes (1. typu) a hladovanie."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "biochem 8 možnosti.pdf",
+          "questionNumber": 514,
+          "page": 53,
+          "answerLabels": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "textbookRefs": [
+            "Turecký I, s. 211–215 (7.3)",
+            "Ďurfinová I, s. 57"
+          ],
+          "keyConfidence": "medium",
+          "reviewNote": "Možnosť h: Turecký (s. 214) uvádza zníženú citlivosť na inzulín pri DM 2. typu ako jednu z príčin; tvrdenie „najmä pri NIDDM“ hodnotené ako nesprávne podľa všeobecných znalostí (ketoacidóza je typická pre DM 1. typu)."
+        },
+        "curriculum": {
+          "week": 7
+        }
+      },
+      {
+        "id": "bio8-515",
+        "question": "Tioklastické štiepenie:",
+        "answers": [
+          "prebieha za katalýzy enzýmu betaketotiolázy",
+          "v jeho priebehu dochádza k uvoľneniu koenzýmu A",
+          "je proces, pri ktorom z ketoacylCoA vzniká aktívny acetát a acylCoA",
+          "vyžaduje prítomnosť HS-CoA",
+          "umožňuje premenu acetoacetylCoA na dve molekuly látky vstupujúcej do KC",
+          "participuje v oxidácii karboxylových kyselín v mitochondriách",
+          "je v procese utilizácie ketolátok zabezpečené acetoacetylCoA-tiolázou",
+          "vyžaduje prítomnosť aktívneho acetátu"
+        ],
+        "correct": [
+          0,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Tioklastické štiepenie je posledný krok cyklu β-oxidácie: β-ketotioláza za vstupu HS-CoA štiepi 3-ketoacyl-CoA na acetyl-CoA a acyl-CoA kratší o 2 uhlíky. Pri ketolýze tak acetoacetyl-CoA-tioláza tvorí 2 acetyl-CoA. (Turecký I, s. 142, 212)",
+            "byAnswer": [
+              "Áno – reakciu katalyzuje β-ketotioláza (acetyl-CoA-acetyltransferáza).",
+              "Nie – koenzým A do reakcie vstupuje, neuvoľňuje sa.",
+              "Áno – z 3-ketoacyl-CoA vzniká acetyl-CoA a acyl-CoA kratší o 2 uhlíky.",
+              "Áno – HS-CoA je substrátom reakcie.",
+              "Áno – acetoacetyl-CoA sa štiepi na 2 acetyl-CoA, ktoré vstupujú do Krebsovho cyklu.",
+              "Áno – je to záverečná reakcia každého cyklu β-oxidácie v mitochondriách.",
+              "Áno – pri ketolýze štiepi acetoacetyl-CoA acetoacetyl-CoA-tioláza.",
+              "Nie – acetyl-CoA je produktom, nie substrátom tioklastického štiepenia."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "biochem 8 možnosti.pdf",
+          "questionNumber": 515,
+          "page": 53,
+          "answerLabels": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "textbookRefs": [
+            "Turecký I, s. 142 (6.2.1.1)",
+            "Turecký I, s. 212 (7.3)"
+          ],
+          "keyConfidence": "high"
+        },
+        "curriculum": {
+          "week": 7
+        }
+      },
+      {
+        "id": "bio8-516",
+        "question": "Malonyl CoA:",
+        "answers": [
+          "môže vznikať z aktívnej kyseliny octovej aktivitou karboxylázy",
+          "moduluje aktivitu acylkarnitíntransferázy",
+          "v stave dostatočnej výživy stimuluje tvorbu ketolátok",
+          "v regulačnom mechanizme tvorby ketolátok nemá význam",
+          "pri nedostatku glukózy je jeho hladina znížená",
+          "ovplyvňuje transport acylCoA do mitochondrie hepatocytu",
+          "reakcia jeho tvorby vyžaduje aktívnu formu biotínu",
+          "spája metabolizmus sacharidov so syntézou karboxylových kyselín"
+        ],
+        "correct": [
+          0,
+          1,
+          4,
+          5,
+          6,
+          7
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Malonyl-CoA vzniká karboxyláciou acetyl-CoA acetyl-CoA-karboxylázou s biotínom. Inhibuje karnitín-acyltransferázu I, a tým vstup VKK do mitochondrií a ketogenézu; pri nedostatku glukózy a inzulínu jeho hladina klesá. (Turecký I, s. 150–151, 158, 214) Poznámka: Možnosť h je formulovaná všeobecne; ako správna hodnotená preto, že tvorba malonyl-CoA je prvý krok premeny glukózy na VKK (Turecký s. 150, 204). Overiť zámer autora.",
+            "byAnswer": [
+              "Áno – vzniká karboxyláciou acetyl-CoA acetyl-CoA-karboxylázou.",
+              "Áno – inhibuje karnitín-acyltransferázu I.",
+              "Nie – v sýtom stave ketogenézu brzdí, lebo blokuje vstup VKK do mitochondrií.",
+              "Nie – je kľúčovým regulátorom ketogenézy cez karnitín-acyltransferázu I.",
+              "Áno – pri nedostatku glukózy (a inzulínu) sa malonyl-CoA v hepatocytoch tvorí málo.",
+              "Áno – inhibíciou CAT I bráni prenosu acyl-CoA do mitochondrie.",
+              "Áno – koenzýmom acetyl-CoA-karboxylázy je biotín (karboxybiotín).",
+              "Áno – z acetyl-CoA pochádzajúceho z glukózy vzniká malonyl-CoA, prvý medziprodukt syntézy VKK."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "biochem 8 možnosti.pdf",
+          "questionNumber": 516,
+          "page": 53,
+          "answerLabels": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "textbookRefs": [
+            "Turecký I, s. 150–151 (6.2.2.3)",
+            "Turecký I, s. 158 (6.2.2.7)",
+            "Turecký I, s. 214 (7.3.2)"
+          ],
+          "keyConfidence": "medium",
+          "reviewNote": "Možnosť h je formulovaná všeobecne; ako správna hodnotená preto, že tvorba malonyl-CoA je prvý krok premeny glukózy na VKK (Turecký s. 150, 204). Overiť zámer autora."
+        },
+        "curriculum": {
+          "week": 7
+        }
+      },
+      {
+        "id": "bio8-517",
+        "question": "Enzým hydroxybutyrátdehydrogenáza:",
+        "answers": [
+          "katalyzuje premenu intermediátu vzniknutého z betahydroxybetametylglutarylCoA po odštiepení aktívneho acetylu",
+          "je aktivita dependentná na koenzýme obsahujúcom izoaloxazínovú štruktúru",
+          "má aktivitu enzýmu LD 1,2",
+          "patrí medzi oxidoredukčné enzýmy",
+          "sa zúčastňuje mitochondriálnej ketogenézy",
+          "zabezpečuje extrahepatálnu oxidáciu betahydroxybutyrátu na acetoacetát",
+          "môžeme ho zaradiť medzi enzýmy s krátkym polčasom eliminácie z plazmy",
+          "zúčastňuje sa procesu utilizácie látok ketónovej povahy"
+        ],
+        "correct": [
+          0,
+          3,
+          4,
+          5,
+          7
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "β-hydroxybutyrátdehydrogenáza (koenzým NADH + H⁺/NAD⁺) redukuje v pečeni acetoacetát vzniknutý z HMG-CoA na β-hydroxybutyrát. Extrahepatálne katalyzuje spätnú oxidáciu β-hydroxybutyrátu na acetoacetát. (Turecký I, s. 211–212; Ďurfinová I, s. 56–57) ⚠ Na overenie u vyučujúceho: Otázka mieša β-hydroxybutyrátdehydrogenázu ketolátok a klinické stanovenie „HBD“ (α-hydroxybutyrátdehydrogenázová aktivita = izoenzýmy LD1 a LD2, dlhý polčas, marker infarktu). Ak autor myslel klinickú HBD, možnosť c je správna a g nesprávna. Možnosti c a g sa v Tureckom I ani v Ďurfinovej I (ch. 8) neoverili. Kľúč overiť u vyučujúceho.",
+            "byAnswer": [
+              "Áno – redukuje acetoacetát, ktorý vzniká z HMG-CoA po odštiepení acetyl-CoA.",
+              "Nie – koenzýmom je NAD⁺/NADH (nikotínamid), izoaloxazín obsahuje FAD/FMN.",
+              "Nie – β-HBD ketolátok nie je izoenzým LD; aktivitu LD1,2 meria klinické stanovenie „α-HBD“ (pozri poznámku).",
+              "Áno – je to dehydrogenáza, teda oxidoreduktáza.",
+              "Áno – v mitochondriách pečene tvorí β-hydroxybutyrát.",
+              "Áno – v extrahepatálnych tkanivách oxiduje β-hydroxybutyrát na acetoacetát.",
+              "Nie – tvrdenie nemá oporu v učebnici; izoenzýmy LD1,2 (klinická „HBD“) majú naopak dlhý polčas.",
+              "Áno – prvý krok ketolýzy je oxidácia β-hydroxybutyrátu touto dehydrogenázou."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "biochem 8 možnosti.pdf",
+          "questionNumber": 517,
+          "page": 53,
+          "answerLabels": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "textbookRefs": [
+            "Turecký I, s. 211–212 (7.3)",
+            "Ďurfinová I, s. 56–57"
+          ],
+          "keyConfidence": "low",
+          "reviewNote": "Otázka mieša β-hydroxybutyrátdehydrogenázu ketolátok a klinické stanovenie „HBD“ (α-hydroxybutyrátdehydrogenázová aktivita = izoenzýmy LD1 a LD2, dlhý polčas, marker infarktu). Ak autor myslel klinickú HBD, možnosť c je správna a g nesprávna. Možnosti c a g sa v Tureckom I ani v Ďurfinovej I (ch. 8) neoverili. Kľúč overiť u vyučujúceho."
+        },
+        "curriculum": {
+          "week": 7
+        }
+      },
+      {
+        "id": "bio8-518",
+        "question": "AcetoacetylCoA:",
+        "answers": [
+          "je súčasťou priebehu ketogenézy",
+          "participuje v procese extrahepatálnej utilizácie ketolátok",
+          "je produktom syntetickej reakcie dvoch molekúl látky s tioesterovou makroergickou väzbou",
+          "obsahuje koenzým Q viazaný na acetylový radikál",
+          "aktivitou jantarylCoA-transferázy vzniká z kyseliny acetoctovej a sukcinylCoA",
+          "pri syntéze ketolátok v mitochondrii sa mení na betahydroxybetametylglutarylCoA",
+          "predstavuje substrát pre tiolázu, pričom sa tioklastickým štiepením mení na dve molekuly aktívneho acetátu",
+          "sukcinylCoA-transferáza je enzým jeho tvorby v ketogenéze"
+        ],
+        "correct": [
+          0,
+          1,
+          2,
+          4,
+          5,
+          6
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Acetoacetyl-CoA vzniká v ketogenéze kondenzáciou 2 acetyl-CoA a s ďalším acetyl-CoA tvorí HMG-CoA. Pri ketolýze vzniká z acetoacetátu a sukcinyl-CoA CoA-transferázou a tioláza ho štiepi na 2 acetyl-CoA. (Turecký I, s. 211–212)",
+            "byAnswer": [
+              "Áno – je prvým medziproduktom ketogenézy.",
+              "Áno – pri ketolýze vzniká z acetoacetátu a štiepi sa na 2 acetyl-CoA.",
+              "Áno – vzniká kondenzáciou dvoch molekúl acetyl-CoA, ktoré majú tioesterovú väzbu.",
+              "Nie – obsahuje koenzým A, nie koenzým Q.",
+              "Áno – sukcinyl-CoA-acetoacetyl-CoA-transferáza prenáša CoA zo sukcinyl-CoA na acetoacetát.",
+              "Áno – HMG-CoA-syntáza ho s acetyl-CoA mení na HMG-CoA.",
+              "Áno – acetoacetyl-CoA-tioláza ho štiepi na 2 acetyl-CoA.",
+              "Nie – sukcinyl-CoA-transferáza patrí k ketolýze; v pečeni chýba."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "biochem 8 možnosti.pdf",
+          "questionNumber": 518,
+          "page": 53,
+          "answerLabels": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "textbookRefs": [
+            "Turecký I, s. 211–212 (7.3)"
+          ],
+          "keyConfidence": "high"
+        },
+        "curriculum": {
+          "week": 7
+        }
+      },
+      {
+        "id": "bio8-519",
+        "question": "Na aktivácii tvorby ketolátok sa podieľa:",
+        "answers": [
+          "zvýšená lipolýza v adipocytoch tukového tkaniva aktivovaná glukagónom",
+          "transport aktívneho acetátu do pečene",
+          "premena acetoacetátu na acetylCoA aktivitou sukcinylCoA-transferázy",
+          "aktivácia hormónsenzitívnej lipázy inzulínom",
+          "beta-oxidácia karboxylových kyselín po ich vstupe do cytozolu hepatocytu",
+          "zvýšená hladina intracelulárnej glukózy pri diabete",
+          "defosforylácia hormónsenzitívnej lipázy, vedúca k jej stimulácii",
+          "oxidácia karboxylových kyselín po ich transporte do mitochondrie hepatocytov"
+        ],
+        "correct": [
+          0,
+          7
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Ketogenézu aktivuje glukagónom stimulovaná lipolýza (HSL), prísun VKK do pečene a ich β-oxidácia v mitochondriách hepatocytov. Inzulín HSL inhibuje. (Turecký I, s. 213–214)",
+            "byAnswer": [
+              "Áno – glukagón aktivuje HSL, uvoľnené VKK sú substrátom pre ketogenézu.",
+              "Nie – do pečene sa krvou transportujú VKK viazané na albumín, nie acetyl-CoA.",
+              "Nie – sukcinyl-CoA-transferáza aktivuje acetoacetát pri ketolýze a tvorí acetoacetyl-CoA, nie acetyl-CoA.",
+              "Nie – inzulín hormónsenzitívnu lipázu inhibuje.",
+              "Nie – β-oxidácia prebieha v mitochondriách, nie v cytozole.",
+              "Nie – pri diabete je v bunkách naopak nedostatok glukózy.",
+              "Nie – HSL sa aktivuje fosforyláciou proteínkinázou A.",
+              "Áno – β-oxidácia v mitochondriách hepatocytov dodáva acetyl-CoA pre ketogenézu."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "biochem 8 možnosti.pdf",
+          "questionNumber": 519,
+          "page": 53,
+          "answerLabels": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "textbookRefs": [
+            "Turecký I, s. 209, 213–214 (7.2, 7.3.2)"
+          ],
+          "keyConfidence": "high"
+        },
+        "curriculum": {
+          "week": 7
+        }
+      },
+      {
+        "id": "bio8-520",
+        "question": "JantarylCoA-transferáza:",
+        "answers": [
+          "sa zúčastňuje tvorby jantarylCoA z metylmalonylCoA",
+          "patrí medzi dôležité aktivity ketogenézy v pečeni",
+          "katalyzuje premenu acetoacetátu na acetoacetylCoA v extrahepatálnych tkanivách",
+          "v reakčnom mechanizme KC premieňa sukcinylCoA na sukcinát",
+          "nachádza sa najmä v hepatocytoch",
+          "v ureogenéze syntetizuje arginínjantarát",
+          "pri tvorbe acetoacetátu z acetoacetylCoA vyžaduje prítomnosť vitamínu B12",
+          "jej prítomnosť v pečeni je príčinou toho, že tam prebieha utilizácia ketolátok"
+        ],
+        "correct": [
+          2
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Sukcinyl-CoA (jantaryl-CoA)-transferáza aktivuje v extrahepatálnych tkanivách acetoacetát na acetoacetyl-CoA prenosom CoA zo sukcinyl-CoA. Pečeň ju nemá, preto ketolátky neutilizuje. (Turecký I, s. 212–213)",
+            "byAnswer": [
+              "Nie – metylmalonyl-CoA sa mení na sukcinyl-CoA metylmalonyl-CoA-mutázou (B12).",
+              "Nie – patrí ku ketolýze; v pečeni je jej aktivita zanedbateľná.",
+              "Áno – v extrahepatálnych tkanivách aktivuje acetoacetát na acetoacetyl-CoA.",
+              "Nie – v Krebsovom cykle mení sukcinyl-CoA na sukcinát sukcinyl-CoA-syntetáza (tiokináza).",
+              "Nie – nachádza sa v extrahepatálnych tkanivách (srdce, sval, obličky), nie v pečeni.",
+              "Nie – argininosukcinát tvorí argininosukcinátsyntetáza.",
+              "Nie – acetoacetát v pečeni vzniká HMG-CoA-lyázou; B12 sa tu neuplatňuje.",
+              "Nie – pečeň ju nemá, a preto ketolátky neutilizuje."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "biochem 8 možnosti.pdf",
+          "questionNumber": 520,
+          "page": 53,
+          "answerLabels": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "textbookRefs": [
+            "Turecký I, s. 212–213 (7.3, tab. 7.3)"
+          ],
+          "keyConfidence": "high"
+        },
+        "curriculum": {
+          "week": 7
+        }
+      },
+      {
+        "id": "bio8-521",
+        "question": "Acetylkoenzým A sa zapája do:",
+        "answers": [
+          "systému tvorby energie v organizme",
+          "biosyntézy tetrapyrolov, reakciou s aktívnym glycínom",
+          "konjugačných reakcií biotransformácie xenobiotík",
+          "syntézy neuromediátora parasympatického vegetatívneho nervového systému",
+          "ketogenézy v pečeni",
+          "tvorby cholesterolu",
+          "reakčného mechanizmu vzniku lipofilného vitamínu regulujúceho kalcémiu",
+          "vzniku pyrimidínových nukleotidov cestou de novo"
+        ],
+        "correct": [
+          0,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Acetyl-CoA sa oxiduje v Krebsovom cykle, slúži na syntézu ketolátok, VKK a cholesterolu (z neho steroidov, vitamínu D a žlčových kyselín) a na transacetylácie: acetylcholín, biotransformácia (acetylácia). (Ďurfinová I, s. 56, obr. 8.1; Turecký I, s. 204–205) Poznámka: Možnosť g: acetyl-CoA sa zapája do vzniku vitamínu D iba nepriamo, cez cholesterol (Ďurfinová obr. 8.1). Hodnotené ako správne; overiť zámer autora.",
+            "byAnswer": [
+              "Áno – oxidácia acetyl-CoA v Krebsovom cykle je hlavným zdrojom energie.",
+              "Nie – s glycínom pri syntéze tetrapyrolov reaguje sukcinyl-CoA, nie acetyl-CoA.",
+              "Áno – acetylácia je konjugačná reakcia biotransformácie (transacetylácie).",
+              "Áno – acetylcholín vzniká z cholínu a acetyl-CoA.",
+              "Áno – ketolátky vznikajú v pečeni z acetyl-CoA.",
+              "Áno – cholesterol sa syntetizuje z acetyl-CoA.",
+              "Áno – vitamín D vzniká z cholesterolu, ktorý pochádza z acetyl-CoA (nepriamo).",
+              "Nie – pri syntéze pyrimidínov de novo sa využíva karbamoylfosfát a aspartát, nie acetyl-CoA."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "biochem 8 možnosti.pdf",
+          "questionNumber": 521,
+          "page": 54,
+          "answerLabels": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "textbookRefs": [
+            "Ďurfinová I, s. 56 (obr. 8.1)",
+            "Turecký I, s. 204–205 (7.1)"
+          ],
+          "keyConfidence": "medium",
+          "reviewNote": "Možnosť g: acetyl-CoA sa zapája do vzniku vitamínu D iba nepriamo, cez cholesterol (Ďurfinová obr. 8.1). Hodnotené ako správne; overiť zámer autora."
+        },
+        "curriculum": {
+          "week": 7
+        }
+      },
+      {
+        "id": "bio8-522",
+        "question": "Kyselina acetooctová:",
+        "answers": [
+          "vzniká v pečeni počas ketogenézy",
+          "môže sa aktívne zapojiť do reakčného mechanizmu Coriho cyklu",
+          "jej bezprostredným prekurzorom je betahydroxybetametylglutarylCoA",
+          "neenzýmovou dekarboxyláciou sa môže meniť na dimetylketón",
+          "po odštiepení CoA vzniká v cytozole z betahydroxybetametylsukcinylCoA",
+          "obsahuje karboxylovú aj karbonylovú funkčnú skupinu",
+          "ako látka kyslej povahy môže prispievať k vzniku poruchy ABR, ktorá sa kompenzuje hyperventiláciou",
+          "tvorí sa aj extrahepatálne v reakcii utilizácie beta-hydroxybutyrátu"
+        ],
+        "correct": [
+          0,
+          2,
+          3,
+          5,
+          6,
+          7
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Acetoacetát vzniká v mitochondriách pečene z HMG-CoA účinkom HMG-CoA-lyázy a spontánne dekarboxyluje na acetón. Extrahepatálne vzniká oxidáciou β-hydroxybutyrátu; jeho hromadenie spôsobuje metabolickú acidózu s Kussmaulovým dýchaním. (Turecký I, s. 211–212, 215)",
+            "byAnswer": [
+              "Áno – je produktom ketogenézy v pečeni.",
+              "Nie – Coriho cyklus je výmena laktátu a glukózy medzi svalom a pečeňou.",
+              "Áno – vzniká štiepením HMG-CoA HMG-CoA-lyázou.",
+              "Áno – spontánne (neenzýmovo) dekarboxyluje na acetón (dimetylketón).",
+              "Nie – vzniká v mitochondriách z β-hydroxy-β-metylglutaryl-CoA, nie zo sukcinyl-derivátu v cytozole.",
+              "Áno – CH₃-CO-CH₂-COOH má karbonylovú aj karboxylovú skupinu.",
+              "Áno – vyvoláva metabolickú acidózu kompenzovanú hyperventiláciou (Kussmaulovo dýchanie).",
+              "Áno – extrahepatálne vzniká oxidáciou β-hydroxybutyrátu (β-HBD)."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "biochem 8 možnosti.pdf",
+          "questionNumber": 522,
+          "page": 54,
+          "answerLabels": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "textbookRefs": [
+            "Turecký I, s. 211–212, 215 (7.3, 7.3.3)"
+          ],
+          "keyConfidence": "high"
+        },
+        "curriculum": {
+          "week": 7
+        }
+      },
+      {
+        "id": "bio8-523",
+        "question": "V systéme regulácie tvorby ketolátok:",
+        "answers": [
+          "znížená hladina glukagónu aktivuje lipolýzu",
+          "je aktivita karnitínacyltransferázy inhibovaná zníženou hladinou malonyl-CoA",
+          "sa acetyl-CoA-karboxyláza fosforyluje na neaktívnu formu",
+          "dochádza v tukovom tkanive ku zvýšenému štiepeniu TAG",
+          "sa acetylCoA vo zvýšenej miere zapája do Krebsovho cyklu",
+          "citrát stimuluje premenu neaktívneho monoméru acetylCoA-karboxylázy na aktívny polymér",
+          "sú karboxylové kyseliny transportované vo väzbe na albumín do pečene",
+          "dochádza ku aktivácii HSL cez cAMP"
+        ],
+        "correct": [
+          2,
+          3,
+          5,
+          6,
+          7
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Pri prevahe glukagónu sa cez cAMP aktivuje HSL a štiepia sa TAG. VKK idú na albumíne do pečene, fosforylovaná acetyl-CoA-karboxyláza je neaktívna a malonyl-CoA klesá, takže CAT I je aktívna. Acetyl-CoA, ktorý sa nevyužije v Krebsovom cykle, ide do ketogenézy. (Turecký I, s. 151, 158, 213–214) ⚠ Na overenie u vyučujúceho: Možnosť f je fakticky správna (Turecký s. 151) a patrí do regulácie ketogenézy cez malonyl-CoA, ale pôsobí proti tvorbe ketolátok. Ak sa otázka chápe ako „čo sa deje pri aktivovanej ketogenéze“, f je nesprávna. Overiť zámer autora.",
+            "byAnswer": [
+              "Nie – lipolýzu aktivuje zvýšená hladina glukagónu.",
+              "Nie – CAT I inhibuje zvýšený malonyl-CoA; jeho pokles CAT I aktivuje.",
+              "Áno – glukagón (PKA) fosforyluje acetyl-CoA-karboxylázu na neaktívnu formu.",
+              "Áno – aktivovaná HSL zvyšuje štiepenie TAG v tukovom tkanive.",
+              "Nie – pri ketogenéze sa acetyl-CoA nevyužije v Krebsovom cykle (oxalacetát ide do glukoneogenézy).",
+              "Áno – citrát mení neaktívny monomér acetyl-CoA-karboxylázy na aktívny polymér, čím zvyšuje malonyl-CoA a brzdí ketogenézu.",
+              "Áno – VKK sa v krvi transportujú naviazané na albumín.",
+              "Áno – HSL sa aktivuje cAMP-dependentnou proteínkinázou A."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "biochem 8 možnosti.pdf",
+          "questionNumber": 523,
+          "page": 54,
+          "answerLabels": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "textbookRefs": [
+            "Turecký I, s. 151 (6.2.2.3)",
+            "Turecký I, s. 158 (6.2.2.7)",
+            "Turecký I, s. 213–214 (7.3.2)"
+          ],
+          "keyConfidence": "low",
+          "reviewNote": "Možnosť f je fakticky správna (Turecký s. 151) a patrí do regulácie ketogenézy cez malonyl-CoA, ale pôsobí proti tvorbe ketolátok. Ak sa otázka chápe ako „čo sa deje pri aktivovanej ketogenéze“, f je nesprávna. Overiť zámer autora."
+        },
+        "curriculum": {
+          "week": 7
+        }
+      },
+      {
+        "id": "bio8-524",
+        "question": "AcetylCoA:",
+        "answers": [
+          "sa v metabolizme cukrov tvorí vo vratnej reakcii karboxylácie pyruvátu",
+          "pri β-oxidácii karboxylových kyselín vzniká po štiepení ketoacylCoA",
+          "jeho vitamínovou súčasťou je kyselina pantoténová",
+          "vzniká v reakcii katalyzovanej pyruvátdehydrogenázou",
+          "v jeho molekule je acetyl viazaný cez atóm dusíka tioesterovou väzbou",
+          "sa v Krebsovom-Henseleitovom cykle uvoľňuje z molekuly argininosukcinátu",
+          "pozostáva z koenzýmu A a acetylového radikálu",
+          "je potrebný pre zabezpečenie premeny metylmalonylCoA na sukcinylCoA"
+        ],
+        "correct": [
+          1,
+          2,
+          3,
+          6
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Acetyl-CoA tvorí acetylový zvyšok viazaný tioesterovou väzbou na -SH skupinu koenzýmu A, ktorý obsahuje kyselinu pantoténovú. Vzniká nevratnou oxidačnou dekarboxyláciou pyruvátu (PDH) a tioklastickým štiepením 3-ketoacyl-CoA v β-oxidácii. (Turecký I, s. 142, 204) Poznámka: Možnosť c (pantoténová kyselina v CoA) je podporená všeobecnými znalosťami a zmienkou o fosfopantoteíne (Turecký s. 151–152); kapitolu vitamínov (Ďurfinová II, ch. 13) som nečítal.",
+            "byAnswer": [
+              "Nie – vzniká nevratnou oxidačnou dekarboxyláciou pyruvátu; karboxyláciou pyruvátu vzniká oxalacetát.",
+              "Áno – tioláza štiepi 3-ketoacyl-CoA na acetyl-CoA a kratší acyl-CoA.",
+              "Áno – koenzým A obsahuje kyselinu pantoténovú (vitamín B5).",
+              "Áno – pyruvátdehydrogenázový komplex tvorí acetyl-CoA z pyruvátu.",
+              "Nie – acetyl je viazaný tioesterovou väzbou cez atóm síry, nie dusíka.",
+              "Nie – z argininosukcinátu sa uvoľňuje fumarát.",
+              "Áno – acetyl-CoA = acetyl viazaný na koenzým A.",
+              "Nie – premenu metylmalonyl-CoA na sukcinyl-CoA zabezpečuje mutáza s vitamínom B12."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "biochem 8 možnosti.pdf",
+          "questionNumber": 524,
+          "page": 54,
+          "answerLabels": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "textbookRefs": [
+            "Turecký I, s. 142, 204 (6.2.1.1, 7.1)",
+            "Turecký I, s. 151 (4-fosfopantoteín)"
+          ],
+          "keyConfidence": "medium",
+          "reviewNote": "Možnosť c (pantoténová kyselina v CoA) je podporená všeobecnými znalosťami a zmienkou o fosfopantoteíne (Turecký s. 151–152); kapitolu vitamínov (Ďurfinová II, ch. 13) som nečítal."
+        },
+        "curriculum": {
+          "week": 7
+        }
+      },
+      {
+        "id": "bio8-525",
+        "question": "Kyselina β-hydroxymaslová:",
+        "answers": [
+          "vzniká z β-hydroxy-β-metylglutarylCoA po odštiepení HS-CoA",
+          "patrí medzi typické látky ketónovej povahy",
+          "pri jej tvorbe z acetoacetátu vzniká redukovaný FAD",
+          "sa v prvej reakcii utilizácie ketolátok mení na acetoacetylCoA",
+          "je produktom degradácie pyrimidínových nukleotidov",
+          "jej vznik aj využitie prebieha v mitochondrii",
+          "jej premena na acetoacetát pri utilizácii ketolátok je energeticky nevýznamná",
+          "sa laboratórne stanovuje spolu s acetónom"
+        ],
+        "correct": [
+          1,
+          5
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "β-hydroxybutyrát vzniká v mitochondriách pečene redukciou acetoacetátu (β-HBD, NADH + H⁺) a tvorí asi ¾ ketolátok v krvi. Pri ketolýze sa oxiduje na acetoacetát za vzniku NADH. Nitroprusidový test ho nedokazuje, reaguje len s acetónom a acetoacetátom. (Turecký I, s. 211–213; Ďurfinová I, s. 56, 59) Poznámka: Možnosť b: Turecký (s. 213) uvádza, že β-hydroxybutyrát chemicky nie je ketón, ale patrí medzi ketolátky. Hodnotené ako správne; „typické“ môže byť zámerná pasca.",
+            "byAnswer": [
+              "Nie – z HMG-CoA vzniká acetoacetát; β-hydroxybutyrát vzniká až jeho redukciou.",
+              "Áno – zaraďuje sa medzi ketolátky, hoci chemicky nemá oxoskupinu.",
+              "Nie – pri redukcii acetoacetátu sa spotrebúva NADH + H⁺, FAD sa nezúčastňuje.",
+              "Nie – najprv sa oxiduje na acetoacetát; acetoacetyl-CoA vzniká až v ďalšom kroku.",
+              "Nie – degradáciou pyrimidínov vzniká β-alanín a β-aminoizomaslová kyselina.",
+              "Áno – ketogenéza aj ketolýza prebiehajú v mitochondriách.",
+              "Nie – oxidáciou vzniká NADH + H⁺, z ktorého sa získa ATP.",
+              "Nie – nitroprusidová reakcia dokazuje acetón a acetoacetát, β-hydroxybutyrát nie."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "biochem 8 možnosti.pdf",
+          "questionNumber": 525,
+          "page": 54,
+          "answerLabels": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "textbookRefs": [
+            "Turecký I, s. 211–213 (7.3)",
+            "Ďurfinová I, s. 56, 59 (8.1.1, 8.2.1)"
+          ],
+          "keyConfidence": "medium",
+          "reviewNote": "Možnosť b: Turecký (s. 213) uvádza, že β-hydroxybutyrát chemicky nie je ketón, ale patrí medzi ketolátky. Hodnotené ako správne; „typické“ môže byť zámerná pasca."
+        },
+        "curriculum": {
+          "week": 7
+        }
+      },
+      {
+        "id": "bio8-526",
+        "question": "Látky ketónovej povahy:",
+        "answers": [
+          "syntéza v pečeni je stimulovaná inzulínom",
+          "za fyziologických podmienok sa netvoria",
+          "sa v procese extrahepatálnej utilizácie menia na zlúčeninu obsahujúcu tioesterovú makroergickú väzbu",
+          "ich nárast je sprievodným znakom hladovania a diabetes mellitus",
+          "obsahujú aj karbonylovú skupinu",
+          "počas ich biosyntézy v hepatocytoch sa uvoľňuje koenzým A",
+          "ich zvýšená tvorba je spojená s aktiváciou lipolýzy glukagónom",
+          "v procese ich vzniku, resp. utilizácie sa využíva aktivita hydroxybutyrátdehydrogenázy"
+        ],
+        "correct": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Ketolátky (acetoacetát, β-hydroxybutyrát, acetón) vznikajú v pečeni aj fyziologicky a ich tvorbu zvyšuje glukagón; inzulín ju brzdí. Extrahepatálne sa acetoacetát aktivuje na acetoacetyl-CoA; pri hladovaní a DM ich v krvi pribúda. (Turecký I, s. 211–214) Poznámka: Možnosť e: β-hydroxybutyrát karbonylovú skupinu nemá; tvrdenie platí pre acetoacetát a acetón. Hodnotené ako správne („aj“); overiť zámer autora.",
+            "byAnswer": [
+              "Nie – inzulín ketogenézu inhibuje.",
+              "Nie – v malom množstve (do 0,25 mmol/l) sa tvoria aj fyziologicky.",
+              "Áno – acetoacetát sa mení na acetoacetyl-CoA s tioesterovou väzbou.",
+              "Áno – ketonémia sprevádza hladovanie a dekompenzovaný DM.",
+              "Áno – acetoacetát a acetón majú karbonylovú (oxo) skupinu.",
+              "Áno – pri tvorbe acetoacetyl-CoA, HMG-CoA a jeho štiepení sa uvoľňuje CoA.",
+              "Áno – glukagónom aktivovaná lipolýza dodáva VKK pre ketogenézu.",
+              "Áno – β-HBD redukuje acetoacetát v pečeni a extrahepatálne oxiduje β-hydroxybutyrát."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "biochem 8 možnosti.pdf",
+          "questionNumber": 526,
+          "page": 54,
+          "answerLabels": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "textbookRefs": [
+            "Turecký I, s. 211–214 (7.3)"
+          ],
+          "keyConfidence": "medium",
+          "reviewNote": "Možnosť e: β-hydroxybutyrát karbonylovú skupinu nemá; tvrdenie platí pre acetoacetát a acetón. Hodnotené ako správne („aj“); overiť zámer autora."
+        },
+        "curriculum": {
+          "week": 7
+        }
+      },
+      {
+        "id": "bio8-624",
+        "question": "Regulačné aspekty ketogenézy:",
+        "answers": [
+          "pri hladovaní spojenom s hypoglykémiou sa ketogenéza zvyšuje",
+          "zvýšením aktivity karnitínacyltransferázy sa zvyšuje prenos acylCoA z cytosólu do mitochondrií hepatocytu",
+          "počas diabetes mellitus je zvýšená tvorba ketolátok v pečeni",
+          "glukagónom iniciovaná fosforylácia acetylCoA-karboxylázy zvyšuje hladinu malonylCoA",
+          "inhibíciou lipolýzy v adipocytoch pôsobí inzulín antiketogénne",
+          "zvýšenie množstva malonylCoA vedie ku inhibícii karnitínacyltransferázy",
+          "aktivácia hormónsenzitívnej lipázy v tukovom tkanive prebieha cez aktiváciu cAMP-závislej proteínkinázy",
+          "tvorba a utilizácia ketolátok prebieha v mitochondriách všetkých buniek"
+        ],
+        "correct": [
+          0,
+          1,
+          2,
+          4,
+          5,
+          6
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Ketogenézu zvyšuje prevaha glukagónu (hladovanie, DM): HSL sa aktivuje cez cAMP/PKA a fosforylovaná acetyl-CoA-karboxyláza je neaktívna. Pokles malonyl-CoA uvoľní CAT I. Inzulín pôsobí antiketogénne; ketolátky sa tvoria len v pečeni. (Turecký I, s. 211–215)",
+            "byAnswer": [
+              "Áno – pri hladovaní a hypoglykémii prevláda glukagón a ketogenéza stúpa.",
+              "Áno – CAT I je bránou pre vstup acyl-CoA do mitochondrie.",
+              "Áno – pri (nekompenzovanom) DM je tvorba ketolátok zvýšená.",
+              "Nie – fosforylácia acetyl-CoA-karboxylázu inaktivuje, takže malonyl-CoA klesá.",
+              "Áno – inzulín inhibuje HSL a tým prísun VKK do pečene.",
+              "Áno – malonyl-CoA je inhibítorom CAT I.",
+              "Áno – HSL aktivuje cAMP-dependentná proteínkináza A.",
+              "Nie – ketolátky sa tvoria len v pečeni a pečeň ich neutilizuje."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "biochem 8 možnosti.pdf",
+          "questionNumber": 624,
+          "page": 65,
+          "answerLabels": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "textbookRefs": [
+            "Turecký I, s. 211–215 (7.3.2)"
+          ],
+          "keyConfidence": "high"
+        },
+        "curriculum": {
+          "week": 7
+        }
+      }
+    ]
+  }
+]

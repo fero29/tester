@@ -1,0 +1,1036 @@
+[
+  {
+    "title": "Biochémia – 09. týždeň – 8 možností: lipoproteíny a cholesterol",
+    "description": "Otázky so 8 možnosťami (a–h) zo zbierky „biochem 8 možnosti“; viac možností môže byť správnych. Kľúč a vysvetlenia sú overené v učebniciach Turecký: Lekárska biochémia I a Ďurfinová: Praktická a seminárna časť; zdroj so stranou je pri každej otázke.",
+    "year": 2,
+    "category": "Biochémia",
+    "sortOrder": 9.2,
+    "generator": "work/biochemia-8moznosti/build.py",
+    "questions": [
+      {
+        "id": "bio8-274",
+        "question": "Apoproteín A:",
+        "answers": [
+          "jeho hladina dobre koreluje s hladinou alfa-globulínov",
+          "je aktivátorom LCAT",
+          "je aktivátorom lipoproteínovej lipázy",
+          "je súčasťou LDL",
+          "sa syntetizuje v pečeni",
+          "jeho znížená hladina v sére je signálom zvýšeného rizika aterosklerózy",
+          "jeho koncentrácia je nízka pri zvýšenom pomere LDL/HDL",
+          "nemá vzťah k aterogénnemu riziku u pacienta"
+        ],
+        "correct": [
+          0,
+          1,
+          4,
+          5,
+          6
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "ApoA je hlavný apoproteín HDL (α-lipoproteíny), syntetizuje sa v pečeni a čreve a apoA-I aktivuje LCAT; LPL aktivuje apoC-II. Nízke HDL/apoA znamená vyššie aterogénne riziko (Turecký I, s. 195–196; Ďurfinová I, s. 63, 72–73) ⚠ Na overenie u vyučujúceho: Možnosti a, f, g sú odvodené z väzby apoA na HDL (α-LP) a antiaterogénneho účinku HDL; priamy údaj o apoA v učebnici chýba. Formulácia a („alfa-globulínov“) – HDL putujú v oblasti α-globulínov. a) „alfa-globulíny“ vs α-lipoproteíny (HDL) – učebnica koreláciu neuvádza; kľúč berie a ako správnu.",
+            "byAnswer": [
+              "Áno – apoA je v HDL, ktoré pri elektroforéze putujú v α-frakcii.",
+              "Áno – apoA-I aktivuje LCAT.",
+              "Nie – LPL aktivuje apoC-II.",
+              "Nie – LDL obsahuje apoB-100.",
+              "Áno – syntetizuje sa v pečeni (aj v čreve).",
+              "Áno – nízke HDL/apoA zvyšuje riziko aterosklerózy.",
+              "Áno – vysoký pomer LDL/HDL znamená málo HDL, a teda aj apoA.",
+              "Nie – apoA (HDL) je antiaterogénny faktor."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "biochem 8 možnosti.pdf",
+          "questionNumber": 274,
+          "page": 28,
+          "answerLabels": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "textbookRefs": [
+            "Turecký I, s. 194–196 (tab. 6.4, 6.5)",
+            "Ďurfinová I, s. 63, 72–73"
+          ],
+          "keyConfidence": "low",
+          "reviewNote": "Možnosti a, f, g sú odvodené z väzby apoA na HDL (α-LP) a antiaterogénneho účinku HDL; priamy údaj o apoA v učebnici chýba. Formulácia a („alfa-globulínov“) – HDL putujú v oblasti α-globulínov. a) „alfa-globulíny“ vs α-lipoproteíny (HDL) – učebnica koreláciu neuvádza; kľúč berie a ako správnu."
+        },
+        "curriculum": {
+          "week": 9
+        }
+      },
+      {
+        "id": "bio8-275",
+        "question": "Apoproteín B:",
+        "answers": [
+          "je hlavnou štruktúrnou zložkou LDL",
+          "je hlavnou štruktúrnou zložkou HDL",
+          "je súčasťou molekuly chylomikrónov",
+          "je aktivátorom LCAT",
+          "je aktivátorom lipoproteínovej lipázy",
+          "jeho hladina dobre koreluje s hladinou cholesterolu v sére",
+          "jeho hladina dobre koreluje s hladinou triacylglycerolov v sére",
+          "jeho vysoká hladina je signálom zvýšeného aterogénneho rizika"
+        ],
+        "correct": [
+          0,
+          2,
+          5,
+          7
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "ApoB-100 je hlavný štruktúrny apoproteín LDL (a VLDL), apoB-48 chylomikrónov; nie je aktivátorom LCAT ani LPL. Keďže LDL nesú väčšinu cholesterolu, apoB odráža cholesterol a aterogénne riziko (Turecký I, s. 195–196; Ďurfinová I, s. 64–65) ⚠ Na overenie u vyučujúceho: Možnosti f/g: korelácia apoB s cholesterolom a nie s TAG je zo všeobecnej znalosti; apoB je aj vo VLDL, takže g nie je jednoznačne nesprávna – overiť.",
+            "byAnswer": [
+              "Áno – apoB-100 je hlavným apoproteínom LDL.",
+              "Nie – HDL obsahujú hlavne apoA.",
+              "Áno – chylomikróny obsahujú apoB-48.",
+              "Nie – LCAT aktivuje apoA-I (a apoC-I).",
+              "Nie – LPL aktivuje apoC-II.",
+              "Áno – apoB nesú LDL, ktoré transportujú väčšinu cholesterolu.",
+              "Nie – za hlavný ukazovateľ TAG sa apoB nepovažuje (TAG nesú hlavne VLDL a chylomikróny).",
+              "Áno – vysoké apoB (LDL) zvyšuje aterogénne riziko."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "biochem 8 možnosti.pdf",
+          "questionNumber": 275,
+          "page": 28,
+          "answerLabels": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "textbookRefs": [
+            "Turecký I, s. 195–197 (tab. 6.4, 6.5)",
+            "Ďurfinová I, s. 64–65"
+          ],
+          "keyConfidence": "low",
+          "reviewNote": "Možnosti f/g: korelácia apoB s cholesterolom a nie s TAG je zo všeobecnej znalosti; apoB je aj vo VLDL, takže g nie je jednoznačne nesprávna – overiť."
+        },
+        "curriculum": {
+          "week": 9
+        }
+      },
+      {
+        "id": "bio8-276",
+        "question": "Pečeň:",
+        "answers": [
+          "syntetizuje VLDL",
+          "syntetizuje LDL",
+          "na svojich bunkách má receptory pre apoproteín B",
+          "na svojich bunkách má receptory pre apoproteín E",
+          "je zdrojom chylomikrónov v krvnej plazme",
+          "je zdrojom lipoproteínovej lipázy v sére",
+          "je zdrojom LCAT v sére",
+          "nezasahuje do metabolizmu lipoproteínov"
+        ],
+        "correct": [
+          0,
+          2,
+          3,
+          6
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Pečeň tvorí VLDL a LCAT, na hepatocytoch má LDL-receptory (apoB-100) a apoE-receptory pre remnanty; LDL vznikajú v plazme z VLDL/IDL, chylomikróny v enterocytoch a LPL je viazaná na endotel kapilár tukového tkaniva a svalov (Turecký I, s. 196–197, 201; Ďurfinová I, s. 64–66)",
+            "byAnswer": [
+              "Áno – VLDL sa tvoria v pečeni.",
+              "Nie – LDL vznikajú v plazme degradáciou VLDL cez IDL.",
+              "Áno – hepatocyty majú LDL-receptory rozpoznávajúce apoB-100.",
+              "Áno – remnanty a IDL vychytáva pečeň cez apoE-receptory.",
+              "Nie – chylomikróny sa tvoria v enterocytoch.",
+              "Nie – LPL je na endoteli kapilár tukového tkaniva a svalov.",
+              "Áno – pečeň syntetizuje LCAT.",
+              "Nie – pečeň má v metabolizme lipoproteínov centrálne postavenie."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "biochem 8 možnosti.pdf",
+          "questionNumber": 276,
+          "page": 28,
+          "answerLabels": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "textbookRefs": [
+            "Turecký I, s. 196–198, 201 (6.8.4, 6.9.1)",
+            "Ďurfinová I, s. 64–66 (obr. 9.4)"
+          ],
+          "keyConfidence": "high"
+        },
+        "curriculum": {
+          "week": 9
+        }
+      },
+      {
+        "id": "bio8-277",
+        "question": "Zvýšená hladina LDL v sére:",
+        "answers": [
+          "je sprevádzaná vzostupom frakcie alfa-lipoproteínov pri elektroforéze",
+          "je sprevádzaná vzostupom frakcie beta-lipoproteínov pri elektroforéze",
+          "je sprevádzaná zvýšením hladiny triacylglycerolov v sére",
+          "je sprevádzaná zvýšením hladiny cholesterolu v sére",
+          "býva u pacientov s hyperlipoproteinémiou typu I",
+          "býva u pacientov s hyperlipoproteinémiou typu II",
+          "zvyšuje riziko aterosklerózy",
+          "znižuje riziko aterosklerózy"
+        ],
+        "correct": [
+          1,
+          3,
+          5,
+          6
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "LDL sú β-lipoproteíny nesúce hlavne cholesterol; ich vzostup je typický pre hyperlipoproteinémiu typu II (IIa s normálnymi TAG) a zvyšuje riziko aterosklerózy (Ďurfinová I, s. 63, 65, 72, 75–76)",
+            "byAnswer": [
+              "Nie – α-lipoproteíny sú HDL.",
+              "Áno – LDL putujú ako β-lipoproteíny.",
+              "Nie – samotný vzostup LDL (typ IIa) je pri normálnych TAG.",
+              "Áno – LDL sú hlavným nosičom cholesterolu.",
+              "Nie – typ I je hyperchylomikronémia.",
+              "Áno – typ II je charakterizovaný zvýšením β-LP (LDL).",
+              "Áno – vyššie LDL znamená vyššie riziko aterosklerózy.",
+              "Nie – LDL sú aterogénne."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "biochem 8 možnosti.pdf",
+          "questionNumber": 277,
+          "page": 28,
+          "answerLabels": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "textbookRefs": [
+            "Ďurfinová I, s. 63, 65, 72 (9.1.1, 9.2.4)",
+            "Ďurfinová I, s. 75–76 (obr. 9.5)"
+          ],
+          "keyConfidence": "high"
+        },
+        "curriculum": {
+          "week": 9
+        }
+      },
+      {
+        "id": "bio8-278",
+        "question": "HDL:",
+        "answers": [
+          "tvoria sa v pečeni",
+          "tvoria sa v enterocytoch",
+          "tvoria sa v adipocytoch",
+          "neobsahujú cholesterol",
+          "obsahujú apoproteín C",
+          "obsahujú apoproteín A",
+          "obsahujú zvýšený podiel fosfolipidov",
+          "neobsahujú apoproteín C"
+        ],
+        "correct": [
+          0,
+          1,
+          4,
+          5,
+          6
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "HDL sa tvoria v pečeni a tenkom čreve v nascentnej forme z fosfolipidov a apoA, v krvi získavajú cholesterol, apoC a apoE (sú zdrojom apoC a apoE pre CM a VLDL) (Turecký I, s. 199–200; Ďurfinová I, s. 65) Poznámka: Možnosť g („zvýšený podiel fosfolipidov“) – nejasné, voči čomu; hodnotené ako správne (nascentné HDL sú najmä fosfolipidy + apoA, zrelé HDL majú vysoký podiel fosfolipidov) podľa všeobecnej znalosti.",
+            "byAnswer": [
+              "Áno – nascentné HDL tvorí pečeň.",
+              "Áno – aj tenké črevo (enterocyty).",
+              "Nie – adipocyty HDL netvoria.",
+              "Nie – HDL obsahujú voľný aj esterifikovaný cholesterol.",
+              "Áno – HDL obsahujú apoC a odovzdávajú ho CM a VLDL.",
+              "Áno – apoA je hlavný apoproteín HDL.",
+              "Áno – nascentné HDL sú tvorené hlavne fosfolipidmi a apoA; fosfolipidov majú relatívne veľa.",
+              "Nie – HDL apoC obsahujú."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "biochem 8 možnosti.pdf",
+          "questionNumber": 278,
+          "page": 28,
+          "answerLabels": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "textbookRefs": [
+            "Turecký I, s. 199–200 (6.8.4)",
+            "Ďurfinová I, s. 65"
+          ],
+          "keyConfidence": "medium",
+          "reviewNote": "Možnosť g („zvýšený podiel fosfolipidov“) – nejasné, voči čomu; hodnotené ako správne (nascentné HDL sú najmä fosfolipidy + apoA, zrelé HDL majú vysoký podiel fosfolipidov) podľa všeobecnej znalosti."
+        },
+        "curriculum": {
+          "week": 9
+        }
+      },
+      {
+        "id": "bio8-279",
+        "question": "Hyperlipoproteinémia typu IIa je charakterizovaná:",
+        "answers": [
+          "zvýšením hladiny triacylglycerolov v sére",
+          "zvýšením hladiny cholesterolu v sére",
+          "znížením hladiny chylomikrónov v sére",
+          "zvýšením pomeru HDL-cholesterol/LDL-cholesterol",
+          "zvýšeným rizikom aterosklerózy",
+          "prítomnosťou atypického lipoproteínu v sére",
+          "veľmi nízkou frekvenciou výskytu v populácii",
+          "zvýšením hladiny HDL-cholesterolu v sére"
+        ],
+        "correct": [
+          1,
+          4
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Typ IIa: cholesterol > 7,8 mmol/l pri TAG < 1,7 mmol/l, výrazný pruh β-LP, plazma číra; je to najrizikovejší typ z hľadiska aterosklerózy. Atypický flotujúci lipoproteín je typický pre typ III (Ďurfinová I, s. 75–77) Poznámka: Možnosť g: učebnica uvádza 1 % prevalenciu primárnej HLP a polygénovú hypercholesterolémiu ako najbežnejšiu príčinu; „veľmi nízka frekvencia“ hodnotená ako nesprávna.",
+            "byAnswer": [
+              "Nie – TAG sú pri IIa normálne.",
+              "Áno – typická je hypercholesterolémia.",
+              "Nie – chylomikróny nalačno nie sú prítomné ani normálne; IIa ich hladinu necharakterizuje.",
+              "Nie – stúpa LDL, pomer HDL/LDL klesá.",
+              "Áno – IIa je najrizikovejší typ pre aterosklerózu.",
+              "Nie – atypický lipoproteín je charakteristický pre typ III.",
+              "Nie – familiárna aj polygénová hypercholesterolémia sú časté.",
+              "Nie – zvyšuje sa LDL-cholesterol, nie HDL."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "biochem 8 možnosti.pdf",
+          "questionNumber": 279,
+          "page": 29,
+          "answerLabels": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "textbookRefs": [
+            "Ďurfinová I, s. 75–77 (obr. 9.5, 9.2.7)"
+          ],
+          "keyConfidence": "medium",
+          "reviewNote": "Možnosť g: učebnica uvádza 1 % prevalenciu primárnej HLP a polygénovú hypercholesterolémiu ako najbežnejšiu príčinu; „veľmi nízka frekvencia“ hodnotená ako nesprávna."
+        },
+        "curriculum": {
+          "week": 9
+        }
+      },
+      {
+        "id": "bio8-280",
+        "question": "HDL:",
+        "answers": [
+          "pri ultracentrifugačnej separácii budú flotovať ako prvé",
+          "pri elektroforetickej separácii sa pohybujú ako albumín",
+          "pri elektroforetickej separácii sa pohybujú ako beta-globulíny",
+          "neobsahujú fosfolipidy",
+          "obsahujú cholesterol",
+          "obsahujú LCAT",
+          "obsahujú cholínesterázu",
+          "ich hladina je vyššia u žien ako u mužov"
+        ],
+        "correct": [
+          4,
+          5,
+          7
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "HDL majú najvyššiu hustotu (flotujú až pri d 1,063–1,21 g/ml), pri elektroforéze putujú ako α-lipoproteíny, obsahujú fosfolipidy, cholesterol a LCAT; u žien sú vyššie vplyvom estrogénov (Turecký I, s. 195, 199; Ďurfinová I, s. 63, 65, 73)",
+            "byAnswer": [
+              "Nie – majú najvyššiu hustotu, flotujú posledné.",
+              "Nie – putujú v α-frakcii, nie ako albumín.",
+              "Nie – β-frakcia zodpovedá LDL.",
+              "Nie – fosfolipidy sú ich hlavnou zložkou.",
+              "Áno – obsahujú voľný aj esterifikovaný cholesterol.",
+              "Áno – LCAT je asociovaná s HDL a esterifikuje na nich cholesterol.",
+              "Nie – HDL obsahujú paraoxonázu, nie cholínesterázu.",
+              "Áno – estrogény zvyšujú tvorbu HDL."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "biochem 8 možnosti.pdf",
+          "questionNumber": 280,
+          "page": 29,
+          "answerLabels": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "textbookRefs": [
+            "Turecký I, s. 195, 199–200",
+            "Ďurfinová I, s. 63, 65, 73"
+          ],
+          "keyConfidence": "high"
+        },
+        "curriculum": {
+          "week": 9
+        }
+      },
+      {
+        "id": "bio8-281",
+        "question": "HDL:",
+        "answers": [
+          "ich hladina sa zvyšuje vplyvom androgénov",
+          "ich hladina sa zvyšuje vplyvom estrogénov",
+          "ich hladina sa zvyšuje vplyvom telesnej záťaže",
+          "ich hladina klesá u pacientov s abetalipoproteinémiou",
+          "ich hladina stúpa u pacientov s hyperlipoproteinémiou typu II",
+          "ich hladina stúpa u pacientov s defektom lipoproteínovej lipázy",
+          "ich hladina stúpa v sére pacientov s deficitom LCAT",
+          "zvýšenie ich hladiny znižuje aterogénne riziko"
+        ],
+        "correct": [
+          1,
+          2,
+          7
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Hladina HDL-cholesterolu je vyššia u žien (estrogény), androgény ju tlmia, stúpa pri pravidelnom telesnom cvičení; HDL majú antiaterogénny účinok (Ďurfinová I, s. 73) ⚠ Na overenie u vyučujúceho: Možnosti d, f, g učebnica priamo nerieši (hodnotené podľa všeobecnej znalosti). Pri abetalipoproteinémii sa v literatúre uvádza aj mierne zníženie HDL – možnosť d nemusí byť jednoznačne nesprávna; overiť.",
+            "byAnswer": [
+              "Nie – androgény tvorbu HDL inhibujú.",
+              "Áno – estrogény tvorbu HDL zvyšujú.",
+              "Áno – HDL stúpa pri pravidelnom telesnom cvičení.",
+              "Nie – abetalipoproteinémia je defekt apoB (CM, VLDL, LDL); HDL apoB neobsahujú.",
+              "Nie – pri type II stúpa LDL (β-LP), nie HDL.",
+              "Nie – pri defekte LPL nevznikajú povrchové remnanty pre HDL, α-LP sa skôr znižujú.",
+              "Nie – bez LCAT nedozrievajú HDL, ich hladina klesá.",
+              "Áno – HDL sú antiaterogénne."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "biochem 8 možnosti.pdf",
+          "questionNumber": 281,
+          "page": 29,
+          "answerLabels": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "textbookRefs": [
+            "Ďurfinová I, s. 72–73 (9.2.5)",
+            "Turecký I, s. 197, 199–200"
+          ],
+          "keyConfidence": "low",
+          "reviewNote": "Možnosti d, f, g učebnica priamo nerieši (hodnotené podľa všeobecnej znalosti). Pri abetalipoproteinémii sa v literatúre uvádza aj mierne zníženie HDL – možnosť d nemusí byť jednoznačne nesprávna; overiť."
+        },
+        "curriculum": {
+          "week": 9
+        }
+      },
+      {
+        "id": "bio8-282",
+        "question": "Apoproteín C:",
+        "answers": [
+          "je súčasťou molekuly HDL",
+          "je aktivátorom lipoproteínovej lipázy",
+          "je aktivátorom hormón-senzitívnej lipázy",
+          "je hlavnou štruktúrnou zložkou LDL",
+          "je hlavnou štruktúrnou zložkou HDL",
+          "nie je súčasťou molekuly chylomikrónov",
+          "tvorí sa v hepatocytoch",
+          "je ligandom pre LDL-receptor"
+        ],
+        "correct": [
+          0,
+          1,
+          6
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "ApoC je vedľajší, voľne asociovaný apoproteín HDL, ktorý HDL odovzdávajú chylomikrónom a VLDL; apoC-II aktivuje LPL; syntetizuje sa v pečeni (C-II aj v čreve). Ligandom LDL-receptora je apoB-100 (Turecký I, s. 194–196; Ďurfinová I, s. 64–65)",
+            "byAnswer": [
+              "Áno – HDL obsahujú apoC.",
+              "Áno – apoC-II aktivuje LPL.",
+              "Nie – HSL sa aktivuje fosforyláciou cez cAMP/PKA.",
+              "Nie – hlavný apoproteín LDL je apoB-100.",
+              "Nie – hlavný štruktúrny apoproteín HDL je apoA.",
+              "Nie – chylomikróny apoC obsahujú (získavajú ho od HDL).",
+              "Áno – apoC sa tvorí v pečeni.",
+              "Nie – LDL-receptor rozpoznáva apoB-100 (a apoE)."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "biochem 8 možnosti.pdf",
+          "questionNumber": 282,
+          "page": 29,
+          "answerLabels": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "textbookRefs": [
+            "Turecký I, s. 194–196 (tab. 6.4, 6.5)",
+            "Ďurfinová I, s. 64–65"
+          ],
+          "keyConfidence": "high"
+        },
+        "curriculum": {
+          "week": 9
+        }
+      },
+      {
+        "id": "bio8-283",
+        "question": "Pri poklese hladiny voľného cholesterolu v bunke:",
+        "answers": [
+          "zvyšuje sa aktivita LCAT",
+          "zvyšuje sa aktivita acyl-CoA cholesterol acyltransferázy",
+          "zvyšuje sa aktivita HMG-CoA reduktázy",
+          "znižuje sa syntéza LDL-receptorov",
+          "zvyšuje sa endogénna syntéza cholesterolu",
+          "zvyšuje sa aktivita esterázy esterov cholesterolu",
+          "zvyšuje sa vstup HDL do bunky",
+          "znižuje sa tvorba chylomikrónov"
+        ],
+        "correct": [
+          2,
+          4,
+          5
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Voľný cholesterol v bunke tlmí HMG-CoA-reduktázu a syntézu LDL-receptorov a aktivuje ACAT; pri jeho poklese je to naopak – stúpa aktivita HMG-CoA-reduktázy a syntéza cholesterolu aj LDL-receptorov (Turecký I, s. 199, 181) ⚠ Na overenie u vyučujúceho: Možnosť f (esteráza esterov cholesterolu) učebnica nerieši; hodnotené ako správne podľa všeobecnej znalosti (opačný smer k ACAT) – overiť.",
+            "byAnswer": [
+              "Nie – LCAT je plazmatický enzým na HDL, nie bunkový regulátor.",
+              "Nie – ACAT sa aktivuje pri nadbytku, nie pri poklese voľného cholesterolu.",
+              "Áno – pokles cholesterolu zvyšuje aktivitu a syntézu HMG-CoA-reduktázy (SREBP-2).",
+              "Nie – syntéza LDL-receptorov sa zvyšuje.",
+              "Áno – zvyšuje sa syntéza cholesterolu de novo.",
+              "Áno – bunka uvoľňuje cholesterol zo zásobných esterov (všeobecná znalosť).",
+              "Nie – cholesterol do bunky vstupuje hlavne cez LDL-receptory, nie vstupom HDL.",
+              "Nie – tvorba chylomikrónov v enterocytoch s tým nesúvisí."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "biochem 8 možnosti.pdf",
+          "questionNumber": 283,
+          "page": 29,
+          "answerLabels": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "textbookRefs": [
+            "Turecký I, s. 199 (obr. 6.53)",
+            "Turecký I, s. 181 (regulácia syntézy cholesterolu)"
+          ],
+          "keyConfidence": "low",
+          "reviewNote": "Možnosť f (esteráza esterov cholesterolu) učebnica nerieši; hodnotené ako správne podľa všeobecnej znalosti (opačný smer k ACAT) – overiť."
+        },
+        "curriculum": {
+          "week": 9
+        }
+      },
+      {
+        "id": "bio8-285",
+        "question": "Pre VLDL platí:",
+        "answers": [
+          "obsahujú vo svojej molekule apoproteín B",
+          "obsahujú vo svojej molekule apoproteín A",
+          "obsahujú vo svojej molekule LCAT",
+          "obsahujú vo svojej molekule asi 90–95 % lipidov",
+          "obsahujú vo svojej molekule asi 40 % bielkovinovej zložky",
+          "pri elektroforéze sa pohybujú vo frakcii beta-globulínov",
+          "zvýšenie ich hladiny v krvnej plazme podmieňuje jej skalenie",
+          "zvýšenie ich hladiny v krvnej plazme podmieňuje vznik smotanovitej vrstvy na povrchu vzorky"
+        ],
+        "correct": [
+          0,
+          3,
+          6
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "VLDL obsahujú apoB-100, apoC a apoE, asi 90 % lipidov a 10 % bielkovín, putujú ako pre-β-lipoproteíny; ich vzostup (typ IV) spôsobuje zakalenie plazmy, smotanovitú vrstvu tvoria chylomikróny (Turecký I, s. 195–196; Ďurfinová I, s. 64, 75–76)",
+            "byAnswer": [
+              "Áno – hlavným apoproteínom VLDL je apoB-100.",
+              "Nie – apoA je typický pre HDL.",
+              "Nie – LCAT je asociovaná s HDL.",
+              "Áno – lipidy tvoria asi 90 % VLDL.",
+              "Nie – bielkoviny tvoria asi 10 %.",
+              "Nie – VLDL putujú v pre-β-frakcii.",
+              "Áno – zvýšené VLDL (typ IV) zakaľujú plazmu.",
+              "Nie – smotanovitú vrstvu tvoria chylomikróny."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "biochem 8 možnosti.pdf",
+          "questionNumber": 285,
+          "page": 29,
+          "answerLabels": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "textbookRefs": [
+            "Turecký I, s. 195–196 (tab. 6.5)",
+            "Ďurfinová I, s. 64, 75–76"
+          ],
+          "keyConfidence": "high"
+        },
+        "curriculum": {
+          "week": 9
+        }
+      },
+      {
+        "id": "bio8-287",
+        "question": "Hyperlipoproteinémia typu IV:",
+        "answers": [
+          "je sprevádzaná zvýšením plazmatickej hladiny triacylglycerolov",
+          "je sprevádzaná zvýšením plazmatickej hladiny cholesterolu",
+          "je sprevádzaná znížením plazmatickej hladiny cholesterolu",
+          "sa zhoršuje po príjme kaloricky bohatej potravy",
+          "sa zhoršuje pri konzumácii alkoholu",
+          "je charakterizovaná čírym sérom",
+          "je charakterizovaná skalenou krvnou plazmou",
+          "je charakterizovaná zvýšením plazmatickej hladiny pre-beta-lipoproteínov"
+        ],
+        "correct": [
+          0,
+          3,
+          4,
+          6,
+          7
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Typ IV (hyperpre-β-lipoproteinémia): zvýšená endogénna syntéza TAG, TAG 2,3–11,4 mmol/l, cholesterol normálny alebo len mierne zvýšený, dominantná pre-β-frakcia, plazma skalená (Ďurfinová I, s. 75–76) Poznámka: Možnosti d a e (zhoršenie po kaloricky bohatej strave a alkohole) sú hodnotené podľa všeobecnej znalosti; učebnica uvádza len zvýšenú endogénnu syntézu TAG.",
+            "byAnswer": [
+              "Áno – zvýšené TAG (VLDL).",
+              "Nie – cholesterol je normálny alebo len veľmi mierne zvýšený.",
+              "Nie – cholesterol nie je znížený.",
+              "Áno – nadbytok kalórií (sacharidov) zvyšuje endogénnu syntézu TAG.",
+              "Áno – alkohol zvyšuje tvorbu VLDL v pečeni.",
+              "Nie – sérum je skalené.",
+              "Áno – plazma je skalená.",
+              "Áno – dominuje pre-β-lipoproteínová frakcia (VLDL)."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "biochem 8 možnosti.pdf",
+          "questionNumber": 287,
+          "page": 29,
+          "answerLabels": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "textbookRefs": [
+            "Ďurfinová I, s. 75–76 (obr. 9.5)"
+          ],
+          "keyConfidence": "medium",
+          "reviewNote": "Možnosti d a e (zhoršenie po kaloricky bohatej strave a alkohole) sú hodnotené podľa všeobecnej znalosti; učebnica uvádza len zvýšenú endogénnu syntézu TAG."
+        },
+        "curriculum": {
+          "week": 9
+        }
+      },
+      {
+        "id": "bio8-288",
+        "question": "Ak u pacientov zistíme zvýšenú hladinu cholesterolu a triacylglycerolov v sére:",
+        "answers": [
+          "môže ísť o hyperlipoproteinémiu typu Ia",
+          "môže ísť o hyperlipoproteinémiu typu Ib",
+          "tento stav môže byť podmienený vzostupom hladiny LDL v krvnej plazme",
+          "tento stav môže byť podmienený vzostupom hladiny HDL v krvnej plazme",
+          "môže ísť o hyperlipoproteinémiu typu III",
+          "bude krvná plazma skalená",
+          "bude krvná plazma číra",
+          "môže byť zvýšená hladina alfa-lipoproteínov"
+        ],
+        "correct": [
+          2,
+          4,
+          5
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Súčasné zvýšenie cholesterolu aj TAG je typické pre typ IIb (↑ LDL aj VLDL), typ III (atypický flotujúci lipoproteín) a čiastočne typ V; plazma je pri nich skalená. Typ I je hyperchylomikronémia s izolovane vysokými TAG (Ďurfinová I, s. 75–77) ⚠ Na overenie u vyučujúceho: Podtypy Ia/Ib Ďurfinová nerozlišuje (hodnotené ako typ I). Pri type I sa v obr. 9.5 uvádza cholesterol < 6,7 mmol/l, takže mierne zvýšenie cholesterolu nie je úplne vylúčené. Možnosť c: samotné LDL TAG nezvyšuje, správna je len v kontexte typu IIb – overiť.",
+            "byAnswer": [
+              "Nie – typ I je izolovaná hypertriacylglycerolémia (cholesterol < 6,7 mmol/l).",
+              "Nie – typ I (aj podtyp Ib) má izolovane zvýšené TAG.",
+              "Áno – pri type IIb sa zvyšujú LDL (spolu s VLDL).",
+              "Nie – zvýšenie HDL hypertriacylglycerolémiu nespôsobuje.",
+              "Áno – typ III má zvýšený cholesterol aj TAG.",
+              "Áno – pri zvýšených TAG (IIb, III, V) je plazma skalená.",
+              "Nie – číra plazma je typická pre IIa (normálne TAG).",
+              "Nie – α-lipoproteíny (HDL) sa pri týchto typoch nezvyšujú (pri III a IV skôr klesajú)."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "biochem 8 možnosti.pdf",
+          "questionNumber": 288,
+          "page": 29,
+          "answerLabels": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "textbookRefs": [
+            "Ďurfinová I, s. 75–77 (obr. 9.5, 9.2.7)"
+          ],
+          "keyConfidence": "low",
+          "reviewNote": "Podtypy Ia/Ib Ďurfinová nerozlišuje (hodnotené ako typ I). Pri type I sa v obr. 9.5 uvádza cholesterol < 6,7 mmol/l, takže mierne zvýšenie cholesterolu nie je úplne vylúčené. Možnosť c: samotné LDL TAG nezvyšuje, správna je len v kontexte typu IIb – overiť."
+        },
+        "curriculum": {
+          "week": 9
+        }
+      },
+      {
+        "id": "bio8-302",
+        "question": "Pre syntézu cholesterolu platí:",
+        "answers": [
+          "ako zdroj uhlíkov pre steránový kruh potrebuje malonyl-CoA",
+          "prebieha na membránach endoplazmatického retikula",
+          "jej medziproduktom je kyselina mevalónová",
+          "vyžaduje ATP pre premenu kyseliny mevalónovej na izoprénovú jednotku",
+          "kyselina mevalónová vzniká z HMG-CoA oxidáciou",
+          "skvalén je triterpén",
+          "kyselinu mevalónovú označujeme tiež ako tzv. aktívny izoprén",
+          "hlavným regulačným enzýmom je HMG-CoA reduktáza"
+        ],
+        "correct": [
+          1,
+          2,
+          3,
+          5,
+          7
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Všetkých 27 uhlíkov cholesterolu pochádza z acetyl-CoA; HMG-CoA sa redukuje (2 NADPH) HMG-CoA-reduktázou v ER na mevalonát, ten sa za spotreby ATP mení na izopentenyldifosfát (aktívny izoprén), šesť izoprénových jednotiek tvorí skvalén (C30); HMG-CoA-reduktáza je hlavný regulačný enzým (Turecký I, s. 178–181) Poznámka: Možnosť b: učebnica uvádza ER pre HMG-CoA-reduktázu a cyklizáciu skvalénu, niektoré kroky (fosforylácie) sú v cytosole – hodnotené ako správne. Možnosť f (triterpén) podľa všeobecnej znalosti (C30 = 6 izoprénov).",
+            "byAnswer": [
+              "Nie – zdrojom uhlíkov je acetyl-CoA.",
+              "Áno – HMG-CoA-reduktáza aj cyklizácia skvalénu sú v ER.",
+              "Áno – kyselina mevalónová je kľúčový medziprodukt.",
+              "Áno – fosforylácie mevalonátu kinázami spotrebúvajú ATP.",
+              "Nie – mevalonát vzniká redukciou HMG-CoA pomocou NADPH.",
+              "Áno – skvalén (C30) zo šiestich izoprénových jednotiek je triterpén.",
+              "Nie – aktívny izoprén je izopentenyldifosfát.",
+              "Áno – HMG-CoA-reduktáza je hlavným regulačným enzýmom."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "biochem 8 možnosti.pdf",
+          "questionNumber": 302,
+          "page": 31,
+          "answerLabels": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "textbookRefs": [
+            "Turecký I, s. 178–181 (6.5.1)"
+          ],
+          "keyConfidence": "medium",
+          "reviewNote": "Možnosť b: učebnica uvádza ER pre HMG-CoA-reduktázu a cyklizáciu skvalénu, niektoré kroky (fosforylácie) sú v cytosole – hodnotené ako správne. Možnosť f (triterpén) podľa všeobecnej znalosti (C30 = 6 izoprénov)."
+        },
+        "curriculum": {
+          "week": 9
+        }
+      },
+      {
+        "id": "bio8-628",
+        "question": "Regulácia syntézy cholesterolu:",
+        "answers": [
+          "sa uplatňuje najmä v jej koncových štádiách syntézy",
+          "hlavným regulačným enzýmom je 3-OH-3-CH₃-glutarylCoA-reduktáza",
+          "glukagón inhibuje syntézu cholesterolu v pečeni",
+          "zvýšená hladina cholesterolu aktivuje hlavný regulačný enzým",
+          "aktivita HMG-CoA-reduktázy je regulovaná kovalentnou modifikáciou",
+          "súvisí s množstvom LDL-receptorov v membráne buniek",
+          "zvýšenie cholesterolu vedie ku fosforylácii HMG-CoA-reduktázy",
+          "regulácia kľúčového enzýmu syntézy sa uplatňuje aj na úrovni génovej expresie"
+        ],
+        "correct": [
+          1,
+          2,
+          4,
+          5,
+          7
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Syntézu cholesterolu reguluje hneď na začiatku HMG-CoA-reduktáza: cholesterol potláča jej syntézu (SREBP-2) a urýchľuje jej degradáciu. Glukagón cez PKA ju fosforyluje a inaktivuje, inzulín ju aktivuje. Cholesterol z LDL tlmí aj syntézu LDL-receptorov. (Turecký I, s. 181–182, 199) Poznámka: Možnosť f je formulovaná všeobecne; hodnotená ako správna (Turecký s. 182, 199). Pri g je výklad podľa Tureckého, ktorý fosforyláciu nepripisuje cholesterolu; niektoré zdroje uvádzajú, že steroly podporujú degradáciu. Overiť zámer autora.",
+            "byAnswer": [
+              "Nie – regulácia sa uplatňuje hneď na začiatku syntézy.",
+              "Áno – hlavným regulačným enzýmom je HMG-CoA-reduktáza.",
+              "Áno – glukagón cez PKA fosforyluje a inhibuje HMG-CoA-reduktázu.",
+              "Nie – cholesterol hlavný regulačný enzým inhibuje.",
+              "Áno – aktívna je defosforylovaná forma, fosforylácia ju inaktivuje.",
+              "Áno – cholesterol vstupujúci cez LDL-receptory tlmí HMG-CoA-reduktázu; počet receptorov sa riadi obsahom cholesterolu v bunke.",
+              "Nie – cholesterol pôsobí na syntézu a degradáciu enzýmu; fosforyláciu spúšťajú hormóny (glukagón) a AMPK.",
+              "Áno – cholesterol cez SREBP-2 ovplyvňuje transkripciu génu HMG-CoA-reduktázy."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "biochem 8 možnosti.pdf",
+          "questionNumber": 628,
+          "page": 66,
+          "answerLabels": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "textbookRefs": [
+            "Turecký I, s. 181–182 (6.5.1)",
+            "Turecký I, s. 199 (6.8.4)"
+          ],
+          "keyConfidence": "medium",
+          "reviewNote": "Možnosť f je formulovaná všeobecne; hodnotená ako správna (Turecký s. 182, 199). Pri g je výklad podľa Tureckého, ktorý fosforyláciu nepripisuje cholesterolu; niektoré zdroje uvádzajú, že steroly podporujú degradáciu. Overiť zámer autora."
+        },
+        "curriculum": {
+          "week": 9
+        }
+      },
+      {
+        "id": "bio8-637",
+        "question": "Regulácia hladiny cholesterolu v bunke:",
+        "answers": [
+          "sa uplatňuje po transporte cholesterolu prostredníctvom HDL do cieľových buniek",
+          "zvýšený intracelulárny cholesterol stimuluje syntézu LDL-receptorov",
+          "je spojená s aktivitou acylCoA-cholesterolacyltransferázy pri esterifikácii cholesterolu",
+          "zúčastňuje sa jej HMG-CoA-reduktáza pri jeho syntéze",
+          "voľný cholesterol inhibuje tvorbu cholesterolesterov",
+          "novotvorba HMG-CoA-reduktázy je inhibovaná voľným cholesterolom",
+          "tvorba LDL-receptorového komplexu je dôležitá pre transport triacylglycerolov do bunky",
+          "je dôležitá z hľadiska rozvoja aterosklerózy"
+        ],
+        "correct": [
+          2,
+          3,
+          5,
+          7
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Voľný cholesterol uvoľnený z LDL v bunke znižuje aktivitu a syntézu HMG-CoA-reduktázy aj syntézu LDL-receptorov. Zároveň aktivuje ACAT, ktorá ho esterifikuje. Porucha tejto regulácie a vychytávanie LDL makrofágmi prispievajú k ateroskleróze. (Turecký I, s. 182, 198–199)",
+            "byAnswer": [
+              "Nie – cholesterol prichádza do buniek v LDL; HDL ho z buniek odvádza do pečene.",
+              "Nie – zvýšený cholesterol syntézu LDL-receptorov blokuje.",
+              "Áno – cholesterol aktivuje ACAT a ukladá sa ako ester.",
+              "Áno – HMG-CoA-reduktáza je kľúčový enzým syntézy cholesterolu v bunke.",
+              "Nie – voľný cholesterol tvorbu esterov (ACAT) aktivuje.",
+              "Áno – cholesterol potláča syntézu HMG-CoA-reduktázy.",
+              "Nie – LDL-receptory slúžia na vstup cholesterolu (LDL), nie TAG.",
+              "Áno – nedostatočné vychytávanie LDL vedie k penovým bunkám a ateroskleróze."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "biochem 8 možnosti.pdf",
+          "questionNumber": 637,
+          "page": 67,
+          "answerLabels": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "textbookRefs": [
+            "Turecký I, s. 182 (6.5.1)",
+            "Turecký I, s. 198–199 (6.8.4, obr. 6.53)"
+          ],
+          "keyConfidence": "high"
+        },
+        "curriculum": {
+          "week": 9
+        }
+      },
+      {
+        "id": "bio8-638",
+        "question": "Regulácie pri tvorbe žlčových kyselín:",
+        "answers": [
+          "vedú k ovplyvneniu tvorby koncového nesteroidného produktu katabolizmu bilirubínu",
+          "α-ketoacylreduktáza katalyzuje syntézu žlčových kyselín z cholesterolu",
+          "sa neuskutočňuje mechanizmami kovalentnej modifikácie enzýmov",
+          "hlavným regulačným enzýmom je 7α-hydroxyláza",
+          "hydroxylačnú premenu cholesterolu katalyzuje monooxygenázový systém",
+          "hlavný regulačný enzým je lokalizovaný v endoplazmatickom retikule",
+          "7α-hydroxyláza je aktivovaná jej fosforyláciou",
+          "z cholesterolu ovplyvňuje ich tvorbu"
+        ],
+        "correct": [
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Hlavným regulačným enzýmom syntézy žlčových kyselín je 7α-hydroxyláza, monooxygenáza s cytochrómom P450 v hladkom ER. Aktívna je fosforylovaná forma; ovplyvňuje ju aj veľkosť poolu cholesterolu a spätne ju tlmia žlčové kyseliny. (Turecký I, s. 187, 189) ⚠ Na overenie u vyučujúceho: Možnosť h je v zdroji poškodená („z cholesterolu ovplyvňuje ich tvorbu“); vykladám ju ako „pool cholesterolu ovplyvňuje ich tvorbu“ (Turecký s. 189). Pri inom zamýšľanom znení sa kľúč môže zmeniť. g) Regulácia 7α-hydroxylázy fosforyláciou v Tureckom II (s. 80–81) nie je, uvádzajú ju staršie učebnice (Harper). h) Znenie je skomolené už v zdroji.",
+            "byAnswer": [
+              "Nie – žlčové kyseliny sú produktom katabolizmu cholesterolu, nie bilirubínu.",
+              "Nie – syntézu začína 7α-hydroxyláza, nie α-ketoacylreduktáza.",
+              "Nie – 7α-hydroxyláza je regulovaná aj fosforyláciou/defosforyláciou.",
+              "Áno – 7α-hydroxyláza je rýchlosť určujúci enzým.",
+              "Áno – 7α-hydroxyláciu katalyzuje monooxygenázový systém (O₂, NADPH, P450).",
+              "Áno – 7α-hydroxyláza je v hladkom endoplazmatickom retikule.",
+              "Áno – aktívnou formou 7α-hydroxylázy je fosforylovaná forma.",
+              "Áno – veľkosť poolu cholesterolu (substrátu) ovplyvňuje aktivitu 7α-hydroxylázy."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "biochem 8 možnosti.pdf",
+          "questionNumber": 638,
+          "page": 67,
+          "answerLabels": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "textbookRefs": [
+            "Turecký I, s. 187, 189 (6.5.4)"
+          ],
+          "keyConfidence": "low",
+          "reviewNote": "Možnosť h je v zdroji poškodená („z cholesterolu ovplyvňuje ich tvorbu“); vykladám ju ako „pool cholesterolu ovplyvňuje ich tvorbu“ (Turecký s. 189). Pri inom zamýšľanom znení sa kľúč môže zmeniť. g) Regulácia 7α-hydroxylázy fosforyláciou v Tureckom II (s. 80–81) nie je, uvádzajú ju staršie učebnice (Harper). h) Znenie je skomolené už v zdroji."
+        },
+        "curriculum": {
+          "week": 9
+        }
+      }
+    ]
+  }
+]

@@ -84,6 +84,8 @@ Nové podklady a návrhy ukladajte najprv do [work/](../work/README.md). Súbory
 
 Príprava pomôcok biochémie je v `work/biochemia-learning/`; pri pokračovaní najprv prečítať jeho `README.md` a report kontroly. Spracovaný je zatiaľ iba 3. týždeň: 84 otázok, z toho 44 pomôcok v stave `reviewed` a 40 návrhov `draft` s poznámkami k nejednoznačným zadaniam alebo kľúčom. Pomôcky sú overené na lokálnej kópii `.local/testy/Test – 03. týždeň.json`; pôvodné otázky a správne odpovede sa nemenili, verejné dáta v `testy/` zostali bez pomôcok. Náhľad, zdroje, reporty a samostatná záloha v `.local/backups/` sú mimo Gitu. Ďalšie týždne ani opravy kľúčov nie sú týmto schválené.
 
+Testy `testy/Biochémia – WW. týždeň – Otázky s 8 možnosťami.json` (týždne 7–12) generuje `work/biochemia-8moznosti/build.py` z overených výstupov `out/*.json` (prepis zo zbierky „biochem 8 možnosti“ v `sources/testy-mix/`, kľúč overený v učebniciach a nezávislou slepou kontrolou `verify/`). Súbory nesú značku `generator`; skript neprepíše cudzí súbor. Otázky s neistým kľúčom majú vo vysvetlení upozornenie a zoznam pre kontrolu je v `work/biochemia-8moznosti/review.md`.
+
 ## Ručné nástroje
 
 `tools/manage.sh` poskytuje `local|lan|public` a akcie `up|down|status`; beží v Bashi na hostiteľovi a spája existujúce príkazy Compose. `tools/prepare_local.py` vykonáva prípravu lokálnych dát v kontajneri, s `--environment lan` vytvára oddelené LAN dáta. Ostatné skripty a tri konfiguračné JSON súbory sú v `tools/imports/`. Nie sú súčasťou produkčného image; testovací Docker stage zahŕňa importy aj správu prostredí pre regresné kontroly.
