@@ -33,7 +33,18 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              1,
+              2
+            ],
+            "refs": [
+              "Turecký I, s. 87, 129",
+              "Ďurfinová, s. 46"
+            ],
+            "confidence": "high"
+          }
         },
         "curriculum": {
           "week": 6,
@@ -47,6 +58,19 @@
             1,
             3
           ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Glukagón zvyšuje glykémiu aktiváciou glykogenolýzy a glukoneogenézy v pečeni; syntézu glykogénu a glykolýzu (oxidáciu glukózy) v pečeni inhibuje (Turecký I, s. 87, 129; Ďurfinová, s. 46).",
+            "byAnswer": [
+              "Nie – glukagón glykogénsyntázu cez proteínkinázu A inaktivuje.",
+              "Áno – glukagón aktivuje glukoneogenézu.",
+              "Áno – glukagón aktivuje glykogénfosforylázu v pečeni.",
+              "Nie – glukagón glykolýzu v pečeni inhibuje (pokles fruktóza-2,6-bisfosfátu)."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -73,7 +97,19 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              0,
+              1,
+              3
+            ],
+            "refs": [
+              "Turecký I, s. 100, 104–106"
+            ],
+            "confidence": "low",
+            "reviewNote": "Možnosť a: kľúč ju hodnotí ako správnu; ak „karboxylové kyseliny“ znamenajú vyššie karboxylové kyseliny (VKK), je nesprávna (z acetyl-CoA glukóza nevzniká). Správna je len v zmysle laktátu, pyruvátu či propionátu. Potrebné overiť zámer autorov."
+          }
         },
         "curriculum": {
           "week": 6,
@@ -86,6 +122,19 @@
           "objectiveRefs": [
             2
           ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Substrátmi glukoneogenézy sú laktát (a pyruvát), glukogénne aminokyseliny, glycerol a propionyl-CoA; z glykogénu glukóza vzniká glykogenolýzou a z párnych VKK glukóza nevzniká (Turecký I, s. 100, 104–106). ⚠ Na overenie u vyučujúceho: Možnosť a: kľúč ju hodnotí ako správnu; ak „karboxylové kyseliny“ znamenajú vyššie karboxylové kyseliny (VKK), je nesprávna (z acetyl-CoA glukóza nevzniká). Správna je len v zmysle laktátu, pyruvátu či propionátu. Potrebné overiť zámer autorov.",
+            "byAnswer": [
+              "Áno – laktát, pyruvát a medziprodukty cyklu sú karboxylové kyseliny (nie však VKK s párnym počtom uhlíkov).",
+              "Áno – glukogénne aminokyseliny sú hlavný substrát.",
+              "Nie – uvoľnenie glukózy z glykogénu je glykogenolýza.",
+              "Áno – glycerol vstupuje cez dihydroxyacetónfosfát."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -111,7 +160,17 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              1,
+              3
+            ],
+            "refs": [
+              "Turecký I, s. 87, 116–117"
+            ],
+            "confidence": "high"
+          }
         },
         "curriculum": {
           "week": 6,
@@ -125,6 +184,19 @@
             1,
             3
           ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "cAMP tvorí adenylátcykláza po väzbe glukagónu (alebo adrenalínu) na receptor, teda pri hypoglykémii; inzulín hladinu cAMP znižuje aktiváciou fosfodiesterázy (Turecký I, s. 87, 116–117).",
+            "byAnswer": [
+              "Nie – inzulín hladinu cAMP znižuje (fosfodiesteráza).",
+              "Áno – glukagón cez Gs-proteín aktivuje adenylátcyklázu.",
+              "Nie – pri hyperglykémii prevláda inzulín a cAMP klesá.",
+              "Áno – hypoglykémia vyvolá vyplavenie glukagónu a vzostup cAMP."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -150,7 +222,17 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              2,
+              3
+            ],
+            "refs": [
+              "Turecký I, s. 100–101, 106"
+            ],
+            "confidence": "high"
+          }
         },
         "curriculum": {
           "week": 6,
@@ -163,6 +245,19 @@
           "objectiveRefs": [
             2
           ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Glukoneogenéza spotrebúva ATP (pyruvátkarboxyláza, fosfoglycerátkináza) a GTP (PEP-karboxykináza), spolu 6 makroergických väzieb na glukózu z pyruvátu (Turecký I, s. 100–101, 106).",
+            "byAnswer": [
+              "Nie – UTP sa využíva pri syntéze glykogénu, nie v glukoneogenéze.",
+              "Nie – CTP sa v glukoneogenéze nevyužíva.",
+              "Áno – GTP potrebuje PEP-karboxykináza.",
+              "Áno – ATP potrebuje pyruvátkarboxyláza a fosfoglycerátkináza."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -188,7 +283,17 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              0,
+              2
+            ],
+            "refs": [
+              "Turecký I, s. 89, 106–107"
+            ],
+            "confidence": "high"
+          }
         },
         "curriculum": {
           "week": 6,
@@ -201,6 +306,19 @@
           "objectiveRefs": [
             2
           ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Glukagón cez cAMP a proteínkinázu A fosforyluje a inaktivuje pyruvátkinázu; kortizol indukuje syntézu enzýmov glukoneogenézy (GRE); acetyl-CoA aktivuje pyruvátkarboxylázu (Turecký I, s. 89, 106–107).",
+            "byAnswer": [
+              "Áno – fosforylovaná pyruvátkináza je neaktívna, čo podporuje glukoneogenézu.",
+              "Nie – kortizol pôsobí indukciou génov, nie fosforyláciou.",
+              "Áno – kortizol indukuje pyruvátkarboxylázu, PEP-karboxykinázu, fruktóza-1,6-bisfosfatázu a glukóza-6-fosfatázu.",
+              "Nie – acetyl-CoA aktivuje pyruvátkarboxylázu, nie PEP-karboxykinázu."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -226,7 +344,18 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              0,
+              3
+            ],
+            "refs": [
+              "Turecký I, s. 129",
+              "Ďurfinová, s. 46"
+            ],
+            "confidence": "high"
+          }
         },
         "curriculum": {
           "week": 6,
@@ -240,6 +369,19 @@
             1,
             3
           ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Glykémiu znižuje len inzulín, zvyšujú ju glukagón, adrenalín, kortizol, rastový hormón a hormóny štítnej žľazy; kalcitonín a testosterón k nim nepatria (Turecký I, s. 129; Ďurfinová, s. 46).",
+            "byAnswer": [
+              "Áno – kortizol podporuje glukoneogenézu.",
+              "Nie – kalcitonín reguluje metabolizmus vápnika.",
+              "Nie – testosterón nepatrí medzi hormóny regulujúce glykémiu.",
+              "Áno – glukagón zvyšuje glykémiu."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -264,7 +406,16 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              1
+            ],
+            "refs": [
+              "Ďurfinová, s. 48–49, 51, 54"
+            ],
+            "confidence": "high"
+          }
         },
         "curriculum": {
           "week": 6,
@@ -279,6 +430,19 @@
             4,
             5
           ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "oGTT sa robí pri podozrení na poruchu regulácie glykémie (opakovaná glykémia nalačno 5,6–6,9 mmol/l); pri glykémii nalačno ≥ 8 mmol/l vo venóznej plazme je diagnóza DM daná a test sa nerobí; podáva sa glukóza (Ďurfinová, s. 49, 51, 54).",
+            "byAnswer": [
+              "Nie – pri potvrdenom DM sa oGTT nerobí.",
+              "Áno – glykémia nalačno nad 8 mmol/l (venózna plazma) už stačí na diagnózu DM.",
+              "Nie – pacientovi sa podáva 75 g glukózy, nie inzulín.",
+              "Nie – liečba DM sa sleduje glykémiou a glykovaným hemoglobínom, nie opakovaným oGTT."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -305,7 +469,18 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              1,
+              2,
+              3
+            ],
+            "refs": [
+              "Turecký I, s. 100, 104, 106"
+            ],
+            "confidence": "high"
+          }
         },
         "curriculum": {
           "week": 6,
@@ -318,6 +493,19 @@
           "objectiveRefs": [
             2
           ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Glukoneogenéza prebieha v pečeni a obličkách, zabezpečuje glukózu pri hladovaní a indukujú ju glukokortikoidy; z VKK glukóza nevzniká (Turecký I, s. 100, 104, 106).",
+            "byAnswer": [
+              "Nie – z VKK (acetyl-CoA) sa glukóza syntetizovať nedá.",
+              "Áno – hlavne pečeň (75–90 %) a obličky.",
+              "Áno – pri hladovaní udržiava glykémiu.",
+              "Áno – glukokortikoidy indukujú jej kľúčové enzýmy."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -342,7 +530,16 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              2
+            ],
+            "refs": [
+              "Ďurfinová, s. 50–51, 54"
+            ],
+            "confidence": "high"
+          }
         },
         "curriculum": {
           "week": 6,
@@ -357,6 +554,19 @@
             4,
             5
           ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "oGTT slúži na diagnostiku porúch regulácie glykémie a DM; robí sa pri opakovanej glykémii nalačno 5,6–6,9 mmol/l, pri ≥ 8 mmol/l (venózna plazma) sa nerobí (Ďurfinová, s. 50–51, 54).",
+            "byAnswer": [
+              "Nie – neinformuje o príjme glukózy potravou.",
+              "Nie – pri glykémii nalačno nad 8 mmol/l je DM diagnostikovaný a oGTT sa nerobí.",
+              "Áno – posudzuje reguláciu metabolizmu glukózy (poruchu glukózovej tolerancie, DM).",
+              "Nie – robí sa práve pri glykémii nalačno 5,6–6,9 mmol/l."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -382,7 +592,18 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              2,
+              3
+            ],
+            "refs": [
+              "Ďurfinová, s. 45–46, 49, 53"
+            ],
+            "confidence": "medium",
+            "reviewNote": "Možnosť c: zlyhanie kôry nadobličiek ako príčinu hypoglykémie učebnica výslovne neuvádza; odvodené z úlohy kortizolu v glukoneogenéze (Ďurfinová, s. 46)."
+          }
         },
         "curriculum": {
           "week": 6,
@@ -397,6 +618,19 @@
             4,
             5
           ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Hypoglykémia je pokles glukózy pod dolnú hranicu (asi 3,3 mmol/l); vzniká pri nadbytku inzulínu, poškodení pečene alebo nedostatku kontraregulačných hormónov a poškodzuje hlavne CNS (Ďurfinová, s. 45, 49, 53). Poznámka: Možnosť c: zlyhanie kôry nadobličiek ako príčinu hypoglykémie učebnica výslovne neuvádza; odvodené z úlohy kortizolu v glukoneogenéze (Ďurfinová, s. 46).",
+            "byAnswer": [
+              "Nie – 5,6 mmol/l je horná hranica normy; hypoglykémia je pod asi 3,3 mmol/l.",
+              "Nie – hypoglykémia je dôsledkom nadbytku inzulínu, nie jeho nedostatku.",
+              "Áno – chýba kortizol, ktorý podporuje glukoneogenézu.",
+              "Áno – CNS je závislé na glukóze; pri poklese pod 2,25 mmol/l sa objavia poruchy CNS."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -423,7 +657,18 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              0,
+              2,
+              3
+            ],
+            "refs": [
+              "Turecký I, s. 100, 104–105"
+            ],
+            "confidence": "high"
+          }
         },
         "curriculum": {
           "week": 6,
@@ -436,6 +681,19 @@
           "objectiveRefs": [
             2
           ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Glukoneogenéza v pečeni využíva laktát, glukogénne aminokyseliny a glycerol; VKK s párnym počtom uhlíkov sa na glukózu premeniť nedajú (Turecký I, s. 100, 104–105).",
+            "byAnswer": [
+              "Áno – glukogénne aminokyseliny sú hlavný substrát.",
+              "Nie – z acetyl-CoA vytvoreného z VKK glukóza nevzniká.",
+              "Áno – glycerol vstupuje cez dihydroxyacetónfosfát.",
+              "Áno – pečeň je hlavným miestom glukoneogenézy."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -461,7 +719,18 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              2,
+              3
+            ],
+            "refs": [
+              "Turecký I, s. 87, 116, 128–129",
+              "Ďurfinová, s. 46, 48"
+            ],
+            "confidence": "high"
+          }
         },
         "curriculum": {
           "week": 6,
@@ -475,6 +744,19 @@
             1,
             3
           ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Glukagón a adrenalín súčasne aktivujú glykogenolýzu a lipolýzu (cAMP, PKA); inzulín súčasne stimuluje glykolýzu a syntézu VKK. Protichodné dráhy hormóny súčasne nestimulujú (Turecký I, s. 87, 116, 128–129; Ďurfinová, s. 46, 48).",
+            "byAnswer": [
+              "Nie – glykolýza a glukoneogenéza sú regulované recipročne.",
+              "Nie – glykogenolýza a syntéza glykogénu sú regulované recipročne.",
+              "Áno – glukagón/adrenalín aktivujú glykogénfosforylázu aj hormón-senzitívnu lipázu.",
+              "Áno – inzulín aktivuje glykolýzu aj acetyl-CoA-karboxylázu."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -501,7 +783,19 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              1,
+              2,
+              3
+            ],
+            "refs": [
+              "Ďurfinová, s. 46",
+              "Turecký I, s. 116–118"
+            ],
+            "confidence": "high"
+          }
         },
         "curriculum": {
           "week": 6,
@@ -515,6 +809,19 @@
             1,
             3
           ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Glukagón sa vyplavuje z α-buniek pri hypoglykémii, pôsobí cez receptor spriahnutý s Gs-proteínom a adenylátcyklázou a v pečeni aktivuje glykogénfosforylázu a inaktivuje glykogénsyntázu (Ďurfinová, s. 46; Turecký I, s. 116–118).",
+            "byAnswer": [
+              "Nie – glukagón glykogénsyntázu inaktivuje.",
+              "Áno – cez cAMP a fosforylázakinázu aktivuje fosforylázu.",
+              "Áno – α-bunky ho vyplavia, ak je krv hypoglykemická.",
+              "Áno – receptor je spriahnutý s aktiváciou adenylátcyklázy."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -541,7 +848,18 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              1,
+              2,
+              3
+            ],
+            "refs": [
+              "Turecký I, s. 100–101"
+            ],
+            "confidence": "high"
+          }
         },
         "curriculum": {
           "week": 6,
@@ -554,6 +872,19 @@
           "objectiveRefs": [
             2
           ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Medziproduktmi glukoneogenézy sú oxalacetát, fosfoenolpyruvát, 1,3-bisfosfoglycerát, dihydroxyacetónfosfát a ďalšie; acetyl-CoA do nej nevstupuje (Turecký I, s. 100–101).",
+            "byAnswer": [
+              "Nie – acetyl-CoA je len aktivátor pyruvátkarboxylázy, nie medziprodukt.",
+              "Áno – oxalacetát vzniká pyruvátkarboxylázou.",
+              "Áno – dihydroxyacetónfosfát je medziprodukt (aj vstup glycerolu).",
+              "Áno – 1,3-bisfosfoglycerát sa redukuje na glyceraldehyd-3-fosfát."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -580,7 +911,19 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              0,
+              2,
+              3
+            ],
+            "refs": [
+              "Ďurfinová, s. 47–48",
+              "Turecký I, s. 117–119"
+            ],
+            "confidence": "high"
+          }
         },
         "curriculum": {
           "week": 6,
@@ -594,6 +937,19 @@
             1,
             3
           ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Inzulín sa vyplavuje z β-buniek pri vzostupe glykémie, pôsobí cez receptor s tyrozínkinázovou aktivitou a aktivuje glykogénsyntázu, kým glykogénfosforylázu inhibuje (Ďurfinová, s. 47–48; Turecký I, s. 117–119).",
+            "byAnswer": [
+              "Áno – inzulín vedie k defosforylácii a aktivácii glykogénsyntázy.",
+              "Nie – inzulín glykogénfosforylázu inaktivuje.",
+              "Áno – β-bunky ho vyplavia pri zvýšenej glykémii.",
+              "Áno – receptor pre inzulín má tyrozínkinázovú aktivitu."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -618,7 +974,17 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              3
+            ],
+            "refs": [
+              "Turecký I, s. 100, 106",
+              "Ďurfinová, s. 42"
+            ],
+            "confidence": "high"
+          }
         },
         "curriculum": {
           "week": 6,
@@ -631,6 +997,19 @@
           "objectiveRefs": [
             2
           ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Glukoneogenéza obchádza tri nevratné reakcie glykolýzy špecifickými enzýmami a je stimulovaná glukagónom a kortizolom; zapája sa už počas krátkodobého hladovania (Turecký I, s. 100, 106; Ďurfinová, s. 42).",
+            "byAnswer": [
+              "Nie – podieľa sa na tvorbe glukózy už v skorej fáze hladovania (aj Coriho cyklus).",
+              "Nie – tvorba glukózy z glykogénu je glykogenolýza.",
+              "Nie – tri nevratné reakcie obchádza špecifickými enzýmami.",
+              "Áno – glukagón a kortizol glukoneogenézu aktivujú."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -657,7 +1036,19 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              0,
+              2,
+              3
+            ],
+            "refs": [
+              "Ďurfinová, s. 46",
+              "Turecký I, s. 129"
+            ],
+            "confidence": "high"
+          }
         },
         "curriculum": {
           "week": 6,
@@ -671,6 +1062,19 @@
             1,
             3
           ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Na regulácii glykémie sa podieľajú inzulín, glukagón, adrenalín (stresový hormón), kortizol, rastový hormón a hormóny štítnej žľazy; kalcitonín nie (Ďurfinová, s. 46; Turecký I, s. 129).",
+            "byAnswer": [
+              "Áno – hormóny štítnej žľazy stimulujú glykogenolýzu a glukoneogenézu.",
+              "Nie – kalcitonín reguluje metabolizmus vápnika.",
+              "Áno – glukagón zvyšuje glykémiu.",
+              "Áno – adrenalín a kortizol (stresové hormóny) zvyšujú glykémiu."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -697,7 +1101,18 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              0,
+              1,
+              3
+            ],
+            "refs": [
+              "Ďurfinová, s. 45, 49, 53"
+            ],
+            "confidence": "high"
+          }
         },
         "curriculum": {
           "week": 6,
@@ -712,6 +1127,19 @@
             4,
             5
           ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Hypoglykémia vzniká pri nadbytku inzulínu (aj predávkovanie u diabetika), pri ťažkom poškodení pečene a poškodzuje CNS až do kómy a smrti (Ďurfinová, s. 45, 49, 53).",
+            "byAnswer": [
+              "Áno – napr. inzulinóm alebo predávkovanie inzulínu.",
+              "Áno – poruchy CNS pri hypoglykémii môžu viesť ku kóme až smrti.",
+              "Nie – u diabetika vzniká napr. pri predávkovaní inzulínu alebo nedostatočnom príjme sacharidov.",
+              "Áno – ťažké ochorenia pečene znižujú glykogenolýzu a glukoneogenézu."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -738,7 +1166,20 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              0,
+              1,
+              2
+            ],
+            "refs": [
+              "Turecký I, s. 104",
+              "Ďurfinová, s. 46"
+            ],
+            "confidence": "medium",
+            "reviewNote": "Možnosť b: úloha transamináz v extrahepatálnych tkanivách je v učebnici opísaná len všeobecne (Ďurfinová, s. 46: vzostup aminotransferáz; Turecký I, s. 104: transaminácia uvoľnených aminokyselín)."
+          }
         },
         "curriculum": {
           "week": 6,
@@ -751,6 +1192,19 @@
           "objectiveRefs": [
             2
           ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Pri glukoneogenéze z bielkovín kortizol aktivuje proteázy v kostrovom svale; aminokyseliny sa transaminujú (alanín, glutamín) a v pečeni sa menia na oxokyseliny (pyruvát, medziprodukty cyklu) (Turecký I, s. 104; Ďurfinová, s. 46). Poznámka: Možnosť b: úloha transamináz v extrahepatálnych tkanivách je v učebnici opísaná len všeobecne (Ďurfinová, s. 46: vzostup aminotransferáz; Turecký I, s. 104: transaminácia uvoľnených aminokyselín).",
+            "byAnswer": [
+              "Áno – hlavným zdrojom aminokyselín je proteolýza v kostrovom svale.",
+              "Áno – v extrahepatálnych tkanivách sa aminokyseliny transaminujú (napr. na alanín).",
+              "Áno – v pečeni sa transamináciou menia na oxokyseliny vstupujúce do glukoneogenézy.",
+              "Nie – kvantitatívne najdôležitejším zdrojom je kostrové svalstvo, nie vnútorné orgány."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -763,8 +1217,7 @@
         ],
         "correct": [
           1,
-          2,
-          3
+          2
         ],
         "source": {
           "file": "Biochémia 1 otázky.pdf",
@@ -777,7 +1230,21 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              1,
+              2,
+              3
+            ],
+            "refs": [
+              "Ďurfinová, s. 49–50",
+              "Turecký I, s. 214"
+            ],
+            "confidence": "high",
+            "reviewNote": "Navrhovaná zmena pri možnosti d (áno → nie): Ďurfinová (s. 50) uvádza, že pri miernejších formách DM je glykozúria dočasná; slovo „vždy“ preto neplatí.",
+            "crossCheck": "Kľúč v balíku kartičiek Anki sa líši pri možnosti d."
+          }
         },
         "curriculum": {
           "week": 6,
@@ -792,6 +1259,19 @@
             4,
             5
           ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "DM sa prejavuje hyperglykémiou, pri prekročení obličkového prahu glykozúriou s polyúriou a môže viesť k metabolickej ketoacidóze; pri miernejších formách je glykozúria len dočasná (Ďurfinová, s. 49–50; Turecký I, s. 214). Kľúč v balíku kartičiek Anki sa líši pri možnosti d.",
+            "byAnswer": [
+              "Nie – DM sa prejavuje zvýšenou glykémiou.",
+              "Áno – glykozúria je sprevádzaná osmotickou diurézou (polyúria).",
+              "Áno – pri nedostatku inzulínu vzniká ketoacidóza.",
+              "Nie – glykozúria vzniká len pri prekročení obličkového prahu (~10 mmol/l); pri miernejších formách DM je dočasná."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -817,7 +1297,18 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              0,
+              3
+            ],
+            "refs": [
+              "Turecký I, s. 63, 79, 85–89"
+            ],
+            "confidence": "low",
+            "reviewNote": "Možnosť b: ATP inhibuje PFK-1 (s. 85) aj pyruvátkinázu (s. 88) a učebnica všeobecne uvádza redukované koenzýmy ako alosterické inhibítory glykolýzy (s. 63); konkrétnu inhibíciu PFK-1 a pyruvátkinázy NADH neuvádza. Ponechané ako nesprávne podľa kľúča, potrebná kontrola."
+          }
         },
         "curriculum": {
           "week": 6,
@@ -830,6 +1321,19 @@
           "objectiveRefs": [
             2
           ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Kľúčovým regulačným krokom glykolýzy je tvorba fruktóza-1,6-bisfosfátu (PFK-1). Glukagón fosforyláciou tandemového enzýmu fruktóza-2,6-bisfosfát znižuje; inzulín vedie k defosforylácii a aktivácii pyruvátkinázy (Turecký I, s. 79, 85–89). ⚠ Na overenie u vyučujúceho: Možnosť b: ATP inhibuje PFK-1 (s. 85) aj pyruvátkinázu (s. 88) a učebnica všeobecne uvádza redukované koenzýmy ako alosterické inhibítory glykolýzy (s. 63); konkrétnu inhibíciu PFK-1 a pyruvátkinázy NADH neuvádza. Ponechané ako nesprávne podľa kľúča, potrebná kontrola.",
+            "byAnswer": [
+              "Áno – PFK-1 tvoriaca fruktóza-1,6-bisfosfát je pacemaker glykolýzy.",
+              "Nie – ATP inhibuje PFK-1 aj pyruvátkinázu, ale NADH ako ich inhibítor učebnica neuvádza.",
+              "Nie – fosforylovaný tandemový enzým pôsobí ako fosfatáza a fruktóza-2,6-bisfosfát znižuje.",
+              "Áno – inzulín aktivuje proteínfosfatázu 1, defosforylovaná pyruvátkináza je aktívna."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -856,7 +1360,19 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              0,
+              1,
+              2
+            ],
+            "refs": [
+              "Ďurfinová, s. 48, 51–52"
+            ],
+            "confidence": "high",
+            "reviewNote": "Možnosť d: oGTT nepriamo odráža aj sekréciu inzulínu β-bunkami; učebnica však na posúdenie sekrécie uvádza C-peptid (s. 48). Ponechané ako nesprávne podľa kľúča."
+          }
         },
         "curriculum": {
           "week": 6,
@@ -871,6 +1387,19 @@
             4,
             5
           ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "oGTT (glykemická krivka) informuje o časových zmenách glykémie po záťaži glukózou a tým o funkcii regulačných mechanizmov, najmä hormonálnych (inzulín) (Ďurfinová, s. 51–52).",
+            "byAnswer": [
+              "Áno – glykémia sa sleduje v čase po podaní glukózy.",
+              "Áno – pokles glykémie po vrchole je výsledkom pôsobenia inzulínu.",
+              "Áno – informuje o funkcii regulačných mechanizmov, najmä hormonálnych.",
+              "Nie – stav β-buniek sa posudzuje napr. stanovením C-peptidu, oGTT ho priamo nehodnotí."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -895,7 +1424,16 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              1
+            ],
+            "refs": [
+              "Ďurfinová, s. 49–50, 53"
+            ],
+            "confidence": "high"
+          }
         },
         "curriculum": {
           "week": 6,
@@ -910,6 +1448,19 @@
             4,
             5
           ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Hypoglykémiu nachádzame napr. pri dlhotrvajúcej podvýžive; renálna glykozúria prebieha pri normálnej glykémii a úrazy CNS či hypertyreóza vedú k hyperglykémii (Ďurfinová, s. 49–50, 53).",
+            "byAnswer": [
+              "Nie – pri renálnej glykozúrii je glykémia normálna.",
+              "Áno – dlhotrvajúca podvýživa vedie k hypoglykémii.",
+              "Nie – úrazy CNS vyvolávajú hyperglykémiu.",
+              "Nie – hypertyreóza vedie k hyperglykémii (hypoglykémia pri hypotyreóze)."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -934,7 +1485,17 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              3
+            ],
+            "refs": [
+              "Ďurfinová, s. 47–48",
+              "Turecký I, s. 77"
+            ],
+            "confidence": "high"
+          }
         },
         "curriculum": {
           "week": 6,
@@ -948,6 +1509,19 @@
             1,
             3
           ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Inzulín zvyšuje priepustnosť membrán svalov a tukového tkaniva pre glukózu (translokácia GLUT4) (Ďurfinová, s. 47–48; Turecký I, s. 77).",
+            "byAnswer": [
+              "Nie – inzulín priepustnosť pre glukózu zvyšuje.",
+              "Nie – katecholamíny sa vyplavujú pri strese a hypoglykémii, nie po inzulíne.",
+              "Nie – inzulín nestimuluje vyplavenie kortizolu.",
+              "Áno – inzulín presúva GLUT4 do plazmatickej membrány."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -974,7 +1548,19 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              0,
+              1,
+              2
+            ],
+            "refs": [
+              "Ďurfinová, s. 50",
+              "Seminárna (2016), s. 72"
+            ],
+            "confidence": "high"
+          }
         },
         "curriculum": {
           "week": 6,
@@ -989,6 +1575,19 @@
             4,
             5
           ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Obličkový prah pre glukózu je glykémia (asi 8,5–11 mmol/l v sére, v priemere ~10 mmol/l), nad ktorou tubuly nestačia glukózu spätne resorbovať a vzniká glykozúria (Ďurfinová, s. 50; Seminárna (2016), s. 72).",
+            "byAnswer": [
+              "Áno – pri hyperglykémii môže byť prah prekročený.",
+              "Áno – prekročenie prahu vedie ku glykozúrii.",
+              "Áno – prah sa vyjadruje ako koncentrácia glukózy v krvi (sére).",
+              "Nie – prah sa vzťahuje na koncentráciu v krvi, nie v moči."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -1014,7 +1613,19 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              0,
+              2
+            ],
+            "refs": [
+              "Ďurfinová, s. 46",
+              "Seminárna (2016), s. 59"
+            ],
+            "confidence": "medium",
+            "reviewNote": "Možnosť a: učebnica uvádza zvýšenú oxidáciu glukózy (spotrebu kyslíka), stimuláciu glykolýzy výslovne nemenuje."
+          }
         },
         "curriculum": {
           "week": 6,
@@ -1028,6 +1639,19 @@
             1,
             3
           ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Hormóny štítnej žľazy zvyšujú oxidáciu glukózy (spotrebu kyslíka) a aktivujú glykogenolýzu a glukoneogenézu (Ďurfinová, s. 46; Seminárna (2016), s. 59). Poznámka: Možnosť a: učebnica uvádza zvýšenú oxidáciu glukózy (spotrebu kyslíka), stimuláciu glykolýzy výslovne nemenuje.",
+            "byAnswer": [
+              "Áno – tyroxín zvyšuje oxidáciu glukózy v tkanivách.",
+              "Nie – tyroxín glykogenolýzu aktivuje.",
+              "Áno – tyroxín stimuluje glykogenolýzu.",
+              "Nie – tyroxín oxidáciu cukrov zvyšuje."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -1055,7 +1679,19 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "refs": [
+              "Turecký I, s. 100, 104, 106"
+            ],
+            "confidence": "high"
+          }
         },
         "curriculum": {
           "week": 6,
@@ -1068,6 +1704,19 @@
           "objectiveRefs": [
             2
           ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Glukoneogenéza tvorí glukózu hlavne z glukogénnych aminokyselín, je stimulovaná glukokortikoidmi, udržiava glykémiu a prebieha v pečeni a obličkách (Turecký I, s. 100, 104, 106).",
+            "byAnswer": [
+              "Áno – hlavným substrátom sú glukogénne aminokyseliny.",
+              "Áno – glukokortikoidy indukujú jej enzýmy.",
+              "Áno – pri hladovaní udržiava glykémiu.",
+              "Áno – prebieha hlavne v pečeni a obličkách."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -1093,7 +1742,18 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              1,
+              3
+            ],
+            "refs": [
+              "Ďurfinová, s. 49–50",
+              "Turecký I, s. 214"
+            ],
+            "confidence": "high"
+          }
         },
         "curriculum": {
           "week": 6,
@@ -1108,6 +1768,19 @@
             4,
             5
           ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "U diabetika poukazuje na ochorenie v moči glukóza (glykozúria) a ketolátky (ketonúria) (Ďurfinová, s. 49–50; Turecký I, s. 214).",
+            "byAnswer": [
+              "Nie – glykogén sa do moču nevylučuje.",
+              "Áno – glykozúria je typická pre DM.",
+              "Nie – bilirubín v moči svedčí o poruche pečene/žlčových ciest.",
+              "Áno – pri nedostatku inzulínu vzniká ketonúria."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -1132,7 +1805,17 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              2
+            ],
+            "refs": [
+              "Ďurfinová, s. 51, 54",
+              "Seminárna (2016), s. 63"
+            ],
+            "confidence": "high"
+          }
         },
         "curriculum": {
           "week": 6,
@@ -1147,6 +1830,19 @@
             4,
             5
           ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "oGTT je indikovaný pri opakovane zistenej glykémii nalačno v pásme 5,6–6,9 mmol/l (staršie vydanie 5–7 mmol/l); pri opakovanej glykémii ≥ 7 mmol/l (kapilárna krv) je diagnóza DM (Ďurfinová, s. 51, 54; Seminárna (2016), s. 63).",
+            "byAnswer": [
+              "Nie – 5 mmol/l je normálna glykémia.",
+              "Nie – jednorazový nález nestačí, nález musí byť opakovaný.",
+              "Áno – opakovaná glykémia nalačno 5–7 mmol/l je indikáciou oGTT.",
+              "Nie – pri opakovanej glykémii nad 7 mmol/l (kapilárna krv) je DM a oGTT sa nerobí."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -1171,7 +1867,17 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              1
+            ],
+            "refs": [
+              "Ďurfinová, s. 47–48",
+              "Turecký I, s. 129"
+            ],
+            "confidence": "high"
+          }
         },
         "curriculum": {
           "week": 6,
@@ -1185,6 +1891,19 @@
             1,
             3
           ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Vzostup glykémie vyvolá vyplavenie inzulínu, ktorý potlačí lipolýzu a uvoľňovanie VKK z tukového tkaniva; glukagón sa nevyplavuje (Ďurfinová, s. 47–48; Turecký I, s. 129).",
+            "byAnswer": [
+              "Nie – glukagón sa vyplavuje pri hypoglykémii.",
+              "Áno – inzulín inhibuje hormón-senzitívnu lipázu a uvoľňovanie VKK.",
+              "Nie – vyplavenie inzulínu sa zvyšuje.",
+              "Nie – inzulín rozklad zásobných tukov tlmí."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -1209,7 +1928,16 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              3
+            ],
+            "refs": [
+              "Ďurfinová, s. 51"
+            ],
+            "confidence": "high"
+          }
         },
         "curriculum": {
           "week": 6,
@@ -1224,6 +1952,19 @@
             4,
             5
           ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Dospelý vypije nalačno (po 10–12 h lačnení) 75 g glukózy v 250 ml vody (Ďurfinová, s. 51).",
+            "byAnswer": [
+              "Nie – pri oGTT sa glukóza podáva perorálne (intravenózne len pri poruche vstrebávania).",
+              "Nie – deťom sa podáva 1,75 g/kg (max. 75 g).",
+              "Nie – test sa robí nalačno.",
+              "Áno – 75 g glukózy v roztoku perorálne nalačno."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -1250,7 +1991,18 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              0,
+              1,
+              2
+            ],
+            "refs": [
+              "Ďurfinová, s. 50"
+            ],
+            "confidence": "high"
+          }
         },
         "curriculum": {
           "week": 6,
@@ -1265,6 +2017,19 @@
             4,
             5
           ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Glykozúria vzniká pri hyperglykémii nad obličkovým prahom alebo bez hyperglykémie pri ochoreniach tubulov a zníženom obličkovom prahu (gravidita); aldosterón ju nevyvoláva (Ďurfinová, s. 50).",
+            "byAnswer": [
+              "Áno – poškodenie tubulov znižuje spätnú resorpciu glukózy.",
+              "Áno – pri zníženom prahu sa glukóza objaví v moči aj pri normálnej glykémii.",
+              "Áno – hyperglykémia nad prahom vedie ku glykozúrii.",
+              "Nie – aldosterón medzi príčinami glykozúrie nie je (uvádza sa adrenalín, ACTH, glukokortikoidy)."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -1290,7 +2055,18 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              2,
+              3
+            ],
+            "refs": [
+              "Ďurfinová, s. 46–47",
+              "Turecký I, s. 116–117"
+            ],
+            "confidence": "high"
+          }
         },
         "curriculum": {
           "week": 6,
@@ -1304,6 +2080,19 @@
             1,
             3
           ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Glukagón sa vyplavuje z α-buniek pri hypoglykémii, zvyšuje glykémiu aktiváciou glykogénfosforylázy a pôsobí proti účinkom inzulínu (Ďurfinová, s. 46–47; Turecký I, s. 116–117).",
+            "byAnswer": [
+              "Nie – vyplavuje sa z α-buniek pri hypoglykémii.",
+              "Nie – glukagón glykémiu zvyšuje.",
+              "Áno – je antagonistom inzulínu.",
+              "Áno – cez cAMP aktivuje glykogénfosforylázu."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -1329,7 +2118,17 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              1,
+              3
+            ],
+            "refs": [
+              "Turecký I, s. 67, 100"
+            ],
+            "confidence": "high"
+          }
         },
         "curriculum": {
           "week": 6,
@@ -1342,6 +2141,19 @@
           "objectiveRefs": [
             2
           ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Z acetyl-CoA nemožno tvoriť glukózu, lebo oxidačná dekarboxylácia pyruvátu na acetyl-CoA a CO₂ pyruvátdehydrogenázovým komplexom je nevratná (Turecký I, s. 67, 100).",
+            "byAnswer": [
+              "Nie – premena pyruvátu na oxalacetát je prvým krokom glukoneogenézy.",
+              "Áno – reakcia pyruvátdehydrogenázového komplexu je nevratná.",
+              "Nie – premena laktátu na pyruvát je vratná.",
+              "Áno – ide o tú istú nevratnú reakciu PDH."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -1368,7 +2180,19 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              0,
+              1,
+              3
+            ],
+            "refs": [
+              "Ďurfinová, s. 47–48",
+              "Turecký I, s. 118, 214"
+            ],
+            "confidence": "high"
+          }
         },
         "curriculum": {
           "week": 6,
@@ -1382,6 +2206,19 @@
             1,
             3
           ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Hyperglykémia vyvolá vyplavenie inzulínu z β-buniek a pokles glukagónu; inzulín aktivuje glykogénsyntázu a potláča lipolýzu a ketogenézu (Ďurfinová, s. 47–48; Turecký I, s. 118, 214).",
+            "byAnswer": [
+              "Áno – β-bunky vyplavia inzulín.",
+              "Áno – inzulín aktivuje glykogénsyntázu.",
+              "Nie – inzulín tvorbu ketolátok znižuje.",
+              "Áno – vyplavenie glukagónu pri hyperglykémii klesá."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -1406,7 +2243,16 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              2
+            ],
+            "refs": [
+              "Ďurfinová, s. 46, 49"
+            ],
+            "confidence": "high"
+          }
         },
         "curriculum": {
           "week": 6,
@@ -1420,6 +2266,19 @@
             1,
             3
           ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Stresovú hyperglykémiu podmieňuje hlavne adrenalín, ktorý pri vysokých koncentráciách (stres) aktivuje glykogenolýzu v pečeni (Ďurfinová, s. 46, 49).",
+            "byAnswer": [
+              "Nie – aldosterón glykémiu priamo nereguluje.",
+              "Nie – glukagón sa vyplavuje hlavne pri hypoglykémii, nie v strese.",
+              "Áno – adrenalín vyplavený v strese zvyšuje glykémiu.",
+              "Nie – správnou odpoveďou je adrenalín."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -1432,7 +2291,8 @@
         ],
         "correct": [
           0,
-          1
+          1,
+          2
         ],
         "source": {
           "file": "Biochémia 1 otázky.pdf",
@@ -1445,7 +2305,20 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              0,
+              1
+            ],
+            "refs": [
+              "Ďurfinová, s. 48, 51–52",
+              "Seminárna (2016), s. 62"
+            ],
+            "confidence": "high",
+            "reviewNote": "Navrhovaná zmena pri možnosti c (nie → áno): učebnica výslovne uvádza, že glykemická krivka informuje o funkcii regulačných mechanizmov, najmä hormonálneho charakteru (Ďurfinová, s. 52); rovnaká otázka (č. 21) má c ako správnu.",
+            "crossCheck": "Kľúč v balíku kartičiek Anki sa líši pri možnosti c."
+          }
         },
         "curriculum": {
           "week": 6,
@@ -1460,6 +2333,19 @@
             4,
             5
           ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "oGTT (glykemická krivka) informuje o časových zmenách glykémie po záťaži glukózou a tým o funkcii regulačných mechanizmov, najmä hormonálnych (inzulín) (Ďurfinová, s. 51–52; Seminárna (2016), s. 62). Kľúč v balíku kartičiek Anki sa líši pri možnosti c.",
+            "byAnswer": [
+              "Áno – glykémia sa sleduje v čase po podaní glukózy.",
+              "Áno – pokles glykémie po vrchole je výsledkom pôsobenia inzulínu.",
+              "Áno – informuje o funkcii regulačných mechanizmov, najmä hormonálnych.",
+              "Nie – stav β-buniek sa posudzuje napr. stanovením C-peptidu, oGTT ho priamo nehodnotí."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -1486,7 +2372,19 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              1,
+              2,
+              3
+            ],
+            "refs": [
+              "Turecký I, s. 88–89, 128",
+              "Ďurfinová, s. 47–48"
+            ],
+            "confidence": "high"
+          }
         },
         "curriculum": {
           "week": 6,
@@ -1500,6 +2398,19 @@
             1,
             3
           ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Inzulín tvoria β-bunky; stimuluje glykolýzu (PFK-1, pyruvátkináza), indukuje a aktivuje glukokinázu a pôsobí proti glukagónu (Turecký I, s. 88–89, 128; Ďurfinová, s. 47–48).",
+            "byAnswer": [
+              "Nie – inzulín tvoria β-bunky, α-bunky tvoria glukagón.",
+              "Áno – inzulín aktivuje glykolýzu.",
+              "Áno – inzulín je priamym induktorom glukokinázy.",
+              "Áno – inzulín je antagonistom glukagónu."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -1527,7 +2438,20 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "refs": [
+              "Ďurfinová, s. 50"
+            ],
+            "confidence": "medium",
+            "reviewNote": "Možnosti a, b: glykozúria nie je pri každej hyperglykémii ani pri každom DM (len nad obličkovým prahom); otázka znie „môžeme zistiť“, preto hodnotené ako správne."
+          }
         },
         "curriculum": {
           "week": 6,
@@ -1542,6 +2466,19 @@
             4,
             5
           ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Glykozúria vzniká pri prekročení obličkového prahu (hyperglykémia, DM) alebo pri jeho znížení (poškodenie tubulov, gravidita) (Ďurfinová, s. 50). Poznámka: Možnosti a, b: glykozúria nie je pri každej hyperglykémii ani pri každom DM (len nad obličkovým prahom); otázka znie „môžeme zistiť“, preto hodnotené ako správne.",
+            "byAnswer": [
+              "Áno – pri hyperglykémii nad obličkovým prahom.",
+              "Áno – DM je najčastejšou príčinou glykozúrie (asi 85 %).",
+              "Áno – pri zníženom prahu sa glukóza objaví v moči aj pri normoglykémii.",
+              "Áno – prekročenie prahu je príčinou glykozúrie."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -1567,7 +2504,18 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              0,
+              1
+            ],
+            "refs": [
+              "Ďurfinová, s. 46",
+              "Turecký I, s. 118, 129"
+            ],
+            "confidence": "high"
+          }
         },
         "curriculum": {
           "week": 6,
@@ -1581,6 +2529,19 @@
             1,
             3
           ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Glukagón zvyšuje glykémiu aktiváciou glykogénfosforylázy (glykogenolýza) a glukoneogenézou; glykogenézu inhibuje (Ďurfinová, s. 46; Turecký I, s. 118, 129).",
+            "byAnswer": [
+              "Áno – aktivuje glykogénfosforylázu v pečeni.",
+              "Áno – aktivuje glukoneogenézu.",
+              "Nie – syntézu glykogénu glukagón inhibuje.",
+              "Nie – glykogenézou glykémiu nezvyšuje."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -1607,7 +2568,18 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              0,
+              1,
+              2
+            ],
+            "refs": [
+              "Turecký I, s. 213–214"
+            ],
+            "confidence": "high"
+          }
         },
         "curriculum": {
           "week": 6,
@@ -1621,6 +2593,19 @@
             1,
             3
           ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Pri nedostatku inzulínu je znížený vstup glukózy do inzulín-dependentných buniek, v bunkách je málo glukózy, energia sa kryje oxidáciou tukov a glykémia stúpa (Turecký I, s. 213–214).",
+            "byAnswer": [
+              "Áno – glukóza bez inzulínu do svalov a tukového tkaniva nevstupuje.",
+              "Áno – energetické požiadavky sa nahrádzajú oxidáciou VKK.",
+              "Áno – glukóza sa hromadí v krvi (hyperglykémia).",
+              "Nie – priepustnosť membrán pre glukózu (GLUT4) je znížená."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -1647,7 +2632,19 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              1,
+              2,
+              3
+            ],
+            "refs": [
+              "Turecký I, s. 104, 107, 113"
+            ],
+            "confidence": "high",
+            "crossCheck": "Kľúč zo zozbieraných Moodle testov sa líši pri možnosti c."
+          }
         },
         "curriculum": {
           "week": 6,
@@ -1661,6 +2658,19 @@
             1,
             3
           ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Glukóza-6-fosfatáza je v pečeni a obličkách (nie vo svale), uvoľňuje voľnú glukózu do krvi a podieľa sa na regulácii glykémie (Turecký I, s. 104, 107, 113). Kľúč zo zozbieraných Moodle testov sa líši pri možnosti c.",
+            "byAnswer": [
+              "Nie – sval a väčšina tkanív ju nemajú.",
+              "Áno – hydrolyzuje glukóza-6-fosfát na voľnú glukózu, ktorá prejde do krvi.",
+              "Áno – jej aktivitu regulujú hormóny a uplatňuje sa pri uvoľňovaní glukózy do cirkulácie.",
+              "Áno – nachádza sa v pečeni (a obličkách)."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -1686,7 +2696,19 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              2,
+              3
+            ],
+            "refs": [
+              "Seminárna (2016), s. 62, 65",
+              "Ďurfinová, s. 52"
+            ],
+            "confidence": "medium",
+            "reviewNote": "Možnosť b: staršie vydanie uvádza overenie výsledku glykemickým profilom (Seminárna, s. 65); hodnotenie možnosti b ako nesprávnej zodpovedá kľúču."
+          }
         },
         "curriculum": {
           "week": 6,
@@ -1701,6 +2723,19 @@
             4,
             5
           ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Patologickú zmenu hormonálnych regulačných mechanizmov odhalí jednorázová vysoká dávka glukózy (oGTT) so sledovaním glykemickej krivky (Seminárna (2016), s. 62; Ďurfinová, s. 52). Poznámka: Možnosť b: staršie vydanie uvádza overenie výsledku glykemickým profilom (Seminárna, s. 65); hodnotenie možnosti b ako nesprávnej zodpovedá kľúču.",
+            "byAnswer": [
+              "Nie – jednorazová glykémia po jedle hormonálnu reguláciu nehodnotí.",
+              "Nie – opakované merania po jedle (glykemický profil) slúžia na kontrolu, nie na posúdenie regulačných mechanizmov.",
+              "Áno – oGTT posudzuje funkciu regulačných mechanizmov.",
+              "Áno – jednorazová vysoká dávka glukózy odhalí fyziologickú alebo patologickú funkciu hormonálnej regulácie."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -1727,7 +2762,18 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              0,
+              2,
+              3
+            ],
+            "refs": [
+              "Ďurfinová, s. 52"
+            ],
+            "confidence": "high"
+          }
         },
         "curriculum": {
           "week": 6,
@@ -1742,6 +2788,19 @@
             4,
             5
           ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "U zdravého človeka sa po podaní glukózy pre oneskorený účinok inzulínu objaví prechodná hypoglykemická fáza; pri DM chýba (Ďurfinová, s. 52).",
+            "byAnswer": [
+              "Áno – inzulín vyplavený po hyperglykémii zníži glykémiu pod východiskovú hodnotu.",
+              "Nie – glukagón glykémiu zvyšuje.",
+              "Áno – je charakteristická pre normálnu glykemickú krivku.",
+              "Áno – pri DM sa glykémia vracia pomaly bez hypoglykemickej fázy."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -1767,7 +2826,18 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              0,
+              3
+            ],
+            "refs": [
+              "Ďurfinová, s. 49–50",
+              "Turecký I, s. 214"
+            ],
+            "confidence": "high"
+          }
         },
         "curriculum": {
           "week": 6,
@@ -1782,6 +2852,19 @@
             4,
             5
           ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "DM je podmienený nedostatkom inzulínu alebo jeho zníženou účinnosťou; sprevádza ho glykozúria s polyúriou a metabolická (nie respiračná) ketoacidóza; diagnóza vyžaduje glykémiu nalačno ≥ 8 mmol/l (venózna plazma) (Ďurfinová, s. 49–50; Turecký I, s. 214).",
+            "byAnswer": [
+              "Áno – absolútny (1. typ) alebo relatívny (2. typ) nedostatok inzulínu.",
+              "Nie – diagnóza DM vyžaduje opakovane glykémiu nalačno ≥ 8 mmol/l (venózna plazma).",
+              "Nie – pri DM vzniká metabolická ketoacidóza.",
+              "Áno – glykozúria je sprevádzaná polyúriou."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -1808,7 +2891,19 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              0,
+              2,
+              3
+            ],
+            "refs": [
+              "Ďurfinová, s. 46",
+              "Turecký I, s. 129"
+            ],
+            "confidence": "high"
+          }
         },
         "curriculum": {
           "week": 6,
@@ -1822,6 +2917,19 @@
             1,
             3
           ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Na regulácii glykémie sa podieľajú inzulín, glukagón, stresové hormóny (adrenalín, kortizol), rastový hormón a hormóny štítnej žľazy; kalcitonín nie (Ďurfinová, s. 46; Turecký I, s. 129).",
+            "byAnswer": [
+              "Áno – hormóny štítnej žľazy stimulujú glykogenolýzu a glukoneogenézu.",
+              "Nie – kalcitonín reguluje metabolizmus vápnika.",
+              "Áno – glukagón zvyšuje glykémiu.",
+              "Áno – adrenalín a kortizol (stresové hormóny) zvyšujú glykémiu."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -1848,7 +2956,18 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              1,
+              2,
+              3
+            ],
+            "refs": [
+              "Turecký I, s. 129"
+            ],
+            "confidence": "high"
+          }
         },
         "curriculum": {
           "week": 6,
@@ -1862,6 +2981,19 @@
             1,
             3
           ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Glykémiu zvyšujú glukagón, adrenalín, kortizol a rastový hormón; parathormón reguluje vápnik (Turecký I, s. 129).",
+            "byAnswer": [
+              "Nie – parathormón reguluje metabolizmus vápnika a fosfátov.",
+              "Áno – adrenalín aktivuje glykogenolýzu.",
+              "Áno – kortizol podporuje glukoneogenézu.",
+              "Áno – glukagón aktivuje glykogenolýzu a glukoneogenézu."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -1886,7 +3018,16 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              2
+            ],
+            "refs": [
+              "Ďurfinová, s. 52"
+            ],
+            "confidence": "high"
+          }
         },
         "curriculum": {
           "week": 6,
@@ -1901,6 +3042,19 @@
             4,
             5
           ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Časová závislosť koncentrácie glukózy v krvi po jej jednorázovom podaní sa označuje ako glykemická krivka (Ďurfinová, s. 52).",
+            "byAnswer": [
+              "Nie – glykemický profil sú merania glykémie počas dňa v súvislosti s jedlom.",
+              "Nie – glykémia je koncentrácia glukózy v krvi.",
+              "Áno – graf zmien glykémie po podaní glukózy je glykemická krivka.",
+              "Nie – glukózotolerančný test je vyšetrenie, nie jeho grafické vyjadrenie."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -1925,7 +3079,17 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              0
+            ],
+            "refs": [
+              "Seminárna (2016), s. 73"
+            ],
+            "confidence": "medium",
+            "reviewNote": "Fanconiho syndróm je uvedený len v staršom vydaní seminárnej časti (2016, s. 73); nové vydanie (Ďurfinová, s. 50) uvádza len vrodené a získané poškodenie tubulov. Klinicky existuje aj získaná forma."
+          }
         },
         "curriculum": {
           "week": 6,
@@ -1940,6 +3104,19 @@
             4,
             5
           ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Fanconiho syndróm uvádza učebnica ako vrodenú (geneticky podmienenú) glykozúriu pri poruche tubulov (Seminárna (2016), s. 73). Poznámka: Fanconiho syndróm je uvedený len v staršom vydaní seminárnej časti (2016, s. 73); nové vydanie (Ďurfinová, s. 50) uvádza len vrodené a získané poškodenie tubulov. Klinicky existuje aj získaná forma.",
+            "byAnswer": [
+              "Áno – učebnica ho uvádza medzi vrodenými glykozúriami.",
+              "Nie – podľa učebnice ide o vrodenú, nie získanú glykozúriu.",
+              "Nie – ide o renálnu glykozúriu bez hyperglykémie, nie o DM.",
+              "Nie – ide o poruchu obličkových tubulov, nie pankreasu."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -1965,7 +3142,17 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              2,
+              3
+            ],
+            "refs": [
+              "Turecký I, s. 213–214"
+            ],
+            "confidence": "high"
+          }
         },
         "curriculum": {
           "week": 6,
@@ -1980,6 +3167,19 @@
             4,
             5
           ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Pri nedostatku inzulínu prevláda glukagón: aktivuje sa lipolýza a β-oxidácia VKK s tvorbou ketolátok, kým využitie acetyl-CoA v Krebsovom cykle (nedostatok oxalacetátu) a pentózový cyklus sú znížené (Turecký I, s. 213–214).",
+            "byAnswer": [
+              "Nie – pre nedostatok oxalacetátu je využitie acetyl-CoA v Krebsovom cykle znížené.",
+              "Nie – pentózový cyklus (NADPH) je pri nedostatku glukózy v bunkách znížený.",
+              "Áno – hormón-senzitívna lipáza je aktivovaná.",
+              "Áno – zvýšený vstup VKK do mitochondrií zvyšuje β-oxidáciu."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -2001,7 +3201,15 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [],
+            "refs": [
+              "Turecký I, s. 104",
+              "Ďurfinová, s. 42, 46"
+            ],
+            "confidence": "high"
+          }
         },
         "detectedCorrect": [],
         "correct": [],
@@ -2034,6 +3242,19 @@
             }
           ],
           "note": "Pôvodné detectedCorrect a reviewReasons sú história extrakcie. Platný kľúč je correct."
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Aminokyseliny pre glukoneogenézu pochádzajú hlavne z proteolýzy v kostrovom svale; po transaminácii vznikajú oxokyseliny (pyruvát, medziprodukty cyklu); laktát sám nestačí pri dlhodobom hladovaní (Turecký I, s. 104; Ďurfinová, s. 42, 46).",
+            "byAnswer": [
+              "Nie – pri dlhodobom hladovaní sú hlavným substrátom aminokyseliny.",
+              "Nie – proteolýza prebieha hlavne v kostrovom svale.",
+              "Nie – aminokyseliny sa menia na oxokyseliny, nie na hydroxykyseliny.",
+              "Nie – laktátdehydrogenáza je potrebná pre laktát, nie pre aminokyseliny."
+            ],
+            "sources": []
+          }
         }
       }
     ]

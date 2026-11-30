@@ -33,7 +33,18 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              1,
+              2
+            ],
+            "refs": [
+              "všeobecná organická chémia (mimo Tureckého I)"
+            ],
+            "confidence": "low",
+            "reviewNote": "Zadanie „redukciou butanolu“ je chemicky nezmyselné (butanol je už alkohol); kľúč dáva zmysel len pre „butanalu“. Overiť znenie v pôvodnom zdroji."
+          }
         },
         "curriculum": {
           "week": null,
@@ -48,6 +59,19 @@
           "curriculumFile": "VL_-_Ty__z__denne___programy__ZS__2026-2027.pdf",
           "curriculumPage": null,
           "objectiveRefs": []
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Redukciou aldehydu butanalu vzniká primárny alkohol 1-butanol; samotný butanol sa redukciou na alkohol premeniť nedá (všeobecná organická chémia). ⚠ Na overenie u vyučujúceho: Zadanie „redukciou butanolu“ je chemicky nezmyselné (butanol je už alkohol); kľúč dáva zmysel len pre „butanalu“. Overiť znenie v pôvodnom zdroji.",
+            "byAnswer": [
+              "Nie – sekundárny alkohol (2-butanol) vzniká redukciou ketónu butanónu.",
+              "Áno – 1-butanol vzniká redukciou butanalu (pri predpoklade preklepu v zadaní).",
+              "Áno – 1-butanol je primárny alkohol.",
+              "Nie – butanón je ketón; redukciou nevzniká, naopak sa redukuje na 2-butanol."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -72,7 +96,17 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              1
+            ],
+            "refs": [
+              "všeobecná organická chémia (mimo Tureckého I)"
+            ],
+            "confidence": "low",
+            "reviewNote": "Možnosť c: produkt 2-butanol je tiež „butanol“; kľúč ju nepočíta zrejme preto, že „butanol“ myslí ako 1-butanol. Formulácia dvojznačná."
+          }
         },
         "curriculum": {
           "week": null,
@@ -87,6 +121,19 @@
           "curriculumFile": "VL_-_Ty__z__denne___programy__ZS__2026-2027.pdf",
           "curriculumPage": null,
           "objectiveRefs": []
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Redukciou ketónu butanónu vzniká sekundárny alkohol 2-butanol (všeobecná organická chémia). ⚠ Na overenie u vyučujúceho: Možnosť c: produkt 2-butanol je tiež „butanol“; kľúč ju nepočíta zrejme preto, že „butanol“ myslí ako 1-butanol. Formulácia dvojznačná.",
+            "byAnswer": [
+              "Nie – butanal je aldehyd; redukciou ketónu nevzniká.",
+              "Áno – z ketónu vzniká redukciou sekundárny alkohol (2-butanol).",
+              "Nie – kľúč „butanol“ chápe ako 1-butanol; vzniká však butan-2-ol.",
+              "Nie – primárny alkohol vzniká redukciou aldehydu, nie ketónu."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -112,7 +159,18 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              2,
+              3
+            ],
+            "refs": [
+              "Turecký I, s. 131–132 (tab. 6.2)",
+              "Turecký I, s. 156"
+            ],
+            "confidence": "high"
+          }
         },
         "curriculum": {
           "week": null,
@@ -127,6 +185,19 @@
           "curriculumFile": "VL_-_Ty__z__denne___programy__ZS__2026-2027.pdf",
           "curriculumPage": null,
           "objectiveRefs": []
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Kyselina linolová je nenasýtená VKK 18:2 – 18 uhlíkov a dve dvojité väzby; pre človeka esenciálna (Turecký I, s. 131–132, 156).",
+            "byAnswer": [
+              "Nie – má 18 uhlíkov (16 má kyselina palmitová).",
+              "Nie – má 2 dvojité väzby (18:2); tri má kyselina linolénová.",
+              "Áno – 18 atómov uhlíka (18:2).",
+              "Áno – je nenasýtená (polyénová) karboxylová kyselina."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -152,7 +223,17 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              2,
+              3
+            ],
+            "refs": [
+              "všeobecná chémia heterocyklov (mimo Tureckého I)"
+            ],
+            "confidence": "medium"
+          }
         },
         "curriculum": {
           "week": null,
@@ -167,6 +248,19 @@
           "curriculumFile": "VL_-_Ty__z__denne___programy__ZS__2026-2027.pdf",
           "curriculumPage": null,
           "objectiveRefs": []
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Purín je kondenzované pyrimidínové a imidazolové jadro; adenín je purínová báza. Tryptofán obsahuje indol (všeobecná chémia).",
+            "byAnswer": [
+              "Nie – guanidín je acyklická zlúčenina, nemá heterocyklické jadro.",
+              "Nie – tryptofán obsahuje indolové jadro (benzén + pyrol), nie imidazol.",
+              "Áno – purín = pyrimidín kondenzovaný s imidazolom.",
+              "Áno – adenín je 6-aminopurín, obsahuje obe jadrá."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -194,7 +288,20 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "refs": [
+              "Turecký I, s. 46–47",
+              "Turecký I, s. 132"
+            ],
+            "confidence": "high"
+          }
         },
         "curriculum": {
           "week": null,
@@ -209,6 +316,19 @@
           "curriculumFile": "VL_-_Ty__z__denne___programy__ZS__2026-2027.pdf",
           "curriculumPage": null,
           "objectiveRefs": []
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Fosfoesterová väzba spája fosfát s alkoholovou skupinou; je v cukorných fosfátoch, 2,3-BPG, v nukleotidoch (fosfát–ribóza) aj vo fosfolipidoch (Turecký I, s. 46–47, 132).",
+            "byAnswer": [
+              "Áno – fosfát je esterovo viazaný na OH skupinu C-6 glukózy.",
+              "Áno – oba fosfáty sú esterovo viazané na OH skupiny glycerátu.",
+              "Áno – v ADP je fosfát viazaný na ribózu nemakroergickou fosfoesterovou väzbou.",
+              "Áno – fosfatidylcholín obsahuje fosfodiester (dve fosfoesterové väzby)."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -233,7 +353,17 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              2
+            ],
+            "refs": [
+              "Turecký I, s. 46–47",
+              "Turecký I, s. 132"
+            ],
+            "confidence": "high"
+          }
         },
         "curriculum": {
           "week": null,
@@ -248,6 +378,19 @@
           "curriculumFile": "VL_-_Ty__z__denne___programy__ZS__2026-2027.pdf",
           "curriculumPage": null,
           "objectiveRefs": []
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Esterifikáciou OH skupiny glycerolu kyselinou fosforečnou vzniká glycerol-3-fosfát s fosfoesterovou väzbou (Turecký I, s. 46–47, 132).",
+            "byAnswer": [
+              "Nie – karboxyesterová väzba vzniká s karboxylovou kyselinou.",
+              "Nie – acylfosfátová väzba vzniká medzi karboxylovou skupinou a fosfátom.",
+              "Áno – alkohol + kyselina fosforečná = fosfoester (glycerol-3-fosfát).",
+              "Nie – glyceraldehydfosfát je fosfát aldehydu, nie glycerolu."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -273,7 +416,17 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              0,
+              2
+            ],
+            "refs": [
+              "Turecký I, s. 53"
+            ],
+            "confidence": "medium"
+          }
         },
         "curriculum": {
           "week": null,
@@ -288,6 +441,19 @@
           "curriculumFile": "VL_-_Ty__z__denne___programy__ZS__2026-2027.pdf",
           "curriculumPage": null,
           "objectiveRefs": []
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Hydrochinón (1,4-dihydroxybenzén) je dvojsýtny fenol; jeho oxidáciou vzniká benzochinón a naopak redukciou chinónu vzniká hydrochinón, ako pri koenzýme Q (Turecký I, s. 53).",
+            "byAnswer": [
+              "Áno – OH skupiny sú viazané priamo na benzénové jadro, ide o fenol.",
+              "Nie – aromatický alkohol má OH na bočnom reťazci (napr. benzylalkohol); hydrochinón je fenol.",
+              "Áno – obsahuje dve –OH skupiny.",
+              "Nie – benzochinón vzniká oxidáciou hydrochinónu; redukciou chinónu naopak vzniká hydrochinón."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -300,6 +466,7 @@
         ],
         "correct": [
           0,
+          2,
           3
         ],
         "source": {
@@ -313,7 +480,18 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              0,
+              3
+            ],
+            "refs": [
+              "Turecký I, s. 131–132"
+            ],
+            "confidence": "high",
+            "reviewNote": "Pôvodný kľúč neoznačoval c; acylové zvyšky kyseliny fosfatidovej sú však estery karboxylových kyselín (1,2-diacylglycerol)."
+          }
         },
         "curriculum": {
           "week": null,
@@ -328,6 +506,19 @@
           "curriculumFile": "VL_-_Ty__z__denne___programy__ZS__2026-2027.pdf",
           "curriculumPage": null,
           "objectiveRefs": []
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Kyselina fosfatidová je 1,2-diacylglycerol-3-fosfát: dve VKK sú na glycerol viazané karboxyesterovými väzbami a fosfát fosfoesterovou väzbou; glycerol je trojsýtny alkohol (Turecký I, s. 131–132).",
+            "byAnswer": [
+              "Áno – fosfát je na C-3 glycerolu viazaný fosfoesterovou väzbou.",
+              "Nie – vzniká z glycerolu, trojsýtneho alkoholu.",
+              "Áno – VKK sú na C-1 a C-2 glycerolu viazané karboxyesterovými väzbami.",
+              "Áno – základom je trojsýtny alkohol glycerol."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -352,7 +543,16 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              2
+            ],
+            "refs": [
+              "Turecký I, s. 207, 213"
+            ],
+            "confidence": "high"
+          }
         },
         "curriculum": {
           "week": null,
@@ -367,6 +567,19 @@
           "curriculumFile": "VL_-_Ty__z__denne___programy__ZS__2026-2027.pdf",
           "curriculumPage": null,
           "objectiveRefs": []
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Pri hladovaní kostrový sval oxiduje hlavne VKK (po ~3 dňoch); mozog VKK neoxiduje (neprechádzajú hematoencefalickou bariérou), využíva glukózu a neskôr ketolátky (Turecký I, s. 207, 213).",
+            "byAnswer": [
+              "Nie – pečeň pri hladovaní glukózu tvorí a uvoľňuje, sama oxiduje VKK.",
+              "Nie – glukóza sa pri hladovaní šetrí pre mozog a erytrocyty.",
+              "Áno – kostrový sval pri hladovaní oxiduje hlavne VKK.",
+              "Nie – VKK neprechádzajú hematoencefalickou bariérou; mozog využíva glukózu a ketolátky."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -392,7 +605,18 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              0,
+              1
+            ],
+            "refs": [
+              "Turecký I, s. 207",
+              "Turecký I, s. 224"
+            ],
+            "confidence": "high"
+          }
         },
         "curriculum": {
           "week": null,
@@ -408,6 +632,19 @@
           "curriculumFile": "VL_-_Ty__z__denne___programy__ZS__2026-2027.pdf",
           "curriculumPage": null,
           "objectiveRefs": []
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Glukóza sa z čreva vstrebáva do v. portae a pri nadbytku sa mení na tuky; úplnou oxidáciou poskytne ~30–32 ATP a z acetyl-CoA (z VKK) sa glukóza tvoriť nedá (Turecký I, s. 207, 224).",
+            "byAnswer": [
+              "Áno – resorbovaná glukóza prichádza portálnym obehom do pečene.",
+              "Áno – nadbytok glukózy sa mení na TAG (syntéza VKK).",
+              "Nie – úplnou oxidáciou vznikne ~30–32 ATP (staršie údaje 36–38), nie 12; 12 ATP (po novom 10) dáva oxidácia acetyl-CoA.",
+              "Nie – z acetyl-CoA (uhlíky VKK) nemôže vzniknúť glukóza, PDH reakcia je nevratná."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -419,7 +656,10 @@
           "platí všetko uvedené"
         ],
         "correct": [
-          0
+          0,
+          1,
+          2,
+          3
         ],
         "source": {
           "file": "Biochémia 1 otázky.pdf",
@@ -432,7 +672,17 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              0
+            ],
+            "refs": [
+              "Turecký I, s. 139"
+            ],
+            "confidence": "high",
+            "reviewNote": "Pôvodný kľúč uznával len a; učebnica (s. 139) doslova potvrdzuje aj b a c, a teda aj d."
+          }
         },
         "curriculum": {
           "week": null,
@@ -446,6 +696,19 @@
           "curriculumFile": "VL_-_Ty__z__denne___programy__ZS__2026-2027.pdf",
           "curriculumPage": null,
           "objectiveRefs": []
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Aktivácia VKK prebieha za spotreby ATP a HS-CoA na vonkajšej mitochondriovej membráne a membránach ER cez enzým-acyladenylátový medziprodukt – platí teda všetko (Turecký I, s. 139).",
+            "byAnswer": [
+              "Áno – R–COOH + HS-CoA + ATP → acyl-CoA + AMP + PPᵢ.",
+              "Áno – učebnica uvádza vonkajšiu mitochondriovú membránu a membrány ER.",
+              "Áno – vzniká enzým-acyladenylátový medziprodukt.",
+              "Áno – keďže a, b aj c sú pravdivé, platí všetko uvedené."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -471,7 +734,17 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              1,
+              2
+            ],
+            "refs": [
+              "Turecký I, s. 141"
+            ],
+            "confidence": "high"
+          }
         },
         "curriculum": {
           "week": null,
@@ -485,6 +758,19 @@
           "curriculumFile": "VL_-_Ty__z__denne___programy__ZS__2026-2027.pdf",
           "curriculumPage": null,
           "objectiveRefs": []
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Tioláza štiepi 3-ketoacyl-CoA za vstupu HS-CoA na acetyl-CoA a acyl-CoA kratší o 2 uhlíky (Turecký I, s. 141).",
+            "byAnswer": [
+              "Nie – β-hydroxybutyrát vzniká redukciou acetoacetátu (β-HBD).",
+              "Áno – tioklastickým štiepením vzniká acetyl-CoA.",
+              "Áno – druhým produktom je acyl-CoA kratší o dva uhlíky.",
+              "Nie – HMG-CoA vzniká pôsobením HMG-CoA syntázy, nie tiolázy."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -512,7 +798,19 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "refs": [
+              "Turecký I, s. 143"
+            ],
+            "confidence": "high"
+          }
         },
         "curriculum": {
           "week": null,
@@ -526,6 +824,19 @@
           "curriculumFile": "VL_-_Ty__z__denne___programy__ZS__2026-2027.pdf",
           "curriculumPage": null,
           "objectiveRefs": []
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Energetický zisk oxidácie VKK pochádza z reoxidácie NADH (2,5 ATP) a FADH₂ (1,5 ATP) z β-oxidácie a z oxidácie acetyl-CoA v citrátovom cykle (10 ATP) (Turecký I, s. 143).",
+            "byAnswer": [
+              "Áno – NADH z β-oxidácie poskytne 2,5 ATP.",
+              "Áno – FADH₂ z β-oxidácie poskytne 1,5 ATP.",
+              "Áno – každý acetyl-CoA poskytne v citrátovom cykle 10 ATP.",
+              "Áno – β-oxidácia tvorí redukované koenzýmy a acetyl-CoA."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -552,7 +863,18 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              1,
+              2,
+              3
+            ],
+            "refs": [
+              "Turecký I, s. 139, 143"
+            ],
+            "confidence": "high"
+          }
         },
         "curriculum": {
           "week": null,
@@ -566,6 +888,19 @@
           "curriculumFile": "VL_-_Ty__z__denne___programy__ZS__2026-2027.pdf",
           "curriculumPage": null,
           "objectiveRefs": []
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Energia sa získava reoxidáciou NADH a FADH₂ a oxidáciou acetyl-CoA; aktivácia VKK naopak spotrebuje 2 makroergické väzby ATP (Turecký I, s. 139, 143).",
+            "byAnswer": [
+              "Nie – aktivácia energiu spotrebuje (ekvivalent 2 ATP).",
+              "Áno – reoxidácia NADH v dýchacom reťazci tvorí ATP.",
+              "Áno – β-oxidácia a citrátový cyklus sú zdrojom redukovaných koenzýmov.",
+              "Áno – oxidácia FADH₂ a acetyl-CoA tvorí ATP."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -592,7 +927,20 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              1,
+              2,
+              3
+            ],
+            "refs": [
+              "Turecký I, s. 140",
+              "Turecký I, s. 149"
+            ],
+            "confidence": "medium",
+            "reviewNote": "Možnosť d: acyl-CoA je prenášaná látka (substrát), nie súčasť transportného systému; kľúč ju uznáva."
+          }
         },
         "curriculum": {
           "week": null,
@@ -606,6 +954,19 @@
           "curriculumFile": "VL_-_Ty__z__denne___programy__ZS__2026-2027.pdf",
           "curriculumPage": null,
           "objectiveRefs": []
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Acyl-CoA sa do mitochondrie prenáša karnitínovým systémom: CAT I, karnitín-acylkarnitíntranslokáza a CAT II; citrát prenáša acetyl opačným smerom (Turecký I, s. 140, 149). Poznámka: Možnosť d: acyl-CoA je prenášaná látka (substrát), nie súčasť transportného systému; kľúč ju uznáva.",
+            "byAnswer": [
+              "Nie – citrát slúži na prenos acetylu z mitochondrie do cytosolu pri syntéze VKK.",
+              "Áno – acyl sa prenáša ako acylkarnitín.",
+              "Áno – translokáza vymieňa acylkarnitín za karnitín.",
+              "Áno – acyl-CoA je substrát CAT I, z ktorého sa acyl prenáša na karnitín."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -630,7 +991,17 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              1
+            ],
+            "refs": [
+              "Praktická a seminárna časť (staršie vyd.), s. 75–76 (8.3.2)"
+            ],
+            "confidence": "medium",
+            "reviewNote": "Overené iba v staršom vydaní praktickej časti (heptaPHAN); aktuálne vydanie Ďurfinovej nebolo pre tento údaj prečítané."
+          }
         },
         "curriculum": {
           "week": null,
@@ -645,6 +1016,19 @@
           "curriculumFile": "VL_-_Ty__z__denne___programy__ZS__2026-2027.pdf",
           "curriculumPage": null,
           "objectiveRefs": []
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Pri diagnostických prúžkoch sa pH odčíta hneď po vytiahnutí z moču, krv do 30 s, ketolátky, bilirubín, urobilinogén a bielkoviny po 1 min a glukóza po 3 min (Seminárna časť, staršie vyd., s. 76). Poznámka: Overené iba v staršom vydaní praktickej časti (heptaPHAN); aktuálne vydanie Ďurfinovej nebolo pre tento údaj prečítané.",
+            "byAnswer": [
+              "Nie – glukóza sa odčíta až po 3 minútach.",
+              "Áno – pH sa odčíta ihneď po vytiahnutí prúžku.",
+              "Nie – urobilinogén sa odčíta po 1 minúte.",
+              "Nie – ketolátky sa odčítajú po 1 minúte."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -669,7 +1053,17 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              0
+            ],
+            "refs": [
+              "Turecký I, s. 141",
+              "Turecký I, s. 152"
+            ],
+            "confidence": "high"
+          }
         },
         "curriculum": {
           "week": null,
@@ -683,6 +1077,19 @@
           "curriculumFile": "VL_-_Ty__z__denne___programy__ZS__2026-2027.pdf",
           "curriculumPage": null,
           "objectiveRefs": []
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Tioklastické štiepenie 3-ketoacyl-CoA katalyzuje acetyl-CoA-acetyltransferáza (β-ketotioláza) (Turecký I, s. 141).",
+            "byAnswer": [
+              "Áno – β-ketotioláza štiepi ketoacyl-CoA za vstupu HS-CoA.",
+              "Nie – tioesteráza uvoľňuje palmitát zo syntázy VKK.",
+              "Nie – dehydratáza nie je enzým β-oxidácie (hydratácia, nie dehydratácia).",
+              "Nie – enoyl-CoA-hydratáza katalyzuje adíciu vody."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -710,7 +1117,19 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "refs": [
+              "Turecký I, s. 139, 144"
+            ],
+            "confidence": "high"
+          }
         },
         "curriculum": {
           "week": null,
@@ -724,6 +1143,19 @@
           "curriculumFile": "VL_-_Ty__z__denne___programy__ZS__2026-2027.pdf",
           "curriculumPage": null,
           "objectiveRefs": []
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "β-oxidácia je mitochondriový katabolický proces, ktorý štiepi VKK na acetyl-CoA (aktivovanú kyselinu octovú) a pri hladovaní stúpa (Turecký I, s. 139, 144).",
+            "byAnswer": [
+              "Áno – je hlavným katabolickým zdrojom energie z VKK.",
+              "Áno – reťazec sa štiepi na dvojuhlíkové zvyšky acetyl-CoA.",
+              "Áno – pri hladovaní a nízkej glykémii sa β-oxidácia zvyšuje.",
+              "Áno – enzýmy β-oxidácie sú v mitochondriách."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -750,7 +1182,19 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              0,
+              1,
+              3
+            ],
+            "refs": [
+              "Turecký I, s. 140, 144"
+            ],
+            "confidence": "medium",
+            "reviewNote": "Možnosť a: Turecký (s. 140) uvádza CAT I ako súčasť vonkajšej mitochondriovej membrány, nie „vonkajšej strany vnútornej membrány“; kľúč je ponechaný v súlade s 8-možnostným testom 7. týždňa."
+          }
         },
         "curriculum": {
           "week": null,
@@ -764,6 +1208,19 @@
           "curriculumFile": "VL_-_Ty__z__denne___programy__ZS__2026-2027.pdf",
           "curriculumPage": null,
           "objectiveRefs": []
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "CAT I prenáša acyl z acyl-CoA na karnitín (vzniká acylkarnitín, ester na OH skupine karnitínu) a je inhibovaná malonyl-CoA, čo je hlavné miesto regulácie β-oxidácie (Turecký I, s. 140, 144). Poznámka: Možnosť a: Turecký (s. 140) uvádza CAT I ako súčasť vonkajšej mitochondriovej membrány, nie „vonkajšej strany vnútornej membrány“; kľúč je ponechaný v súlade s 8-možnostným testom 7. týždňa.",
+            "byAnswer": [
+              "Áno – CAT I pôsobí na cytosólovej strane (podľa Tureckého je súčasťou vonkajšej mitochondriovej membrány).",
+              "Áno – substrátmi sú acyl-CoA a karnitín.",
+              "Nie – acyl sa viaže esterovo na OH skupinu karnitínu, nie na COOH skupinu.",
+              "Áno – inhibícia CAT I malonyl-CoA bráni súčasnej syntéze a odbúraniu VKK."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -788,7 +1245,17 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              2
+            ],
+            "refs": [
+              "Turecký I, s. 141, 143"
+            ],
+            "confidence": "high",
+            "reviewNote": "Otázka používa starú konvenciu 3 ATP/NADH; podľa učebnice 2,5 ATP, správna možnosť sa nemení."
+          }
         },
         "curriculum": {
           "week": null,
@@ -802,6 +1269,19 @@
           "curriculumFile": "VL_-_Ty__z__denne___programy__ZS__2026-2027.pdf",
           "curriculumPage": null,
           "objectiveRefs": []
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "NADH vzniká v β-oxidácii pri dehydrogenácii L-3-hydroxyacyl-CoA na 3-ketoacyl-CoA; jeho reoxidácia dáva podľa učebnice 2,5 ATP (staršie 3 ATP) (Turecký I, s. 141, 143).",
+            "byAnswer": [
+              "Nie – acyl-CoA-dehydrogenáza tvorí FADH₂ (1,5 ATP, staršie 2 ATP).",
+              "Nie – hydratácia enoyl-CoA koenzým netvorí.",
+              "Áno – vznik β-ketoacyl-CoA je NAD⁺-dependentný; NADH dáva 2,5 ATP (v starej konvencii 3 ATP).",
+              "Nie – erytrocyty nemajú mitochondrie a CNS VKK neoxiduje."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -828,7 +1308,19 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              1,
+              2,
+              3
+            ],
+            "refs": [
+              "Turecký I, s. 72 (obr. 4.5)",
+              "Turecký I, s. 149"
+            ],
+            "confidence": "high"
+          }
         },
         "curriculum": {
           "week": null,
@@ -842,6 +1334,19 @@
           "curriculumFile": "VL_-_Ty__z__denne___programy__ZS__2026-2027.pdf",
           "curriculumPage": null,
           "objectiveRefs": []
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Mitochondriová citrátsyntáza tvorí citrát pre citrátový cyklus aj pre prenos acetylu do cytosolu, kde ho ATP-citrátlyáza za spotreby ATP štiepi pre syntézu VKK; citrátsyntázu inhibuje ATP (Turecký I, s. 72, 149).",
+            "byAnswer": [
+              "Nie – ATP-citrátlyáza patrí k syntéze VKK, citrátsyntáza nie je enzým oxidácie VKK.",
+              "Áno – citrátsyntáza slúži citrátovému cyklu aj prenosu acetylu; ATP-citrátlyáza len syntéze VKK.",
+              "Áno – ATP-citrátlyáza je cytosólová, citrátsyntáza mitochondriová.",
+              "Áno – citrátsyntázu inhibuje ATP; ATP-citrátlyáza ATP spotrebúva."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -869,7 +1374,19 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "refs": [
+              "Turecký I, s. 150–151, 158–159"
+            ],
+            "confidence": "high"
+          }
         },
         "curriculum": {
           "week": null,
@@ -883,6 +1400,19 @@
           "curriculumFile": "VL_-_Ty__z__denne___programy__ZS__2026-2027.pdf",
           "curriculumPage": null,
           "objectiveRefs": []
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Karboxyláciu acetyl-CoA na malonyl-CoA katalyzuje biotín-dependentná acetyl-CoA-karboxyláza, hlavný regulačný enzým syntézy VKK, aktivovaná citrátom a inhibovaná fosforyláciou (glukagón cez PKA) (Turecký I, s. 150–151, 158–159).",
+            "byAnswer": [
+              "Áno – acetyl-CoA-karboxyláza je rýchlosť určujúci enzým syntézy VKK.",
+              "Áno – citrát je alosterický aktivátor.",
+              "Áno – glukagón cez cAMP/PKA enzým fosforyluje a inhibuje.",
+              "Áno – koenzýmom je biotín."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -894,7 +1424,6 @@
           "katalyzuje vznik voľnej glukózy a ATP"
         ],
         "correct": [
-          0,
           1,
           2
         ],
@@ -909,7 +1438,21 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              0,
+              1,
+              2
+            ],
+            "refs": [
+              "Turecký I, s. 104",
+              "Turecký I, s. 113"
+            ],
+            "confidence": "high",
+            "reviewNote": "Pôvodný kľúč uznával aj a; učebnica (s. 104) uvádza enzým v pečeni aj v obličkách.",
+            "crossCheck": "Kľúč v balíku kartičiek Anki sa líši pri možnosti a."
+          }
         },
         "curriculum": {
           "week": null,
@@ -923,6 +1466,19 @@
           "curriculumFile": "VL_-_Ty__z__denne___programy__ZS__2026-2027.pdf",
           "curriculumPage": null,
           "objectiveRefs": []
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Glukóza-6-fosfatáza (membrána ER) hydrolyzuje glukóza-6-fosfát na voľnú glukózu a Pᵢ; je v pečeni a obličkách (aj v čreve), je posledným krokom glukoneogenézy aj glykogenolýzy v pečeni (Turecký I, s. 104, 113). Kľúč v balíku kartičiek Anki sa líši pri možnosti a.",
+            "byAnswer": [
+              "Nie – je aj v obličkách (a sliznici tenkého čreva), nielen v pečeni.",
+              "Áno – katalyzuje koncovú reakciu glukoneogenézy.",
+              "Áno – umožňuje uvoľniť glukózu z pečeňového glykogénu.",
+              "Nie – produktmi sú glukóza a anorganický fosfát, nie ATP."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -949,7 +1505,19 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              0,
+              1,
+              3
+            ],
+            "refs": [
+              "Turecký I, s. 46–47",
+              "Turecký I, s. 139–140, 143"
+            ],
+            "confidence": "high"
+          }
         },
         "curriculum": {
           "week": null,
@@ -963,6 +1531,19 @@
           "curriculumFile": "VL_-_Ty__z__denne___programy__ZS__2026-2027.pdf",
           "curriculumPage": null,
           "objectiveRefs": []
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Aktivácia palmitátu štiepi ATP na AMP + PPᵢ (2 makroergické väzby) cez acyladenylát s acylfosfátovou väzbou; palmitoyl-CoA sa do mitochondrie prenáša karnitínom (Turecký I, s. 46–47, 139–140, 143).",
+            "byAnswer": [
+              "Áno – spotrebujú sa 2 makroergické väzby (ATP → AMP + 2 Pᵢ).",
+              "Áno – acyladenylát obsahuje acylfosfátovú väzbu.",
+              "Nie – acyl-CoA sa prenáša z cytosolu do mitochondrie, nie naopak, a nie difúziou.",
+              "Áno – prenos zabezpečuje karnitínový systém."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -988,7 +1569,18 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              0,
+              1
+            ],
+            "refs": [
+              "Turecký I, s. 150–151, 158"
+            ],
+            "confidence": "low",
+            "reviewNote": "Možnosť a: biotín nie je substrát, ale kovalentne viazaný koenzým; kľúč ju uznáva zrejme vo voľnom zmysle. Na overenie, či má zostať správna."
+          }
         },
         "curriculum": {
           "week": null,
@@ -1002,6 +1594,19 @@
           "curriculumFile": "VL_-_Ty__z__denne___programy__ZS__2026-2027.pdf",
           "curriculumPage": null,
           "objectiveRefs": []
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Malonyl-CoA vzniká v cytosole karboxyláciou acetyl-CoA (substráty acetyl-CoA, HCO₃⁻, ATP) biotín-dependentnou acetyl-CoA-karboxylázou; je regulačným miestom syntézy VKK (Turecký I, s. 150–151, 158). ⚠ Na overenie u vyučujúceho: Možnosť a: biotín nie je substrát, ale kovalentne viazaný koenzým; kľúč ju uznáva zrejme vo voľnom zmysle. Na overenie, či má zostať správna.",
+            "byAnswer": [
+              "Áno – podľa kľúča; presne: substrátmi sú acetyl-CoA, HCO₃⁻ a ATP, biotín je koenzým.",
+              "Áno – syntéza VKK aj malonyl-CoA prebieha v cytosole.",
+              "Nie – je regulačným miestom syntézy VKK; malonyl-CoA síce inhibuje CAT I, ale nejde o reguláciu degradácie na tomto kroku.",
+              "Nie – koenzýmom je biotín, nie B12."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -1029,7 +1634,19 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "refs": [
+              "Turecký I, s. 141, 212"
+            ],
+            "confidence": "high"
+          }
         },
         "curriculum": {
           "week": null,
@@ -1043,6 +1660,19 @@
           "curriculumFile": "VL_-_Ty__z__denne___programy__ZS__2026-2027.pdf",
           "curriculumPage": null,
           "objectiveRefs": []
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Tioklastické štiepenie katalyzuje β-ketotioláza: z 3-ketoacyl-CoA vzniká acetyl-CoA a kratší acyl-CoA; pri ketolýze acetoacetyl-CoA-tioláza štiepi acetoacetyl-CoA na 2 acetyl-CoA pre Krebsov cyklus (Turecký I, s. 141, 212).",
+            "byAnswer": [
+              "Áno – reakciu katalyzuje β-ketotioláza.",
+              "Áno – vzniká acetyl-CoA (aktívny acetát) a acyl-CoA.",
+              "Áno – z acetoacetyl-CoA vznikajú 2 acetyl-CoA vstupujúce do KC.",
+              "Áno – pri utilizácii ketolátok ho zabezpečuje acetoacetyl-CoA-tioláza."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -1067,7 +1697,17 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              1
+            ],
+            "refs": [
+              "Turecký I, s. 139"
+            ],
+            "confidence": "medium",
+            "reviewNote": "Možnosť d: sukcinyl-CoA:acetoacetát CoA-transferáza je mitochondriový enzým (všeobecná znalosť); učebnica to tu neuvádza, kľúč ponechaný."
+          }
         },
         "curriculum": {
           "week": null,
@@ -1081,6 +1721,19 @@
           "curriculumFile": "VL_-_Ty__z__denne___programy__ZS__2026-2027.pdf",
           "curriculumPage": null,
           "objectiveRefs": []
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "VKK aktivujú acyl-CoA syntázy na vonkajšej mitochondriovej membráne a ER; karboxylové kyseliny s krátkym reťazcom aktivuje aj CoA-transferáza (prenos CoA zo sukcinyl-CoA) (Turecký I, s. 139). Poznámka: Možnosť d: sukcinyl-CoA:acetoacetát CoA-transferáza je mitochondriový enzým (všeobecná znalosť); učebnica to tu neuvádza, kľúč ponechaný.",
+            "byAnswer": [
+              "Nie – učebnica neuvádza „acyl-CoA transferázu“; aktivácia prebieha syntázami alebo CoA-transferázou.",
+              "Áno – CoA-transferáza aktivuje kyseliny s krátkym reťazcom.",
+              "Nie – syntázy sú na vonkajšej mitochondriovej membráne a ER, nie vo vnútornej membráne.",
+              "Nie – podľa kľúča; učebnica lokalizáciu CoA-transferázy pri tejto otázke neuvádza."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -1105,7 +1758,16 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              1
+            ],
+            "refs": [
+              "Turecký I, s. 141"
+            ],
+            "confidence": "high"
+          }
         },
         "curriculum": {
           "week": null,
@@ -1119,6 +1781,19 @@
           "curriculumFile": "VL_-_Ty__z__denne___programy__ZS__2026-2027.pdf",
           "curriculumPage": null,
           "objectiveRefs": []
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Enoyl-CoA-hydratáza adíciou vody mení trans-2-enoyl-CoA na L-3-hydroxyacyl-CoA, substrát NAD⁺-dependentnej hydroxyacyl-CoA-dehydrogenázy (Turecký I, s. 141).",
+            "byAnswer": [
+              "Nie – substrátom je trans-2-enoyl-CoA.",
+              "Áno – vzniká L-3-hydroxyacyl-CoA, substrát β-hydroxyacyl-CoA-dehydrogenázy.",
+              "Nie – ďalšia dehydrogenácia využíva NAD⁺, nie FAD.",
+              "Nie – katalyzuje ju enoyl-CoA-hydratáza (krotonáza); enoláza je enzým glykolýzy."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -1130,7 +1805,6 @@
           "vznik menej ATP než oxidácia kyseliny myristovej"
         ],
         "correct": [
-          0,
           2
         ],
         "source": {
@@ -1144,7 +1818,18 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              0,
+              2
+            ],
+            "refs": [
+              "Turecký I, s. 143"
+            ],
+            "confidence": "high",
+            "reviewNote": "Pôvodný kľúč [a, c] počítal v starej konvencii (146 ATP); v nej by však platila aj b (16 + 24 = 40 ATP). Podľa učebnice (2,5/1,5/10 ATP) platí len c."
+          }
         },
         "curriculum": {
           "week": null,
@@ -1158,6 +1843,19 @@
           "curriculumFile": "VL_-_Ty__z__denne___programy__ZS__2026-2027.pdf",
           "curriculumPage": null,
           "objectiveRefs": []
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Kyselina stearová (C18) prejde 8 cyklami β-oxidácie: 8 FADH₂ (12 ATP), 8 NADH (20 ATP) a 9 acetyl-CoA (90 ATP); spolu 122 ATP, čisto 120 ATP. V starej konvencii (NADH 3, FADH₂ 2, acetyl-CoA 12) 148/146 ATP (Turecký I, s. 143).",
+            "byAnswer": [
+              "Nie – podľa učebnice čistý zisk 120 ATP; 146 ATP je výsledok starej konvencie.",
+              "Nie – redukované koenzýmy z β-oxidácie dajú 32 ATP (8 × 1,5 + 8 × 2,5); 40 ATP platí len v starej konvencii.",
+              "Áno – 9 acetyl-CoA dá v KC 9 GTP/ATP substrátovou fosforyláciou.",
+              "Nie – kyselina myristová (C14) je kratšia, dáva menej ATP."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -1182,7 +1880,16 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              1
+            ],
+            "refs": [
+              "Turecký I, s. 144, 149 (tab. 6.3)"
+            ],
+            "confidence": "high"
+          }
         },
         "curriculum": {
           "week": null,
@@ -1196,6 +1903,19 @@
           "curriculumFile": "VL_-_Ty__z__denne___programy__ZS__2026-2027.pdf",
           "curriculumPage": null,
           "objectiveRefs": []
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "β-oxidácia prebieha v mitochondriách s FAD a NAD⁺, syntéza VKK v cytosole s NADPH; regulačným enzýmom syntézy je acetyl-CoA-karboxyláza, β-oxidácie CAT I; inzulín syntézu aktivuje a β-oxidáciu tlmí (Turecký I, s. 144, 149).",
+            "byAnswer": [
+              "Nie – β-oxidácia je v mitochondriách, syntéza v cytosole.",
+              "Áno – β-oxidácia FAD a NAD⁺, syntéza NADPH + H⁺.",
+              "Nie – regulačné sú CAT I a acetyl-CoA-karboxyláza, nie β-ketotioláza.",
+              "Nie – inzulín aktivuje syntézu VKK, β-oxidáciu tlmí."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -1222,7 +1942,18 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              1,
+              2,
+              3
+            ],
+            "refs": [
+              "Turecký I, s. 158–159"
+            ],
+            "confidence": "high"
+          }
         },
         "curriculum": {
           "week": null,
@@ -1236,6 +1967,19 @@
           "curriculumFile": "VL_-_Ty__z__denne___programy__ZS__2026-2027.pdf",
           "curriculumPage": null,
           "objectiveRefs": []
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Inzulín defosforyláciou aktivuje acetyl-CoA-karboxylázu, zvyšuje vstup glukózy, pentózový cyklus (NADPH) a ATP-citrátlyázu; glukagón z α-buniek cez PKA acetyl-CoA-karboxylázu fosforyluje a inhibuje (Turecký I, s. 158–159).",
+            "byAnswer": [
+              "Nie – glukagón fosforyláciou inhibuje acetyl-CoA-karboxylázu, nie ATP-citrátlyázu.",
+              "Áno – defosforylovaná acetyl-CoA-karboxyláza je aktívna.",
+              "Áno – vyšší vstup glukózy zvyšuje ponuku NADPH a acetyl-CoA.",
+              "Áno – glukagón pri hladovaní fosforyláciou inhibuje acetyl-CoA-karboxylázu."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -1262,7 +2006,18 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              0,
+              2,
+              3
+            ],
+            "refs": [
+              "Turecký I, s. 141"
+            ],
+            "confidence": "high"
+          }
         },
         "curriculum": {
           "week": null,
@@ -1276,6 +2031,19 @@
           "curriculumFile": "VL_-_Ty__z__denne___programy__ZS__2026-2027.pdf",
           "curriculumPage": null,
           "objectiveRefs": []
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Tioklastické štiepenie katalyzuje β-ketotioláza za vstupu HS-CoA do reakcie; vzniká acetyl-CoA a kratší acyl-CoA (Turecký I, s. 141).",
+            "byAnswer": [
+              "Áno – katalyzuje ho β-ketotioláza.",
+              "Nie – koenzým A sa spotrebúva (viaže), neuvoľňuje.",
+              "Áno – z ketoacyl-CoA vzniká acetyl-CoA a acyl-CoA.",
+              "Áno – vyžaduje HS-CoA."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -1300,7 +2068,16 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              0
+            ],
+            "refs": [
+              "Turecký I, s. 151–152, 158–159"
+            ],
+            "confidence": "high"
+          }
         },
         "curriculum": {
           "week": null,
@@ -1314,6 +2091,19 @@
           "curriculumFile": "VL_-_Ty__z__denne___programy__ZS__2026-2027.pdf",
           "curriculumPage": null,
           "objectiveRefs": []
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Syntáza VKK je cytosólový multifunkčný komplex (homodimér, 7 enzýmových aktivít), ktorý tvorí kyselinu palmitovú (C16); hlavným regulačným enzýmom syntézy je acetyl-CoA-karboxyláza (Turecký I, s. 151–152, 158–159).",
+            "byAnswer": [
+              "Áno – multienzýmový komplex v cytosole.",
+              "Nie – je to homodimér so siedmimi enzýmovými aktivitami, nie štyri podjednotky (4 podjednotky má acetyl-CoA-karboxyláza).",
+              "Nie – syntéza končí pri C16 (kyselina palmitová).",
+              "Nie – hlavným regulačným enzýmom je acetyl-CoA-karboxyláza; syntáza je regulovaná len indukciou."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -1338,7 +2128,18 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              0
+            ],
+            "refs": [
+              "Turecký I, s. 46–47",
+              "Turecký I, s. 139–140"
+            ],
+            "confidence": "medium",
+            "reviewNote": "V možnosti a je v zdroji nečitateľný počet uhlíkov („C??“), zrejme C16."
+          }
         },
         "curriculum": {
           "week": null,
@@ -1352,6 +2153,19 @@
           "curriculumFile": "VL_-_Ty__z__denne___programy__ZS__2026-2027.pdf",
           "curriculumPage": null,
           "objectiveRefs": []
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Aktivácia palmitátu vyžaduje C16 karboxylovú kyselinu, ATP a CoA, spotrebuje 2 makroergické väzby a medziproduktom je acyladenylát s acylfosfátovou väzbou; palmitoyl-CoA sa prenáša karnitínom (Turecký I, s. 46–47, 139–140). Poznámka: V možnosti a je v zdroji nečitateľný počet uhlíkov („C??“), zrejme C16.",
+            "byAnswer": [
+              "Áno – substrátmi sú C16 kyselina, ATP a HS-CoA.",
+              "Nie – spotrebujú sa 2 makroergické väzby (ATP → AMP + PPᵢ).",
+              "Nie – acyladenylát obsahuje acylfosfátovú, nie difosfátovú väzbu.",
+              "Nie – palmitoyl-CoA neprechádza vnútornou membránou, prenáša sa karnitínom."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -1365,7 +2179,8 @@
         "correct": [
           0,
           1,
-          2
+          2,
+          3
         ],
         "source": {
           "file": "Biochémia 1 otázky.pdf",
@@ -1378,7 +2193,20 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              0,
+              1,
+              2
+            ],
+            "refs": [
+              "Turecký I, s. 140",
+              "Turecký I, s. 213"
+            ],
+            "confidence": "medium",
+            "reviewNote": "Pôvodný kľúč neuznával d; učebnica uvádza, že karnitín sa prenáša hlavne do kostrových svalov a myokardu a myokard využíva hlavne VKK (s. 140, 213)."
+          }
         },
         "curriculum": {
           "week": null,
@@ -1392,6 +2220,19 @@
           "curriculumFile": "VL_-_Ty__z__denne___programy__ZS__2026-2027.pdf",
           "curriculumPage": null,
           "objectiveRefs": []
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Karnitín sa syntetizuje z lyzínu a metionínu, acyl sa naň viaže pôsobením CAT I a prenáša sa hlavne do kostrového svalu a myokardu, ktorý získava energiu hlavne oxidáciou VKK (Turecký I, s. 140, 213). Poznámka: Pôvodný kľúč neuznával d; učebnica uvádza, že karnitín sa prenáša hlavne do kostrových svalov a myokardu a myokard využíva hlavne VKK (s. 140, 213).",
+            "byAnswer": [
+              "Áno – prenos zabezpečuje karnitín.",
+              "Áno – karnitín vzniká z lyzínu a metionínu (SAM).",
+              "Áno – CAT I prenáša acyl na karnitín.",
+              "Áno – myokard získava energiu hlavne oxidáciou VKK, na ktorú karnitín potrebuje."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -1417,7 +2258,18 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              0,
+              1
+            ],
+            "refs": [
+              "Turecký I, s. 141, 143"
+            ],
+            "confidence": "high",
+            "reviewNote": "Otázka používa starú konvenciu 2 ATP/FADH₂; podľa učebnice 1,5 ATP, kľúč sa nemení."
+          }
         },
         "curriculum": {
           "week": null,
@@ -1431,6 +2283,19 @@
           "curriculumFile": "VL_-_Ty__z__denne___programy__ZS__2026-2027.pdf",
           "curriculumPage": null,
           "objectiveRefs": []
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "FADH₂ vzniká pri dehydrogenácii acyl-CoA na enoyl-CoA (acyl-CoA-dehydrogenáza, FAD ako sukcinátdehydrogenáza); po novom dáva 1,5 ATP (stará konvencia 2 ATP) (Turecký I, s. 141, 143).",
+            "byAnswer": [
+              "Áno – acyl-CoA-dehydrogenáza mení acyl-CoA na enoyl-CoA za vzniku FADH₂.",
+              "Áno – FAD využíva aj sukcinátdehydrogenáza.",
+              "Nie – enoyl-CoA-hydratáza koenzým nepoužíva.",
+              "Nie – substrát ketotiolázy vzniká v NAD⁺-dependentnej reakcii."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -1456,7 +2321,18 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              1,
+              2
+            ],
+            "refs": [
+              "Turecký I, s. 140"
+            ],
+            "confidence": "medium",
+            "reviewNote": "Možnosť b: Turecký uvádza CAT I vo vonkajšej mitochondriovej membráne; kľúč ponechaný v súlade s 8-možnostným testom 7. týždňa."
+          }
         },
         "curriculum": {
           "week": null,
@@ -1470,6 +2346,19 @@
           "curriculumFile": "VL_-_Ty__z__denne___programy__ZS__2026-2027.pdf",
           "curriculumPage": null,
           "objectiveRefs": []
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Acyl sa prenáša karnitínovým systémom: CAT I na cytosólovej strane tvorí acylkarnitín, translokáza ho prenesie a CAT II na vnútornej strane vnútornej membrány uvoľní acyl-CoA (Turecký I, s. 140). Poznámka: Možnosť b: Turecký uvádza CAT I vo vonkajšej mitochondriovej membráne; kľúč ponechaný v súlade s 8-možnostným testom 7. týždňa.",
+            "byAnswer": [
+              "Nie – ide o výmenu acylkarnitín/karnitín translokázou, nie aktívny transport.",
+              "Áno – CAT I pôsobí na cytosólovej strane (podľa Tureckého je súčasťou vonkajšej mitochondriovej membrány).",
+              "Áno – CAT II je na vnútornej strane vnútornej membrány.",
+              "Nie – CoA vnútornou membránou neprechádza; prenášačom je karnitín."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -1496,7 +2385,18 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              0,
+              1,
+              3
+            ],
+            "refs": [
+              "Turecký I, s. 143"
+            ],
+            "confidence": "high"
+          }
         },
         "curriculum": {
           "week": null,
@@ -1510,6 +2410,19 @@
           "curriculumFile": "VL_-_Ty__z__denne___programy__ZS__2026-2027.pdf",
           "curriculumPage": null,
           "objectiveRefs": []
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Palmitát prejde 7 cyklami β-oxidácie (7 NADH, 7 FADH₂, 8 acetyl-CoA); 8 acetyl-CoA dá v KC 80 ATP, vrátane GTP zo substrátovej fosforylácie (Turecký I, s. 143).",
+            "byAnswer": [
+              "Áno – cyklus prebehne 7-krát.",
+              "Áno – vznikne 7 NADH + H⁺, 7 FADH₂ a 8 acetyl-CoA.",
+              "Nie – 8 acetyl-CoA dá 80 ATP (8 × 10); v starej konvencii 96 ATP, nikdy 88.",
+              "Áno – v citrátovom cykle vzniká GTP substrátovou fosforyláciou."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -1535,7 +2448,18 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              0,
+              2
+            ],
+            "refs": [
+              "Turecký I, s. 209, 214"
+            ],
+            "confidence": "low",
+            "reviewNote": "Možnosť d: učebnica opisuje udržiavanie glykémie glukoneogenézou počas hladovania; či je glykémia „vo fyziologických hodnotách“, kľúč popiera bez opory v učebnici."
+          }
         },
         "curriculum": {
           "week": null,
@@ -1551,6 +2475,19 @@
           "curriculumFile": "VL_-_Ty__z__denne___programy__ZS__2026-2027.pdf",
           "curriculumPage": null,
           "objectiveRefs": []
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Pri dlhodobom hladovaní stúpa glukagón, ktorý aktivuje hormón-senzitívnu lipázu a uvoľňovanie VKK; ketolátky stúpajú (rovnováha ~4 mmol/l) (Turecký I, s. 209, 214). ⚠ Na overenie u vyučujúceho: Možnosť d: učebnica opisuje udržiavanie glykémie glukoneogenézou počas hladovania; či je glykémia „vo fyziologických hodnotách“, kľúč popiera bez opory v učebnici.",
+            "byAnswer": [
+              "Áno – pri hladovaní prevláda glukagón.",
+              "Nie – ketolátky pri hladovaní stúpajú.",
+              "Áno – glukagón aktivuje HSL v adipocytoch, VKK v sére stúpajú.",
+              "Nie – podľa kľúča; glykémia sa však glukoneogenézou udržiava zhruba na dolnej hranici normy."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -1576,7 +2513,17 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              0,
+              1
+            ],
+            "refs": [
+              "Turecký I, s. 143, 213"
+            ],
+            "confidence": "high"
+          }
         },
         "curriculum": {
           "week": null,
@@ -1590,6 +2537,19 @@
           "curriculumFile": "VL_-_Ty__z__denne___programy__ZS__2026-2027.pdf",
           "curriculumPage": null,
           "objectiveRefs": []
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Erytrocyty nemajú mitochondrie a VKK neprechádzajú hematoencefalickou bariérou, preto erytrocyty a CNS VKK neoxidujú; pečeň a sval ich využívajú (Turecký I, s. 143, 213).",
+            "byAnswer": [
+              "Áno – erytrocyty nemajú mitochondrie.",
+              "Áno – VKK neprechádzajú hematoencefalickou bariérou.",
+              "Nie – pečeň VKK intenzívne oxiduje.",
+              "Nie – sval pri hladovaní oxiduje hlavne VKK."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -1614,7 +2574,16 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              3
+            ],
+            "refs": [
+              "Turecký I, s. 46–47, 139, 141"
+            ],
+            "confidence": "high"
+          }
         },
         "curriculum": {
           "week": null,
@@ -1628,6 +2597,19 @@
           "curriculumFile": "VL_-_Ty__z__denne___programy__ZS__2026-2027.pdf",
           "curriculumPage": null,
           "objectiveRefs": []
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Aktiváciou vzniká acyl-CoA, ktorý vstupuje do β-oxidácie; acyladenylát je len medziprodukt aktivácie (Turecký I, s. 139, 141).",
+            "byAnswer": [
+              "Nie – acyladenylát je medziprodukt aktivácie, nie substrát β-oxidácie.",
+              "Nie – aminoacyladenylát vzniká pri aktivácii aminokyselín.",
+              "Nie – aminoacyl nesúvisí s β-oxidáciou VKK.",
+              "Áno – do β-oxidácie vstupuje acyl-CoA."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -1653,7 +2635,17 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              2,
+              3
+            ],
+            "refs": [
+              "Turecký I, s. 130–131 (tab. 6.1)"
+            ],
+            "confidence": "high"
+          }
         },
         "curriculum": {
           "week": null,
@@ -1667,6 +2659,19 @@
           "curriculumFile": "VL_-_Ty__z__denne___programy__ZS__2026-2027.pdf",
           "curriculumPage": null,
           "objectiveRefs": []
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Jednoduché lipidy zahŕňajú voľné VKK, cholesterol a jednoduché estery (TAG, vosky, cholesterolestery); fosfolipidy a glykolipidy (cerebrozidy) sú zložené lipidy (Turecký I, s. 130–131, tab. 6.1).",
+            "byAnswer": [
+              "Nie – cholesterol je jednoduchý (nehydrolyzovateľný) lipid.",
+              "Nie – TAG sú jednoduché estery.",
+              "Áno – fosfolipidy sú zložené lipidy.",
+              "Áno – cerebrozidy sú glykolipidy, zložené lipidy."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -1693,7 +2698,19 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              1,
+              2,
+              3
+            ],
+            "refs": [
+              "Turecký I, s. 152, 158–159"
+            ],
+            "confidence": "medium",
+            "reviewNote": "Možnosť d: celá dráha začína karboxyláciou acetyl-CoA; „naviazanie na syntázu“ je prvý krok na samotnej syntáze."
+          }
         },
         "curriculum": {
           "week": null,
@@ -1707,6 +2724,19 @@
           "curriculumFile": "VL_-_Ty__z__denne___programy__ZS__2026-2027.pdf",
           "curriculumPage": null,
           "objectiveRefs": []
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Syntéza VKK využíva NADPH, je aktivovaná inzulínom, regulovaná na úrovni acetyl-CoA-karboxylázy a na syntáze začína naviazaním acetylu a malonylu (Turecký I, s. 152, 158–159). Poznámka: Možnosť d: celá dráha začína karboxyláciou acetyl-CoA; „naviazanie na syntázu“ je prvý krok na samotnej syntáze.",
+            "byAnswer": [
+              "Nie – redukcie vyžadujú NADPH + H⁺, nie NADH.",
+              "Áno – inzulín aktivuje acetyl-CoA-karboxylázu a indukuje syntázu.",
+              "Áno – acetyl-CoA-karboxyláza je hlavný regulačný enzým.",
+              "Áno – na syntázu sa viaže acetyl (primer) a malonyl."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -1731,7 +2761,16 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              0
+            ],
+            "refs": [
+              "Turecký I, s. 139, 144, 214"
+            ],
+            "confidence": "high"
+          }
         },
         "curriculum": {
           "week": null,
@@ -1745,6 +2784,19 @@
           "curriculumFile": "VL_-_Ty__z__denne___programy__ZS__2026-2027.pdf",
           "curriculumPage": null,
           "objectiveRefs": []
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "β-oxidácia prebieha v mitochondriách; glukagón (hladovanie) ju zvyšuje a inzulín tlmí cez malonyl-CoA (Turecký I, s. 139, 144, 214).",
+            "byAnswer": [
+              "Áno – enzýmy β-oxidácie sú v mitochondriách.",
+              "Nie – v cytoplazme prebieha syntéza VKK.",
+              "Nie – glukagón β-oxidáciu zvyšuje.",
+              "Nie – inzulín β-oxidáciu tlmí."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -1769,7 +2821,17 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              2
+            ],
+            "refs": [
+              "Turecký I, s. 130–131, 133"
+            ],
+            "confidence": "medium",
+            "reviewNote": "Sfingozín nie je v tab. 6.1 zaradený; ako samotný aminoalkohol nie je zložený lipid."
+          }
         },
         "curriculum": {
           "week": null,
@@ -1783,6 +2845,19 @@
           "curriculumFile": "VL_-_Ty__z__denne___programy__ZS__2026-2027.pdf",
           "curriculumPage": null,
           "objectiveRefs": []
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Zložené lipidy sú fosfolipidy, glykolipidy a sulfolipidy; cholesterol a TAG sú jednoduché lipidy a sfingozín je aminoalkohol – stavebná zložka sfingolipidov (Turecký I, s. 130–131, 133). Poznámka: Sfingozín nie je v tab. 6.1 zaradený; ako samotný aminoalkohol nie je zložený lipid.",
+            "byAnswer": [
+              "Nie – cholesterol je jednoduchý lipid.",
+              "Nie – TAG sú jednoduché estery.",
+              "Áno – fosfolipidy sú zložené lipidy.",
+              "Nie – sfingozín je aminoalkohol, zložka sfingolipidov, sám nie je zložený lipid."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -1808,7 +2883,17 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              0,
+              2
+            ],
+            "refs": [
+              "Turecký I, s. 130–131 (tab. 6.1)"
+            ],
+            "confidence": "high"
+          }
         },
         "curriculum": {
           "week": null,
@@ -1822,6 +2907,19 @@
           "curriculumFile": "VL_-_Ty__z__denne___programy__ZS__2026-2027.pdf",
           "curriculumPage": null,
           "objectiveRefs": []
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Medzi jednoduché lipidy patria voľné VKK (napr. palmitová) a steroidy (cholesterol); kyselina fosfatidová a inozitolfosfatidy sú fosfolipidy, teda zložené lipidy (Turecký I, s. 130–131).",
+            "byAnswer": [
+              "Áno – voľné VKK (C10 a viac) sú jednoduché lipidy.",
+              "Nie – kyselina fosfatidová je glycerofosfatid.",
+              "Áno – cholesterol je nehydrolyzovateľný jednoduchý lipid.",
+              "Nie – inozitolfosfatidy sú fosfolipidy."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -1833,6 +2931,7 @@
           "fosforylovaná je neaktívna"
         ],
         "correct": [
+          0,
           3
         ],
         "source": {
@@ -1846,7 +2945,17 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              3
+            ],
+            "refs": [
+              "Turecký I, s. 157–159"
+            ],
+            "confidence": "medium",
+            "reviewNote": "Pôvodný kľúč neuznával a; učebnica uvádza citrát ako aktivátor acetyl-CoA-karboxylázy a reguláciu „na substrátovej úrovni“ (s. 157–158). Ak autor chápal „substrátový aktivátor“ ako substrát, mohol a zamietnuť."
+          }
         },
         "curriculum": {
           "week": null,
@@ -1860,6 +2969,19 @@
           "curriculumFile": "VL_-_Ty__z__denne___programy__ZS__2026-2027.pdf",
           "curriculumPage": null,
           "objectiveRefs": []
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Acetyl-CoA-karboxylázu aktivuje citrát (regulácia na substrátovej úrovni) a inzulín defosforyláciou; glukagón ju cez PKA fosforyluje a fosforylovaná forma je neaktívna (Turecký I, s. 157–159). Poznámka: Pôvodný kľúč neuznával a; učebnica uvádza citrát ako aktivátor acetyl-CoA-karboxylázy a reguláciu „na substrátovej úrovni“ (s. 157–158). Ak autor chápal „substrátový aktivátor“ ako substrát, mohol a zamietnuť.",
+            "byAnswer": [
+              "Áno – citrát je aktivátor acetyl-CoA-karboxylázy (regulácia na úrovni substrátov/metabolitov).",
+              "Nie – je enzýmom syntézy VKK; malonyl-CoA β-oxidáciu naopak tlmí.",
+              "Nie – glukagón jej aktivitu znižuje.",
+              "Áno – fosforylovaná forma je neaktívna."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -1884,7 +3006,16 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              1
+            ],
+            "refs": [
+              "Turecký I, s. 149, 158–159"
+            ],
+            "confidence": "high"
+          }
         },
         "curriculum": {
           "week": null,
@@ -1898,6 +3029,19 @@
           "curriculumFile": "VL_-_Ty__z__denne___programy__ZS__2026-2027.pdf",
           "curriculumPage": null,
           "objectiveRefs": []
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Syntéza VKK prebieha v cytoplazme; inzulín ju zvyšuje a glukagón znižuje (Turecký I, s. 149, 158–159).",
+            "byAnswer": [
+              "Nie – v mitochondriách je len elongácia, hlavná syntéza je cytosólová.",
+              "Áno – syntéza VKK prebieha v cytosole.",
+              "Nie – glukagón syntézu VKK znižuje.",
+              "Nie – inzulín syntézu VKK zvyšuje."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -1923,7 +3067,17 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              0,
+              2
+            ],
+            "refs": [
+              "Turecký I, s. 133, 141, 160"
+            ],
+            "confidence": "medium"
+          }
         },
         "curriculum": {
           "week": null,
@@ -1937,6 +3091,19 @@
           "curriculumFile": "VL_-_Ty__z__denne___programy__ZS__2026-2027.pdf",
           "curriculumPage": null,
           "objectiveRefs": []
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Kyselina fosfatidová je medziprodukt syntézy TAG a glycerofosfolipidov, sfingozín syntézy sfingolipidov; kyselina cholová je žlčová kyselina (produkt cholesterolu) a karnitín prenáša acyl do mitochondrie (Turecký I, s. 133, 141, 160).",
+            "byAnswer": [
+              "Áno – medziprodukt syntézy TAG a fosfolipidov.",
+              "Nie – kyselina cholová je koncový produkt metabolizmu cholesterolu.",
+              "Áno – sfingozín je medziprodukt syntézy sfingolipidov.",
+              "Nie – karnitín je prenášač acylov pri β-oxidácii."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -1962,7 +3129,17 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              2,
+              3
+            ],
+            "refs": [
+              "Turecký I, s. 139, 143"
+            ],
+            "confidence": "high"
+          }
         },
         "curriculum": {
           "week": null,
@@ -1976,6 +3153,19 @@
           "curriculumFile": "VL_-_Ty__z__denne___programy__ZS__2026-2027.pdf",
           "curriculumPage": null,
           "objectiveRefs": []
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "β-oxidácia prebieha v mitochondriách (nie v erytrocytoch), každý cyklus zahŕňa hydratáciu a najintenzívnejšia je v pečeni, kostrovom a srdcovom svale (Turecký I, s. 139, 143).",
+            "byAnswer": [
+              "Nie – prebieha v mitochondriách, nie v cytoplazme a nie vo všetkých bunkách.",
+              "Nie – malonyl-CoA je medziprodukt syntézy VKK.",
+              "Áno – cyklus zahŕňa dehydrogenáciu, hydratáciu a tioklastické štiepenie.",
+              "Áno – najintenzívnejšie prebieha v pečeni, kostrovom a srdcovom svale."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -2002,7 +3192,19 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              0,
+              1,
+              3
+            ],
+            "refs": [
+              "Turecký I, s. 130–131, 133"
+            ],
+            "confidence": "medium",
+            "reviewNote": "Sfingozín nie je v tab. 6.1 zaradený."
+          }
         },
         "curriculum": {
           "week": null,
@@ -2016,6 +3218,19 @@
           "curriculumFile": "VL_-_Ty__z__denne___programy__ZS__2026-2027.pdf",
           "curriculumPage": null,
           "objectiveRefs": []
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Cholesterol a TAG sú jednoduché lipidy a sfingozín je len aminoalkohol; cerebrozidy sú glykolipidy, teda zložené lipidy (Turecký I, s. 130–131, 133). Poznámka: Sfingozín nie je v tab. 6.1 zaradený.",
+            "byAnswer": [
+              "Áno – cholesterol nepatrí medzi zložené lipidy.",
+              "Áno – sfingozín je aminoalkohol, sám nie je zložený lipid.",
+              "Nie – cerebrozidy sú zložené lipidy (glykolipidy).",
+              "Áno – TAG sú jednoduché estery."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -2042,7 +3257,18 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              0,
+              1,
+              2
+            ],
+            "refs": [
+              "Turecký I, s. 143"
+            ],
+            "confidence": "high"
+          }
         },
         "curriculum": {
           "week": null,
@@ -2056,6 +3282,19 @@
           "curriculumFile": "VL_-_Ty__z__denne___programy__ZS__2026-2027.pdf",
           "curriculumPage": null,
           "objectiveRefs": []
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Energia z oxidácie VKK pochádza z β-oxidácie (FADH₂, NADH), oxidácie acetyl-CoA v citrátovom cykle a reoxidácie NADH v dýchacom reťazci; PDH patrí k oxidácii glukózy (Turecký I, s. 143).",
+            "byAnswer": [
+              "Áno – acetyl-CoA dá v KC 10 ATP.",
+              "Áno – NADH dá v dýchacom reťazci 2,5 ATP.",
+              "Áno – β-oxidácia tvorí redukované koenzýmy a acetyl-CoA.",
+              "Nie – PDH oxiduje pyruvát z glukózy, nie VKK."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -2082,7 +3321,18 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              0,
+              1,
+              2
+            ],
+            "refs": [
+              "Turecký I, s. 139, 148"
+            ],
+            "confidence": "medium"
+          }
         },
         "curriculum": {
           "week": null,
@@ -2096,6 +3346,19 @@
           "curriculumFile": "VL_-_Ty__z__denne___programy__ZS__2026-2027.pdf",
           "curriculumPage": null,
           "objectiveRefs": []
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Acyl-CoA syntáza aktivuje karboxylové kyseliny na acyl-CoA pred β-oxidáciou; syntéza VKK nevyužíva acyl-CoA syntázu, ale acetyl-CoA-karboxylázu a syntázu VKK (Turecký I, s. 139, 148).",
+            "byAnswer": [
+              "Áno – aktivácia je prvým krokom oxidácie VKK.",
+              "Áno – katalyzuje aktiváciu karboxylových kyselín.",
+              "Áno – mení karboxylovú kyselinu na acyl-CoA.",
+              "Nie – syntézu VKK zabezpečuje acetyl-CoA-karboxyláza a syntáza VKK."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -2121,7 +3384,17 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              1,
+              3
+            ],
+            "refs": [
+              "Ďurfinová I, s. 97 (tab. 12.1)"
+            ],
+            "confidence": "high"
+          }
         },
         "curriculum": {
           "week": null,
@@ -2134,6 +3407,19 @@
           "curriculumFile": "VL_-_Ty__z__denne___programy__ZS__2026-2027.pdf",
           "curriculumPage": null,
           "objectiveRefs": []
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Pri ťažkej funkčnej poruche obličiek klesá glomerulárna filtrácia (klírens kreatinínu) na 20–40 ml/min (0,33–0,67 ml/s) (Ďurfinová I, s. 97, tab. 12.1).",
+            "byAnswer": [
+              "Nie – 120 ml/24 h (~0,08 ml/min) nezodpovedá žiadnemu pásmu tabuľky; normálna hodnota je ~120 ml/min.",
+              "Áno – 30 ml/min patrí do pásma ťažkej funkčnej poruchy (20–40 ml/min).",
+              "Nie – pri poruche obličiek klírens klesá.",
+              "Áno – klírens kreatinínu klesá."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -2158,7 +3444,17 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              2
+            ],
+            "refs": [
+              "Turecký I, s. 255",
+              "Ďurfinová I, s. 92–93 (obr. 12.2)"
+            ],
+            "confidence": "high"
+          }
         },
         "curriculum": {
           "week": null,
@@ -2172,6 +3468,19 @@
           "curriculumFile": "VL_-_Ty__z__denne___programy__ZS__2026-2027.pdf",
           "curriculumPage": null,
           "objectiveRefs": []
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Donorom metylovej skupiny pri metylácii guanidínacetátu na kreatín je S-adenozylmetionín (aktivovaný metionín) (Turecký I, s. 255; Ďurfinová I, s. 92–93).",
+            "byAnswer": [
+              "Nie – metionín je len prekurzor; donorom je jeho aktivovaná forma SAM.",
+              "Nie – cysteín nie je donor metylu.",
+              "Áno – S-adenozylmetionín.",
+              "Nie – metylovaný guanidínacetát je už kreatín, produkt reakcie."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -2184,7 +3493,6 @@
         ],
         "correct": [
           0,
-          1,
           2,
           3
         ],
@@ -2199,7 +3507,21 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "refs": [
+              "Turecký I, s. 46–47",
+              "Turecký I, s. 139"
+            ],
+            "confidence": "high",
+            "reviewNote": "Pôvodný kľúč uznával aj b; učebnica odlišuje acyladenylát (VKK) od aminoacyladenylátu (aminokyseliny), s. 46."
+          }
         },
         "curriculum": {
           "week": null,
@@ -2213,6 +3535,19 @@
           "curriculumFile": "VL_-_Ty__z__denne___programy__ZS__2026-2027.pdf",
           "curriculumPage": null,
           "objectiveRefs": []
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Aktivácia VKK vyžaduje ATP (fosfoanhydridové väzby) a mení kyselinu na acyl-CoA s tioesterovou väzbou cez enzým-acyladenylátový (nie aminoacyladenylátový) medziprodukt (Turecký I, s. 46–47, 139).",
+            "byAnswer": [
+              "Áno – vyžaduje ATP s fosfoanhydridovými väzbami.",
+              "Nie – medziproduktom je acyladenylát; aminoacyladenylát vzniká pri aktivácii aminokyselín.",
+              "Áno – acyl-CoA obsahuje makroergickú tioesterovú väzbu.",
+              "Áno – výsledkom je acyl-CoA."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -2239,7 +3574,18 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              0,
+              1,
+              2
+            ],
+            "refs": [
+              "Turecký I, s. 148, 151, 159"
+            ],
+            "confidence": "high"
+          }
         },
         "curriculum": {
           "week": null,
@@ -2253,6 +3599,19 @@
           "curriculumFile": "VL_-_Ty__z__denne___programy__ZS__2026-2027.pdf",
           "curriculumPage": null,
           "objectiveRefs": []
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Syntéza VKK prebieha v cytosole najmä pečene, tukového tkaniva a mliečnej žľazy z acetyl-CoA a malonyl-CoA; pri hladovaní glukagón fosforyluje a inhibuje acetyl-CoA-karboxylázu (Turecký I, s. 148, 151, 159).",
+            "byAnswer": [
+              "Áno – syntéza VKK prebieha aj v tukovom tkanive.",
+              "Áno – substrátmi syntázy sú acetyl-CoA a malonyl-CoA.",
+              "Áno – pri hladovaní je acetyl-CoA-karboxyláza fosforylovaná a neaktívna.",
+              "Nie – hlavná syntéza VKK je cytosólová."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -2278,7 +3637,18 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              0,
+              1
+            ],
+            "refs": [
+              "Ďurfinová I, s. 94"
+            ],
+            "confidence": "medium",
+            "reviewNote": "Možnosť a je formulovaná voľne (rýchlosť vs. objem za čas); kľúč ju uznáva."
+          }
         },
         "curriculum": {
           "week": null,
@@ -2291,6 +3661,19 @@
           "curriculumFile": "VL_-_Ty__z__denne___programy__ZS__2026-2027.pdf",
           "curriculumPage": null,
           "objectiveRefs": []
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Klírens je objem plazmy (ml), ktorý sa za časovú jednotku prietokom obličkami úplne očistí od sledovanej látky (Ďurfinová I, s. 94). Poznámka: Možnosť a je formulovaná voľne (rýchlosť vs. objem za čas); kľúč ju uznáva.",
+            "byAnswer": [
+              "Áno – podľa kľúča; klírens udáva objem plazmy očistený za jednotku času (formulácia „rýchlosť“ je nepresná).",
+              "Áno – presná definícia klírensu.",
+              "Nie – klírens je objem plazmy, nie množstvo odpadových produktov.",
+              "Nie – množstvo moču za 24 h je diuréza."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -2315,7 +3698,17 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              1
+            ],
+            "refs": [
+              "Ďurfinová I, s. 97 (tab. 12.1)"
+            ],
+            "confidence": "low",
+            "reviewNote": "Možnosť a: 125 ml/min (klasická hodnota GF) je v norme 1,3–2,8 ml/s (78–168 ml/min); kľúč ju zrejme odmieta len preto, že učebnica uvádza ~120 ml/min."
+          }
         },
         "curriculum": {
           "week": null,
@@ -2328,6 +3721,19 @@
           "curriculumFile": "VL_-_Ty__z__denne___programy__ZS__2026-2027.pdf",
           "curriculumPage": null,
           "objectiveRefs": []
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Fyziologický klírens kreatinínu je približne 2 ml/s/1,73 m² (120 ml/min); pri ochoreniach obličiek klesá (Ďurfinová I, s. 97). ⚠ Na overenie u vyučujúceho: Možnosť a: 125 ml/min (klasická hodnota GF) je v norme 1,3–2,8 ml/s (78–168 ml/min); kľúč ju zrejme odmieta len preto, že učebnica uvádza ~120 ml/min.",
+            "byAnswer": [
+              "Nie – podľa kľúča; 125 ml/min však leží v norme 78–168 ml/min (tab. 12.1).",
+              "Áno – približne 2 ml/s.",
+              "Nie – 2 ml/min je takmer 60-krát menej ako norma.",
+              "Nie – pri ochoreniach obličiek klírens klesá."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -2352,7 +3758,16 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              1
+            ],
+            "refs": [
+              "Ďurfinová I, s. 92, 94"
+            ],
+            "confidence": "high"
+          }
         },
         "curriculum": {
           "week": null,
@@ -2365,6 +3780,19 @@
           "curriculumFile": "VL_-_Ty__z__denne___programy__ZS__2026-2027.pdf",
           "curriculumPage": null,
           "objectiveRefs": []
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Endogénny kreatinín sa pri fyziologickej koncentrácii vylučuje len glomerulárnou filtráciou, v tubuloch sa neresorbuje ani nevylučuje; tubulárna sekrécia sa pridáva až pri vysokej sérovej koncentrácii (Ďurfinová I, s. 92, 94).",
+            "byAnswer": [
+              "Nie – kreatinín sa v tubuloch spätne neresorbuje.",
+              "Áno – vylučuje sa glomerulárnou filtráciou.",
+              "Nie – tubulárna sekrécia sa uplatní až pri vysokých sérových hodnotách.",
+              "Nie – fyziologicky sa uplatňuje len filtrácia."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -2390,7 +3818,18 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              1,
+              2
+            ],
+            "refs": [
+              "Turecký I, s. 255",
+              "Ďurfinová I, s. 92–93"
+            ],
+            "confidence": "high"
+          }
         },
         "curriculum": {
           "week": null,
@@ -2404,6 +3843,19 @@
           "curriculumFile": "VL_-_Ty__z__denne___programy__ZS__2026-2027.pdf",
           "curriculumPage": null,
           "objectiveRefs": []
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Guanidínacetát vzniká v obličke z arginínu a glycínu (arginín:glycín transamidináza, vedľajší produkt ornitín), krvou prechádza do pečene a tam sa metyluje SAM na kreatín (Turecký I, s. 255; Ďurfinová I, s. 92–93).",
+            "byAnswer": [
+              "Nie – vzniká z arginínu a glycínu; ornitín je vedľajší produkt.",
+              "Áno – v pečeni sa metyluje S-adenozylmetionínom.",
+              "Áno – vzniká pôsobením arginín:glycín transamidinázy.",
+              "Nie – transportuje sa z obličky do pečene."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -2429,7 +3881,18 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              0,
+              1
+            ],
+            "refs": [
+              "Turecký I, s. 132, 160, 193"
+            ],
+            "confidence": "medium",
+            "reviewNote": "Možnosť b: chylomikróny vznikajú až v enterocytoch po resorpcii, nie priamo „v procese trávenia“; kľúč ju uznáva."
+          }
         },
         "curriculum": {
           "week": null,
@@ -2443,6 +3906,19 @@
           "curriculumFile": "VL_-_Ty__z__denne___programy__ZS__2026-2027.pdf",
           "curriculumPage": null,
           "objectiveRefs": []
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Tuky tvoria asi 40 % energetického príjmu; po hydrolýze v tenkom čreve sa v enterocytoch resyntetizujú TAG a spájajú s apoproteínmi do chylomikrónov; energeticky sú bohatšie než cukry (Turecký I, s. 132, 160, 193). Poznámka: Možnosť b: chylomikróny vznikajú až v enterocytoch po resorpcii, nie priamo „v procese trávenia“; kľúč ju uznáva.",
+            "byAnswer": [
+              "Áno – tuky tvoria asi 40 % energie prijatej potravou.",
+              "Áno – v enterocytoch sa z produktov trávenia tvoria lipoproteíny (chylomikróny).",
+              "Nie – tuky majú vyššiu energetickú hodnotu na jednotku hmotnosti.",
+              "Nie – lipidy sa trávia hlavne v tenkom čreve pankreatickou lipázou."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -2467,7 +3943,16 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              0
+            ],
+            "refs": [
+              "Ďurfinová I, s. 90, 92"
+            ],
+            "confidence": "high"
+          }
         },
         "curriculum": {
           "week": null,
@@ -2480,6 +3965,19 @@
           "curriculumFile": "VL_-_Ty__z__denne___programy__ZS__2026-2027.pdf",
           "curriculumPage": null,
           "objectiveRefs": []
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Primárny moč (glomerulárny filtrát) obsahuje všetky nízkomolekulové látky plazmy vrátane kreatinínu a len malé množstvo malých bielkovín; kreatínfosfát je vnútrobunková zásoba energie svalu (Ďurfinová I, s. 90, 92).",
+            "byAnswer": [
+              "Áno – obsahuje nízkomolekulové zložky plazmy.",
+              "Nie – látky s vyššou molekulovou hmotnosťou filtračnou membránou neprechádzajú.",
+              "Nie – kreatinín sa voľne filtruje.",
+              "Nie – kreatínfosfát je vo svalových bunkách, nie v plazme."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -2505,7 +4003,17 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              1,
+              2
+            ],
+            "refs": [
+              "Ďurfinová I, s. 92, 94"
+            ],
+            "confidence": "high"
+          }
         },
         "curriculum": {
           "week": null,
@@ -2518,6 +4026,19 @@
           "curriculumFile": "VL_-_Ty__z__denne___programy__ZS__2026-2027.pdf",
           "curriculumPage": null,
           "objectiveRefs": []
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Len glomerulárnou filtráciou sa vylučuje endogénny kreatinín a exogénny inulín; glukóza sa spätne resorbuje (Ďurfinová I, s. 92, 94).",
+            "byAnswer": [
+              "Nie – glukóza sa filtruje a spätne resorbuje.",
+              "Áno – endogénny kreatinín sa vylučuje len filtráciou.",
+              "Áno – inulín sa vylučuje len glomerulárnou filtráciou.",
+              "Nie – metylovaný guanidínacetát je kreatín, nie je uvedený medzi látkami vylučovanými len filtráciou."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -2545,7 +4066,19 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "refs": [
+              "Ďurfinová I, s. 90, 95"
+            ],
+            "confidence": "high"
+          }
         },
         "curriculum": {
           "week": null,
@@ -2558,6 +4091,19 @@
           "curriculumFile": "VL_-_Ty__z__denne___programy__ZS__2026-2027.pdf",
           "curriculumPage": null,
           "objectiveRefs": []
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Obličky udržiavajú stabilný objem a zloženie vnútorného prostredia, pomer iónov, acidobázickú rovnováhu a vylučujú odpadové produkty metabolizmu (Ďurfinová I, s. 90, 95).",
+            "byAnswer": [
+              "Áno – udržiavajú stálosť vnútorného prostredia.",
+              "Áno – regulujú množstvo a pomer iónov.",
+              "Áno – acidifikačnou funkciou udržiavajú pH.",
+              "Áno – vylučujú odpadové produkty metabolizmu."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -2583,7 +4129,17 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              0,
+              2
+            ],
+            "refs": [
+              "Ďurfinová I, s. 96"
+            ],
+            "confidence": "high"
+          }
         },
         "curriculum": {
           "week": null,
@@ -2596,6 +4152,19 @@
           "curriculumFile": "VL_-_Ty__z__denne___programy__ZS__2026-2027.pdf",
           "curriculumPage": null,
           "objectiveRefs": []
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Spätná tubulárna resorpcia (%) je rozdiel medzi objemom primárneho moču (glomerulárny filtrát za 24 h z klírensu kreatinínu) a definitívneho moču (diuréza) (Ďurfinová I, s. 96).",
+            "byAnswer": [
+              "Áno – diuréza je objem definitívneho moču.",
+              "Nie – močovina sa pri výpočte nepoužíva.",
+              "Áno – objem glomerulárneho filtrátu za 24 h.",
+              "Nie – močovina sa pri výpočte nepoužíva."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -2621,7 +4190,17 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              1,
+              2
+            ],
+            "refs": [
+              "Turecký I, s. 139, 143, 206"
+            ],
+            "confidence": "high"
+          }
         },
         "curriculum": {
           "week": null,
@@ -2635,6 +4214,19 @@
           "curriculumFile": "VL_-_Ty__z__denne___programy__ZS__2026-2027.pdf",
           "curriculumPage": null,
           "objectiveRefs": []
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "β-oxidácia vyžaduje aktiváciu VKK na acyl-CoA, prebieha v mitochondriách, je závislá od kyslíka a je hlavným katabolickým zdrojom energie z VKK (Turecký I, s. 139, 143, 206).",
+            "byAnswer": [
+              "Nie – oxidácia VKK je podmienená prítomnosťou kyslíka.",
+              "Áno – do β-oxidácie vstupuje acyl-CoA.",
+              "Áno – prebieha v mitochondriách.",
+              "Nie – napr. palmitát dá čisto 106 ATP."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -2662,7 +4254,20 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "refs": [
+              "Ďurfinová I, s. 90"
+            ],
+            "confidence": "low",
+            "reviewNote": "Možnosť d: Ďurfinová (s. 90) uvádza, že filtrát obsahuje malé množstvo nízkomolekulových bielkovín a do definitívneho moču sa dostáva < 150 mg/deň; „nedostávajú sa“ platí len pre bielkoviny s vyššou molekulovou hmotnosťou."
+          }
         },
         "curriculum": {
           "week": null,
@@ -2675,6 +4280,19 @@
           "curriculumFile": "VL_-_Ty__z__denne___programy__ZS__2026-2027.pdf",
           "curriculumPage": null,
           "objectiveRefs": []
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Glomerulárnou filtráciou vzniká glomerulárny filtrát (primárny moč) s nízkomolekulovými látkami plazmy; látky s vyššou molekulovou hmotnosťou cez filtračnú membránu neprechádzajú (Ďurfinová I, s. 90). ⚠ Na overenie u vyučujúceho: Možnosť d: Ďurfinová (s. 90) uvádza, že filtrát obsahuje malé množstvo nízkomolekulových bielkovín a do definitívneho moču sa dostáva < 150 mg/deň; „nedostávajú sa“ platí len pre bielkoviny s vyššou molekulovou hmotnosťou.",
+            "byAnswer": [
+              "Áno – glomerulárny filtrát = primárny moč.",
+              "Áno – obsahuje nízkomolekulové látky plazmy.",
+              "Áno – tvorí sa glomerulárny filtrát.",
+              "Áno – podľa kľúča; učebnica však uvádza malé množstvo nízkomolekulových bielkovín vo filtráte a < 150 mg/deň v definitívnom moči."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -2699,7 +4317,17 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              2
+            ],
+            "refs": [
+              "Ďurfinová I, s. 96"
+            ],
+            "confidence": "medium",
+            "reviewNote": "Učebnica uvádza rozsahy podľa veku a pohlavia (58–127 µmol/l), nie presne 50–110 µmol/l; kľúč c ako najbližší ponechaný."
+          }
         },
         "curriculum": {
           "week": null,
@@ -2712,6 +4340,19 @@
           "curriculumFile": "VL_-_Ty__z__denne___programy__ZS__2026-2027.pdf",
           "curriculumPage": null,
           "objectiveRefs": []
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Učebnica uvádza referenčné hodnoty kreatinínu v sére: muži do 50 r. 74–110, nad 50 r. 72–127, ženy 58–96 µmol/l; klasický súhrnný rozsah je ~50–110 µmol/l (Ďurfinová I, s. 96). Poznámka: Učebnica uvádza rozsahy podľa veku a pohlavia (58–127 µmol/l), nie presne 50–110 µmol/l; kľúč c ako najbližší ponechaný.",
+            "byAnswer": [
+              "Nie – nulová hodnota nie je fyziologická.",
+              "Nie – jednotka mmol/l je o 3 rády vyššia.",
+              "Áno – približne 50–110 µmol/l (presnejšie podľa veku a pohlavia).",
+              "Nie – podľa kľúča platí c."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -2737,7 +4378,17 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              1,
+              2
+            ],
+            "refs": [
+              "Turecký I, s. 139, 143"
+            ],
+            "confidence": "high"
+          }
         },
         "curriculum": {
           "week": null,
@@ -2751,6 +4402,19 @@
           "curriculumFile": "VL_-_Ty__z__denne___programy__ZS__2026-2027.pdf",
           "curriculumPage": null,
           "objectiveRefs": []
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Energia z úplnej oxidácie VKK pochádza z β-oxidácie, terminálnej oxidácie a oxidačnej fosforylácie (reoxidácia NADH a FADH₂); aktivácia na acyl-CoA energiu spotrebuje (Turecký I, s. 139, 143).",
+            "byAnswer": [
+              "Nie – aktivácia spotrebuje 2 makroergické väzby.",
+              "Áno – β-oxidácia, terminálna oxidácia a oxidačná fosforylácia.",
+              "Áno – reoxidácia NADH a FADH₂ tvorí ATP.",
+              "Nie – premena na acyl-CoA je aktivácia, spotrebúva ATP."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -2777,7 +4441,20 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              0,
+              2,
+              3
+            ],
+            "refs": [
+              "Turecký I, s. 255",
+              "Ďurfinová I, s. 92–93 (obr. 12.2)"
+            ],
+            "confidence": "low",
+            "reviewNote": "Možnosť d: učebnice uvádzajú ako produkt S-adenozylhomocysteín (SAH), nie homocysteín; kľúč ju uznáva v širšom zmysle. Porovnaj otázku i=96 („za vzniku homocysteínu a ornitínu“ – nesprávne kvôli ornitínu)."
+          }
         },
         "curriculum": {
           "week": null,
@@ -2791,6 +4468,19 @@
           "curriculumFile": "VL_-_Ty__z__denne___programy__ZS__2026-2027.pdf",
           "curriculumPage": null,
           "objectiveRefs": []
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Kreatín vzniká z guanidínacetátu hlavne v pečeni metyláciou pomocou SAM (guanidínacetát metyltransferáza); vedľajším produktom je S-adenozylhomocysteín, z ktorého hydrolýzou vzniká homocysteín (Turecký I, s. 255; Ďurfinová I, s. 92–93). ⚠ Na overenie u vyučujúceho: Možnosť d: učebnice uvádzajú ako produkt S-adenozylhomocysteín (SAH), nie homocysteín; kľúč ju uznáva v širšom zmysle. Porovnaj otázku i=96 („za vzniku homocysteínu a ornitínu“ – nesprávne kvôli ornitínu).",
+            "byAnswer": [
+              "Áno – metylácia prebieha v pečeni.",
+              "Nie – v obličke vzniká len guanidínacetát.",
+              "Áno – donorom metylu je S-adenozylmetionín.",
+              "Áno – podľa kľúča; priamym produktom je S-adenozylhomocysteín, homocysteín vzniká až jeho hydrolýzou."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -2818,7 +4508,19 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "refs": [
+              "Turecký I, s. 224, 229–231"
+            ],
+            "confidence": "high"
+          }
         },
         "curriculum": {
           "week": null,
@@ -2832,6 +4534,19 @@
           "curriculumFile": "VL_-_Ty__z__denne___programy__ZS__2026-2027.pdf",
           "curriculumPage": null,
           "objectiveRefs": []
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Základné pochody metabolizmu dusíka: uvoľnenie amoniaku deamináciou AK, jeho fixácia (glutamín), transport do pečene (glutamín, alanín) a detoxikácia na močovinu vylučovanú močom (Turecký I, s. 224, 229–231).",
+            "byAnswer": [
+              "Áno – amoniak sa uvoľňuje deaminačnými reakciami.",
+              "Áno – voľný amoniak sa fixuje na glutamát (glutamín).",
+              "Áno – glutamín je hlavná transportná forma amoniaku.",
+              "Áno – v pečeni vzniká močovina, ktorá sa vylučuje močom."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -2858,7 +4573,18 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              0,
+              2,
+              3
+            ],
+            "refs": [
+              "Ďurfinová I, s. 94, 97"
+            ],
+            "confidence": "high"
+          }
         },
         "curriculum": {
           "week": null,
@@ -2871,6 +4597,19 @@
           "curriculumFile": "VL_-_Ty__z__denne___programy__ZS__2026-2027.pdf",
           "curriculumPage": null,
           "objectiveRefs": []
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Klírens kreatinínu odráža glomerulárnu filtráciu a funkčný stav obličiek; normálne je ~2 ml/s/1,73 m² a s vekom klesá (Ďurfinová I, s. 94, 97).",
+            "byAnswer": [
+              "Áno – charakterizuje funkčný stav obličiek.",
+              "Nie – s vekom klesá.",
+              "Áno – fyziologicky ~2 ml/s (formulácia „hladina“ je nepresná).",
+              "Áno – je ukazovateľom glomerulárnej filtrácie."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -2896,7 +4635,17 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              2,
+              3
+            ],
+            "refs": [
+              "Ďurfinová I, s. 96–97"
+            ],
+            "confidence": "high"
+          }
         },
         "curriculum": {
           "week": null,
@@ -2909,6 +4658,19 @@
           "curriculumFile": "VL_-_Ty__z__denne___programy__ZS__2026-2027.pdf",
           "curriculumPage": null,
           "objectiveRefs": []
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Odpad kreatinínu močom je 7–20 mmol/24 h a klesá pri zníženej filtračnej schopnosti obličiek (Ďurfinová I, s. 96–97).",
+            "byAnswer": [
+              "Nie – správna jednotka je mmol/24 h.",
+              "Nie – 50–110 µmol/l je sérová hodnota, nie odpad močom.",
+              "Áno – 7–20 mmol/24 h.",
+              "Áno – pri zníženej filtrácii vylučovanie kreatinínu klesá."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -2934,7 +4696,17 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              0,
+              3
+            ],
+            "refs": [
+              "Turecký I, s. 139, 144, 214"
+            ],
+            "confidence": "high"
+          }
         },
         "curriculum": {
           "week": null,
@@ -2948,6 +4720,19 @@
           "curriculumFile": "VL_-_Ty__z__denne___programy__ZS__2026-2027.pdf",
           "curriculumPage": null,
           "objectiveRefs": []
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "β-oxidácia štiepi acyl-CoA v mitochondriách; pri hladovaní stúpa a je zdrojom acetyl-CoA pre ketogenézu (Turecký I, s. 139, 144, 214).",
+            "byAnswer": [
+              "Áno – štiepi acyl-CoA v mitochondriách.",
+              "Nie – pri hladovaní sa zvyšuje.",
+              "Nie – acetyl-CoA z β-oxidácie je hlavným substrátom ketogenézy.",
+              "Áno – využíva aktivovanú kyselinu (acyl-CoA)."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -2972,7 +4757,17 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              0
+            ],
+            "refs": [
+              "Turecký I, s. 255",
+              "Ďurfinová I, s. 92–93 (obr. 12.2)"
+            ],
+            "confidence": "high"
+          }
         },
         "curriculum": {
           "week": null,
@@ -2986,6 +4781,19 @@
           "curriculumFile": "VL_-_Ty__z__denne___programy__ZS__2026-2027.pdf",
           "curriculumPage": null,
           "objectiveRefs": []
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "V obličke vzniká guanidínacetát (arginín:glycín transamidináza); metylácia na kreatín prebieha v pečeni a fosforylácia kreatínu kreatínkinázou vo svale (Turecký I, s. 255; Ďurfinová I, s. 92–93).",
+            "byAnswer": [
+              "Áno – syntéza guanidínacetátu prebieha v obličke.",
+              "Nie – metylovaný guanidínacetát je kreatín, fosforyluje sa vo svale.",
+              "Nie – metylácia prebieha v pečeni.",
+              "Nie – kreatínkináza pôsobí vo svale."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -3012,7 +4820,18 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              0,
+              1,
+              2
+            ],
+            "refs": [
+              "Ďurfinová I, s. 97"
+            ],
+            "confidence": "high"
+          }
         },
         "curriculum": {
           "week": null,
@@ -3025,6 +4844,19 @@
           "curriculumFile": "VL_-_Ty__z__denne___programy__ZS__2026-2027.pdf",
           "curriculumPage": null,
           "objectiveRefs": []
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Množstvo kreatinínu vylúčeného močom stúpa pri horúčkovitých ochoreniach, hladovaní a zvýšenej svalovej práci (vyšší metabolický obrat); pri zníženej filtrácii klesá (Ďurfinová I, s. 97).",
+            "byAnswer": [
+              "Áno – pri hladovaní stúpa.",
+              "Áno – pri horúčkovitých ochoreniach stúpa.",
+              "Áno – pri zvýšenej svalovej práci stúpa.",
+              "Nie – pri zníženej filtrácii klesá."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -3050,7 +4882,17 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              0,
+              2
+            ],
+            "refs": [
+              "Ďurfinová I, s. 90"
+            ],
+            "confidence": "high"
+          }
         },
         "curriculum": {
           "week": null,
@@ -3063,6 +4905,19 @@
           "curriculumFile": "VL_-_Ty__z__denne___programy__ZS__2026-2027.pdf",
           "curriculumPage": null,
           "objectiveRefs": []
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Obličky prefiltrujú za minútu ~120 ml glomerulárneho filtrátu, ktorý je totožný s primárnym močom; definitívneho moču vzniká len ~1 ml/min (Ďurfinová I, s. 90).",
+            "byAnswer": [
+              "Áno – ~120 ml glomerulárneho filtrátu za minútu.",
+              "Nie – definitívneho moču vzniká len ~1–1,5 l za deň.",
+              "Áno – glomerulárny filtrát je primárny moč.",
+              "Nie – a a c platia."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -3089,7 +4944,18 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              0,
+              1,
+              2
+            ],
+            "refs": [
+              "Ďurfinová I, s. 96"
+            ],
+            "confidence": "high"
+          }
         },
         "curriculum": {
           "week": null,
@@ -3102,6 +4968,19 @@
           "curriculumFile": "VL_-_Ty__z__denne___programy__ZS__2026-2027.pdf",
           "curriculumPage": null,
           "objectiveRefs": []
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Spätná tubulárna resorpcia vody sa vyjadruje v % ako rozdiel objemu primárneho moču (GF za 24 h) a definitívneho moču; fyziologicky 99,3–99,5 % (Ďurfinová I, s. 96).",
+            "byAnswer": [
+              "Áno – počíta sa z rozdielu GF za 24 h a diurézy.",
+              "Áno – vyjadruje sa v percentách.",
+              "Áno – fyziologická hodnota 99,3–99,5 %.",
+              "Nie – 90–95 % je príliš málo."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -3127,7 +5006,17 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              1,
+              2
+            ],
+            "refs": [
+              "Ďurfinová I, s. 92, 94"
+            ],
+            "confidence": "high"
+          }
         },
         "curriculum": {
           "week": null,
@@ -3140,6 +5029,19 @@
           "curriculumFile": "VL_-_Ty__z__denne___programy__ZS__2026-2027.pdf",
           "curriculumPage": null,
           "objectiveRefs": []
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Kreatinín sa pri fyziologickej koncentrácii vylučuje len glomerulárnou filtráciou a v tubuloch sa neresorbuje; vzniká vo svale z kreatínfosfátu (Ďurfinová I, s. 92, 94).",
+            "byAnswer": [
+              "Nie – kreatinín vzniká vo svale, nie v obličke.",
+              "Áno – vylučuje sa len glomerulárnou filtráciou.",
+              "Áno – v tubuloch sa spätne neresorbuje.",
+              "Nie – tubulárna sekrécia sa uplatní až pri vysokých sérových hodnotách a hodnotu skresľuje."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -3166,7 +5068,18 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              1,
+              2,
+              3
+            ],
+            "refs": [
+              "Turecký I, s. 148–149, 158"
+            ],
+            "confidence": "high"
+          }
         },
         "curriculum": {
           "week": null,
@@ -3180,6 +5093,19 @@
           "curriculumFile": "VL_-_Ty__z__denne___programy__ZS__2026-2027.pdf",
           "curriculumPage": null,
           "objectiveRefs": []
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Biosyntéza VKK je cytosólová, prebieha aj v tukovom tkanive, reguluje ju acetyl-CoA-karboxyláza a vyžaduje štyri enzýmové systémy (karboxyláza, syntáza, desaturáza, elongácia) (Turecký I, s. 148–149, 158).",
+            "byAnswer": [
+              "Nie – hlavná syntéza VKK prebieha v cytosole.",
+              "Áno – prebieha v pečeni, tukovom tkanive a mliečnej žľaze.",
+              "Áno – regulačným enzýmom je acetyl-CoA-karboxyláza.",
+              "Áno – vyžaduje štyri enzýmové systémy."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -3204,7 +5130,16 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              2
+            ],
+            "refs": [
+              "Ďurfinová I, s. 90"
+            ],
+            "confidence": "high"
+          }
         },
         "curriculum": {
           "week": null,
@@ -3217,6 +5152,19 @@
           "curriculumFile": "VL_-_Ty__z__denne___programy__ZS__2026-2027.pdf",
           "curriculumPage": null,
           "objectiveRefs": []
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Za 24 hodín sa vytvorí ~180 l glomerulárneho filtrátu (≈ 120 ml/min) (Ďurfinová I, s. 90).",
+            "byAnswer": [
+              "Nie – 1 500 ml je približne denná diuréza, nie filtrát.",
+              "Nie – 120 ml primárneho moču vzniká za minútu.",
+              "Áno – ~180 l glomerulárneho filtrátu za deň.",
+              "Nie – definitívneho moču je za deň ~1–1,5 l."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -3241,7 +5189,16 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              2
+            ],
+            "refs": [
+              "Ďurfinová I, s. 96"
+            ],
+            "confidence": "high"
+          }
         },
         "curriculum": {
           "week": null,
@@ -3254,6 +5211,19 @@
           "curriculumFile": "VL_-_Ty__z__denne___programy__ZS__2026-2027.pdf",
           "curriculumPage": null,
           "objectiveRefs": []
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Jaffého reakcia: kreatinín dáva s kyselinou pikrovou v alkalickom prostredí oranžovožltý komplex; používa sa na stanovenie kreatinínu (Ďurfinová I, s. 96).",
+            "byAnswer": [
+              "Nie – slúži na stanovenie kreatinínu, nie močoviny.",
+              "Nie – s kyselinou pikrovou reaguje kreatinín, nie kyselina močová.",
+              "Áno – reakcia kreatinínu s kyselinou pikrovou v alkalickom prostredí.",
+              "Nie – amoniak sa Jaffého reakciou nestanovuje."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -3279,7 +5249,17 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              1,
+              2
+            ],
+            "refs": [
+              "Ďurfinová I, s. 90, 92"
+            ],
+            "confidence": "high"
+          }
         },
         "curriculum": {
           "week": null,
@@ -3292,6 +5272,19 @@
           "curriculumFile": "VL_-_Ty__z__denne___programy__ZS__2026-2027.pdf",
           "curriculumPage": null,
           "objectiveRefs": []
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Obličky sú popri pečeni miestom glukoneogenézy a regulujú acidobázickú rovnováhu; každá má ~1 milión nefrónov; bielkoviny plazmy tvorí pečeň (Ďurfinová I, s. 90, 92).",
+            "byAnswer": [
+              "Nie – bielkoviny krvnej plazmy syntetizuje hlavne pečeň.",
+              "Áno – v tubulárnych bunkách prebieha glukoneogenéza.",
+              "Áno – acidifikačnou funkciou regulujú acidobázickú rovnováhu.",
+              "Nie – každá oblička má približne 1 milión nefrónov."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -3317,7 +5310,17 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              2,
+              3
+            ],
+            "refs": [
+              "Ďurfinová I, s. 97"
+            ],
+            "confidence": "high"
+          }
         },
         "curriculum": {
           "week": null,
@@ -3330,6 +5333,19 @@
           "curriculumFile": "VL_-_Ty__z__denne___programy__ZS__2026-2027.pdf",
           "curriculumPage": null,
           "objectiveRefs": []
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Fyziologický klírens kreatinínu je ~2 ml/s/1,73 m², teda ~120 ml/min (Ďurfinová I, s. 97).",
+            "byAnswer": [
+              "Nie – 2 ml/min je približne 60-krát menej.",
+              "Nie – 120 ml/s je 60-krát viac.",
+              "Áno – ~120 ml/min.",
+              "Áno – ~2 ml/s."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -3354,7 +5370,17 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              2
+            ],
+            "refs": [
+              "Turecký I, s. 255",
+              "Ďurfinová I, s. 92–93"
+            ],
+            "confidence": "high"
+          }
         },
         "curriculum": {
           "week": null,
@@ -3368,6 +5394,19 @@
           "curriculumFile": "VL_-_Ty__z__denne___programy__ZS__2026-2027.pdf",
           "curriculumPage": null,
           "objectiveRefs": []
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Guanidínacetát vzniká v obličke z arginínu a glycínu, krvou sa prenáša do pečene a tam sa metyluje SAM na kreatín (Turecký I, s. 255; Ďurfinová I, s. 92–93).",
+            "byAnswer": [
+              "Nie – metyluje sa v pečeni, nie v obličkách.",
+              "Nie – vzniká z arginínu a glycínu v obličke, nie v pečeni.",
+              "Áno – transportuje sa z obličky do pečene.",
+              "Nie – vzniká z arginínu a glycínu; ornitín je vedľajší produkt."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -3393,7 +5432,17 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              1,
+              3
+            ],
+            "refs": [
+              "Ďurfinová I, s. 92–93"
+            ],
+            "confidence": "high"
+          }
         },
         "curriculum": {
           "week": null,
@@ -3406,6 +5455,19 @@
           "curriculumFile": "VL_-_Ty__z__denne___programy__ZS__2026-2027.pdf",
           "curriculumPage": null,
           "objectiveRefs": []
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "V obličke prebieha syntéza guanidínacetátu a aktivácia vitamínu D (1α-hydroxylácia na 1,25-di-OH-cholekalciferol); metylácia na kreatín je v pečeni a kreatínkináza pôsobí vo svale (Ďurfinová I, s. 92–93).",
+            "byAnswer": [
+              "Nie – kreatín z guanidínacetátu vzniká v pečeni.",
+              "Áno – α-1-hydroxyláza v obličke tvorí aktívny vitamín D.",
+              "Nie – kreatínkináza pôsobí vo svale.",
+              "Áno – guanidínacetát vzniká v obličke."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -3431,7 +5493,17 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              1,
+              3
+            ],
+            "refs": [
+              "Ďurfinová I, s. 97"
+            ],
+            "confidence": "high"
+          }
         },
         "curriculum": {
           "week": null,
@@ -3444,6 +5516,19 @@
           "curriculumFile": "VL_-_Ty__z__denne___programy__ZS__2026-2027.pdf",
           "curriculumPage": null,
           "objectiveRefs": []
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Vylučovanie kreatinínu močom stúpa pri zvýšenej svalovej práci, hladovaní a horúčke a klesá pri zníženej filtrácii a poruche obličiek (Ďurfinová I, s. 97).",
+            "byAnswer": [
+              "Nie – pri zníženej filtrácii klesá.",
+              "Áno – pri zvýšenej svalovej námahe stúpa.",
+              "Nie – pri ťažkej poruche obličiek klesá.",
+              "Áno – pri hladovaní stúpa."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -3468,7 +5553,17 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              1
+            ],
+            "refs": [
+              "Ďurfinová I, s. 96–97"
+            ],
+            "confidence": "medium",
+            "reviewNote": "Učebnica uvádza rozsahy podľa veku a pohlavia, nie presne 50–110 µmol/l."
+          }
         },
         "curriculum": {
           "week": null,
@@ -3481,6 +5576,19 @@
           "curriculumFile": "VL_-_Ty__z__denne___programy__ZS__2026-2027.pdf",
           "curriculumPage": null,
           "objectiveRefs": []
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Sérový kreatinín je približne 50–110 µmol/l (učebnica podľa veku a pohlavia 58–127 µmol/l) a pri ochoreniach obličiek stúpa (Ďurfinová I, s. 96–97). Poznámka: Učebnica uvádza rozsahy podľa veku a pohlavia, nie presne 50–110 µmol/l.",
+            "byAnswer": [
+              "Nie – pri hladovaní stúpa vylučovanie močom; zvýšenie sérovej hladiny učebnica neuvádza.",
+              "Áno – približne 50–110 µmol/l.",
+              "Nie – pri ochorení obličiek sa sérový kreatinín zvyšuje.",
+              "Nie – 7–20 mmol je denný odpad močom (za 24 h), nie sérová hladina."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -3505,7 +5613,17 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              1
+            ],
+            "refs": [
+              "Turecký I, s. 255",
+              "Ďurfinová I, s. 92–93 (obr. 12.2)"
+            ],
+            "confidence": "high"
+          }
         },
         "curriculum": {
           "week": null,
@@ -3519,6 +5637,19 @@
           "curriculumFile": "VL_-_Ty__z__denne___programy__ZS__2026-2027.pdf",
           "curriculumPage": null,
           "objectiveRefs": []
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Guanidínacetát metyltransferáza v pečeni metyluje guanidínacetát (donor SAM) na kreatín; substráty arginín a glycín využíva arginín:glycín transamidináza v obličke (Turecký I, s. 255; Ďurfinová I, s. 92–93).",
+            "byAnswer": [
+              "Nie – guanidínacetát v obličke tvorí arginín:glycín transamidináza.",
+              "Áno – tvorí kreatín v pečeni.",
+              "Nie – substrátmi sú guanidínacetát a SAM.",
+              "Nie – metylácia prebieha v pečeni."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -3545,7 +5676,18 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              0,
+              1,
+              3
+            ],
+            "refs": [
+              "Ďurfinová I, s. 92, 95"
+            ],
+            "confidence": "high"
+          }
         },
         "curriculum": {
           "week": null,
@@ -3558,6 +5700,19 @@
           "curriculumFile": "VL_-_Ty__z__denne___programy__ZS__2026-2027.pdf",
           "curriculumPage": null,
           "objectiveRefs": []
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Obličky regulujú acidobázickú rovnováhu, aktivujú vitamín D a pri hladovaní tvoria glukózu glukoneogenézou; bielkoviny plazmy tvorí pečeň (Ďurfinová I, s. 92, 95).",
+            "byAnswer": [
+              "Áno – regulujú acidobázickú rovnováhu.",
+              "Áno – α-1-hydroxyláza tvorí aktívny vitamín D.",
+              "Nie – bielkoviny plazmy tvorí pečeň.",
+              "Áno – pri hladovaní sa uplatní obličková glukoneogenéza."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -3583,7 +5738,18 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              0,
+              3
+            ],
+            "refs": [
+              "Ďurfinová I, s. 94–95, 97 (tab. 12.1)"
+            ],
+            "confidence": "medium",
+            "reviewNote": "Možnosť c: hodnota pod 20 ml/min je v tabuľke renálna insuficiencia; zamietnutie stojí na prísnom oddelení stupňov."
+          }
         },
         "curriculum": {
           "week": null,
@@ -3596,6 +5762,19 @@
           "curriculumFile": "VL_-_Ty__z__denne___programy__ZS__2026-2027.pdf",
           "curriculumPage": null,
           "objectiveRefs": []
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Klírens kreatinínu je ukazovateľom glomerulárnej filtrácie (~2 ml/s), s vekom klesá a závisí od svalovej hmoty; ťažká funkčná porucha zodpovedá 20–40 ml/min, pod 20 ml/min je renálna insuficiencia (Ďurfinová I, s. 94–95, 97). Poznámka: Možnosť c: hodnota pod 20 ml/min je v tabuľke renálna insuficiencia; zamietnutie stojí na prísnom oddelení stupňov.",
+            "byAnswer": [
+              "Áno – je ukazovateľom glomerulárnej filtrácie.",
+              "Nie – fyziologicky ~2 ml/s, nie 120 ml/s.",
+              "Nie – podľa tab. 12.1 je ťažká porucha 20–40 ml/min; pod 20 ml/min ide o renálnu insuficienciu.",
+              "Áno – závisí od veku a svalovej hmoty (vzorec Cockcrofta a Gaulta)."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -3620,7 +5799,17 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              3
+            ],
+            "refs": [
+              "Turecký I, s. 255",
+              "Ďurfinová I, s. 92–93"
+            ],
+            "confidence": "high"
+          }
         },
         "curriculum": {
           "week": null,
@@ -3634,6 +5823,19 @@
           "curriculumFile": "VL_-_Ty__z__denne___programy__ZS__2026-2027.pdf",
           "curriculumPage": null,
           "objectiveRefs": []
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "V obličke vzniká len guanidínacetát z arginínu a glycínu; metylácia SAM na kreatín prebieha v pečeni a fosforylácia kreatínu vo svale (Turecký I, s. 255; Ďurfinová I, s. 92–93).",
+            "byAnswer": [
+              "Nie – kreatín vzniká v pečeni.",
+              "Nie – metylácia guanidínacetátu prebieha v pečeni.",
+              "Nie – kreatínkináza pôsobí vo svale.",
+              "Áno – syntéza guanidínacetátu prebieha v obličke."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -3660,7 +5862,19 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              0,
+              2,
+              3
+            ],
+            "refs": [
+              "Ďurfinová I, s. 94–97"
+            ],
+            "confidence": "medium",
+            "reviewNote": "Možnosť a: klírens sa udáva v ml/s; „množstvo filtrátu za 24 h“ je prepočet, ktorý učebnica používa pri výpočte resorpcie."
+          }
         },
         "curriculum": {
           "week": null,
@@ -3673,6 +5887,19 @@
           "curriculumFile": "VL_-_Ty__z__denne___programy__ZS__2026-2027.pdf",
           "curriculumPage": null,
           "objectiveRefs": []
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Klírens kreatinínu odhaduje objem glomerulárneho filtrátu (primárneho moču), pri ochoreniach obličiek klesá a závisí od veku a hmotnosti; fyziologicky ~2 ml/s (Ďurfinová I, s. 94–97). Poznámka: Možnosť a: klírens sa udáva v ml/s; „množstvo filtrátu za 24 h“ je prepočet, ktorý učebnica používa pri výpočte resorpcie.",
+            "byAnswer": [
+              "Áno – odhaduje objem glomerulárneho filtrátu (prepočtom aj za 24 h).",
+              "Nie – fyziologicky ~2 ml/s.",
+              "Áno – pri ochoreniach obličiek klesá.",
+              "Áno – závisí od veku a hmotnosti."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -3700,7 +5927,19 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "refs": [
+              "Ďurfinová I, s. 94, 97"
+            ],
+            "confidence": "high"
+          }
         },
         "curriculum": {
           "week": null,
@@ -3713,6 +5952,19 @@
           "curriculumFile": "VL_-_Ty__z__denne___programy__ZS__2026-2027.pdf",
           "curriculumPage": null,
           "objectiveRefs": []
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Klírens kreatinínu je ukazovateľ glomerulárnej filtrácie, vypočíta sa zo sérovej a močovej koncentrácie a diurézy, s vekom klesá a u žien je asi o 8 % nižší (Ďurfinová I, s. 94, 97).",
+            "byAnswer": [
+              "Áno – s vekom klesá.",
+              "Áno – je ukazovateľom glomerulárnej filtrácie.",
+              "Áno – závisí od veku a pohlavia.",
+              "Áno – vyžaduje kreatinín v sére aj v moči (a diurézu)."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -3738,7 +5990,17 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              2,
+              3
+            ],
+            "refs": [
+              "Ďurfinová I, s. 97"
+            ],
+            "confidence": "high"
+          }
         },
         "curriculum": {
           "week": null,
@@ -3751,6 +6013,19 @@
           "curriculumFile": "VL_-_Ty__z__denne___programy__ZS__2026-2027.pdf",
           "curriculumPage": null,
           "objectiveRefs": []
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Vylučovanie kreatinínu močom klesá pri zníženej filtračnej schopnosti obličiek; pri hladovaní a svalovej námahe naopak stúpa (Ďurfinová I, s. 97).",
+            "byAnswer": [
+              "Nie – pri hladovaní stúpa.",
+              "Nie – pri svalovej námahe stúpa.",
+              "Áno – pri ťažkej poruche obličiek klesá.",
+              "Áno – pri zníženej filtrácii klesá."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -3775,7 +6050,17 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              2
+            ],
+            "refs": [
+              "Turecký I, s. 255",
+              "Ďurfinová I, s. 92–93"
+            ],
+            "confidence": "high"
+          }
         },
         "curriculum": {
           "week": null,
@@ -3789,6 +6074,19 @@
           "curriculumFile": "VL_-_Ty__z__denne___programy__ZS__2026-2027.pdf",
           "curriculumPage": null,
           "objectiveRefs": []
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Kreatín vzniká z guanidínacetátu metyláciou pomocou SAM v pečeni; vedľajším produktom je S-adenozylhomocysteín, ornitín vzniká už v obličke pri tvorbe guanidínacetátu (Turecký I, s. 255; Ďurfinová I, s. 92–93).",
+            "byAnswer": [
+              "Nie – metylácia prebieha v pečeni.",
+              "Nie – ornitín vzniká v predchádzajúcom kroku v obličke; tu vzniká S-adenozylhomocysteín.",
+              "Áno – donorom metylu je S-adenozylmetionín.",
+              "Nie – z arginínu a glycínu vzniká v obličke guanidínacetát, nie kreatín."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -3815,7 +6113,18 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              0,
+              1,
+              3
+            ],
+            "refs": [
+              "Ďurfinová I, s. 90, 92"
+            ],
+            "confidence": "high"
+          }
         },
         "curriculum": {
           "week": null,
@@ -3828,6 +6137,19 @@
           "curriculumFile": "VL_-_Ty__z__denne___programy__ZS__2026-2027.pdf",
           "curriculumPage": null,
           "objectiveRefs": []
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Obličky tvoria renín (aj erytropoetín), regulujú množstvo a pomer iónov a krvný tlak (renín–angiotenzín–aldosterón); bielkoviny plazmy tvorí pečeň (Ďurfinová I, s. 90, 92).",
+            "byAnswer": [
+              "Áno – oblička produkuje renín.",
+              "Áno – regulujú množstvo a pomer iónov.",
+              "Nie – bielkoviny plazmy tvorí pečeň.",
+              "Áno – renínom a resorpciou Na⁺ a vody regulujú krvný tlak."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -3853,7 +6175,17 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              0,
+              1
+            ],
+            "refs": [
+              "Ďurfinová I, s. 90"
+            ],
+            "confidence": "high"
+          }
         },
         "curriculum": {
           "week": null,
@@ -3866,6 +6198,19 @@
           "curriculumFile": "VL_-_Ty__z__denne___programy__ZS__2026-2027.pdf",
           "curriculumPage": null,
           "objectiveRefs": []
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Primárny moč obsahuje všetky nízkomolekulové látky plazmy vrátane kreatinínu; vysokomolekulové látky filtračnou membránou neprechádzajú (Ďurfinová I, s. 90).",
+            "byAnswer": [
+              "Áno – obsahuje nízkomolekulové látky plazmy.",
+              "Áno – kreatinín sa voľne filtruje.",
+              "Nie – vysokomolekulové látky neprechádzajú.",
+              "Nie – kreatinín v primárnom moči je."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -3879,7 +6224,6 @@
         "correct": [
           0,
           1,
-          2,
           3
         ],
         "source": {
@@ -3893,7 +6237,20 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "refs": [
+              "Turecký I, s. 226, 229–231"
+            ],
+            "confidence": "high",
+            "reviewNote": "Pôvodný kľúč uznával aj c; učebnica (s. 226) uvádza, že transaminácia len prenáša aminoskupinu a amoniak uvoľní až glutamátdehydrogenáza."
+          }
         },
         "curriculum": {
           "week": null,
@@ -3907,6 +6264,19 @@
           "curriculumFile": "VL_-_Ty__z__denne___programy__ZS__2026-2027.pdf",
           "curriculumPage": null,
           "objectiveRefs": []
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Amoniak sa uvoľňuje deamináciou (napr. glutamátdehydrogenázou), fixuje sa na glutamín, transportuje do pečene a mení na močovinu; transaminácia amoniak neuvoľňuje, len prenáša aminoskupinu na 2-oxokyselinu (Turecký I, s. 226, 229–231).",
+            "byAnswer": [
+              "Áno – amoniak sa fixuje na glutamát za vzniku glutamínu.",
+              "Áno – glutamín je hlavná transportná forma amoniaku.",
+              "Nie – transamináciou sa amoniak neuvoľňuje; uvoľní ho až deaminácia glutamátu.",
+              "Áno – močovina vzniká v pečeni a vylučuje sa močom."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -3932,7 +6302,17 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              0,
+              1
+            ],
+            "refs": [
+              "Ďurfinová I, s. 96–97"
+            ],
+            "confidence": "high"
+          }
         },
         "curriculum": {
           "week": null,
@@ -3945,6 +6325,19 @@
           "curriculumFile": "VL_-_Ty__z__denne___programy__ZS__2026-2027.pdf",
           "curriculumPage": null,
           "objectiveRefs": []
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Odpad kreatinínu močom je 7–20 mmol/24 h a pri ťažkej poruche obličiek (znížená filtrácia) klesá (Ďurfinová I, s. 96–97).",
+            "byAnswer": [
+              "Áno – pri ťažkej poruche obličiek klesá.",
+              "Áno – 7–20 mmol/24 h.",
+              "Nie – pri zníženej filtrácii klesá.",
+              "Nie – odpad sa udáva v mmol/24 h, nie µmol/l."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -3969,7 +6362,17 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              3
+            ],
+            "refs": [
+              "Turecký I, s. 255",
+              "Ďurfinová I, s. 92–93 (obr. 12.2)"
+            ],
+            "confidence": "high"
+          }
         },
         "curriculum": {
           "week": null,
@@ -3983,6 +6386,19 @@
           "curriculumFile": "VL_-_Ty__z__denne___programy__ZS__2026-2027.pdf",
           "curriculumPage": null,
           "objectiveRefs": []
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Arginín:glycín transamidináza v obličke prenáša amidínovú skupinu arginínu na glycín, vzniká guanidínacetát a ornitín (Turecký I, s. 255; Ďurfinová I, s. 92–93).",
+            "byAnswer": [
+              "Nie – arginín je jej substrát, nie produkt.",
+              "Nie – metylovaný guanidínacetát (kreatín) tvorí v pečeni metyltransferáza.",
+              "Nie – substrátmi sú arginín a glycín; ornitín je produkt.",
+              "Áno – tvorí guanidínacetát v obličke."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -4009,7 +6425,18 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              1,
+              2,
+              3
+            ],
+            "refs": [
+              "Ďurfinová I, s. 97 (tab. 12.1)"
+            ],
+            "confidence": "high"
+          }
         },
         "curriculum": {
           "week": null,
@@ -4022,6 +6449,19 @@
           "curriculumFile": "VL_-_Ty__z__denne___programy__ZS__2026-2027.pdf",
           "curriculumPage": null,
           "objectiveRefs": []
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Ťažká funkčná porucha obličiek zodpovedá GF 0,33–0,67 ml/s, teda 20–40 ml/min; klírens je znížený (Ďurfinová I, s. 97, tab. 12.1).",
+            "byAnswer": [
+              "Nie – klírens pri poruche klesá.",
+              "Áno – v pásme 20–40 ml/min je vyšší ako 20 ml/min.",
+              "Áno – klírens je znížený.",
+              "Áno – hodnoty sú nižšie ako 40 ml/min."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -4046,7 +6486,17 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              1
+            ],
+            "refs": [
+              "Turecký I, s. 255",
+              "Ďurfinová I, s. 92–93 (obr. 12.2)"
+            ],
+            "confidence": "high"
+          }
         },
         "curriculum": {
           "week": null,
@@ -4060,6 +6510,19 @@
           "curriculumFile": "VL_-_Ty__z__denne___programy__ZS__2026-2027.pdf",
           "curriculumPage": null,
           "objectiveRefs": []
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Guanidínacetát metyltransferáza je pečeňový enzým, ktorý metyláciou guanidínacetátu (SAM) tvorí kreatín (Turecký I, s. 255; Ďurfinová I, s. 92–93).",
+            "byAnswer": [
+              "Nie – je lokalizovaná v pečeni.",
+              "Áno – tvorí kreatín v pečeni.",
+              "Nie – arginín a glycín sú substráty transamidinázy v obličke.",
+              "Nie – metylácia prebieha v pečeni."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -4085,7 +6548,18 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              0,
+              2
+            ],
+            "refs": [
+              "Ďurfinová I, s. 94–97"
+            ],
+            "confidence": "medium",
+            "reviewNote": "Možnosť a: ako pri otázke i=93 – klírens sa udáva za sekundu, 24 h je prepočet."
+          }
         },
         "curriculum": {
           "week": null,
@@ -4098,6 +6572,19 @@
           "curriculumFile": "VL_-_Ty__z__denne___programy__ZS__2026-2027.pdf",
           "curriculumPage": null,
           "objectiveRefs": []
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Klírens kreatinínu odhaduje objem glomerulárneho filtrátu, pri ochoreniach obličiek klesá; fyziologicky ~2 ml/s (120 ml/min) (Ďurfinová I, s. 94–97). Poznámka: Možnosť a: ako pri otázke i=93 – klírens sa udáva za sekundu, 24 h je prepočet.",
+            "byAnswer": [
+              "Áno – odhaduje objem glomerulárneho filtrátu (prepočtom aj za 24 h).",
+              "Nie – fyziologicky ~2 ml/s.",
+              "Áno – pri ochoreniach obličiek klesá.",
+              "Nie – správne je ~2 ml/s, nie 2 ml/min."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -4122,7 +6609,17 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              3
+            ],
+            "refs": [
+              "Turecký I, s. 255",
+              "Ďurfinová I, s. 92–93"
+            ],
+            "confidence": "high"
+          }
         },
         "curriculum": {
           "week": null,
@@ -4136,6 +6633,19 @@
           "curriculumFile": "VL_-_Ty__z__denne___programy__ZS__2026-2027.pdf",
           "curriculumPage": null,
           "objectiveRefs": []
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "V obličke prebieha len syntéza guanidínacetátu z arginínu a glycínu; metylácia na kreatín je v pečeni a kreatínfosfát vzniká kreatínkinázou vo svale (Turecký I, s. 255; Ďurfinová I, s. 92–93).",
+            "byAnswer": [
+              "Nie – kreatín vzniká v pečeni.",
+              "Nie – metylácia prebieha v pečeni.",
+              "Nie – kreatínfosfát tvorí kreatínkináza vo svale.",
+              "Áno – guanidínacetát vzniká v obličke z arginínu a glycínu."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -4160,7 +6670,17 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              0
+            ],
+            "refs": [
+              "Turecký I, s. 255",
+              "Ďurfinová I, s. 92–93"
+            ],
+            "confidence": "high"
+          }
         },
         "curriculum": {
           "week": null,
@@ -4174,6 +6694,19 @@
           "curriculumFile": "VL_-_Ty__z__denne___programy__ZS__2026-2027.pdf",
           "curriculumPage": null,
           "objectiveRefs": []
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Guanidínacetát vzniká v obličke z arginínu a glycínu, transportuje sa krvou do pečene a tam sa metyluje SAM na kreatín (Turecký I, s. 255; Ďurfinová I, s. 92–93).",
+            "byAnswer": [
+              "Áno – transportuje sa z obličky do pečene.",
+              "Nie – vzniká v obličke, nie v pečeni.",
+              "Nie – vzniká z arginínu a glycínu; ornitín je vedľajší produkt.",
+              "Nie – metyluje sa v pečeni."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -4199,7 +6732,17 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              0,
+              3
+            ],
+            "refs": [
+              "Ďurfinová I, s. 97 (tab. 12.1)"
+            ],
+            "confidence": "high"
+          }
         },
         "curriculum": {
           "week": null,
@@ -4212,6 +6755,19 @@
           "curriculumFile": "VL_-_Ty__z__denne___programy__ZS__2026-2027.pdf",
           "curriculumPage": null,
           "objectiveRefs": []
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Pri ťažkej funkčnej poruche je klírens kreatinínu znížený na 20–40 ml/min; pod 20 ml/min ide už o renálnu insuficienciu (Ďurfinová I, s. 97, tab. 12.1).",
+            "byAnswer": [
+              "Áno – klírens je znížený.",
+              "Nie – pod 20 ml/min ide podľa tabuľky o renálnu insuficienciu.",
+              "Nie – klírens nie je zvýšený.",
+              "Áno – hodnoty sú pod 40 ml/min."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -4237,7 +6793,18 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              1,
+              3
+            ],
+            "refs": [
+              "Ďurfinová I, s. 96"
+            ],
+            "confidence": "low",
+            "reviewNote": "Možnosti a, c: Ďurfinová (s. 96) definuje resorpciu ako rozdiel „objemu primárneho moču (klírens kreatinínu) a definitívneho moču“; c aj a (na výpočet klírensu) sú teda tiež potrebné. Kľúč zrejme myslí priamo dosadzované veličiny."
+          }
         },
         "curriculum": {
           "week": null,
@@ -4250,6 +6817,19 @@
           "curriculumFile": "VL_-_Ty__z__denne___programy__ZS__2026-2027.pdf",
           "curriculumPage": null,
           "objectiveRefs": []
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Percento spätnej tubulárnej resorpcie sa počíta z objemu primárneho moču (GF za 24 h, odvodený z klírensu kreatinínu) a definitívneho moču (diuréza) (Ďurfinová I, s. 96). ⚠ Na overenie u vyučujúceho: Možnosti a, c: Ďurfinová (s. 96) definuje resorpciu ako rozdiel „objemu primárneho moču (klírens kreatinínu) a definitívneho moču“; c aj a (na výpočet klírensu) sú teda tiež potrebné. Kľúč zrejme myslí priamo dosadzované veličiny.",
+            "byAnswer": [
+              "Nie – podľa kľúča; kreatinín v sére a moči slúži len na výpočet klírensu.",
+              "Áno – diuréza je objem definitívneho moču.",
+              "Nie – podľa kľúča; učebnica však objem primárneho moču priamo označuje ako klírens kreatinínu.",
+              "Áno – objem glomerulárneho filtrátu za 24 h."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -4274,7 +6854,18 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              3
+            ],
+            "refs": [
+              "Turecký I, s. 255",
+              "Ďurfinová I, s. 92–93"
+            ],
+            "confidence": "medium",
+            "reviewNote": "Možnosť a: transamidináza je nepriamo „potrebná“ (tvorí prekurzor); kľúč ju zamieta ako enzým priamo netvoriaci metylovaný produkt."
+          }
         },
         "curriculum": {
           "week": null,
@@ -4288,6 +6879,19 @@
           "curriculumFile": "VL_-_Ty__z__denne___programy__ZS__2026-2027.pdf",
           "curriculumPage": null,
           "objectiveRefs": []
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Arginín:glycín transamidináza tvorí v obličke guanidínacetát z arginínu a glycínu (vedľajší produkt ornitín); metyláciu na kreatín v pečeni zabezpečuje iný enzým (Turecký I, s. 255; Ďurfinová I, s. 92–93). Poznámka: Možnosť a: transamidináza je nepriamo „potrebná“ (tvorí prekurzor); kľúč ju zamieta ako enzým priamo netvoriaci metylovaný produkt.",
+            "byAnswer": [
+              "Nie – podľa kľúča; metylovaný guanidínacetát (kreatín) tvorí metyltransferáza, transamidináza dodáva len jeho prekurzor.",
+              "Nie – guanidínacetát vzniká v obličke.",
+              "Nie – substrátmi sú arginín a glycín.",
+              "Áno – tvorí guanidínacetát v obličke."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -4309,7 +6913,18 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              0,
+              2
+            ],
+            "refs": [
+              "Turecký I, s. 46–47",
+              "Turecký I, s. 139"
+            ],
+            "confidence": "high"
+          }
         },
         "detectedCorrect": [
           0,
@@ -4353,6 +6968,19 @@
             }
           ],
           "note": "Pôvodné detectedCorrect a reviewReasons sú história extrakcie. Platný kľúč je correct."
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Aktiváciou vzniká acyladenylát (acylfosfátová väzba) a z neho acyl-CoA s tioesterovou väzbou; štiepi sa fosfoanhydridová väzba ATP (Turecký I, s. 46–47, 139).",
+            "byAnswer": [
+              "Áno – acyladenylát obsahuje makroergickú acylfosfátovú väzbu.",
+              "Nie – štiepi sa fosfoanhydridová (difosfátová) väzba ATP, nie fosfodiesterová.",
+              "Áno – acyl-CoA obsahuje makroergickú tioesterovú väzbu.",
+              "Nie – acyl-CoA je produkt, medziproduktom je acyladenylát."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -4374,7 +7002,18 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              0,
+              1
+            ],
+            "refs": [
+              "Turecký I, s. 141, 143"
+            ],
+            "confidence": "medium",
+            "reviewNote": "Možnosť b: vstup elektrónov z FADH₂ cez ETF na koenzým Q je všeobecná znalosť, učebnica to na s. 141 výslovne neuvádza. Možnosť d je nesprávna len kvôli starej konvencii 3 ATP."
+          }
         },
         "detectedCorrect": [
           0,
@@ -4419,6 +7058,19 @@
             }
           ],
           "note": "Pôvodné detectedCorrect a reviewReasons sú história extrakcie. Platný kľúč je correct."
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Dehydrogenácie v β-oxidácii katalyzujú acyl-CoA-dehydrogenáza (FAD, vzniká trans-2-enoyl-CoA; elektróny prechádzajú do dýchacieho reťazca na koenzým Q) a L-3-hydroxyacyl-CoA-dehydrogenáza (NAD⁺, 2,5 ATP) (Turecký I, s. 141, 143). Poznámka: Možnosť b: vstup elektrónov z FADH₂ cez ETF na koenzým Q je všeobecná znalosť, učebnica to na s. 141 výslovne neuvádza. Možnosť d je nesprávna len kvôli starej konvencii 3 ATP.",
+            "byAnswer": [
+              "Áno – acyl-CoA-dehydrogenáza má FAD.",
+              "Áno – tvorí enoyl-CoA; vodíky z FADH₂ vstupujú do dýchacieho reťazca na úrovni koenzýmu Q.",
+              "Nie – enoyl-CoA-hydratáza katalyzuje hydratáciu, nie dehydrogenáciu.",
+              "Nie – NADH podľa učebnice dáva 2,5 ATP, nie 3 ATP (stará konvencia)."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -4440,7 +7092,14 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [],
+            "refs": [
+              "Ďurfinová I, s. 97 (tab. 12.1)"
+            ],
+            "confidence": "high"
+          }
         },
         "detectedCorrect": [],
         "correct": [],
@@ -4473,6 +7132,19 @@
             }
           ],
           "note": "Pôvodné detectedCorrect a reviewReasons sú história extrakcie. Platný kľúč je correct."
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Podľa tab. 12.1: 1,3–2,8 ml/s = normálna funkcia, 1,0–1,34 = ľahko znížená, 0,67–1,0 = stredne ťažká, 0,33–0,67 = ťažká porucha, pod 0,33 = renálna insuficiencia; žiadne priradenie nie je správne (Ďurfinová I, s. 97).",
+            "byAnswer": [
+              "Nie – 1,3–2,8 ml/s je normálna funkcia obličiek.",
+              "Nie – 0,33–0,67 ml/s je ťažká funkčná porucha.",
+              "Nie – 1,0–1,34 ml/s je ľahko znížená funkcia.",
+              "Nie – pod 0,33 ml/s je renálna insuficiencia."
+            ],
+            "sources": []
+          }
         }
       }
     ]

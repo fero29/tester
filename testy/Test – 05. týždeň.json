@@ -32,7 +32,16 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              0
+            ],
+            "refs": [
+              "Turecký I, s. 112–113"
+            ],
+            "confidence": "high"
+          }
         },
         "curriculum": {
           "week": 5,
@@ -52,6 +61,19 @@
             6,
             7
           ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Glykogénfosforyláza štiepi α-1,4-glykozidové väzby fosforolyticky (anorganickým fosfátom) a jej priamym produktom je glukóza-1-fosfát (Turecký I, s. 112–113).",
+            "byAnswer": [
+              "Áno – priamym produktom fosforolýzy je glukóza-1-fosfát.",
+              "Nie – glukóza-6-fosfát vzniká až účinkom fosfoglukomutázy.",
+              "Nie – voľnú glukózu tvorí α-1,6-glukozidáza (a v pečeni glukóza-6-fosfatáza).",
+              "Nie – UDP-glukóza je substrát syntézy glykogénu."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -77,7 +99,17 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              1,
+              2
+            ],
+            "refs": [
+              "Turecký I, s. 116–118"
+            ],
+            "confidence": "high"
+          }
         },
         "curriculum": {
           "week": 5,
@@ -97,6 +129,19 @@
             6,
             7
           ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "cAMP aktivuje proteínkinázu A, ktorá fosforyluje (inaktivuje) glykogénsyntázu a cez fosforylázakinázu fosforyluje (aktivuje) glykogénfosforylázu (Turecký I, s. 116–118).",
+            "byAnswer": [
+              "Nie – UDP-glukóza-pyrofosforyláza nie je regulovaná fosforyláciou.",
+              "Áno – fosforylácia proteínkinázou A glykogénsyntázu inaktivuje.",
+              "Áno – fosforylácia (cez fosforylázakinázu) mení fosforylázu b na aktívnu a.",
+              "Nie – odvetvujúci enzým nie je regulovaný cAMP."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -121,7 +166,17 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              1
+            ],
+            "refs": [
+              "Turecký I, s. 112–113",
+              "Ďurfinová, s. 40"
+            ],
+            "confidence": "high"
+          }
         },
         "curriculum": {
           "week": 5,
@@ -141,6 +196,19 @@
             6,
             7
           ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Glykogenolýza tvorí glukóza-1-fosfát, ktorý fosfoglukomutáza mení na glukóza-6-fosfát; sval nemá glukóza-6-fosfatázu, preto je jeho koncovým produktom glukóza-6-fosfát, kým pečeň uvoľňuje voľnú glukózu (Turecký I, s. 112–113; Ďurfinová, s. 40).",
+            "byAnswer": [
+              "Nie – priamym produktom je glukóza-1-fosfát.",
+              "Áno – sval nemá glukóza-6-fosfatázu, glukóza-6-fosfát využije sám.",
+              "Nie – v pečeni je koncovým produktom voľná glukóza.",
+              "Nie – α-1,6-glukozidáza uvoľňuje voľnú glukózu."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -165,7 +233,17 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              2
+            ],
+            "refs": [
+              "Turecký I, s. 110"
+            ],
+            "confidence": "high",
+            "crossCheck": "Kľúč v balíku kartičiek Anki sa líši pri možnosti d."
+          }
         },
         "curriculum": {
           "week": 5,
@@ -185,6 +263,19 @@
             6,
             7
           ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Glykogénsyntáza pripája glukózu z UDP-glukózy α-1,4-glykozidovou väzbou na neredukujúci koniec reťazca glykogénu (Turecký I, s. 110). Kľúč v balíku kartičiek Anki sa líši pri možnosti d.",
+            "byAnswer": [
+              "Nie – glukóza-1-fosfát sa najprv mení na UDP-glukózu.",
+              "Nie – glukóza-6-fosfát je až východiskom pre glukóza-1-fosfát.",
+              "Áno – UDP-glukóza je aktivovaná forma glukózy pre glykogénsyntázu.",
+              "Nie – glycerol nie je donor glukózy."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -209,7 +300,18 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              0
+            ],
+            "refs": [
+              "Ďurfinová, s. 40",
+              "Turecký I, s. 109"
+            ],
+            "confidence": "high",
+            "crossCheck": "Kľúč v balíku kartičiek Anki sa líši pri možnosti b."
+          }
         },
         "curriculum": {
           "week": 5,
@@ -229,6 +331,19 @@
             6,
             7
           ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "V stave dobrej výživy tvorí pečeňový glykogén asi 4–5 % (priemerne okolo 5 %, max. 10 %) hmotnosti pečene; 1–2 % je typické pre sval (Ďurfinová, s. 40; Turecký I, s. 109). Kľúč v balíku kartičiek Anki sa líši pri možnosti b.",
+            "byAnswer": [
+              "Áno – pečeňový glykogén tvorí asi 4–5 % hmotnosti pečene.",
+              "Nie – maximum je okolo 10 %, nie 20 %.",
+              "Nie – 1–2 % je obsah glykogénu v kostrovom svale.",
+              "Nie – pečeň je hlavná zásobáreň glykogénu pre glykémiu."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -253,7 +368,17 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              1
+            ],
+            "refs": [
+              "Turecký I, s. 113–114",
+              "Ďurfinová, s. 41"
+            ],
+            "confidence": "high"
+          }
         },
         "curriculum": {
           "week": 5,
@@ -273,6 +398,19 @@
             6,
             7
           ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Počas krátkodobého hladovania udržiava glykémiu hlavne štiepenie pečeňového glykogénu; svalový glykogén glukózu do krvi neuvoľňuje, erytrocyty VKK neoxidujú a VKK nie sú substrátom glukoneogenézy (Turecký I, s. 113–114; Ďurfinová, s. 41).",
+            "byAnswer": [
+              "Nie – sval nemá glukóza-6-fosfatázu, glukózu do krvi neuvoľňuje.",
+              "Áno – pečeňový glykogén je hlavným zdrojom glukózy v krátkodobom hladovaní.",
+              "Nie – erytrocyty nemajú mitochondrie, VKK neoxidujú.",
+              "Nie – z VKK (acetyl-CoA) sa glukóza vytvoriť nedá."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -297,7 +435,16 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              1
+            ],
+            "refs": [
+              "Turecký I, s. 110"
+            ],
+            "confidence": "high"
+          }
         },
         "curriculum": {
           "week": 5,
@@ -317,6 +464,19 @@
             6,
             7
           ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "UDP-glukóza vzniká z glukóza-1-fosfátu a UTP a je aktivovanou formou glukózy pre syntézu glykogénu (Turecký I, s. 110).",
+            "byAnswer": [
+              "Nie – pri degradácii glykogénu vzniká glukóza-1-fosfát, nie UDP-glukóza.",
+              "Áno – je donor glukózy pre glykogénsyntázu.",
+              "Nie – UDP-glukóza nie je medziprodukt glukoneogenézy.",
+              "Nie – na regulácii glykolýzy sa nepodieľa."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -341,7 +501,16 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              2
+            ],
+            "refs": [
+              "Turecký I, s. 110–112"
+            ],
+            "confidence": "high"
+          }
         },
         "curriculum": {
           "week": 5,
@@ -361,6 +530,19 @@
             6,
             7
           ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "α-1,4-glykozidové väzby tvorí glykogénsyntáza; vetviaci enzým tvorí α-1,6-väzby a fosforyláza α-1,4-väzby štiepi (Turecký I, s. 110–112).",
+            "byAnswer": [
+              "Nie – glykogénfosforyláza α-1,4-väzby štiepi.",
+              "Nie – vetviaci enzým tvorí α-1,6-väzby.",
+              "Áno – glykogénsyntáza predlžuje reťazec α-1,4-väzbami.",
+              "Nie – glukozidáza väzby hydrolyzuje."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -385,7 +567,16 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              2
+            ],
+            "refs": [
+              "Turecký I, s. 113"
+            ],
+            "confidence": "high"
+          }
         },
         "curriculum": {
           "week": 5,
@@ -405,6 +596,19 @@
             6,
             7
           ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "α-1,6-glukozidáza hydrolyticky odštiepi poslednú glukózu viazanú α-1,6-väzbou v mieste rozvetvenia ako voľnú glukózu (Turecký I, s. 113).",
+            "byAnswer": [
+              "Nie – glukóza-1-fosfát tvorí fosforyláza.",
+              "Nie – glukóza-6-fosfát vzniká fosfoglukomutázou.",
+              "Áno – hydrolýzou α-1,6-väzby vzniká voľná glukóza.",
+              "Nie – maltóza vzniká pri trávení škrobu amylázou."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -430,7 +634,19 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              0,
+              2
+            ],
+            "refs": [
+              "Turecký I, s. 112–113"
+            ],
+            "confidence": "low",
+            "reviewNote": "Možnosť b: zo zozbieraných Moodle testov ju študenti uvádzajú ako správnu – v Moodle je pravdepodobne názov „glukóza-6-fosfatáza“, ktorá sa na uvoľnení glukózy z pečeňového glykogénu podieľa (s. 113). Pri texte „glukóza-6-bisfosfátfosfatáza“ ponechané ako nesprávne podľa kľúča; potrebné overiť znenie otázky.",
+            "crossCheck": "Kľúč zo zozbieraných Moodle testov sa líši pri možnosti b."
+          }
         },
         "curriculum": {
           "week": 5,
@@ -450,6 +666,19 @@
             6,
             7
           ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Na degradáciu pečeňového glykogénu je potrebná glykogénfosforyláza, odvetvujúci enzým, fosfoglukomutáza a na uvoľnenie glukózy glukóza-6-fosfatáza; glukokináza patrí do syntézy (Turecký I, s. 112–113). ⚠ Na overenie u vyučujúceho: Možnosť b: zo zozbieraných Moodle testov ju študenti uvádzajú ako správnu – v Moodle je pravdepodobne názov „glukóza-6-fosfatáza“, ktorá sa na uvoľnení glukózy z pečeňového glykogénu podieľa (s. 113). Pri texte „glukóza-6-bisfosfátfosfatáza“ ponechané ako nesprávne podľa kľúča; potrebné overiť znenie otázky. Kľúč zo zozbieraných Moodle testov sa líši pri možnosti b.",
+            "byAnswer": [
+              "Áno – fosfoglukomutáza mení glukóza-1-fosfát na glukóza-6-fosfát.",
+              "Nie – enzým „glukóza-6-bisfosfátfosfatáza“ neexistuje (správne glukóza-6-fosfatáza).",
+              "Áno – fosforyláza štiepi lineárny reťazec glykogénu.",
+              "Nie – glukokináza fosforyluje glukózu pri jej využití, nie pri degradácii glykogénu."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -476,7 +705,18 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              0,
+              1,
+              2
+            ],
+            "refs": [
+              "Turecký I, s. 117–119"
+            ],
+            "confidence": "medium"
+          }
         },
         "curriculum": {
           "week": 5,
@@ -496,6 +736,19 @@
             6,
             7
           ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Syntézu glykogénu regulujú hormóny cez glykogénsyntázu: glukagón (a adrenalín) cez cAMP a proteínkinázu A ju fosforylujú a inaktivujú, inzulín ju aktivuje (Turecký I, s. 117–119).",
+            "byAnswer": [
+              "Áno – glukagón cez cAMP syntézu glykogénu inhibuje.",
+              "Áno – inzulín aktivuje glykogénsyntázu.",
+              "Áno – cAMP aktivuje proteínkinázu A, ktorá fosforyluje glykogénsyntázu.",
+              "Nie – regulačným enzýmom syntézy je glykogénsyntáza; fosforyláza je regulačný enzým degradácie."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -521,7 +774,17 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              1,
+              2
+            ],
+            "refs": [
+              "Turecký I, s. 113–115"
+            ],
+            "confidence": "high"
+          }
         },
         "curriculum": {
           "week": 5,
@@ -541,6 +804,19 @@
             6,
             7
           ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "α-1,6-glukozidázová aktivita odvetvujúceho enzýmu ruší rozvetvenie hydrolýzou α-1,6-väzby a uvoľní voľnú glukózu; regulačným enzýmom degradácie je fosforyláza (Turecký I, s. 113–115).",
+            "byAnswer": [
+              "Nie – vetvenie tvorí vetviaci enzým.",
+              "Áno – hydrolyzuje α-1,6-väzbu v mieste rozvetvenia.",
+              "Áno – posledná glukóza sa uvoľní ako voľná glukóza.",
+              "Nie – metabolizmus glykogénu regulujú fosforyláza a glykogénsyntáza."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -566,7 +842,19 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              0,
+              2
+            ],
+            "refs": [
+              "Turecký I, s. 112–113"
+            ],
+            "confidence": "medium",
+            "reviewNote": "Možnosť b: zo zozbieraných Moodle testov ju študenti uvádzajú ako správnu – možno je v Moodle iné znenie (glukóza-6-fosfatáza). Pri texte „glukóza-1-fosfátfosfatáza“ ponechané ako nesprávne podľa kľúča.",
+            "crossCheck": "Kľúč zo zozbieraných Moodle testov sa líši pri možnosti b. Kľúč v balíku kartičiek Anki sa líši pri možnosti b."
+          }
         },
         "curriculum": {
           "week": 5,
@@ -586,6 +874,19 @@
             6,
             7
           ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Na degradáciu pečeňového glykogénu je potrebná glykogénfosforyláza, fosfoglukomutáza a na uvoľnenie glukózy glukóza-6-fosfatáza; glukóza-1-fosfátfosfatáza sa v dráhe neuplatňuje (Turecký I, s. 112–113). Poznámka: Možnosť b: zo zozbieraných Moodle testov ju študenti uvádzajú ako správnu – možno je v Moodle iné znenie (glukóza-6-fosfatáza). Pri texte „glukóza-1-fosfátfosfatáza“ ponechané ako nesprávne podľa kľúča. Kľúč zo zozbieraných Moodle testov sa líši pri možnosti b. Kľúč v balíku kartičiek Anki sa líši pri možnosti b.",
+            "byAnswer": [
+              "Áno – fosfoglukomutáza mení glukóza-1-fosfát na glukóza-6-fosfát.",
+              "Nie – fosfát sa hydrolyzuje z glukóza-6-fosfátu (glukóza-6-fosfatáza), nie z glukóza-1-fosfátu.",
+              "Áno – glykogénfosforyláza štiepi lineárny reťazec.",
+              "Nie – glukokináza sa na degradácii glykogénu nepodieľa."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -611,7 +912,17 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              1,
+              3
+            ],
+            "refs": [
+              "Turecký I, s. 109–112"
+            ],
+            "confidence": "high"
+          }
         },
         "curriculum": {
           "week": 5,
@@ -631,6 +942,19 @@
             6,
             7
           ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Glukóza-1-fosfát je produktom glykogénfosforylázy (glykogenolýza) a pri syntéze glykogénu vzniká z glukóza-6-fosfátu a mení sa na UDP-glukózu (Turecký I, s. 109–112).",
+            "byAnswer": [
+              "Nie – pri oxidácii VKK glukóza-1-fosfát nevzniká.",
+              "Áno – je priamym produktom fosforylázy.",
+              "Nie – glykolýza vychádza z glukóza-6-fosfátu, glukóza-1-fosfát nie je jej medziproduktom.",
+              "Áno – z glukóza-1-fosfátu a UTP vzniká UDP-glukóza."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -657,7 +981,20 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              0,
+              1,
+              3
+            ],
+            "refs": [
+              "Turecký I, s. 114–117",
+              "Ďurfinová, s. 40"
+            ],
+            "confidence": "medium",
+            "reviewNote": "Možnosť b: učebnice udávajú časy približne – Turecký I „do 24 hodín“ (s. 114), Ďurfinová udržanie glykémie 12–16 h (s. 40); interval 16–24 h je v zhode, ale nie doslovný."
+          }
         },
         "curriculum": {
           "week": 5,
@@ -677,6 +1014,19 @@
             6,
             7
           ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Štiepenie pečeňového glykogénu aktivuje glukagón pri poklese glykémie; zásoby stačia na udržanie glykémie počas krátkodobého hladovania (asi 12–24 h), inzulín glykogenolýzu inhibuje (Turecký I, s. 114–117; Ďurfinová, s. 40). Poznámka: Možnosť b: učebnice udávajú časy približne – Turecký I „do 24 hodín“ (s. 114), Ďurfinová udržanie glykémie 12–16 h (s. 40); interval 16–24 h je v zhode, ale nie doslovný.",
+            "byAnswer": [
+              "Áno – glukagón cez cAMP aktivuje glykogénfosforylázu v pečeni.",
+              "Áno – pečeňový glykogén sa vyčerpá zhruba počas prvého dňa hladovania.",
+              "Nie – inzulín glykogenolýzu inhibuje (fosfodiesteráza, proteínfosfatáza 1).",
+              "Áno – hypoglykémia vyvolá vyplavenie glukagónu a štiepenie glykogénu."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -702,7 +1052,19 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              1,
+              2
+            ],
+            "refs": [
+              "Ďurfinová, s. 40",
+              "Turecký I, s. 109, 118"
+            ],
+            "confidence": "low",
+            "reviewNote": "Možnosť d: Turecký I (s. 94) uvádza, že z laktátu sa v pečeni v postresorpčnej fáze glukoneogenézou môže tvoriť glukóza-1-fosfát ako substrát syntézy glykogénu; formulácia „tvorí sa glukoneogenézou“ je preto sporná. Ponechané ako nesprávne podľa kľúča."
+          }
         },
         "curriculum": {
           "week": 5,
@@ -722,6 +1084,19 @@
             6,
             7
           ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Po jedle tvorí pečeňový glykogén asi 4–5 % (až 10 %) hmotnosti pečene, t. j. asi 80–100 g; jeho syntézu aktivuje inzulín (Ďurfinová, s. 40; Turecký I, s. 109, 118). ⚠ Na overenie u vyučujúceho: Možnosť d: Turecký I (s. 94) uvádza, že z laktátu sa v pečeni v postresorpčnej fáze glukoneogenézou môže tvoriť glukóza-1-fosfát ako substrát syntézy glykogénu; formulácia „tvorí sa glukoneogenézou“ je preto sporná. Ponechané ako nesprávne podľa kľúča.",
+            "byAnswer": [
+              "Nie – 1–2 % je obsah glykogénu vo svale; v pečeni je to 4–5 % až 10 %.",
+              "Áno – celkové množstvo pečeňového glykogénu je asi 80–100 g.",
+              "Áno – inzulín aktivuje glykogénsyntázu.",
+              "Nie – glykogén sa tvorí glykogenézou (glykogénsyntáza), nie glukoneogenézou."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -747,7 +1122,17 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              0,
+              1
+            ],
+            "refs": [
+              "Turecký I, s. 112–113"
+            ],
+            "confidence": "high"
+          }
         },
         "curriculum": {
           "week": 5,
@@ -767,6 +1152,19 @@
             6,
             7
           ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Pri degradácii glykogénu vzniká fosforylázou glukóza-1-fosfát a odvetvujúcim enzýmom (α-1,6-glukozidázou) voľná glukóza (Turecký I, s. 112–113).",
+            "byAnswer": [
+              "Áno – produkt glykogénfosforylázy.",
+              "Áno – vzniká v mieste rozvetvenia (a v pečeni aj glukóza-6-fosfatázou).",
+              "Nie – UDP-glukóza vzniká pri syntéze glykogénu.",
+              "Nie – UMP ani glukóza-6-fosfát z UDP-glukózy pri degradácii nevznikajú."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -793,7 +1191,18 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              0,
+              1,
+              2
+            ],
+            "refs": [
+              "Turecký I, s. 112–113"
+            ],
+            "confidence": "high"
+          }
         },
         "curriculum": {
           "week": 5,
@@ -813,6 +1222,19 @@
             6,
             7
           ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Degradácia pečeňového glykogénu vyžaduje glykogénfosforylázu, odvetvujúci enzým, fosfoglukomutázu a glukóza-6-fosfatázu na uvoľnenie voľnej glukózy (Turecký I, s. 112–113).",
+            "byAnswer": [
+              "Áno – mení glukóza-1-fosfát na glukóza-6-fosfát.",
+              "Áno – hydrolyzuje glukóza-6-fosfát na voľnú glukózu, ktorá prejde do krvi.",
+              "Áno – štiepi lineárny reťazec glykogénu.",
+              "Nie – glukokináza sa na degradácii glykogénu nepodieľa."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -839,7 +1261,19 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              0,
+              1,
+              3
+            ],
+            "refs": [
+              "Turecký I, s. 110"
+            ],
+            "confidence": "medium",
+            "reviewNote": "Možnosť a: názov „UDPG-fosforyláza“ je skratka pre UDP-glukóza-pyrofosforylázu; učebnica používa názov glukóza-1-fosfát UTP-transferáza (UDP-pyrofosforyláza)."
+          }
         },
         "curriculum": {
           "week": 5,
@@ -859,6 +1293,19 @@
             6,
             7
           ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "UDP-glukózu tvorí glukóza-1-fosfát UTP-transferáza (UDP-glukóza-pyrofosforyláza) z glukóza-1-fosfátu a UTP; ide o aktiváciu glukózy pre glykogénsyntázu (Turecký I, s. 110). Poznámka: Možnosť a: názov „UDPG-fosforyláza“ je skratka pre UDP-glukóza-pyrofosforylázu; učebnica používa názov glukóza-1-fosfát UTP-transferáza (UDP-pyrofosforyláza).",
+            "byAnswer": [
+              "Áno – enzým je UDP-glukóza-pyrofosforyláza (glukóza-1-fosfát UTP-transferáza).",
+              "Áno – UDP-glukóza je aktivovaná glukóza pre syntézu glykogénu.",
+              "Nie – substrátom fosforylázy je glykogén a anorganický fosfát.",
+              "Áno – UDP-glukóza je substrátom glykogénsyntázy."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -883,7 +1330,16 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              1
+            ],
+            "refs": [
+              "Turecký I, s. 110, 117–118"
+            ],
+            "confidence": "high"
+          }
         },
         "curriculum": {
           "week": 5,
@@ -903,6 +1359,19 @@
             6,
             7
           ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Glykogénsyntáza využíva UDP-glukózu, tvorí α-1,4-glykozidové väzby a je aktívna v defosforylovanej forme, ktorú podporuje inzulín (Turecký I, s. 110, 117–118).",
+            "byAnswer": [
+              "Nie – substrátom je UDP-glukóza.",
+              "Áno – predlžuje reťazec α-1,4-väzbami.",
+              "Nie – α-1,6-väzby tvorí vetviaci enzým.",
+              "Nie – fosforylácia ju inaktivuje; inzulín vedie k jej defosforylácii."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -928,7 +1397,17 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              0,
+              2
+            ],
+            "refs": [
+              "Turecký I, s. 111–113"
+            ],
+            "confidence": "high"
+          }
         },
         "curriculum": {
           "week": 5,
@@ -948,6 +1427,19 @@
             6,
             7
           ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Vetviaci enzým tvorí α-1,6-glykozidovú väzbu; fosforyláza ju štiepiť nevie, hydrolyzuje ju α-1,6-glukozidáza za vzniku voľnej glukózy v pečeni aj vo svale (Turecký I, s. 111–113).",
+            "byAnswer": [
+              "Áno – vetviaci enzým tvorí α-1,6-väzbu.",
+              "Nie – fosforyláza štiepi len α-1,4-väzby a končí 4 glukózy pred rozvetvením.",
+              "Áno – hydrolýzou α-1,6-väzby vzniká voľná glukóza.",
+              "Nie – aj vo svale vzniká z α-1,6-väzby voľná glukóza (hydrolýza, nie fosforolýza)."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -973,7 +1465,18 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              1,
+              3
+            ],
+            "refs": [
+              "Ďurfinová, s. 40",
+              "Turecký I, s. 113–116"
+            ],
+            "confidence": "high"
+          }
         },
         "curriculum": {
           "week": 5,
@@ -993,6 +1496,19 @@
             6,
             7
           ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Pečeň obsahuje asi 80–100 g glykogénu, ktorý stačí na udržanie glykémie len približne 12–24 h; jeho štiepenie stimuluje glukagón; svalový glykogén glukózu do krvi neuvoľňuje (Ďurfinová, s. 40; Turecký I, s. 113–116).",
+            "byAnswer": [
+              "Nie – sval nemá glukóza-6-fosfatázu, glukózu do krvi neuvoľňuje.",
+              "Áno – pečeň obsahuje asi 80–100 g glykogénu.",
+              "Nie – pečeňový glykogén vystačí asi na 12–24 h, nie 48–72 h.",
+              "Áno – glukagón aktivuje glykogenolýzu v pečeni."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -1018,7 +1534,18 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              0,
+              3
+            ],
+            "refs": [
+              "Turecký I, s. 116–117",
+              "Ďurfinová, s. 40, 46"
+            ],
+            "confidence": "high"
+          }
         },
         "curriculum": {
           "week": 5,
@@ -1038,6 +1565,19 @@
             6,
             7
           ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Vo svale aktivuje glykogenolýzu adrenalín cez cAMP (a Ca²⁺ pri kontrakcii); glukagón na sval nepôsobí a inzulín glykogenolýzu inhibuje (Turecký I, s. 116–117; Ďurfinová, s. 40, 46).",
+            "byAnswer": [
+              "Áno – adrenalín aktivuje svalovú glykogenolýzu.",
+              "Nie – sval nemá receptory pre glukagón.",
+              "Nie – inzulín glykogenolýzu inhibuje.",
+              "Áno – adrenalín pôsobí cez cAMP a proteínkinázu A."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -1063,7 +1603,17 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              1,
+              3
+            ],
+            "refs": [
+              "Turecký I, s. 112–117"
+            ],
+            "confidence": "high"
+          }
         },
         "curriculum": {
           "week": 5,
@@ -1083,6 +1633,19 @@
             6,
             7
           ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Vo svale vzniká z glykogénu glukóza-1-fosfát a z neho glukóza-6-fosfát, ktorý sval využije sám (nemá glukóza-6-fosfatázu); glykogenolýzu aktivuje adrenalín a Ca²⁺/kalmodulín pri kontrakcii (Turecký I, s. 112–117).",
+            "byAnswer": [
+              "Nie – sval nemá glukóza-6-fosfatázu, voľná glukóza nie je koncovým produktom.",
+              "Áno – produktom fosforylázy je glukóza-1-fosfát.",
+              "Nie – sval glukózu do krvi neuvoľňuje.",
+              "Áno – Ca²⁺ viazaný na kalmodulínovú podjednotku aktivuje fosforylázakinázu."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -1109,7 +1672,18 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              0,
+              2,
+              3
+            ],
+            "refs": [
+              "Turecký I, s. 116"
+            ],
+            "confidence": "high"
+          }
         },
         "curriculum": {
           "week": 5,
@@ -1129,6 +1703,19 @@
             6,
             7
           ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Druhým poslom je cAMP, ktorý tvorí membránová adenylátcykláza po väzbe glukagónu (v pečeni) alebo adrenalínu na receptor (Turecký I, s. 116).",
+            "byAnswer": [
+              "Áno – adenylátcykláza je membránový enzým.",
+              "Nie – cAMP netvorí cytosólový enzým.",
+              "Áno – druhým poslom je cAMP.",
+              "Áno – v pečeni sa cAMP tvorí hlavne po glukagóne."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -1153,7 +1740,16 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              2
+            ],
+            "refs": [
+              "Turecký I, s. 113"
+            ],
+            "confidence": "high"
+          }
         },
         "curriculum": {
           "week": 5,
@@ -1173,6 +1769,19 @@
             6,
             7
           ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "α-1,6-glukozidáza hydrolyticky odštiepi glukózu v mieste rozvetvenia ako voľnú glukózu (Turecký I, s. 113).",
+            "byAnswer": [
+              "Nie – glukóza-1-fosfát tvorí fosforyláza.",
+              "Nie – glukóza-6-fosfát vzniká fosfoglukomutázou.",
+              "Áno – hydrolýzou α-1,6-väzby vzniká voľná glukóza.",
+              "Nie – maltóza vzniká pri trávení polysacharidov amylázou."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -1198,7 +1807,17 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              2,
+              3
+            ],
+            "refs": [
+              "Turecký I, s. 110–112"
+            ],
+            "confidence": "high"
+          }
         },
         "curriculum": {
           "week": 5,
@@ -1218,6 +1837,19 @@
             6,
             7
           ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Glukóza-1-fosfát vzniká fosforylázou alebo z glukóza-6-fosfátu fosfoglukomutázou; pri syntéze glykogénu sa s UTP mení na UDP-glukózu, ktorá je až substrátom glykogénsyntázy (Turecký I, s. 110–112).",
+            "byAnswer": [
+              "Nie – do syntézy vstupuje až ako UDP-glukóza.",
+              "Nie – glukokináza tvorí glukóza-6-fosfát.",
+              "Áno – je priamym produktom glykogénfosforylázy.",
+              "Áno – reakciou s UTP vzniká UDP-glukóza."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -1244,7 +1876,20 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              0,
+              1,
+              3
+            ],
+            "refs": [
+              "Turecký I, s. 110"
+            ],
+            "confidence": "medium",
+            "reviewNote": "Možnosť a: názov „UDPG-fosforyláza“ je skratka pre UDP-glukóza-pyrofosforylázu; učebnica používa názov glukóza-1-fosfát UTP-transferáza (UDP-pyrofosforyláza).",
+            "crossCheck": "Kľúč v balíku kartičiek Anki sa líši pri možnosti b."
+          }
         },
         "curriculum": {
           "week": 5,
@@ -1264,6 +1909,19 @@
             6,
             7
           ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "UDP-glukózu tvorí glukóza-1-fosfát UTP-transferáza (UDP-glukóza-pyrofosforyláza) z glukóza-1-fosfátu a UTP; je aktivovanou glukózou a substrátom glykogénsyntázy (Turecký I, s. 110). Poznámka: Možnosť a: názov „UDPG-fosforyláza“ je skratka pre UDP-glukóza-pyrofosforylázu; učebnica používa názov glukóza-1-fosfát UTP-transferáza (UDP-pyrofosforyláza). Kľúč v balíku kartičiek Anki sa líši pri možnosti b.",
+            "byAnswer": [
+              "Áno – enzým je UDP-glukóza-pyrofosforyláza (glukóza-1-fosfát UTP-transferáza).",
+              "Áno – ide o aktiváciu glukózy pre syntézu glykogénu.",
+              "Nie – substrátom fosforylázy je glykogén a anorganický fosfát.",
+              "Áno – UDP-glukóza je substrátom glykogénsyntázy."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -1288,7 +1946,17 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              0
+            ],
+            "refs": [
+              "Ďurfinová, s. 40",
+              "Turecký I, s. 109"
+            ],
+            "confidence": "high"
+          }
         },
         "curriculum": {
           "week": 5,
@@ -1308,6 +1976,19 @@
             6,
             7
           ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "V stave dobrej výživy tvorí pečeňový glykogén asi 4–5 % (max. 10 %) hmotnosti pečene (Ďurfinová, s. 40; Turecký I, s. 109).",
+            "byAnswer": [
+              "Áno – asi 4–5 % hmotnosti pečene.",
+              "Nie – maximum je okolo 10 %.",
+              "Nie – 1–2 % je obsah glykogénu vo svale.",
+              "Nie – pečeň je hlavná zásobáreň glykogénu."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -1333,7 +2014,17 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              0,
+              1
+            ],
+            "refs": [
+              "Turecký I, s. 112–113"
+            ],
+            "confidence": "high"
+          }
         },
         "curriculum": {
           "week": 5,
@@ -1353,6 +2044,19 @@
             6,
             7
           ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Pri degradácii glykogénu vzniká fosforylázou glukóza-1-fosfát a odvetvujúcim enzýmom voľná glukóza (Turecký I, s. 112–113).",
+            "byAnswer": [
+              "Áno – produkt glykogénfosforylázy.",
+              "Áno – vzniká v mieste rozvetvenia (a v pečeni glukóza-6-fosfatázou).",
+              "Nie – UDP-glukóza vzniká pri syntéze glykogénu.",
+              "Nie – UMP a glukóza-6-fosfát z UDP-glukózy pri degradácii nevznikajú."
+            ],
+            "sources": []
+          }
         }
       }
     ]

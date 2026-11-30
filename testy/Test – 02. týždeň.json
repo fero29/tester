@@ -34,7 +34,19 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              1,
+              2,
+              3
+            ],
+            "refs": [
+              "Turecký I, s. 31–33 (2.2.1)",
+              "Turecký I, s. 34–35 (2.2.2)"
+            ],
+            "confidence": "high"
+          }
         },
         "curriculum": {
           "week": 2,
@@ -50,6 +62,19 @@
             4,
             5
           ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Primárny aktívny transport prenáša látky proti koncentračnému gradientu priamo za spotreby ATP (pumpy s ATPázovou aktivitou), typicky Na⁺ von z bunky Na⁺/K⁺-ATPázou; glukóza vstupuje do enterocytov sekundárnym aktívnym transportom (SGLT1) (Turecký I, s. 31–33 (2.2.1); Turecký I, s. 34–35 (2.2.2)).",
+            "byAnswer": [
+              "Nie – glukóza vstupuje do enterocytov sekundárnym aktívnym transportom (SGLT1).",
+              "Áno – Na⁺/K⁺-ATPáza transportuje Na⁺ von z bunky.",
+              "Áno – energiu dodáva hydrolýza ATP.",
+              "Áno – transportuje proti koncentračnému gradientu."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -76,7 +101,20 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              0,
+              2,
+              3
+            ],
+            "refs": [
+              "Turecký I, s. 34–35 (2.2.2)"
+            ],
+            "confidence": "medium",
+            "reviewNote": "Možnosť b je formulačne nejednoznačná: ATP sa na samotný prenos nevyužíva, nepriamo však áno (Turecký I, s. 34). Kľúč (b nesprávna) je v súlade s otázkou 29 b.",
+            "crossCheck": "Kľúč zo zozbieraných Moodle testov sa líši pri možnosti d."
+          }
         },
         "curriculum": {
           "week": 2,
@@ -92,6 +130,19 @@
             4,
             5
           ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Sekundárny aktívny transport využíva gradient iónov (Na⁺, H⁺) vytvorený ATPázou a transportnú bielkovinu; príkladom je vstup glukózy do enterocytov cez SGLT1. ATP sa nespotrebuje priamo, ale je potrebné na udržanie gradientu (Turecký I, s. 34–35 (2.2.2)). Poznámka: Možnosť b je formulačne nejednoznačná: ATP sa na samotný prenos nevyužíva, nepriamo však áno (Turecký I, s. 34). Kľúč (b nesprávna) je v súlade s otázkou 29 b. Kľúč zo zozbieraných Moodle testov sa líši pri možnosti d.",
+            "byAnswer": [
+              "Áno – zdrojom energie je koncentračný gradient iónov.",
+              "Nie – ATP sa síce nespotrebúva priamo, ale je potrebné na udržanie gradientu iónov.",
+              "Áno – vyžaduje transportné bielkoviny (napr. SGLT).",
+              "Áno – glukóza vstupuje do enterocytov sekundárnym aktívnym transportom (SGLT1)."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -117,7 +168,17 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              1,
+              2
+            ],
+            "refs": [
+              "Turecký I, s. 32–33"
+            ],
+            "confidence": "high"
+          }
         },
         "curriculum": {
           "week": 2,
@@ -133,6 +194,19 @@
             4,
             5
           ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Na⁺/K⁺-ATPáza prenáša 3 Na⁺ von z bunky a 2 K⁺ do bunky za spotreby 1 ATP (Turecký I, s. 32–33).",
+            "byAnswer": [
+              "Nie – Na⁺ prenáša von z bunky.",
+              "Áno – K⁺ prenáša do bunky.",
+              "Áno – Na⁺ prenáša von z bunky.",
+              "Nie – K⁺ prenáša do bunky."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -157,7 +231,16 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              0
+            ],
+            "refs": [
+              "Turecký I, s. 26, 28 (2.1)"
+            ],
+            "confidence": "high"
+          }
         },
         "curriculum": {
           "week": 2,
@@ -173,6 +256,19 @@
             4,
             5
           ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Pri difúzii prechádza rozpustená látka po koncentračnom gradiente bez dodania energie; je to pasívny transport. Prechod rozpúšťadla cez polopriepustnú membránu je osmóza (Turecký I, s. 26, 28 (2.1)).",
+            "byAnswer": [
+              "Áno – látka sa presúva z vyššej na nižšiu koncentráciu.",
+              "Nie – presun rozpúšťadla cez polopriepustnú membránu je osmóza.",
+              "Nie – difúzia nevyžaduje energiu.",
+              "Nie – difúzia je pasívny transport."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -199,7 +295,19 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              0,
+              2,
+              3
+            ],
+            "refs": [
+              "Turecký I, s. 33",
+              "Ďurfinová I, s. 30–31 (4.1, 4.2.1)"
+            ],
+            "confidence": "high"
+          }
         },
         "curriculum": {
           "week": 2,
@@ -212,6 +320,19 @@
           "objectiveRefs": [
             4
           ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Ca²⁺-ATPáza hydrolyzuje ATP na ADP a Pᵢ a prenáša Ca²⁺ z cytosolu von z bunky alebo do ER/SR (SERCA); je prítomná aj v membránach erytrocytov (Turecký I, s. 33; Ďurfinová I, s. 30–31 (4.1, 4.2.1)).",
+            "byAnswer": [
+              "Áno – katalyzuje hydrolýzu ATP.",
+              "Nie – Ca²⁺ prenáša z cytosolu, nie do cytosolu.",
+              "Áno – je prítomná v membránach erytrocytov.",
+              "Áno – v kostrovom svale prenáša Ca²⁺ do sarkoplazmatického retikula."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -237,7 +358,18 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              0,
+              3
+            ],
+            "refs": [
+              "Turecký I, s. 26, 28 (2.1)",
+              "Turecký I, s. 31–33 (2.2.1)"
+            ],
+            "confidence": "high"
+          }
         },
         "curriculum": {
           "week": 2,
@@ -253,6 +385,19 @@
             4,
             5
           ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "ATP priamo spotrebúva primárny aktívny transport (vrátane Ca²⁺-ATPázy); jednoduchá aj sprostredkovaná difúzia sú pasívne a energiu nevyžadujú (Turecký I, s. 26, 28 (2.1); Turecký I, s. 31–33 (2.2.1)).",
+            "byAnswer": [
+              "Áno – primárny aktívny transport využíva hydrolýzu ATP.",
+              "Nie – sprostredkovaná difúzia je pasívna.",
+              "Nie – jednoduchá difúzia je pasívna.",
+              "Áno – Ca²⁺-ATPáza hydrolyzuje ATP."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -279,7 +424,18 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              0,
+              1,
+              2
+            ],
+            "refs": [
+              "Turecký I, s. 19, 29, 33"
+            ],
+            "confidence": "high"
+          }
         },
         "curriculum": {
           "week": 2,
@@ -292,6 +448,19 @@
           "objectiveRefs": [
             4
           ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Ca²⁺-ATPáza prenáša Ca²⁺ z cytosolu do ER/SR a von z bunky, preto je cytosolová koncentrácia (~100 nmol/l) oveľa nižšia ako mimo bunky a v ER; do cytosolu vstupuje Ca²⁺ iónovými kanálmi (Turecký I, s. 19, 29, 33).",
+            "byAnswer": [
+              "Áno – SERCA prenáša Ca²⁺ z cytosolu do ER.",
+              "Áno – v cytosole je Ca²⁺ ~10⁻⁷ mol/l, v krvi ~10⁻³ mol/l.",
+              "Áno – do cytosolu prechádza Ca²⁺ iónovými kanálmi (napr. z SR, kanály otvárané IP₃).",
+              "Nie – ER je zásobou Ca²⁺, koncentrácia je tam vyššia ako v cytosole."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -317,7 +486,17 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              1,
+              2
+            ],
+            "refs": [
+              "Turecký I, s. 28, 30, 34–35"
+            ],
+            "confidence": "high"
+          }
         },
         "curriculum": {
           "week": 2,
@@ -333,6 +512,19 @@
             4,
             5
           ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Sprostredkovaná (uľahčená) difúzia prenáša látky po koncentračnom gradiente pomocou prenášača bez spotreby ATP; glukóza vstupuje do enterocytu z lúmenu sekundárnym aktívnym transportom (SGLT1) (Turecký I, s. 28, 30, 34–35).",
+            "byAnswer": [
+              "Nie – z lúmenu do enterocytu vstupuje glukóza cez SGLT1 (sekundárny aktívny transport).",
+              "Áno – transport prebieha po koncentračnom gradiente.",
+              "Áno – vyžaduje bielkovinový prenášač (napr. GLUT).",
+              "Nie – ATP sa nespotrebúva."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -359,7 +551,19 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              0,
+              2,
+              3
+            ],
+            "refs": [
+              "Turecký I, s. 26, 28 (2.1)",
+              "Turecký I, s. 29"
+            ],
+            "confidence": "high"
+          }
         },
         "curriculum": {
           "week": 2,
@@ -375,6 +579,19 @@
             4,
             5
           ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Po koncentračnom gradiente sa látky presúvajú pasívne – jednoduchou difúziou, sprostredkovanou difúziou a cez iónové kanály (napr. Na⁺ do bunky); primárny aktívny transport ide proti gradientu (Turecký I, s. 26, 28 (2.1); Turecký I, s. 29).",
+            "byAnswer": [
+              "Áno – jednoduchá difúzia ide po gradiente.",
+              "Nie – primárny aktívny transport ide proti gradientu.",
+              "Áno – sprostredkovaná difúzia ide po gradiente.",
+              "Áno – Na⁺ vstupuje kanálom do bunky po svojom gradiente."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -400,7 +617,18 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              1,
+              2
+            ],
+            "refs": [
+              "Turecký I, s. 31–33 (2.2.1)",
+              "Turecký I, s. 34–35 (2.2.2)"
+            ],
+            "confidence": "high"
+          }
         },
         "curriculum": {
           "week": 2,
@@ -416,6 +644,19 @@
             4,
             5
           ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Primárnym aktívnym transportom (Na⁺/K⁺-ATPáza) sa prenášajú Na⁺ von z bunky a K⁺ do bunky; Ca²⁺ z ER do cytosolu ide kanálmi a glukóza do enterocytov sekundárnym aktívnym transportom (Turecký I, s. 31–33 (2.2.1); Turecký I, s. 34–35 (2.2.2)).",
+            "byAnswer": [
+              "Nie – z ER do cytosolu prechádza Ca²⁺ iónovými kanálmi po gradiente.",
+              "Áno – Na⁺ von z bunky prenáša Na⁺/K⁺-ATPáza.",
+              "Áno – K⁺ do bunky prenáša Na⁺/K⁺-ATPáza.",
+              "Nie – glukóza vstupuje do enterocytov sekundárnym aktívnym transportom."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -440,7 +681,16 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              0
+            ],
+            "refs": [
+              "Turecký I, s. 26, 28 (2.1)"
+            ],
+            "confidence": "high"
+          }
         },
         "curriculum": {
           "week": 2,
@@ -456,6 +706,19 @@
             4,
             5
           ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Nepolárne molekuly (O₂, N₂) a malé polárne molekuly prechádzajú lipidovou dvojvrstvou jednoduchou difúziou bez transportnej bielkoviny (Turecký I, s. 26, 28 (2.1)).",
+            "byAnswer": [
+              "Áno – plyny prechádzajú membránou jednoduchou difúziou.",
+              "Nie – uľahčená difúzia vyžaduje prenášač, plyny ho nepotrebujú.",
+              "Nie – kanály slúžia hlavne pre ióny a vodu.",
+              "Nie – plyny sa prenášajú po gradiente bez energie."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -481,7 +744,17 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              2,
+              3
+            ],
+            "refs": [
+              "Turecký I, s. 19, 29, 33"
+            ],
+            "confidence": "high"
+          }
         },
         "curriculum": {
           "week": 2,
@@ -494,6 +767,19 @@
           "objectiveRefs": [
             4
           ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Cytosolová koncentrácia Ca²⁺ je veľmi nízka (~100 nmol/l) oproti extracelulárnej tekutine aj ER, ktoré je zásobou Ca²⁺; do cytosolu vstupuje Ca²⁺ kanálmi, Ca²⁺-ATPáza ho z cytosolu odstraňuje (Turecký I, s. 19, 29, 33).",
+            "byAnswer": [
+              "Nie – Ca²⁺-ATPáza prenáša Ca²⁺ z cytosolu.",
+              "Nie – v cytosole je koncentrácia Ca²⁺ nižšia ako mimo bunky.",
+              "Áno – do cytosolu vstupuje Ca²⁺ iónovými kanálmi.",
+              "Áno – ER je zásobou Ca²⁺, koncentrácia je tam vyššia."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -519,7 +805,18 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              1,
+              3
+            ],
+            "refs": [
+              "Turecký I, s. 33",
+              "Ďurfinová I, s. 31"
+            ],
+            "confidence": "high"
+          }
         },
         "curriculum": {
           "week": 2,
@@ -532,6 +829,19 @@
           "objectiveRefs": [
             4
           ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Ca²⁺-ATPáza hydrolyzuje ATP na ADP a anorganický fosfát (ATP + H₂O → ADP + H₃PO₄) (Turecký I, s. 33; Ďurfinová I, s. 31).",
+            "byAnswer": [
+              "Nie – AMP nevzniká, odštiepi sa jeden fosfát.",
+              "Áno – produktom je ADP.",
+              "Nie – ATP je substrát, nie produkt.",
+              "Áno – produktom je anorganický fosfát."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -557,7 +867,17 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              1,
+              2
+            ],
+            "refs": [
+              "Turecký I, s. 35–36 (2.2.3)"
+            ],
+            "confidence": "high"
+          }
         },
         "curriculum": {
           "week": 2,
@@ -573,6 +893,19 @@
             2,
             3
           ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Glutatión je tripeptid γ-glutamyl-cysteinyl-glycín (z glutamátu, nie glutamínu); v γ-glutamyltransferázovom systéme slúži na transport aminokyselín do buniek (skupinová translokácia) (Turecký I, s. 35–36 (2.2.3)).",
+            "byAnswer": [
+              "Nie – glutatión je tripeptid.",
+              "Áno – využíva sa na transport aminokyselín do buniek.",
+              "Áno – je súčasťou systému γ-glutamyltransferázy.",
+              "Nie – obsahuje glutamát (γ-glutamyl), nie glutamín."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -598,7 +931,18 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              0,
+              2
+            ],
+            "refs": [
+              "Turecký I, s. 33",
+              "Ďurfinová I, s. 31"
+            ],
+            "confidence": "high"
+          }
         },
         "curriculum": {
           "week": 2,
@@ -611,6 +955,19 @@
           "objectiveRefs": [
             4
           ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Ca²⁺-ATPáza prenáša Ca²⁺ z cytosolu von – do extracelulárneho priestoru alebo do ER/SR (a mitochondrií); opačným smerom ide Ca²⁺ kanálmi (Turecký I, s. 33; Ďurfinová I, s. 31).",
+            "byAnswer": [
+              "Áno – z cytosolu do ER (SERCA).",
+              "Nie – z ER do cytosolu prechádza Ca²⁺ kanálmi.",
+              "Áno – z cytosolu do extracelulárneho priestoru.",
+              "Nie – do cytosolu vstupuje Ca²⁺ po gradiente kanálmi."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -636,7 +993,17 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              1,
+              2
+            ],
+            "refs": [
+              "Turecký I, s. 31–33"
+            ],
+            "confidence": "high"
+          }
         },
         "curriculum": {
           "week": 2,
@@ -652,6 +1019,19 @@
             4,
             5
           ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Aktívny transport prenáša látky proti koncentračnému gradientu s dodaním energie (ATP alebo gradient iónov), napr. Na⁺ von z bunky Na⁺/K⁺-ATPázou (Turecký I, s. 31–33).",
+            "byAnswer": [
+              "Nie – pohyb v smere gradientu je pasívny transport.",
+              "Áno – aktívny transport ide proti gradientu.",
+              "Áno – Na⁺ sa von z bunky prenáša aktívne (Na⁺/K⁺-ATPáza).",
+              "Nie – transport nosičom bez dodania energie je sprostredkovaná difúzia."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -678,7 +1058,18 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              1,
+              2,
+              3
+            ],
+            "refs": [
+              "Turecký I, s. 28"
+            ],
+            "confidence": "high"
+          }
         },
         "curriculum": {
           "week": 2,
@@ -694,6 +1085,19 @@
             4,
             5
           ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Sprostredkovaná difúzia je pasívny transport po koncentračnom gradiente pomocou transportného proteínu bez dodania energie (Turecký I, s. 28).",
+            "byAnswer": [
+              "Nie – nevyžaduje energiu.",
+              "Áno – prebieha po koncentračnom gradiente.",
+              "Áno – vyžaduje transportný proteín (prenášač, kanál, pór).",
+              "Áno – je to forma pasívneho transportu."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -719,7 +1123,18 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              0,
+              3
+            ],
+            "refs": [
+              "Turecký I, s. 26, 28 (2.1)",
+              "Turecký I, s. 31, 34"
+            ],
+            "confidence": "high"
+          }
         },
         "curriculum": {
           "week": 2,
@@ -735,6 +1150,19 @@
             4,
             5
           ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "ATP potrebuje aktívny transport (priamo primárny, nepriamo sekundárny cez udržiavanie gradientu) a Ca²⁺-ATPáza; difúzia ani sprostredkovaná difúzia energiu nevyžadujú (Turecký I, s. 26, 28 (2.1); Turecký I, s. 31, 34).",
+            "byAnswer": [
+              "Áno – aktívny transport vyžaduje energiu ATP (priamo alebo nepriamo).",
+              "Nie – sprostredkovaná difúzia je pasívna.",
+              "Nie – difúzia je pasívna.",
+              "Áno – Ca²⁺-ATPáza hydrolyzuje ATP."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -759,7 +1187,16 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              3
+            ],
+            "refs": [
+              "Turecký I, s. 35–36 (2.2.3)"
+            ],
+            "confidence": "high"
+          }
         },
         "curriculum": {
           "week": 2,
@@ -775,6 +1212,19 @@
             2,
             3
           ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "γ-glutamyltransferáza zabezpečuje transport aminokyselín do buniek skupinovou translokáciou – aminokyselina sa počas prenosu viaže na γ-glutamyl z glutatiónu (Turecký I, s. 35–36 (2.2.3)).",
+            "byAnswer": [
+              "Nie – nejde o pumpu hydrolyzujúcu ATP.",
+              "Nie – nevyužíva gradient iónov.",
+              "Nie – aminokyselina sa počas transportu chemicky modifikuje, nejde o difúziu.",
+              "Áno – ide o skupinovú translokáciu."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -801,7 +1251,18 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              0,
+              1,
+              2
+            ],
+            "refs": [
+              "Turecký I, s. 26, 28, 30"
+            ],
+            "confidence": "high"
+          }
         },
         "curriculum": {
           "week": 2,
@@ -817,6 +1278,19 @@
             4,
             5
           ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Sprostredkovanou difúziou cez glukózové transportéry GLUT vstupuje glukóza z krvi do buniek po koncentračnom gradiente pomocou nosičovej bielkoviny bez spotreby ATP (Turecký I, s. 26, 28, 30).",
+            "byAnswer": [
+              "Áno – glukóza vstupuje z krvi do buniek cez GLUT.",
+              "Áno – transport ide z vyššej na nižšiu koncentráciu.",
+              "Áno – vyžaduje nosičovú bielkovinu.",
+              "Nie – ATP sa nespotrebúva."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -841,7 +1315,16 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              0
+            ],
+            "refs": [
+              "Turecký I, s. 32–33"
+            ],
+            "confidence": "high"
+          }
         },
         "curriculum": {
           "week": 2,
@@ -857,6 +1340,19 @@
             4,
             5
           ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Na⁺/K⁺-ATPáza prenáša 3 Na⁺ von z bunky a 2 K⁺ do bunky (Turecký I, s. 32–33).",
+            "byAnswer": [
+              "Áno – Na⁺ prenáša von z bunky.",
+              "Nie – K⁺ prenáša do bunky.",
+              "Nie – Na⁺ prenáša von, nie dnu.",
+              "Nie – ióny prenáša opačnými smermi (antiport)."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -881,7 +1377,17 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              1
+            ],
+            "refs": [
+              "Turecký I, s. 29, 31, 34"
+            ],
+            "confidence": "high",
+            "crossCheck": "Kľúč zo zozbieraných Moodle testov sa líši pri možnosti c."
+          }
         },
         "curriculum": {
           "week": 2,
@@ -897,6 +1403,19 @@
             4,
             5
           ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Aktívny transport prenáša látky proti koncentračnému gradientu s dodaním energie; Na⁺ vstupuje do buniek po svojom gradiente (kanály, kotransport), teda pasívne (Turecký I, s. 29, 31, 34). Kľúč zo zozbieraných Moodle testov sa líši pri možnosti c.",
+            "byAnswer": [
+              "Nie – pohyb v smere gradientu je pasívny transport.",
+              "Áno – aktívny transport ide proti gradientu.",
+              "Nie – Na⁺ vstupuje do buniek po gradiente (kanály, SGLT), aktívne sa prenáša von.",
+              "Nie – nosič bez dodania energie zodpovedá sprostredkovanej difúzii."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -922,7 +1441,17 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              2,
+              3
+            ],
+            "refs": [
+              "Turecký I, s. 26, 28 (2.1)"
+            ],
+            "confidence": "high"
+          }
         },
         "curriculum": {
           "week": 2,
@@ -938,6 +1467,19 @@
             4,
             5
           ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Difúzia vyžaduje priepustnosť membrány pre danú látku a koncentračný gradient; nepotrebuje ATP ani nosičový proteín (Turecký I, s. 26, 28 (2.1)).",
+            "byAnswer": [
+              "Nie – difúzia nevyžaduje energiu.",
+              "Nie – pri difúzii sa bielkoviny membrány nezúčastňujú.",
+              "Áno – membrána musí byť pre látku priepustná.",
+              "Áno – hnacou silou je koncentračný gradient."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -962,7 +1504,16 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              3
+            ],
+            "refs": [
+              "Turecký I, s. 28"
+            ],
+            "confidence": "high"
+          }
         },
         "curriculum": {
           "week": 2,
@@ -978,6 +1529,19 @@
             4,
             5
           ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Jednoduchá aj sprostredkovaná difúzia idú po gradiente bez energie; sprostredkovaná difúzia navyše vyžaduje transportný proteín (Turecký I, s. 28).",
+            "byAnswer": [
+              "Nie – obe formy vyžadujú koncentračný gradient.",
+              "Nie – ani sprostredkovaná difúzia nevyžaduje ATP.",
+              "Nie – sprostredkovaná difúzia je pasívny transport.",
+              "Áno – vyžaduje transportný proteín."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -1003,7 +1567,17 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              0,
+              2
+            ],
+            "refs": [
+              "Turecký I, s. 26, 28, 31"
+            ],
+            "confidence": "high"
+          }
         },
         "curriculum": {
           "week": 2,
@@ -1019,6 +1593,19 @@
             4,
             5
           ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Po koncentračnom gradiente (z vyššej na nižšiu koncentráciu) prenášajú látky pasívne mechanizmy – jednoduchá a sprostredkovaná difúzia; aktívny transport (primárny aj sekundárny) prenáša látku proti gradientu (Turecký I, s. 26, 28, 31).",
+            "byAnswer": [
+              "Áno – jednoduchá difúzia ide po gradiente.",
+              "Nie – primárny aktívny transport ide proti gradientu.",
+              "Áno – sprostredkovaná difúzia ide po gradiente.",
+              "Nie – sekundárny aktívny transport prenáša látku proti jej gradientu."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -1045,7 +1632,18 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              0,
+              1,
+              2
+            ],
+            "refs": [
+              "Turecký I, s. 35–36 (2.2.3)"
+            ],
+            "confidence": "high"
+          }
         },
         "curriculum": {
           "week": 2,
@@ -1061,6 +1659,19 @@
             2,
             3
           ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Glutatión je tripeptid γ-glutamyl-cysteinyl-glycín (glutamát, cysteín, glycín), potrebný pre transport aminokyselín do buniek v systéme γ-glutamyltransferázy (Turecký I, s. 35–36 (2.2.3)).",
+            "byAnswer": [
+              "Áno – je to tripeptid.",
+              "Áno – je potrebný pre transport aminokyselín do buniek.",
+              "Áno – je súčasťou systému γ-glutamyltransferázy.",
+              "Nie – obsahuje glutamát, nie glutamín."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -1087,7 +1698,19 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              1,
+              2,
+              3
+            ],
+            "refs": [
+              "Turecký I, s. 31–33 (2.2.1)",
+              "Turecký I, s. 34–35 (2.2.2)"
+            ],
+            "confidence": "high"
+          }
         },
         "curriculum": {
           "week": 2,
@@ -1103,6 +1726,19 @@
             4,
             5
           ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Primárny aktívny transport prenáša látky proti gradientu priamo za spotreby ATP, napr. Na⁺ von z bunky; glukóza vstupuje do buniek pasívne (GLUT) alebo sekundárnym aktívnym transportom (SGLT) (Turecký I, s. 31–33 (2.2.1); Turecký I, s. 34–35 (2.2.2)).",
+            "byAnswer": [
+              "Nie – glukóza vstupuje do buniek cez GLUT (sprostredkovaná difúzia) alebo SGLT (sekundárny aktívny transport).",
+              "Áno – Na⁺/K⁺-ATPáza prenáša Na⁺ von z bunky.",
+              "Áno – energiu dodáva hydrolýza ATP.",
+              "Áno – transportuje proti koncentračnému gradientu."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -1128,7 +1764,17 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              2,
+              3
+            ],
+            "refs": [
+              "Turecký I, s. 28"
+            ],
+            "confidence": "high"
+          }
         },
         "curriculum": {
           "week": 2,
@@ -1144,6 +1790,19 @@
             4,
             5
           ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Sprostredkovaná difúzia je pasívny transport po koncentračnom gradiente pomocou transportného proteínu bez dodania energie (Turecký I, s. 28).",
+            "byAnswer": [
+              "Nie – nevyžaduje donor energie.",
+              "Nie – ide po koncentračnom gradiente.",
+              "Áno – vyžaduje transportný proteín.",
+              "Áno – je to forma pasívneho transportu."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -1168,7 +1827,17 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              1
+            ],
+            "refs": [
+              "Turecký I, s. 31",
+              "Ďurfinová I, s. 31"
+            ],
+            "confidence": "high"
+          }
         },
         "curriculum": {
           "week": 2,
@@ -1181,6 +1850,19 @@
           "objectiveRefs": [
             4
           ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Pre väzbu ATP ako substrátu do aktívneho centra ATPázy sú potrebné ióny Mg²⁺; aktivátorom Ca²⁺-ATPázy sú ióny Ca²⁺ (Turecký I, s. 31; Ďurfinová I, s. 31).",
+            "byAnswer": [
+              "Nie – substrátom je ATP (v komplexe s Mg²⁺), nie samotný Mg²⁺.",
+              "Áno – aktívne centrum viaže ATP ako komplex s Mg²⁺.",
+              "Nie – aktivátorom enzýmu sú ióny Ca²⁺.",
+              "Nie – bez Mg²⁺ enzým ATP nenaviaže."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -1208,7 +1890,20 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "refs": [
+              "Turecký I, s. 34–35 (2.2.2)"
+            ],
+            "confidence": "medium",
+            "reviewNote": "Možnosť b platí len nepriamo (ATP na udržanie gradientu, Turecký I, s. 34); v otázke 1 b je rovnaká myšlienka hodnotená opačne („nevyžaduje ATP“ = nesprávne), kľúče sú teda konzistentné."
+          }
         },
         "curriculum": {
           "week": 2,
@@ -1224,6 +1919,19 @@
             4,
             5
           ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Sekundárny aktívny transport využíva gradient iónov, ktorý udržiava ATPáza (napr. Na⁺/K⁺-ATPáza) za spotreby ATP; potrebuje kotransportér pre ión aj prenášanú látku (Turecký I, s. 34–35 (2.2.2)). Poznámka: Možnosť b platí len nepriamo (ATP na udržanie gradientu, Turecký I, s. 34); v otázke 1 b je rovnaká myšlienka hodnotená opačne („nevyžaduje ATP“ = nesprávne), kľúče sú teda konzistentné.",
+            "byAnswer": [
+              "Áno – zdrojom energie je gradient iónov.",
+              "Áno – nepriamo: ATP sa spotrebúva na udržiavanie gradientu iónov.",
+              "Áno – kotransportér (napr. SGLT) viaže ión aj prenášanú látku.",
+              "Áno – gradient obnovuje ATPáza (napr. Na⁺/K⁺-ATPáza)."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -1248,7 +1956,16 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              2
+            ],
+            "refs": [
+              "Ďurfinová I, s. 31 (4.2.1)"
+            ],
+            "confidence": "high"
+          }
         },
         "curriculum": {
           "week": 2,
@@ -1261,6 +1978,19 @@
           "objectiveRefs": [
             4
           ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Pri stanovení aktivity Ca²⁺-ATPázy slúži suspenzia membrán erytrocytov ako zdroj enzýmu; substrátom je ATP a aktivátorom Ca²⁺ (Ďurfinová I, s. 31).",
+            "byAnswer": [
+              "Nie – substrátom je ATP.",
+              "Nie – tlmivým systémom je Tris-HCl.",
+              "Áno – membrány erytrocytov obsahujú Ca²⁺-ATPázu.",
+              "Nie – aktivátorom sú ióny Ca²⁺."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -1285,7 +2015,16 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              0
+            ],
+            "refs": [
+              "Turecký I, s. 26, 28 (2.1)"
+            ],
+            "confidence": "high"
+          }
         },
         "curriculum": {
           "week": 2,
@@ -1301,6 +2040,19 @@
             4,
             5
           ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Pri difúzii prechádzajú látky z vyššej na nižšiu koncentráciu bez dodania energie; je to pasívny transport (Turecký I, s. 26, 28 (2.1)).",
+            "byAnswer": [
+              "Áno – difúzia ide z vyššej na nižšiu koncentráciu.",
+              "Nie – proti gradientu ide iba aktívny transport.",
+              "Nie – difúzia nevyžaduje energiu.",
+              "Nie – difúzia je pasívny transport."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -1327,7 +2079,19 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              0,
+              2,
+              3
+            ],
+            "refs": [
+              "Turecký I, s. 33",
+              "Ďurfinová I, s. 30–31 (4.1, 4.2.1)"
+            ],
+            "confidence": "high"
+          }
         },
         "curriculum": {
           "week": 2,
@@ -1340,6 +2104,19 @@
           "objectiveRefs": [
             4
           ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Ca²⁺-ATPáza hydrolyzuje ATP a prenáša Ca²⁺ z cytosolu von z bunky alebo do ER/SR; je prítomná aj v erytrocytoch (Turecký I, s. 33; Ďurfinová I, s. 30–31 (4.1, 4.2.1)).",
+            "byAnswer": [
+              "Áno – katalyzuje hydrolýzu ATP.",
+              "Nie – Ca²⁺ prenáša z bunky von (alebo do ER), nie do bunky.",
+              "Áno – je prítomná aj v membránach erytrocytov.",
+              "Áno – v kostrovom svale prenáša Ca²⁺ do sarkoplazmatického retikula."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -1364,7 +2141,16 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              0
+            ],
+            "refs": [
+              "Turecký I, s. 26, 28 (2.1)"
+            ],
+            "confidence": "high"
+          }
         },
         "curriculum": {
           "week": 2,
@@ -1380,6 +2166,19 @@
             4,
             5
           ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Malé nepolárne molekuly prechádzajú membránou difúziou cez lipidovú dvojvrstvu bez transportného proteínu (Turecký I, s. 26, 28 (2.1)).",
+            "byAnswer": [
+              "Áno – prechádzajú jednoduchou difúziou.",
+              "Nie – uľahčená difúzia vyžaduje prenášač.",
+              "Nie – transportný proteín nepotrebujú.",
+              "Nie – prechádzajú po gradiente bez energie."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -1404,7 +2203,16 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              2
+            ],
+            "refs": [
+              "Turecký I, s. 36–37 (2.3)"
+            ],
+            "confidence": "high"
+          }
         },
         "curriculum": {
           "week": 2,
@@ -1417,6 +2225,19 @@
           "objectiveRefs": [
             6
           ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Exocytózou sa sekrečné bielkoviny vo vezikulách z Golgiho aparátu uvoľňujú von z bunky; transport do bunky je endocytóza (Turecký I, s. 36–37).",
+            "byAnswer": [
+              "Nie – do bunky sa makromolekuly dostávajú endocytózou.",
+              "Nie – ióny sa prenášajú kanálmi a pumpami.",
+              "Áno – exocytózou sa bielkoviny vylučujú von z bunky.",
+              "Nie – exocytóza je transport makromolekúl cez membránu."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -1443,7 +2264,19 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              1,
+              2,
+              3
+            ],
+            "refs": [
+              "Turecký I, s. 31–33 (2.2.1)",
+              "Turecký I, s. 34–35 (2.2.2)"
+            ],
+            "confidence": "high"
+          }
         },
         "curriculum": {
           "week": 2,
@@ -1459,6 +2292,19 @@
             4,
             5
           ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Primárny aktívny transport prenáša látky proti koncentračnému gradientu priamo za spotreby ATP (pumpy s ATPázovou aktivitou), typicky Na⁺ von z bunky Na⁺/K⁺-ATPázou; glukóza vstupuje do enterocytov sekundárnym aktívnym transportom (SGLT1) (Turecký I, s. 31–33 (2.2.1); Turecký I, s. 34–35 (2.2.2)).",
+            "byAnswer": [
+              "Nie – glukóza vstupuje do enterocytov sekundárnym aktívnym transportom (SGLT1).",
+              "Áno – Na⁺/K⁺-ATPáza transportuje Na⁺ von z bunky.",
+              "Áno – energiu dodáva hydrolýza ATP.",
+              "Áno – transportuje proti koncentračnému gradientu."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -1485,7 +2331,20 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              0,
+              2,
+              3
+            ],
+            "refs": [
+              "Turecký I, s. 34–35 (2.2.2)"
+            ],
+            "confidence": "medium",
+            "reviewNote": "Možnosť b je formulačne nejednoznačná: ATP sa na samotný prenos nevyužíva, nepriamo však áno (Turecký I, s. 34). Kľúč (b nesprávna) je v súlade s otázkou 29 b.",
+            "crossCheck": "Kľúč zo zozbieraných Moodle testov sa líši pri možnosti d."
+          }
         },
         "curriculum": {
           "week": 2,
@@ -1501,6 +2360,19 @@
             4,
             5
           ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Sekundárny aktívny transport využíva gradient iónov (Na⁺, H⁺) vytvorený ATPázou a transportnú bielkovinu; príkladom je vstup glukózy do enterocytov cez SGLT1. ATP sa nespotrebuje priamo, ale je potrebné na udržanie gradientu (Turecký I, s. 34–35 (2.2.2)). Poznámka: Možnosť b je formulačne nejednoznačná: ATP sa na samotný prenos nevyužíva, nepriamo však áno (Turecký I, s. 34). Kľúč (b nesprávna) je v súlade s otázkou 29 b. Kľúč zo zozbieraných Moodle testov sa líši pri možnosti d.",
+            "byAnswer": [
+              "Áno – zdrojom energie je koncentračný gradient iónov.",
+              "Nie – ATP sa síce nespotrebúva priamo, ale je potrebné na udržanie gradientu iónov.",
+              "Áno – vyžaduje transportné bielkoviny (napr. SGLT).",
+              "Áno – glukóza vstupuje do enterocytov sekundárnym aktívnym transportom (SGLT1)."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -1526,7 +2398,17 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              1,
+              2
+            ],
+            "refs": [
+              "Turecký I, s. 32–33"
+            ],
+            "confidence": "high"
+          }
         },
         "curriculum": {
           "week": 2,
@@ -1542,6 +2424,19 @@
             4,
             5
           ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Na⁺/K⁺-ATPáza prenáša 3 Na⁺ von z bunky a 2 K⁺ do bunky za spotreby 1 ATP (Turecký I, s. 32–33).",
+            "byAnswer": [
+              "Nie – Na⁺ prenáša von z bunky.",
+              "Áno – K⁺ prenáša do bunky.",
+              "Áno – Na⁺ prenáša von z bunky.",
+              "Nie – K⁺ prenáša do bunky."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -1566,7 +2461,16 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              0
+            ],
+            "refs": [
+              "Turecký I, s. 26, 28 (2.1)"
+            ],
+            "confidence": "high"
+          }
         },
         "curriculum": {
           "week": 2,
@@ -1582,6 +2486,19 @@
             4,
             5
           ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Pri difúzii prechádza rozpustená látka po koncentračnom gradiente bez dodania energie; je to pasívny transport. Prechod rozpúšťadla cez polopriepustnú membránu je osmóza (Turecký I, s. 26, 28 (2.1)).",
+            "byAnswer": [
+              "Áno – látka sa presúva z vyššej na nižšiu koncentráciu.",
+              "Nie – presun rozpúšťadla cez polopriepustnú membránu je osmóza.",
+              "Nie – difúzia nevyžaduje energiu.",
+              "Nie – difúzia je pasívny transport."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -1608,7 +2525,19 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              0,
+              2,
+              3
+            ],
+            "refs": [
+              "Turecký I, s. 33",
+              "Ďurfinová I, s. 30–31 (4.1, 4.2.1)"
+            ],
+            "confidence": "high"
+          }
         },
         "curriculum": {
           "week": 2,
@@ -1621,6 +2550,19 @@
           "objectiveRefs": [
             4
           ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Ca²⁺-ATPáza hydrolyzuje ATP na ADP a Pᵢ a prenáša Ca²⁺ z cytosolu von z bunky alebo do ER/SR (SERCA); je prítomná aj v membránach erytrocytov (Turecký I, s. 33; Ďurfinová I, s. 30–31 (4.1, 4.2.1)).",
+            "byAnswer": [
+              "Áno – katalyzuje hydrolýzu ATP.",
+              "Nie – Ca²⁺ prenáša z cytosolu, nie do cytosolu.",
+              "Áno – je prítomná v membránach erytrocytov.",
+              "Áno – v kostrovom svale prenáša Ca²⁺ do sarkoplazmatického retikula."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -1646,7 +2588,18 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              0,
+              3
+            ],
+            "refs": [
+              "Turecký I, s. 26, 28 (2.1)",
+              "Turecký I, s. 31–33 (2.2.1)"
+            ],
+            "confidence": "high"
+          }
         },
         "curriculum": {
           "week": 2,
@@ -1662,6 +2615,19 @@
             4,
             5
           ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "ATP priamo spotrebúva primárny aktívny transport (vrátane Ca²⁺-ATPázy); jednoduchá aj sprostredkovaná difúzia sú pasívne a energiu nevyžadujú (Turecký I, s. 26, 28 (2.1); Turecký I, s. 31–33 (2.2.1)).",
+            "byAnswer": [
+              "Áno – primárny aktívny transport využíva hydrolýzu ATP.",
+              "Nie – sprostredkovaná difúzia je pasívna.",
+              "Nie – jednoduchá difúzia je pasívna.",
+              "Áno – Ca²⁺-ATPáza hydrolyzuje ATP."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -1688,7 +2654,18 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              0,
+              1,
+              2
+            ],
+            "refs": [
+              "Turecký I, s. 19, 29, 33"
+            ],
+            "confidence": "high"
+          }
         },
         "curriculum": {
           "week": 2,
@@ -1701,6 +2678,19 @@
           "objectiveRefs": [
             4
           ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Ca²⁺-ATPáza prenáša Ca²⁺ z cytosolu do ER/SR a von z bunky, preto je cytosolová koncentrácia (~100 nmol/l) oveľa nižšia ako mimo bunky a v ER; do cytosolu vstupuje Ca²⁺ iónovými kanálmi (Turecký I, s. 19, 29, 33).",
+            "byAnswer": [
+              "Áno – SERCA prenáša Ca²⁺ z cytosolu do ER.",
+              "Áno – v cytosole je Ca²⁺ ~10⁻⁷ mol/l, v krvi ~10⁻³ mol/l.",
+              "Áno – do cytosolu prechádza Ca²⁺ iónovými kanálmi (napr. z SR, kanály otvárané IP₃).",
+              "Nie – ER je zásobou Ca²⁺, koncentrácia je tam vyššia ako v cytosole."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -1726,7 +2716,17 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              1,
+              2
+            ],
+            "refs": [
+              "Turecký I, s. 28, 30, 34–35"
+            ],
+            "confidence": "high"
+          }
         },
         "curriculum": {
           "week": 2,
@@ -1742,6 +2742,19 @@
             4,
             5
           ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Sprostredkovaná (uľahčená) difúzia prenáša látky po koncentračnom gradiente pomocou prenášača bez spotreby ATP; glukóza vstupuje do enterocytu z lúmenu sekundárnym aktívnym transportom (SGLT1) (Turecký I, s. 28, 30, 34–35).",
+            "byAnswer": [
+              "Nie – z lúmenu do enterocytu vstupuje glukóza cez SGLT1 (sekundárny aktívny transport).",
+              "Áno – transport prebieha po koncentračnom gradiente.",
+              "Áno – vyžaduje bielkovinový prenášač (napr. GLUT).",
+              "Nie – ATP sa nespotrebúva."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -1768,7 +2781,19 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              0,
+              2,
+              3
+            ],
+            "refs": [
+              "Turecký I, s. 26, 28 (2.1)",
+              "Turecký I, s. 29"
+            ],
+            "confidence": "high"
+          }
         },
         "curriculum": {
           "week": 2,
@@ -1784,6 +2809,19 @@
             4,
             5
           ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Po koncentračnom gradiente sa látky presúvajú pasívne – jednoduchou difúziou, sprostredkovanou difúziou a cez iónové kanály (napr. Na⁺ do bunky); primárny aktívny transport ide proti gradientu (Turecký I, s. 26, 28 (2.1); Turecký I, s. 29).",
+            "byAnswer": [
+              "Áno – jednoduchá difúzia ide po gradiente.",
+              "Nie – primárny aktívny transport ide proti gradientu.",
+              "Áno – sprostredkovaná difúzia ide po gradiente.",
+              "Áno – Na⁺ vstupuje kanálom do bunky po svojom gradiente."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -1809,7 +2847,18 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              1,
+              2
+            ],
+            "refs": [
+              "Turecký I, s. 31–33 (2.2.1)",
+              "Turecký I, s. 34–35 (2.2.2)"
+            ],
+            "confidence": "high"
+          }
         },
         "curriculum": {
           "week": 2,
@@ -1825,6 +2874,19 @@
             4,
             5
           ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Primárnym aktívnym transportom (Na⁺/K⁺-ATPáza) sa prenášajú Na⁺ von z bunky a K⁺ do bunky; Ca²⁺ z ER do cytosolu ide kanálmi a glukóza do enterocytov sekundárnym aktívnym transportom (Turecký I, s. 31–33 (2.2.1); Turecký I, s. 34–35 (2.2.2)).",
+            "byAnswer": [
+              "Nie – z ER do cytosolu prechádza Ca²⁺ iónovými kanálmi po gradiente.",
+              "Áno – Na⁺ von z bunky prenáša Na⁺/K⁺-ATPáza.",
+              "Áno – K⁺ do bunky prenáša Na⁺/K⁺-ATPáza.",
+              "Nie – glukóza vstupuje do enterocytov sekundárnym aktívnym transportom."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -1849,7 +2911,16 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              0
+            ],
+            "refs": [
+              "Turecký I, s. 26, 28 (2.1)"
+            ],
+            "confidence": "high"
+          }
         },
         "curriculum": {
           "week": 2,
@@ -1865,6 +2936,19 @@
             4,
             5
           ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Nepolárne molekuly (O₂, N₂) a malé polárne molekuly prechádzajú lipidovou dvojvrstvou jednoduchou difúziou bez transportnej bielkoviny (Turecký I, s. 26, 28 (2.1)).",
+            "byAnswer": [
+              "Áno – plyny prechádzajú membránou jednoduchou difúziou.",
+              "Nie – uľahčená difúzia vyžaduje prenášač, plyny ho nepotrebujú.",
+              "Nie – kanály slúžia hlavne pre ióny a vodu.",
+              "Nie – plyny sa prenášajú po gradiente bez energie."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -1890,7 +2974,17 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              2,
+              3
+            ],
+            "refs": [
+              "Turecký I, s. 19, 29, 33"
+            ],
+            "confidence": "high"
+          }
         },
         "curriculum": {
           "week": 2,
@@ -1903,6 +2997,19 @@
           "objectiveRefs": [
             4
           ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Cytosolová koncentrácia Ca²⁺ je veľmi nízka (~100 nmol/l) oproti extracelulárnej tekutine aj ER, ktoré je zásobou Ca²⁺; do cytosolu vstupuje Ca²⁺ kanálmi, Ca²⁺-ATPáza ho z cytosolu odstraňuje (Turecký I, s. 19, 29, 33).",
+            "byAnswer": [
+              "Nie – Ca²⁺-ATPáza prenáša Ca²⁺ z cytosolu.",
+              "Nie – v cytosole je koncentrácia Ca²⁺ nižšia ako mimo bunky.",
+              "Áno – do cytosolu vstupuje Ca²⁺ iónovými kanálmi.",
+              "Áno – ER je zásobou Ca²⁺, koncentrácia je tam vyššia."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -1928,7 +3035,18 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              1,
+              3
+            ],
+            "refs": [
+              "Turecký I, s. 33",
+              "Ďurfinová I, s. 31"
+            ],
+            "confidence": "high"
+          }
         },
         "curriculum": {
           "week": 2,
@@ -1941,6 +3059,19 @@
           "objectiveRefs": [
             4
           ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Ca²⁺-ATPáza hydrolyzuje ATP na ADP a anorganický fosfát (ATP + H₂O → ADP + H₃PO₄) (Turecký I, s. 33; Ďurfinová I, s. 31).",
+            "byAnswer": [
+              "Nie – AMP nevzniká, odštiepi sa jeden fosfát.",
+              "Áno – produktom je ADP.",
+              "Nie – ATP je substrát, nie produkt.",
+              "Áno – produktom je anorganický fosfát."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -1966,7 +3097,17 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              1,
+              2
+            ],
+            "refs": [
+              "Turecký I, s. 35–36 (2.2.3)"
+            ],
+            "confidence": "high"
+          }
         },
         "curriculum": {
           "week": 2,
@@ -1982,6 +3123,19 @@
             2,
             3
           ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Glutatión je tripeptid γ-glutamyl-cysteinyl-glycín (z glutamátu, nie glutamínu); v γ-glutamyltransferázovom systéme slúži na transport aminokyselín do buniek (skupinová translokácia) (Turecký I, s. 35–36 (2.2.3)).",
+            "byAnswer": [
+              "Nie – glutatión je tripeptid.",
+              "Áno – využíva sa na transport aminokyselín do buniek.",
+              "Áno – je súčasťou systému γ-glutamyltransferázy.",
+              "Nie – obsahuje glutamát (γ-glutamyl), nie glutamín."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -2007,7 +3161,18 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              0,
+              2
+            ],
+            "refs": [
+              "Turecký I, s. 33",
+              "Ďurfinová I, s. 31"
+            ],
+            "confidence": "high"
+          }
         },
         "curriculum": {
           "week": 2,
@@ -2020,6 +3185,19 @@
           "objectiveRefs": [
             4
           ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Ca²⁺-ATPáza prenáša Ca²⁺ z cytosolu von – do extracelulárneho priestoru alebo do ER/SR (a mitochondrií); opačným smerom ide Ca²⁺ kanálmi (Turecký I, s. 33; Ďurfinová I, s. 31).",
+            "byAnswer": [
+              "Áno – z cytosolu do ER (SERCA).",
+              "Nie – z ER do cytosolu prechádza Ca²⁺ kanálmi.",
+              "Áno – z cytosolu do extracelulárneho priestoru.",
+              "Nie – do cytosolu vstupuje Ca²⁺ po gradiente kanálmi."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -2045,7 +3223,17 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              1,
+              2
+            ],
+            "refs": [
+              "Turecký I, s. 31–33"
+            ],
+            "confidence": "high"
+          }
         },
         "curriculum": {
           "week": 2,
@@ -2061,6 +3249,19 @@
             4,
             5
           ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Aktívny transport prenáša látky proti koncentračnému gradientu s dodaním energie (ATP alebo gradient iónov), napr. Na⁺ von z bunky Na⁺/K⁺-ATPázou (Turecký I, s. 31–33).",
+            "byAnswer": [
+              "Nie – pohyb v smere gradientu je pasívny transport.",
+              "Áno – aktívny transport ide proti gradientu.",
+              "Áno – Na⁺ sa von z bunky prenáša aktívne (Na⁺/K⁺-ATPáza).",
+              "Nie – transport nosičom bez dodania energie je sprostredkovaná difúzia."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -2087,7 +3288,18 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              1,
+              2,
+              3
+            ],
+            "refs": [
+              "Turecký I, s. 28"
+            ],
+            "confidence": "high"
+          }
         },
         "curriculum": {
           "week": 2,
@@ -2103,6 +3315,19 @@
             4,
             5
           ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Sprostredkovaná difúzia je pasívny transport po koncentračnom gradiente pomocou transportného proteínu bez dodania energie (Turecký I, s. 28).",
+            "byAnswer": [
+              "Nie – nevyžaduje energiu.",
+              "Áno – prebieha po koncentračnom gradiente.",
+              "Áno – vyžaduje transportný proteín (prenášač, kanál, pór).",
+              "Áno – je to forma pasívneho transportu."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -2128,7 +3353,18 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              0,
+              3
+            ],
+            "refs": [
+              "Turecký I, s. 26, 28 (2.1)",
+              "Turecký I, s. 31, 34"
+            ],
+            "confidence": "high"
+          }
         },
         "curriculum": {
           "week": 2,
@@ -2144,6 +3380,19 @@
             4,
             5
           ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "ATP potrebuje aktívny transport (priamo primárny, nepriamo sekundárny cez udržiavanie gradientu) a Ca²⁺-ATPáza; difúzia ani sprostredkovaná difúzia energiu nevyžadujú (Turecký I, s. 26, 28 (2.1); Turecký I, s. 31, 34).",
+            "byAnswer": [
+              "Áno – aktívny transport vyžaduje energiu ATP (priamo alebo nepriamo).",
+              "Nie – sprostredkovaná difúzia je pasívna.",
+              "Nie – difúzia je pasívna.",
+              "Áno – Ca²⁺-ATPáza hydrolyzuje ATP."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -2168,7 +3417,16 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              3
+            ],
+            "refs": [
+              "Turecký I, s. 35–36 (2.2.3)"
+            ],
+            "confidence": "high"
+          }
         },
         "curriculum": {
           "week": 2,
@@ -2184,6 +3442,19 @@
             2,
             3
           ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "γ-glutamyltransferáza zabezpečuje transport aminokyselín do buniek skupinovou translokáciou – aminokyselina sa počas prenosu viaže na γ-glutamyl z glutatiónu (Turecký I, s. 35–36 (2.2.3)).",
+            "byAnswer": [
+              "Nie – nejde o pumpu hydrolyzujúcu ATP.",
+              "Nie – nevyužíva gradient iónov.",
+              "Nie – aminokyselina sa počas transportu chemicky modifikuje, nejde o difúziu.",
+              "Áno – ide o skupinovú translokáciu."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -2210,7 +3481,18 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              0,
+              1,
+              2
+            ],
+            "refs": [
+              "Turecký I, s. 26, 28, 30"
+            ],
+            "confidence": "high"
+          }
         },
         "curriculum": {
           "week": 2,
@@ -2226,6 +3508,19 @@
             4,
             5
           ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Sprostredkovanou difúziou cez glukózové transportéry GLUT vstupuje glukóza z krvi do buniek po koncentračnom gradiente pomocou nosičovej bielkoviny bez spotreby ATP (Turecký I, s. 26, 28, 30).",
+            "byAnswer": [
+              "Áno – glukóza vstupuje z krvi do buniek cez GLUT.",
+              "Áno – transport ide z vyššej na nižšiu koncentráciu.",
+              "Áno – vyžaduje nosičovú bielkovinu.",
+              "Nie – ATP sa nespotrebúva."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -2250,7 +3545,16 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              0
+            ],
+            "refs": [
+              "Turecký I, s. 32–33"
+            ],
+            "confidence": "high"
+          }
         },
         "curriculum": {
           "week": 2,
@@ -2266,6 +3570,19 @@
             4,
             5
           ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Na⁺/K⁺-ATPáza prenáša 3 Na⁺ von z bunky a 2 K⁺ do bunky (Turecký I, s. 32–33).",
+            "byAnswer": [
+              "Áno – Na⁺ prenáša von z bunky.",
+              "Nie – K⁺ prenáša do bunky.",
+              "Nie – Na⁺ prenáša von, nie dnu.",
+              "Nie – ióny prenáša opačnými smermi (antiport)."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -2290,7 +3607,17 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              1
+            ],
+            "refs": [
+              "Turecký I, s. 29, 31, 34"
+            ],
+            "confidence": "high",
+            "crossCheck": "Kľúč zo zozbieraných Moodle testov sa líši pri možnosti c."
+          }
         },
         "curriculum": {
           "week": 2,
@@ -2306,6 +3633,19 @@
             4,
             5
           ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Aktívny transport prenáša látky proti koncentračnému gradientu s dodaním energie; Na⁺ vstupuje do buniek po svojom gradiente (kanály, kotransport), teda pasívne (Turecký I, s. 29, 31, 34). Kľúč zo zozbieraných Moodle testov sa líši pri možnosti c.",
+            "byAnswer": [
+              "Nie – pohyb v smere gradientu je pasívny transport.",
+              "Áno – aktívny transport ide proti gradientu.",
+              "Nie – Na⁺ vstupuje do buniek po gradiente (kanály, SGLT), aktívne sa prenáša von.",
+              "Nie – nosič bez dodania energie zodpovedá sprostredkovanej difúzii."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -2331,7 +3671,17 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              2,
+              3
+            ],
+            "refs": [
+              "Turecký I, s. 26, 28 (2.1)"
+            ],
+            "confidence": "high"
+          }
         },
         "curriculum": {
           "week": 2,
@@ -2347,6 +3697,19 @@
             4,
             5
           ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Difúzia vyžaduje priepustnosť membrány pre danú látku a koncentračný gradient; nepotrebuje ATP ani nosičový proteín (Turecký I, s. 26, 28 (2.1)).",
+            "byAnswer": [
+              "Nie – difúzia nevyžaduje energiu.",
+              "Nie – pri difúzii sa bielkoviny membrány nezúčastňujú.",
+              "Áno – membrána musí byť pre látku priepustná.",
+              "Áno – hnacou silou je koncentračný gradient."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -2371,7 +3734,16 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              3
+            ],
+            "refs": [
+              "Turecký I, s. 28"
+            ],
+            "confidence": "high"
+          }
         },
         "curriculum": {
           "week": 2,
@@ -2387,6 +3759,19 @@
             4,
             5
           ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Jednoduchá aj sprostredkovaná difúzia idú po gradiente bez energie; sprostredkovaná difúzia navyše vyžaduje transportný proteín (Turecký I, s. 28).",
+            "byAnswer": [
+              "Nie – obe formy vyžadujú koncentračný gradient.",
+              "Nie – ani sprostredkovaná difúzia nevyžaduje ATP.",
+              "Nie – sprostredkovaná difúzia je pasívny transport.",
+              "Áno – vyžaduje transportný proteín."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -2412,7 +3797,17 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              0,
+              2
+            ],
+            "refs": [
+              "Turecký I, s. 26, 28, 31"
+            ],
+            "confidence": "high"
+          }
         },
         "curriculum": {
           "week": 2,
@@ -2428,6 +3823,19 @@
             4,
             5
           ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Po koncentračnom gradiente (z vyššej na nižšiu koncentráciu) prenášajú látky pasívne mechanizmy – jednoduchá a sprostredkovaná difúzia; aktívny transport (primárny aj sekundárny) prenáša látku proti gradientu (Turecký I, s. 26, 28, 31).",
+            "byAnswer": [
+              "Áno – jednoduchá difúzia ide po gradiente.",
+              "Nie – primárny aktívny transport ide proti gradientu.",
+              "Áno – sprostredkovaná difúzia ide po gradiente.",
+              "Nie – sekundárny aktívny transport prenáša látku proti jej gradientu."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -2454,7 +3862,18 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              0,
+              1,
+              2
+            ],
+            "refs": [
+              "Turecký I, s. 35–36 (2.2.3)"
+            ],
+            "confidence": "high"
+          }
         },
         "curriculum": {
           "week": 2,
@@ -2470,6 +3889,19 @@
             2,
             3
           ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Glutatión je tripeptid γ-glutamyl-cysteinyl-glycín (glutamát, cysteín, glycín), potrebný pre transport aminokyselín do buniek v systéme γ-glutamyltransferázy (Turecký I, s. 35–36 (2.2.3)).",
+            "byAnswer": [
+              "Áno – je to tripeptid.",
+              "Áno – je potrebný pre transport aminokyselín do buniek.",
+              "Áno – je súčasťou systému γ-glutamyltransferázy.",
+              "Nie – obsahuje glutamát, nie glutamín."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -2496,7 +3928,19 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              1,
+              2,
+              3
+            ],
+            "refs": [
+              "Turecký I, s. 31–33 (2.2.1)",
+              "Turecký I, s. 34–35 (2.2.2)"
+            ],
+            "confidence": "high"
+          }
         },
         "curriculum": {
           "week": 2,
@@ -2512,6 +3956,19 @@
             4,
             5
           ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Primárny aktívny transport prenáša látky proti gradientu priamo za spotreby ATP, napr. Na⁺ von z bunky; glukóza vstupuje do buniek pasívne (GLUT) alebo sekundárnym aktívnym transportom (SGLT) (Turecký I, s. 31–33 (2.2.1); Turecký I, s. 34–35 (2.2.2)).",
+            "byAnswer": [
+              "Nie – glukóza vstupuje do buniek cez GLUT (sprostredkovaná difúzia) alebo SGLT (sekundárny aktívny transport).",
+              "Áno – Na⁺/K⁺-ATPáza prenáša Na⁺ von z bunky.",
+              "Áno – energiu dodáva hydrolýza ATP.",
+              "Áno – transportuje proti koncentračnému gradientu."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -2537,7 +3994,17 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              2,
+              3
+            ],
+            "refs": [
+              "Turecký I, s. 28"
+            ],
+            "confidence": "high"
+          }
         },
         "curriculum": {
           "week": 2,
@@ -2553,6 +4020,19 @@
             4,
             5
           ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Sprostredkovaná difúzia je pasívny transport po koncentračnom gradiente pomocou transportného proteínu bez dodania energie (Turecký I, s. 28).",
+            "byAnswer": [
+              "Nie – nevyžaduje donor energie.",
+              "Nie – ide po koncentračnom gradiente.",
+              "Áno – vyžaduje transportný proteín.",
+              "Áno – je to forma pasívneho transportu."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -2577,7 +4057,17 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              1
+            ],
+            "refs": [
+              "Turecký I, s. 31",
+              "Ďurfinová I, s. 31"
+            ],
+            "confidence": "high"
+          }
         },
         "curriculum": {
           "week": 2,
@@ -2590,6 +4080,19 @@
           "objectiveRefs": [
             4
           ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Pre väzbu ATP ako substrátu do aktívneho centra ATPázy sú potrebné ióny Mg²⁺; aktivátorom Ca²⁺-ATPázy sú ióny Ca²⁺ (Turecký I, s. 31; Ďurfinová I, s. 31).",
+            "byAnswer": [
+              "Nie – substrátom je ATP (v komplexe s Mg²⁺), nie samotný Mg²⁺.",
+              "Áno – aktívne centrum viaže ATP ako komplex s Mg²⁺.",
+              "Nie – aktivátorom enzýmu sú ióny Ca²⁺.",
+              "Nie – bez Mg²⁺ enzým ATP nenaviaže."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -2617,7 +4120,20 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "refs": [
+              "Turecký I, s. 34–35 (2.2.2)"
+            ],
+            "confidence": "medium",
+            "reviewNote": "Možnosť b platí len nepriamo (ATP na udržanie gradientu, Turecký I, s. 34); v otázke 1 b je rovnaká myšlienka hodnotená opačne („nevyžaduje ATP“ = nesprávne), kľúče sú teda konzistentné."
+          }
         },
         "curriculum": {
           "week": 2,
@@ -2633,6 +4149,19 @@
             4,
             5
           ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Sekundárny aktívny transport využíva gradient iónov, ktorý udržiava ATPáza (napr. Na⁺/K⁺-ATPáza) za spotreby ATP; potrebuje kotransportér pre ión aj prenášanú látku (Turecký I, s. 34–35 (2.2.2)). Poznámka: Možnosť b platí len nepriamo (ATP na udržanie gradientu, Turecký I, s. 34); v otázke 1 b je rovnaká myšlienka hodnotená opačne („nevyžaduje ATP“ = nesprávne), kľúče sú teda konzistentné.",
+            "byAnswer": [
+              "Áno – zdrojom energie je gradient iónov.",
+              "Áno – nepriamo: ATP sa spotrebúva na udržiavanie gradientu iónov.",
+              "Áno – kotransportér (napr. SGLT) viaže ión aj prenášanú látku.",
+              "Áno – gradient obnovuje ATPáza (napr. Na⁺/K⁺-ATPáza)."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -2657,7 +4186,16 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              2
+            ],
+            "refs": [
+              "Ďurfinová I, s. 31 (4.2.1)"
+            ],
+            "confidence": "high"
+          }
         },
         "curriculum": {
           "week": 2,
@@ -2670,6 +4208,19 @@
           "objectiveRefs": [
             4
           ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Pri stanovení aktivity Ca²⁺-ATPázy slúži suspenzia membrán erytrocytov ako zdroj enzýmu; substrátom je ATP a aktivátorom Ca²⁺ (Ďurfinová I, s. 31).",
+            "byAnswer": [
+              "Nie – substrátom je ATP.",
+              "Nie – tlmivým systémom je Tris-HCl.",
+              "Áno – membrány erytrocytov obsahujú Ca²⁺-ATPázu.",
+              "Nie – aktivátorom sú ióny Ca²⁺."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -2694,7 +4245,16 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              0
+            ],
+            "refs": [
+              "Turecký I, s. 26, 28 (2.1)"
+            ],
+            "confidence": "high"
+          }
         },
         "curriculum": {
           "week": 2,
@@ -2710,6 +4270,19 @@
             4,
             5
           ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Pri difúzii prechádzajú látky z vyššej na nižšiu koncentráciu bez dodania energie; je to pasívny transport (Turecký I, s. 26, 28 (2.1)).",
+            "byAnswer": [
+              "Áno – difúzia ide z vyššej na nižšiu koncentráciu.",
+              "Nie – proti gradientu ide iba aktívny transport.",
+              "Nie – difúzia nevyžaduje energiu.",
+              "Nie – difúzia je pasívny transport."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -2736,7 +4309,19 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              0,
+              2,
+              3
+            ],
+            "refs": [
+              "Turecký I, s. 33",
+              "Ďurfinová I, s. 30–31 (4.1, 4.2.1)"
+            ],
+            "confidence": "high"
+          }
         },
         "curriculum": {
           "week": 2,
@@ -2749,6 +4334,19 @@
           "objectiveRefs": [
             4
           ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Ca²⁺-ATPáza hydrolyzuje ATP a prenáša Ca²⁺ z cytosolu von z bunky alebo do ER/SR; je prítomná aj v erytrocytoch (Turecký I, s. 33; Ďurfinová I, s. 30–31 (4.1, 4.2.1)).",
+            "byAnswer": [
+              "Áno – katalyzuje hydrolýzu ATP.",
+              "Nie – Ca²⁺ prenáša z bunky von (alebo do ER), nie do bunky.",
+              "Áno – je prítomná aj v membránach erytrocytov.",
+              "Áno – v kostrovom svale prenáša Ca²⁺ do sarkoplazmatického retikula."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -2773,7 +4371,16 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              0
+            ],
+            "refs": [
+              "Turecký I, s. 26, 28 (2.1)"
+            ],
+            "confidence": "high"
+          }
         },
         "curriculum": {
           "week": 2,
@@ -2789,6 +4396,19 @@
             4,
             5
           ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Malé nepolárne molekuly prechádzajú membránou difúziou cez lipidovú dvojvrstvu bez transportného proteínu (Turecký I, s. 26, 28 (2.1)).",
+            "byAnswer": [
+              "Áno – prechádzajú jednoduchou difúziou.",
+              "Nie – uľahčená difúzia vyžaduje prenášač.",
+              "Nie – transportný proteín nepotrebujú.",
+              "Nie – prechádzajú po gradiente bez energie."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -2813,7 +4433,16 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              2
+            ],
+            "refs": [
+              "Turecký I, s. 36–37 (2.3)"
+            ],
+            "confidence": "high"
+          }
         },
         "curriculum": {
           "week": 2,
@@ -2826,6 +4455,19 @@
           "objectiveRefs": [
             6
           ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Exocytózou sa sekrečné bielkoviny vo vezikulách z Golgiho aparátu uvoľňujú von z bunky; transport do bunky je endocytóza (Turecký I, s. 36–37).",
+            "byAnswer": [
+              "Nie – do bunky sa makromolekuly dostávajú endocytózou.",
+              "Nie – ióny sa prenášajú kanálmi a pumpami.",
+              "Áno – exocytózou sa bielkoviny vylučujú von z bunky.",
+              "Nie – exocytóza je transport makromolekúl cez membránu."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -2839,7 +4481,6 @@
         "correct": [
           0,
           1,
-          2,
           3
         ],
         "source": {
@@ -2853,7 +4494,22 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "refs": [
+              "Turecký I, s. 38 (2.4.1)",
+              "Turecký I, s. 105"
+            ],
+            "confidence": "medium",
+            "reviewNote": "Zmena kľúča pri c: učebnica uvádza, že glycerol-3-fosfát sa glycerol-3-fosfátdehydrogenázou mení na DHAP, ktorý vstupuje do glukoneogenézy (Turecký I, s. 105). Ak autor myslel výlučne smer DHAP → glycerolfosfát (odber DHAP z glukoneogenézy), mohol c považovať za správnu – overiť u vyučujúceho.",
+            "crossCheck": "Kľúč v balíku kartičiek Anki sa líši pri možnosti c."
+          }
         },
         "curriculum": {
           "week": 2,
@@ -2868,6 +4524,19 @@
           "objectiveRefs": [
             7
           ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Glycerol-3-fosfátdehydrogenáza katalyzuje vratnú premenu DHAP ⇌ glycerol-3-fosfát; v smere k DHAP zapája glycerol do glukoneogenézy a v cytosole je súčasťou glycerolfosfátového člnku pre redukované ekvivalenty z glykolýzy (Turecký I, s. 38, 105). Poznámka: Zmena kľúča pri c: učebnica uvádza, že glycerol-3-fosfát sa glycerol-3-fosfátdehydrogenázou mení na DHAP, ktorý vstupuje do glukoneogenézy (Turecký I, s. 105). Ak autor myslel výlučne smer DHAP → glycerolfosfát (odber DHAP z glukoneogenézy), mohol c považovať za správnu – overiť u vyučujúceho. Kľúč v balíku kartičiek Anki sa líši pri možnosti c.",
+            "byAnswer": [
+              "Áno – reakcia je vratná.",
+              "Áno – katalyzuje ju glycerol-3-fosfátdehydrogenáza.",
+              "Nie – opačným smerom (glycerol-3-fosfát → DHAP) sa glycerol zapája do glukoneogenézy.",
+              "Áno – je súčasťou glycerolfosfátového člnku prenosu vodíkov z NADH do mitochondrie."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -2889,7 +4558,17 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              2
+            ],
+            "refs": [
+              "Turecký I, s. 28"
+            ],
+            "confidence": "high",
+            "crossCheck": "Kľúč v balíku kartičiek Anki sa líši pri možnosti d."
+          }
         },
         "detectedCorrect": [
           2,
@@ -2930,6 +4609,19 @@
             }
           ],
           "note": "Pôvodné detectedCorrect a reviewReasons sú história extrakcie. Platný kľúč je correct."
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Pri osmóze prechádza rozpúšťadlo (voda) cez polopriepustnú membránu do prostredia s vyššou koncentráciou rozpustených látok (vyšším osmotickým tlakom) (Turecký I, s. 28). Kľúč v balíku kartičiek Anki sa líši pri možnosti d.",
+            "byAnswer": [
+              "Nie – pri osmóze sa presúva rozpúšťadlo, nie rozpustená látka.",
+              "Nie – polopriepustná membrána rozpustenú látku neprepúšťa.",
+              "Áno – voda prechádza na miesto s vyššou koncentráciou rozpustenej látky.",
+              "Nie – koncentrácie sa vyrovnávajú presunom rozpúšťadla."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -2951,7 +4643,16 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              0
+            ],
+            "refs": [
+              "Turecký I, s. 19, 29, 33"
+            ],
+            "confidence": "high"
+          }
         },
         "detectedCorrect": [],
         "correct": [
@@ -2990,6 +4691,19 @@
             }
           ],
           "note": "Pôvodné detectedCorrect a reviewReasons sú história extrakcie. Platný kľúč je correct."
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Ca²⁺-ATPáza (SERCA) sarkoplazmatického retikula vracia Ca²⁺ z cytosolu do SR, čím ukončí kontrakciu; uvoľnenie Ca²⁺ zo SR do cytosolu zabezpečujú kanály (Turecký I, s. 19, 29, 33).",
+            "byAnswer": [
+              "Áno – prenáša Ca²⁺ z cytosolu do sarkoplazmatického retikula.",
+              "Nie – zo SR do cytosolu sa Ca²⁺ uvoľňuje napäťovo riadenými kanálmi.",
+              "Nie – Ca²⁺-ATPáza prenáša Ca²⁺ z cytosolu, nie do cytosolu.",
+              "Nie – do cytosolu z vonkajšieho prostredia vstupuje Ca²⁺ kanálmi."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -3011,7 +4725,16 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              0
+            ],
+            "refs": [
+              "Turecký I, s. 19, 29, 33"
+            ],
+            "confidence": "high"
+          }
         },
         "detectedCorrect": [],
         "correct": [
@@ -3050,6 +4773,19 @@
             }
           ],
           "note": "Pôvodné detectedCorrect a reviewReasons sú história extrakcie. Platný kľúč je correct."
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Ca²⁺-ATPáza (SERCA) sarkoplazmatického retikula vracia Ca²⁺ z cytosolu do SR, čím ukončí kontrakciu; uvoľnenie Ca²⁺ zo SR do cytosolu zabezpečujú kanály (Turecký I, s. 19, 29, 33).",
+            "byAnswer": [
+              "Áno – prenáša Ca²⁺ z cytosolu do sarkoplazmatického retikula.",
+              "Nie – zo SR do cytosolu sa Ca²⁺ uvoľňuje napäťovo riadenými kanálmi.",
+              "Nie – Ca²⁺-ATPáza prenáša Ca²⁺ z cytosolu, nie do cytosolu.",
+              "Nie – do cytosolu z vonkajšieho prostredia vstupuje Ca²⁺ kanálmi."
+            ],
+            "sources": []
+          }
         }
       }
     ]

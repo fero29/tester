@@ -34,7 +34,19 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              0,
+              2,
+              3
+            ],
+            "refs": [
+              "Turecký I, s. 47 (3.5.1)",
+              "Ďurfinová I, s. 25"
+            ],
+            "confidence": "high"
+          }
         },
         "curriculum": {
           "week": 1,
@@ -47,6 +59,19 @@
           "objectiveRefs": [
             4
           ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Tioesterová väzba vzniká naviazaním acylu na –SH skupinu koenzýmu A: acetyl-CoA, acyl-CoA a sukcinyl-CoA; voľný HS-CoA tioester neobsahuje (Turecký I, s. 47; Ďurfinová I, s. 25).",
+            "byAnswer": [
+              "Áno – acetyl-CoA je typická zlúčenina s tioesterovou väzbou.",
+              "Nie – HS-CoA má voľnú –SH skupinu bez naviazaného acylu.",
+              "Áno – acyl-CoA (aktivovaná VKK) obsahuje tioesterovú väzbu.",
+              "Áno – sukcinyl-CoA z citrátového cyklu obsahuje tioesterovú väzbu."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -71,7 +96,16 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              1
+            ],
+            "refs": [
+              "Turecký I, s. 47 (3.5.1)"
+            ],
+            "confidence": "high"
+          }
         },
         "curriculum": {
           "week": 1,
@@ -84,6 +118,19 @@
           "objectiveRefs": [
             4
           ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Tioesterová väzba vzniká väzbou acylového zvyšku na síru –SH skupiny (napr. koenzýmu A) (Turecký I, s. 47).",
+            "byAnswer": [
+              "Nie – acyl naviazaný na fosfát tvorí acylfosfátovú väzbu.",
+              "Áno – acyl naviazaný na síru –SH skupiny tvorí tioester.",
+              "Nie – v tioesterovej väzbe nie je kyselina fosforečná.",
+              "Nie – kyselina sírová s –OH skupinou tvorí sulfátový ester, nie tioester."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -108,7 +155,17 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              2
+            ],
+            "refs": [
+              "Turecký I, s. 47"
+            ],
+            "confidence": "medium",
+            "reviewNote": "Možnosť a: ATP sa spotrebúva pri aktivácii aminokyselín na aminoacyladenylát (Turecký I, s. 47), teda aj ATP je donorom energie pre proteosyntézu. Kľúč ponechaný podľa výslovného tvrdenia učebnice o GTP."
+          }
         },
         "curriculum": {
           "week": 1,
@@ -121,6 +178,19 @@
           "objectiveRefs": [
             4
           ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Učebnica uvádza GTP ako donor energie pri syntéze bielkovín (a pri glukoneogenéze), UTP pri metabolizme cukrov a CTP pri zložených lipidoch (Turecký I, s. 47). Poznámka: Možnosť a: ATP sa spotrebúva pri aktivácii aminokyselín na aminoacyladenylát (Turecký I, s. 47), teda aj ATP je donorom energie pre proteosyntézu. Kľúč ponechaný podľa výslovného tvrdenia učebnice o GTP.",
+            "byAnswer": [
+              "Nie – učebnica ako donor energie proteosyntézy uvádza GTP; ATP sa spotrebuje pri aktivácii aminokyselín.",
+              "Nie – UTP sa využíva v metabolizme cukrov.",
+              "Áno – GTP je donorom energie pri syntéze bielkovín.",
+              "Nie – CTP sa využíva pri metabolizme zložených lipidov."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -145,7 +215,17 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              0
+            ],
+            "refs": [
+              "Turecký I, s. 46–47",
+              "Ďurfinová I, s. 25–26"
+            ],
+            "confidence": "high"
+          }
         },
         "curriculum": {
           "week": 1,
@@ -158,6 +238,19 @@
           "objectiveRefs": [
             4
           ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "1,3-bisfosfoglycerát má jednu makroergickú acylfosfátovú väzbu na C1; fosfát na C3 je viazaný nemakroergickou fosfoesterovou väzbou (Turecký I, s. 46–47; Ďurfinová I, s. 25–26).",
+            "byAnswer": [
+              "Áno – makroergická je iba acylfosfátová väzba na C1.",
+              "Nie – fosfát na C3 je viazaný fosfoesterovo, nie makroergicky.",
+              "Nie – molekula má len dva fosfáty a iba jeden je makroergický.",
+              "Nie – acylfosfátová väzba na C1 je makroergická."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -182,7 +275,16 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              1
+            ],
+            "refs": [
+              "Ďurfinová I, s. 27–28 (3.1.2)"
+            ],
+            "confidence": "high"
+          }
         },
         "curriculum": {
           "week": 1,
@@ -195,6 +297,19 @@
           "objectiveRefs": [
             4
           ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Kreatínkináza pri svalovej práci prenáša fosfát z kreatínfosfátu na ADP za vzniku ATP; v pokoji naopak fosforyluje kreatín pomocou ATP (Ďurfinová I, s. 27–28 (3.1.2)).",
+            "byAnswer": [
+              "Nie – kreatínfosfát reaguje s ADP, nie s ATP.",
+              "Áno – kreatínfosfát + ADP → kreatín + ATP.",
+              "Nie – enzým potrebuje aj akceptor fosfátu (ADP).",
+              "Nie – kreatín reaguje s ATP, nie s ADP."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -220,7 +335,17 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              1,
+              3
+            ],
+            "refs": [
+              "Ďurfinová I, s. 27–28 (3.1.2)"
+            ],
+            "confidence": "high"
+          }
         },
         "curriculum": {
           "week": 1,
@@ -233,6 +358,19 @@
           "objectiveRefs": [
             4
           ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Substrátmi kreatínkinázy sú kreatínfosfát a ADP (pri regenerácii ATP), resp. kreatín a ATP v opačnom smere (Ďurfinová I, s. 27–28 (3.1.2)).",
+            "byAnswer": [
+              "Nie – kreatinín je neenzýmovo vznikajúci odpadový produkt.",
+              "Áno – kreatínfosfát je donorom fosfátu.",
+              "Nie – AMP nie je substrátom kreatínkinázy (vzniká v myokinázovej reakcii).",
+              "Áno – ADP je akceptorom fosfátu z kreatínfosfátu."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -257,7 +395,18 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              3
+            ],
+            "refs": [
+              "Turecký I, s. 16–17, 20",
+              "Turecký I, s. 149, 156 (6.2.2.6)"
+            ],
+            "confidence": "medium",
+            "reviewNote": "Možnosť a: v hladkom ER prebieha predlžovanie reťazca VKK (elongácia, Turecký I, s. 149, 154); ak autor myslel aj elongáciu, mohla by byť správna. Ponechaný kľúč (syntéza de novo je cytosolová)."
+          }
         },
         "curriculum": {
           "week": 1,
@@ -270,6 +419,19 @@
           "objectiveRefs": [
             1
           ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "V hladkom ER prebieha desaturácia VKK (stearoyl-CoA → oleyl-CoA), predlžovanie reťazca, syntéza TAG, fosfolipidov a detoxikácie; syntéza VKK de novo a glykolýza sú v cytosole, proteosyntéza na ribozómoch drsného ER a v cytosole (Turecký I, s. 16–17, 20, 156). Poznámka: Možnosť a: v hladkom ER prebieha predlžovanie reťazca VKK (elongácia, Turecký I, s. 149, 154); ak autor myslel aj elongáciu, mohla by byť správna. Ponechaný kľúč (syntéza de novo je cytosolová).",
+            "byAnswer": [
+              "Nie – syntéza VKK (syntáza VKK) prebieha v cytosole.",
+              "Nie – proteosyntéza prebieha na ribozómoch (voľných alebo na drsnom ER).",
+              "Nie – glykolýza prebieha v cytosole.",
+              "Áno – desaturázový systém VKK je v hladkom ER."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -296,7 +458,18 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              0,
+              2,
+              3
+            ],
+            "refs": [
+              "Turecký I, s. 48–49 (3.6.2, 3.6.3)"
+            ],
+            "confidence": "high"
+          }
         },
         "curriculum": {
           "week": 1,
@@ -310,6 +483,19 @@
             2,
             3
           ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "H₂O₂ vzniká pôsobením aeróbnych dehydrogenáz (napr. oxidázy D-aminokyselín); kataláza jednu molekulu H₂O₂ oxiduje na O₂ a druhú redukuje na vodu, peroxidáza H₂O₂ redukuje na vodu (Turecký I, s. 48–49).",
+            "byAnswer": [
+              "Áno – aeróbne dehydrogenázy prenášajú vodíky na O₂ za vzniku H₂O₂.",
+              "Nie – vznik O₂ z H₂O₂ je oxidácia, nie redukcia.",
+              "Áno – kataláza druhú molekulu H₂O₂ redukuje na vodu.",
+              "Áno – pri peroxidáze je H₂O₂ akceptorom elektrónov a redukuje sa na vodu."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -334,7 +520,16 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              1
+            ],
+            "refs": [
+              "Turecký I, s. 50, 56, 58–61"
+            ],
+            "confidence": "high"
+          }
         },
         "curriculum": {
           "week": 1,
@@ -348,6 +543,19 @@
             2,
             3
           ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "NADH je donorom vodíkov (elektrónov) pre komplex I dýchacieho reťazca; podľa učebnice jeho oxidácia prenesie 10 protónov do medzimembránového priestoru a umožní 2,5 ATP (Turecký I, s. 56, 60–61).",
+            "byAnswer": [
+              "Nie – monooxygenázy potrebujú donor vodíka, typicky NADPH alebo tetrahydrobiopterín.",
+              "Áno – NADH odovzdáva vodíky komplexu I dýchacieho reťazca.",
+              "Nie – podľa učebnice 2,5 ATP (staršia konvencia uvádzala 3 ATP).",
+              "Nie – protóny sa prenášajú z matrix do medzimembránového priestoru (podľa novších pohľadov 10, podľa Mitchella 6)."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -374,7 +582,19 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              0,
+              1,
+              2
+            ],
+            "refs": [
+              "Ďurfinová I, s. 27–28 (3.1.2)"
+            ],
+            "confidence": "low",
+            "reviewNote": "Možnosť a: kreatínkináza je kináza (prenos fosfátu na ADP), nie hydroláza; učebnica opisuje prenos, nie hydrolýzu. Ponechaný kľúč autora (štiepenie kreatínfosfátu), overiť u vyučujúceho."
+          }
         },
         "curriculum": {
           "week": 1,
@@ -387,6 +607,19 @@
           "objectiveRefs": [
             4
           ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Kreatínkináza pri svalovej práci prenáša fosfát z kreatínfosfátu na ADP, čím regeneruje ATP a vytvára novú difosfátovú väzbu; kreatinín vzniká neenzýmovo (Ďurfinová I, s. 27–28 (3.1.2)). ⚠ Na overenie u vyučujúceho: Možnosť a: kreatínkináza je kináza (prenos fosfátu na ADP), nie hydroláza; učebnica opisuje prenos, nie hydrolýzu. Ponechaný kľúč autora (štiepenie kreatínfosfátu), overiť u vyučujúceho.",
+            "byAnswer": [
+              "Áno – podľa kľúča: kreatínkináza štiepi makroergickú väzbu kreatínfosfátu (fosfát však prenáša na ADP, nejde o hydrolýzu vodou).",
+              "Áno – prenosom fosfátu na ADP sa regeneruje ATP.",
+              "Áno – vzniká difosfátová (fosfoanhydridová) väzba ATP.",
+              "Nie – kreatinín vzniká spontánnou neenzýmovou cyklizáciou."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -411,7 +644,16 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              2
+            ],
+            "refs": [
+              "Ďurfinová I, s. 27 (3.1.2)"
+            ],
+            "confidence": "high"
+          }
         },
         "curriculum": {
           "week": 1,
@@ -424,6 +666,19 @@
           "objectiveRefs": [
             4
           ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "V pokojovom stave je pomer ATP : ADP vo svalovej bunke približne 10 : 1 (Ďurfinová I, s. 27).",
+            "byAnswer": [
+              "Nie – v pokoji výrazne prevažuje ATP.",
+              "Nie – je to obrátený pomer.",
+              "Áno – pomer ATP : ADP je približne 10 : 1.",
+              "Nie – prevaha ATP je väčšia, približne desaťnásobná."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -449,7 +704,18 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              1,
+              2
+            ],
+            "refs": [
+              "Turecký I, s. 46–47",
+              "Ďurfinová I, s. 27"
+            ],
+            "confidence": "high"
+          }
         },
         "curriculum": {
           "week": 1,
@@ -462,6 +728,19 @@
           "objectiveRefs": [
             4
           ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "GTP obsahuje dve difosfátové makroergické väzby; je donorom energie pri proteosyntéze a glukoneogenéze. Priamym zdrojom energie pre svalovú prácu je ATP (Turecký I, s. 46–47; Ďurfinová I, s. 27).",
+            "byAnswer": [
+              "Nie – guanidínfosfátovú väzbu má kreatínfosfát; guanozín nie je guanidín.",
+              "Áno – GTP obsahuje difosfátové (fosfoanhydridové) väzby.",
+              "Áno – GTP je donorom energie pri glukoneogenéze.",
+              "Nie – priamym donorom energie pre svalovú kontrakciu je ATP."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -486,7 +765,17 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              1
+            ],
+            "refs": [
+              "Turecký I, s. 18",
+              "Turecký I, s. 71"
+            ],
+            "confidence": "high"
+          }
         },
         "curriculum": {
           "week": 1,
@@ -499,6 +788,19 @@
           "objectiveRefs": [
             1
           ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Enzýmy citrátového (Krebsovho) cyklu sú v matrix mitochondrie; sukcinátdehydrogenáza je pevne viazaná na vnútornú membránu (Turecký I, s. 18, 71).",
+            "byAnswer": [
+              "Nie – vonkajšia membrána obsahuje napr. enzýmy elongácie VKK.",
+              "Áno – enzýmy citrátového cyklu sú v matrix.",
+              "Nie – v medzimembránovom priestore sú napr. adenylátkináza a kreatínkináza.",
+              "Nie – v cytosole prebieha glykolýza, nie citrátový cyklus."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -523,7 +825,17 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              1
+            ],
+            "refs": [
+              "Turecký I, s. 49",
+              "Ďurfinová I, s. 13"
+            ],
+            "confidence": "high"
+          }
         },
         "curriculum": {
           "week": 1,
@@ -538,6 +850,19 @@
           "objectiveRefs": [
             6
           ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Laktátdehydrogenáza redukuje pyruvát na laktát za súčasnej oxidácie NADH + H⁺ na NAD⁺ (Turecký I, s. 49; Ďurfinová I, s. 13).",
+            "byAnswer": [
+              "Nie – pyruvát vzniká v opačnom smere, keď sa NAD⁺ redukuje.",
+              "Áno – oxidáciou NADH sa pyruvát redukuje na laktát.",
+              "Nie – citrát vzniká v citrátovom cykle (citrátsyntáza).",
+              "Nie – acetyl-CoA vzniká pyruvátdehydrogenázovým komplexom."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -564,7 +889,20 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              1,
+              2,
+              3
+            ],
+            "refs": [
+              "Turecký I, s. 46",
+              "Ďurfinová I, s. 25"
+            ],
+            "confidence": "medium",
+            "reviewNote": "N-glykozidová väzba v nukleotidoch je hodnotená podľa všeobecnej znalosti; učebnica ju v kapitole 3 výslovne neuvádza."
+          }
         },
         "curriculum": {
           "week": 1,
@@ -577,6 +915,19 @@
           "objectiveRefs": [
             4
           ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "V GDP je guanín viazaný na ribózu N-glykozidovou väzbou, prvý fosfát na ribózu fosfoesterovou a druhý fosfát fosfoanhydridovou (difosfátovou) väzbou (Turecký I, s. 46; Ďurfinová I, s. 25). Poznámka: N-glykozidová väzba v nukleotidoch je hodnotená podľa všeobecnej znalosti; učebnica ju v kapitole 3 výslovne neuvádza.",
+            "byAnswer": [
+              "Nie – guanidínfosfátová väzba je v kreatínfosfáte, nie v nukleotidoch.",
+              "Áno – báza je na ribózu viazaná N-glykozidovou väzbou.",
+              "Áno – fosfát je na ribózu viazaný fosfoesterovou väzbou.",
+              "Áno – medzi dvoma fosfátmi je fosfoanhydridová väzba."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -601,7 +952,17 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              3
+            ],
+            "refs": [
+              "Turecký I, s. 47",
+              "Ďurfinová I, s. 25"
+            ],
+            "confidence": "high"
+          }
         },
         "curriculum": {
           "week": 1,
@@ -614,6 +975,19 @@
           "objectiveRefs": [
             4
           ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Acylfosfátová väzba je v 1,3-bisfosfoglyceráte (na C1); 3-fosfoglycerát, 2,3-bisfosfoglycerát a glyceraldehyd-3-fosfát majú iba fosfoesterové väzby (Turecký I, s. 47; Ďurfinová I, s. 25).",
+            "byAnswer": [
+              "Nie – 3-fosfoglycerát má len fosfoesterovú väzbu.",
+              "Nie – 2,3-bisfosfoglycerát má dva fosfoestery.",
+              "Nie – glyceraldehyd-3-fosfát má fosfoesterovú väzbu.",
+              "Áno – 1,3-bisfosfoglycerát má acylfosfátovú väzbu na C1."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -639,7 +1013,17 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              1,
+              3
+            ],
+            "refs": [
+              "Ďurfinová I, s. 27–28 (3.1.2)"
+            ],
+            "confidence": "high"
+          }
         },
         "curriculum": {
           "week": 1,
@@ -652,6 +1036,19 @@
           "objectiveRefs": [
             4
           ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "V pracujúcom svale kreatínkináza prenáša fosfát z kreatínfosfátu na ADP – tvorí ATP, a tým novú difosfátovú väzbu; kreatínfosfát vzniká v pokoji (Ďurfinová I, s. 27–28 (3.1.2)).",
+            "byAnswer": [
+              "Nie – ADP sa v tejto reakcii spotrebúva.",
+              "Áno – z kreatínfosfátu a ADP vzniká ATP.",
+              "Nie – kreatínfosfát sa tvorí v pokojovej fáze, pri práci sa spotrebúva.",
+              "Áno – vznikom ATP z ADP sa tvorí difosfátová väzba."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -676,7 +1073,16 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              0
+            ],
+            "refs": [
+              "Ďurfinová I, s. 28–29"
+            ],
+            "confidence": "high"
+          }
         },
         "curriculum": {
           "week": 1,
@@ -689,6 +1095,19 @@
           "objectiveRefs": [
             4
           ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Aktivita kreatínkinázy je najvyššia v kostrovom svale (~35 µkat/g), nižšia v myokarde (~6 µkat/g), v pečeni veľmi nízka (Ďurfinová I, s. 28–29).",
+            "byAnswer": [
+              "Áno – kostrový sval má najvyššiu aktivitu CK.",
+              "Nie – myokard má aktivitu nižšiu ako kostrový sval.",
+              "Nie – v pečeni je aktivita CK veľmi nízka.",
+              "Nie – mozog má izoenzým CK-BB, celková aktivita je nižšia ako vo svale."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -714,7 +1133,17 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              0,
+              1
+            ],
+            "refs": [
+              "Turecký I, s. 51 (3.7.1)"
+            ],
+            "confidence": "high"
+          }
         },
         "curriculum": {
           "week": 1,
@@ -728,6 +1157,19 @@
             2,
             3
           ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "NAD⁺ je dinukleotid s bázami nikotínamid (pyridínový kruh) a adenín (purínový kruh) (Turecký I, s. 51).",
+            "byAnswer": [
+              "Áno – nikotínamid obsahuje pyridínové jadro.",
+              "Áno – adenín je purínová báza.",
+              "Nie – tiazolový kruh obsahuje tiamín (B1).",
+              "Nie – pyrolové kruhy sú v porfyrínoch (hém), nie v NAD⁺."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -754,7 +1196,18 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              0,
+              1,
+              2
+            ],
+            "refs": [
+              "Turecký I, s. 50, 53 (3.7.3)"
+            ],
+            "confidence": "high"
+          }
         },
         "curriculum": {
           "week": 1,
@@ -768,6 +1221,19 @@
             2,
             3
           ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Cytochrómy sú hemoproteíny (bielkovina + porfyrín so železom), ktoré prenášajú iba elektróny: elektrón sa viaže na Fe³⁺, ktoré sa redukuje na Fe²⁺ (Turecký I, s. 50, 53).",
+            "byAnswer": [
+              "Áno – cytochrómy sú hemoproteíny s bielkovinovou časťou.",
+              "Áno – obsahujú porfyrín (hém) s naviazaným iónom železa.",
+              "Áno – prenášajú elektróny.",
+              "Nie – cytochrómy prenášajú iba elektróny, nie celé vodíky."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -793,7 +1259,17 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              0,
+              2
+            ],
+            "refs": [
+              "Turecký I, s. 50 (3.6.4)"
+            ],
+            "confidence": "high"
+          }
         },
         "curriculum": {
           "week": 1,
@@ -807,6 +1283,19 @@
             2,
             3
           ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Monooxygenázy sú oxidoreduktázy, ktoré zabudujú jeden atóm kyslíka do substrátu (hydroxylácia) za prítomnosti donora vodíkov (napr. NADPH, tetrahydrobiopterín); na tvorbe ATP sa nepodieľajú (Turecký I, s. 50).",
+            "byAnswer": [
+              "Áno – oxygenázy patria medzi oxidoreduktázy.",
+              "Nie – pre tvorbu energie sú dôležité dehydrogenázy a dýchací reťazec.",
+              "Áno – katalyzujú hydroxyláciu substrátu.",
+              "Nie – potrebujú redukovaný donor vodíkov (napr. NADPH), nie NAD⁺."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -833,7 +1322,18 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              1,
+              2,
+              3
+            ],
+            "refs": [
+              "Turecký I, s. 45–47 (3.5)"
+            ],
+            "confidence": "high"
+          }
         },
         "curriculum": {
           "week": 1,
@@ -846,6 +1346,19 @@
           "objectiveRefs": [
             4
           ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Makroergické väzby sú difosfátová, enolfosfátová, acylfosfátová, guanidínfosfátová a tioesterová; amidová (peptidová) väzba makroergická nie je (Turecký I, s. 45–47 (3.5)).",
+            "byAnswer": [
+              "Nie – amidová (peptidová) väzba uvoľní len 10–15 kJ/mol.",
+              "Áno – enolfosfátová väzba (fosfoenolpyruvát) je najbohatšia na energiu.",
+              "Áno – tioesterová väzba (acetyl-CoA) je makroergická.",
+              "Áno – difosfátová väzba (ATP) je makroergická."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -871,7 +1384,17 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              1,
+              2
+            ],
+            "refs": [
+              "Ďurfinová I, s. 27"
+            ],
+            "confidence": "high"
+          }
         },
         "curriculum": {
           "week": 1,
@@ -884,6 +1407,19 @@
           "objectiveRefs": [
             4
           ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "V pokojovom svale je ATP : ADP približne 10 : 1 a kreatínfosfátu je až päťnásobne viac ako ATP (Ďurfinová I, s. 27).",
+            "byAnswer": [
+              "Nie – v pokoji je ATP asi desaťnásobne viac ako ADP.",
+              "Áno – kreatínfosfátu je v pokoji až päťkrát viac ako ATP.",
+              "Áno – kreatínfosfátu je viac ako ATP, a teda aj ako ADP.",
+              "Nie – je to naopak, kreatínfosfátu je viac."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -909,7 +1445,17 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              2,
+              3
+            ],
+            "refs": [
+              "Turecký I, s. 49, 52 (3.7.2)"
+            ],
+            "confidence": "high"
+          }
         },
         "curriculum": {
           "week": 1,
@@ -923,6 +1469,19 @@
             2,
             3
           ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "FAD je flavínový koenzým odvodený od riboflavínu (vitamín B2); izoaloxazínové jadro prijíma 2 protóny a 2 elektróny. Hydroperoxidázy sú hemoproteíny (Turecký I, s. 49, 52).",
+            "byAnswer": [
+              "Nie – hydroperoxidázy (kataláza, peroxidáza) sú hemoproteíny.",
+              "Nie – pri redukcii prijíma 2 protóny a 2 elektróny.",
+              "Áno – FAD a FMN sú flavínové koenzýmy.",
+              "Áno – obsahuje riboflavín (vitamín B2)."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -947,7 +1506,17 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              0
+            ],
+            "refs": [
+              "Turecký I, s. 42–43"
+            ],
+            "confidence": "medium",
+            "reviewNote": "Možnosť c: 2H⁺/H₂ je redoxný systém (Turecký I, s. 57, tab. 3.1), takže pri voľnom výklade „konjugovaného (redoxného) páru“ by mohla byť správna; ponechaný kľúč autora."
+          }
         },
         "curriculum": {
           "week": 1,
@@ -961,6 +1530,19 @@
             2,
             3
           ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Pri premene H₂ na 2H⁺ molekula vodíka odovzdáva dva elektróny, teda sa oxiduje (Turecký I, s. 42). Poznámka: Možnosť c: 2H⁺/H₂ je redoxný systém (Turecký I, s. 57, tab. 3.1), takže pri voľnom výklade „konjugovaného (redoxného) páru“ by mohla byť správna; ponechaný kľúč autora.",
+            "byAnswer": [
+              "Áno – odovzdanie elektrónov je oxidácia.",
+              "Nie – redukcia by bola prijatie elektrónov.",
+              "Nie – podľa kľúča nevzniká konjugovaný pár.",
+              "Nie – disociácia molekuly H₂ by dala dva atómy vodíka, nie protóny bez elektrónov."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -986,7 +1568,18 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              0,
+              3
+            ],
+            "refs": [
+              "Turecký I, s. 46–47",
+              "Ďurfinová I, s. 25–26"
+            ],
+            "confidence": "high"
+          }
         },
         "curriculum": {
           "week": 1,
@@ -999,6 +1592,19 @@
           "objectiveRefs": [
             4
           ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "1,3-bisfosfoglycerát má na C1 makroergickú acylfosfátovú väzbu a na C3 nemakroergickú fosfoesterovú väzbu (Turecký I, s. 46–47; Ďurfinová I, s. 25–26).",
+            "byAnswer": [
+              "Áno – na C1 je acylfosfátová makroergická väzba.",
+              "Nie – fosfoesterová väzba nie je makroergická.",
+              "Nie – fosfáty nie sú navzájom spojené, difosfátová väzba chýba.",
+              "Áno – fosfát na C3 je viazaný fosfoesterovou väzbou."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -1023,7 +1629,16 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              1
+            ],
+            "refs": [
+              "Turecký I, s. 46 (3.5.1)"
+            ],
+            "confidence": "high"
+          }
         },
         "curriculum": {
           "week": 1,
@@ -1036,6 +1651,19 @@
           "objectiveRefs": [
             4
           ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Väzba medzi dvoma molekulami kyseliny fosforečnej je difosfátová (fosfoanhydridová) (Turecký I, s. 46).",
+            "byAnswer": [
+              "Nie – acylfosfátová väzba vzniká medzi karboxylovou skupinou a fosfátom.",
+              "Áno – dve molekuly H₃PO₄ spája difosfátová väzba.",
+              "Nie – fosfodiesterová väzba spája fosfát s dvoma –OH skupinami (napr. v nukleových kyselinách).",
+              "Nie – enolfosfátová väzba vzniká s enolovou –OH skupinou."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -1061,7 +1689,19 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              2,
+              3
+            ],
+            "refs": [
+              "Turecký I, s. 45–46",
+              "Turecký I, s. 28"
+            ],
+            "confidence": "medium",
+            "reviewNote": "Možnosť b: degradácia vnútrobunkových bielkovín na 26S proteazóme je ATP-dependentná (Turecký I, s. 23). Kľúč ponechaný (samotná hydrolýza peptidovej väzby energiu nevyžaduje), overiť u vyučujúceho."
+          }
         },
         "curriculum": {
           "week": 1,
@@ -1074,6 +1714,19 @@
           "objectiveRefs": [
             4
           ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Energia ATP sa využíva pri aktívnom transporte, endergonických reakciách, svalovej práci a prenose nervového vzruchu; pasívny transport energiu nevyžaduje (Turecký I, s. 45–46). Poznámka: Možnosť b: degradácia vnútrobunkových bielkovín na 26S proteazóme je ATP-dependentná (Turecký I, s. 23). Kľúč ponechaný (samotná hydrolýza peptidovej väzby energiu nevyžaduje), overiť u vyučujúceho.",
+            "byAnswer": [
+              "Nie – pasívny transport prebieha po koncentračnom gradiente bez dodania energie.",
+              "Nie – podľa kľúča: hydrolýza je exergonická a energiu nevyžaduje.",
+              "Áno – ATP je priamym zdrojom energie svalovej kontrakcie.",
+              "Áno – ATP sa využíva pri prenose nervového vzruchu."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -1099,7 +1752,17 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              2,
+              3
+            ],
+            "refs": [
+              "Turecký I, s. 52 (3.7.2)"
+            ],
+            "confidence": "high"
+          }
         },
         "curriculum": {
           "week": 1,
@@ -1113,6 +1776,19 @@
             2,
             3
           ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Izoaloxazínové jadro flavínu prijíma pri redukcii dva atómy vodíka, t. j. 2 protóny a 2 elektróny (Turecký I, s. 52).",
+            "byAnswer": [
+              "Nie – 1 vodík a 1 protón sú 2 protóny, ale len 1 elektrón.",
+              "Nie – chýba druhý protón.",
+              "Áno – viažu sa dva celé atómy vodíka.",
+              "Áno – dva atómy vodíka = 2 protóny a 2 elektróny."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -1139,7 +1815,18 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              0,
+              1,
+              3
+            ],
+            "refs": [
+              "Turecký I, s. 49 (3.6.3)"
+            ],
+            "confidence": "high"
+          }
         },
         "curriculum": {
           "week": 1,
@@ -1153,6 +1840,19 @@
             2,
             3
           ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Kataláza katalyzuje reakciu medzi dvoma molekulami H₂O₂: jedna sa oxiduje na O₂, druhá redukuje na vodu – ide o dismutáciu (Turecký I, s. 49).",
+            "byAnswer": [
+              "Áno – oxidáciou jednej molekuly H₂O₂ vzniká O₂.",
+              "Áno – redukciou druhej molekuly vzniká voda.",
+              "Nie – molekulový vodík pri reakcii nevzniká.",
+              "Áno – oxidácia a redukcia tej istej látky je dismutácia."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -1177,7 +1877,17 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              2
+            ],
+            "refs": [
+              "Turecký I, s. 46",
+              "Ďurfinová I, s. 25"
+            ],
+            "confidence": "high"
+          }
         },
         "curriculum": {
           "week": 1,
@@ -1190,6 +1900,19 @@
           "objectiveRefs": [
             4
           ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Fosfát je na ribózu nukleotidu viazaný nemakroergickou fosfoesterovou väzbou (Turecký I, s. 46; Ďurfinová I, s. 25).",
+            "byAnswer": [
+              "Nie – fosfoanhydridová väzba je medzi dvoma fosfátmi.",
+              "Nie – acylfosfát vyžaduje karboxylovú skupinu.",
+              "Áno – väzba fosfátu na –OH ribózy je fosfoesterová.",
+              "Nie – ribóza nemá enolovú skupinu."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -1214,7 +1937,16 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              0
+            ],
+            "refs": [
+              "Ďurfinová I, s. 27"
+            ],
+            "confidence": "high"
+          }
         },
         "curriculum": {
           "week": 1,
@@ -1227,6 +1959,19 @@
           "objectiveRefs": [
             4
           ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Priamym zdrojom energie pre svalovú kontrakciu je ATP; kreatínfosfát slúži na jeho regeneráciu (Ďurfinová I, s. 27).",
+            "byAnswer": [
+              "Áno – ATP je priamym donorom energie svalovej práce.",
+              "Nie – laktát je produkt anaeróbnej glykolýzy.",
+              "Nie – kreatínfosfát len regeneruje ATP.",
+              "Nie – glukóza je zdrojom energie až po oxidácii na ATP."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -1253,7 +1998,19 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              0,
+              2,
+              3
+            ],
+            "refs": [
+              "Turecký I, s. 46–47",
+              "Ďurfinová I, s. 27–28 (3.1.2)"
+            ],
+            "confidence": "high"
+          }
         },
         "curriculum": {
           "week": 1,
@@ -1266,6 +2023,19 @@
           "objectiveRefs": [
             4
           ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "GTP je donorom energie pri proteosyntéze, obsahuje dve makroergické difosfátové väzby a fosfát viazaný na ribózu fosfoesterovou väzbou; kreatínkináza tvorí ATP, nie GTP (Turecký I, s. 46–47; Ďurfinová I, s. 27–28 (3.1.2)).",
+            "byAnswer": [
+              "Áno – GTP je donorom energie pri syntéze bielkovín.",
+              "Nie – kreatínkináza tvorí ATP z ADP.",
+              "Áno – obsahuje dve difosfátové makroergické väzby.",
+              "Áno – prvý fosfát je viazaný na ribózu fosfoesterovou väzbou."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -1291,7 +2061,18 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              2,
+              3
+            ],
+            "refs": [
+              "Turecký I, s. 49",
+              "Ďurfinová I, s. 17"
+            ],
+            "confidence": "high"
+          }
         },
         "curriculum": {
           "week": 1,
@@ -1306,6 +2087,19 @@
           "objectiveRefs": [
             6
           ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "LDH katalyzuje vratnú reakciu laktát + NAD⁺ ⇌ pyruvát + NADH + H⁺; substrátmi sú laktát s NAD⁺ alebo pyruvát s NADH (Turecký I, s. 49; Ďurfinová I, s. 17).",
+            "byAnswer": [
+              "Nie – pyruvát sa redukuje pomocou NADH, nie NAD⁺.",
+              "Nie – laktát sa oxiduje pomocou NAD⁺, nie NADH.",
+              "Áno – laktát s NAD⁺ (smer laktát → pyruvát).",
+              "Áno – pyruvát s NADH (smer pyruvát → laktát)."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -1330,7 +2124,16 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              1
+            ],
+            "refs": [
+              "Turecký I, s. 53 (3.7.4)"
+            ],
+            "confidence": "high"
+          }
         },
         "curriculum": {
           "week": 1,
@@ -1344,6 +2147,19 @@
             2,
             3
           ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Chinónová štruktúra koenzýmu Q sa pribratím dvoch elektrónov a dvoch protónov (cez semichinón) redukuje na hydrochinón (Turecký I, s. 53).",
+            "byAnswer": [
+              "Nie – stratou elektrónov by sa oxidoval, nie redukoval.",
+              "Áno – priberá 2 protóny a 2 elektróny.",
+              "Nie – potrebné sú aj elektróny.",
+              "Nie – potrebné sú aj protóny."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -1369,7 +2185,17 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              1,
+              3
+            ],
+            "refs": [
+              "Turecký I, s. 52–54"
+            ],
+            "confidence": "high"
+          }
         },
         "curriculum": {
           "week": 1,
@@ -1383,6 +2209,19 @@
             2,
             3
           ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Iba elektróny prenášajú cytochrómy a Fe-S proteíny; FMN a koenzým Q prenášajú celé vodíky (protóny + elektróny) (Turecký I, s. 52–54).",
+            "byAnswer": [
+              "Nie – FMN prijíma 2 protóny a 2 elektróny.",
+              "Áno – Fe-S proteín prenáša iba elektróny.",
+              "Nie – koenzým Q prijíma elektróny aj protóny.",
+              "Áno – cytochrómy prenášajú iba elektróny."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -1408,7 +2247,18 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              2,
+              3
+            ],
+            "refs": [
+              "Turecký I, s. 48–49",
+              "Turecký I, s. 56"
+            ],
+            "confidence": "high"
+          }
         },
         "curriculum": {
           "week": 1,
@@ -1422,6 +2272,19 @@
             2,
             3
           ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Dehydrogenázy prenášajú vodíky zo substrátu na NAD⁺ alebo FAD, často katalyzujú vratné reakcie (napr. LDH) a ich redukované koenzýmy sa oxidujú v terminálnej oxidácii, ktorej súčasťou sú dehydrogenázové komplexy I a II (Turecký I, s. 48–49, 56).",
+            "byAnswer": [
+              "Nie – koenzýmom dehydrogenáz je NAD⁺ alebo FAD, hém majú cytochrómy a hydroperoxidázy.",
+              "Nie – dehydrogenázy sú aj v mitochondriách (napr. enzýmy citrátového cyklu).",
+              "Áno – napr. LDH katalyzuje vzájomnú premenu pyruvátu a laktátu.",
+              "Áno – NADH- a sukcinátdehydrogenázové komplexy sú súčasťou dýchacieho reťazca."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -1447,7 +2310,18 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              2,
+              3
+            ],
+            "refs": [
+              "Turecký I, s. 46",
+              "Ďurfinová I, s. 25"
+            ],
+            "confidence": "high"
+          }
         },
         "curriculum": {
           "week": 1,
@@ -1460,6 +2334,19 @@
           "objectiveRefs": [
             4
           ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Fosfoanhydridová (difosfátová) väzba vzniká naviazaním fosfátu na už prítomný fosfát – AMP → ADP, ADP → ATP; väzba fosfátu na adenozín je fosfoesterová (Turecký I, s. 46; Ďurfinová I, s. 25).",
+            "byAnswer": [
+              "Nie – adenín je báza, fosfát sa na ňu neviaže.",
+              "Nie – väzba fosfátu na ribózu adenozínu je fosfoesterová.",
+              "Áno – fosfát na AMP vytvorí ADP s fosfoanhydridovou väzbou.",
+              "Áno – fosfát na ADP vytvorí ATP s fosfoanhydridovou väzbou."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -1485,7 +2372,17 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              2,
+              3
+            ],
+            "refs": [
+              "Turecký I, s. 47"
+            ],
+            "confidence": "high"
+          }
         },
         "curriculum": {
           "week": 1,
@@ -1498,6 +2395,19 @@
           "objectiveRefs": [
             4
           ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Guanidínfosfátová väzba vzniká väzbou fosfátu na guanidínovú skupinu – v kreatínfosfáte a u niektorých živočíchov v arginínfosfáte (Turecký I, s. 47).",
+            "byAnswer": [
+              "Nie – guanozín je nukleozid bez fosfátu.",
+              "Nie – GTP má difosfátové väzby.",
+              "Áno – kreatínfosfát je hlavná zlúčenina s guanidínfosfátovou väzbou.",
+              "Áno – arginínfosfát má fosfát na guanidínovej skupine arginínu."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -1522,7 +2432,16 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              1
+            ],
+            "refs": [
+              "Turecký I, s. 46"
+            ],
+            "confidence": "high"
+          }
         },
         "curriculum": {
           "week": 1,
@@ -1535,6 +2454,19 @@
           "objectiveRefs": [
             4
           ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "ATP obsahuje dve makroergické difosfátové väzby; tretia väzba fosfátu na ribózu je nemakroergická fosfoesterová (Turecký I, s. 46).",
+            "byAnswer": [
+              "Nie – makroergické väzby sú dve.",
+              "Áno – dve difosfátové (fosfoanhydridové) väzby.",
+              "Nie – väzba fosfátu na ribózu nie je makroergická.",
+              "Nie – ATP je typická makroergická zlúčenina."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -1559,7 +2491,16 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              0
+            ],
+            "refs": [
+              "Ďurfinová I, s. 28–29"
+            ],
+            "confidence": "high"
+          }
         },
         "curriculum": {
           "week": 1,
@@ -1572,6 +2513,19 @@
           "objectiveRefs": [
             4
           ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Aktivita kreatínkinázy je najvyššia v kostrovom svale (~35 µkat/g), v myokarde ~6 µkat/g, v pečeni veľmi nízka (Ďurfinová I, s. 28–29).",
+            "byAnswer": [
+              "Áno – najvyššia aktivita je v kostrovom svale.",
+              "Nie – srdce má nižšiu aktivitu ako kostrový sval.",
+              "Nie – mozog má nižšiu aktivitu (izoenzým CK-BB).",
+              "Nie – aktivity sa v tkanivách výrazne líšia."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -1596,7 +2550,16 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              1
+            ],
+            "refs": [
+              "Turecký I, s. 57, 61"
+            ],
+            "confidence": "high"
+          }
         },
         "curriculum": {
           "week": 1,
@@ -1610,6 +2573,19 @@
             2,
             3
           ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Pri terminálnej oxidácii sa elektróny prenášajú v reťazci vnútornej mitochondriovej membrány na kyslík a protóny sa pumpujú z matrix do medzimembránového priestoru; NADH dáva 2,5 ATP, FADH₂ 1,5 ATP (Turecký I, s. 57, 61).",
+            "byAnswer": [
+              "Nie – elektróny sa netransportujú do mitochondrie, prenášajú sa v jej vnútornej membráne na kyslík.",
+              "Áno – protóny sa pumpujú do medzimembránového priestoru.",
+              "Nie – FADH₂ dáva 1,5 ATP (staršia konvencia 2 ATP).",
+              "Nie – NADH dáva 2,5 ATP (staršia konvencia 3 ATP)."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -1635,7 +2611,19 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              1,
+              2
+            ],
+            "refs": [
+              "Turecký I, s. 16–18",
+              "Turecký I, s. 24 (1.1.7)"
+            ],
+            "confidence": "medium",
+            "reviewNote": "Možnosť c: glukoneogenéza je rozdelená medzi mitochondrie, cytosol a ER; kľúč ju uznáva ako cytosolovú podľa učebnice (s. 16)."
+          }
         },
         "curriculum": {
           "week": 1,
@@ -1648,6 +2636,19 @@
           "objectiveRefs": [
             1
           ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "V cytosole prebieha syntéza VKK a v pečeni a obličkách podstatná časť glukoneogenézy; β-oxidácia VKK je v matrix mitochondrie a H₂O₂ odbúrava hlavne kataláza peroxizómov (Turecký I, s. 16–18, 24). Poznámka: Možnosť c: glukoneogenéza je rozdelená medzi mitochondrie, cytosol a ER; kľúč ju uznáva ako cytosolovú podľa učebnice (s. 16).",
+            "byAnswer": [
+              "Nie – β-oxidácia VKK prebieha v matrix mitochondrie.",
+              "Áno – syntéza VKK je cytosolová.",
+              "Áno – podstatná časť glukoneogenézy je v cytosole (pyruvátkarboxyláza je mitochondriová, glukóza-6-fosfatáza v ER).",
+              "Nie – H₂O₂ sa odbúrava hlavne katalázou v peroxizómoch."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -1674,7 +2675,18 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              0,
+              1,
+              3
+            ],
+            "refs": [
+              "Turecký I, s. 49"
+            ],
+            "confidence": "high"
+          }
         },
         "curriculum": {
           "week": 1,
@@ -1689,6 +2701,19 @@
           "objectiveRefs": [
             6
           ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "LDH katalyzuje vratnú premenu pyruvát + NADH + H⁺ ⇌ laktát + NAD⁺: oxidáciu laktátu na pyruvát aj redukciu pyruvátu na laktát spojenú s oxidáciou NADH (Turecký I, s. 49).",
+            "byAnswer": [
+              "Áno – v smere laktát → pyruvát sa laktát oxiduje.",
+              "Áno – v smere pyruvát → laktát sa pyruvát redukuje.",
+              "Nie – pri redukcii NAD⁺ vzniká pyruvát, nie laktát.",
+              "Áno – oxidácia NADH je spojená s tvorbou laktátu."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -1713,7 +2738,17 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              2
+            ],
+            "refs": [
+              "Turecký I, s. 48 (3.6.2)",
+              "Turecký I, s. 25"
+            ],
+            "confidence": "high"
+          }
         },
         "curriculum": {
           "week": 1,
@@ -1727,6 +2762,19 @@
             2,
             3
           ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Oxidázy D-aminokyselín sú aeróbne dehydrogenázy s flavínovým koenzýmom (podľa učebnice FMN), ktorého reoxidáciou kyslíkom vzniká H₂O₂ bez tvorby ATP; nie sú súčasťou dýchacieho reťazca (Turecký I, s. 48).",
+            "byAnswer": [
+              "Nie – koenzýmom je flavín (FMN), nie NADP⁺.",
+              "Nie – vodíky prenášajú priamo na kyslík bez tvorby ATP.",
+              "Áno – reoxidáciou redukovaného flavínu kyslíkom vzniká H₂O₂.",
+              "Nie – sú to peroxizómové enzýmy mimo dýchacieho reťazca."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -1753,7 +2801,19 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              0,
+              2,
+              3
+            ],
+            "refs": [
+              "Turecký I, s. 42, 49",
+              "Turecký I, s. 71"
+            ],
+            "confidence": "high"
+          }
         },
         "curriculum": {
           "week": 1,
@@ -1767,6 +2827,19 @@
             2,
             3
           ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Dehydrogenácia je odobratie dvoch vodíkov: laktát → pyruvát, sekundárny alkohol 2-propanol → acetón, malát → oxalacetát; glycerol na etylénglykol dehydrogenáciou neprejde (Turecký I, s. 42, 49, 71).",
+            "byAnswer": [
+              "Áno – laktátdehydrogenáza oxiduje laktát na pyruvát.",
+              "Nie – etylénglykol má o uhlík menej, nevzniká odobratím vodíkov.",
+              "Áno – dehydrogenáciou sekundárneho alkoholu vzniká ketón (acetón).",
+              "Áno – malátdehydrogenáza oxiduje malát na oxalacetát."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -1794,7 +2867,20 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "refs": [
+              "Ďurfinová I, s. 27–28 (3.1.2)"
+            ],
+            "confidence": "low",
+            "reviewNote": "Možnosť a: kreatínkináza je kináza (prenos fosfátu), nie hydroláza; „hydrolytické štiepenie“ je chemicky nepresné. Ponechaný kľúč autora, overiť u vyučujúceho (rovnaký problém ako otázka 9)."
+          }
         },
         "curriculum": {
           "week": 1,
@@ -1807,6 +2893,19 @@
           "objectiveRefs": [
             4
           ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Kreatínkináza vo svale prenáša fosfát z kreatínfosfátu na ADP – vzniká ATP (fosfoanhydridová väzba) a kreatín; v pokoji katalyzuje opačnú reakciu (Ďurfinová I, s. 27–28 (3.1.2)). ⚠ Na overenie u vyučujúceho: Možnosť a: kreatínkináza je kináza (prenos fosfátu), nie hydroláza; „hydrolytické štiepenie“ je chemicky nepresné. Ponechaný kľúč autora, overiť u vyučujúceho (rovnaký problém ako otázka 9).",
+            "byAnswer": [
+              "Áno – podľa kľúča: štiepi sa makroergická väzba kreatínfosfátu (ide však o prenos fosfátu na ADP, nie o hydrolýzu vodou).",
+              "Áno – prenosom fosfátu na ADP vzniká ATP.",
+              "Áno – v ATP vzniká nová fosfoanhydridová väzba.",
+              "Áno – odovzdaním fosfátu z kreatínfosfátu vzniká kreatín."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -1831,7 +2930,16 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              0
+            ],
+            "refs": [
+              "Turecký I, s. 17, 22"
+            ],
+            "confidence": "high"
+          }
         },
         "curriculum": {
           "week": 1,
@@ -1844,6 +2952,19 @@
           "objectiveRefs": [
             1
           ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Mitochondria má vonkajšiu a vnútornú membránu; lyzozómové enzýmy majú pH optimum 4–5; translácia prebieha na ribozómoch mimo jadra a ribozómy nie sú membránové organely (Turecký I, s. 17, 22).",
+            "byAnswer": [
+              "Áno – mitochondria má vonkajšiu a vnútornú membránu.",
+              "Nie – optimum lyzozómových enzýmov je pH 4–5.",
+              "Nie – v jadre prebieha transkripcia, translácia na ribozómoch v cytosole a na ER.",
+              "Nie – ribozómy sú nemembránové útvary voľné v cytosole alebo na ER."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -1868,7 +2989,17 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              2
+            ],
+            "refs": [
+              "Turecký I, s. 46",
+              "Ďurfinová I, s. 25"
+            ],
+            "confidence": "high"
+          }
         },
         "curriculum": {
           "week": 1,
@@ -1881,6 +3012,19 @@
           "objectiveRefs": [
             4
           ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Fosfát je v AMP viazaný na ribózu fosfoesterovou väzbou (Turecký I, s. 46; Ďurfinová I, s. 25).",
+            "byAnswer": [
+              "Nie – AMP má len jeden fosfát, fosfoanhydrid chýba.",
+              "Nie – acylfosfát vyžaduje karboxylovú skupinu.",
+              "Áno – väzba fosfátu na –OH ribózy je fosfoesterová.",
+              "Nie – ribóza nemá enolovú skupinu."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -1905,7 +3049,16 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              1
+            ],
+            "refs": [
+              "Turecký I, s. 45–47 (3.5)"
+            ],
+            "confidence": "high"
+          }
         },
         "curriculum": {
           "week": 1,
@@ -1918,6 +3071,19 @@
           "objectiveRefs": [
             4
           ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Z uvedených väzieb je makroergická iba guanidínfosfátová (kreatínfosfát); esterové, peptidové a fosfoesterové väzby uvoľnia len 10–15 kJ/mol (Turecký I, s. 45–47 (3.5)).",
+            "byAnswer": [
+              "Nie – esterové väzby nie sú makroergické.",
+              "Áno – guanidínfosfátová väzba uvoľní 43 kJ/mol.",
+              "Nie – peptidová väzba nie je makroergická.",
+              "Nie – fosfoesterová väzba nie je makroergická."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -1944,7 +3110,18 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              0,
+              2,
+              3
+            ],
+            "refs": [
+              "Turecký I, s. 49"
+            ],
+            "confidence": "high"
+          }
         },
         "curriculum": {
           "week": 1,
@@ -1959,6 +3136,19 @@
           "objectiveRefs": [
             6
           ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "LDH je oxidoreduktáza (dehydrogenáza s NAD⁺), ktorá katalyzuje vratnú premenu pyruvátu a laktátu (Turecký I, s. 49).",
+            "byAnswer": [
+              "Áno – ide o oxidačno-redukčnú reakciu.",
+              "Nie – nejde o acidobázickú reakciu.",
+              "Áno – redukuje pyruvát na laktát.",
+              "Áno – oxiduje laktát na pyruvát."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -1985,7 +3175,18 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              0,
+              1,
+              2
+            ],
+            "refs": [
+              "Turecký I, s. 50, 53"
+            ],
+            "confidence": "high"
+          }
         },
         "curriculum": {
           "week": 1,
@@ -1999,6 +3200,19 @@
             2,
             3
           ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Cytochrómy dýchacieho reťazca sú hemoproteíny s hémovým železom, ktoré prenášajú iba elektróny (Fe³⁺ ⇌ Fe²⁺) (Turecký I, s. 50, 53).",
+            "byAnswer": [
+              "Áno – sú to hemoproteíny s bielkovinovou časťou.",
+              "Áno – obsahujú hémové železo.",
+              "Áno – prenášajú iba elektróny.",
+              "Nie – celé vodíky prenášajú napr. FMN a koenzým Q."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -2023,7 +3237,16 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              2
+            ],
+            "refs": [
+              "Turecký I, s. 53, 56, 58"
+            ],
+            "confidence": "high"
+          }
         },
         "curriculum": {
           "week": 1,
@@ -2037,6 +3260,19 @@
             2,
             3
           ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Koenzým Q je lipofilný benzochinónový derivát, mobilný vo vnútornej mitochondriovej membráne; elektróny preberá z Fe-S centier komplexu I (nie priamo z NADH) a protóny z matrix (Turecký I, s. 53, 56, 58).",
+            "byAnswer": [
+              "Nie – elektróny z NADH prechádzajú najprv cez FMN a Fe-S centrá komplexu I.",
+              "Nie – Fe-S centrá odovzdávajú iba elektróny, protóny pochádzajú z matrix.",
+              "Áno – oxidovaná forma (ubichinón) má benzochinónové jadro.",
+              "Nie – je pohyblivý vo vnútornej mitochondriovej membráne."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -2062,7 +3298,17 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              0,
+              1
+            ],
+            "refs": [
+              "Turecký I, s. 57, 61"
+            ],
+            "confidence": "high"
+          }
         },
         "curriculum": {
           "week": 1,
@@ -2076,6 +3322,19 @@
             2,
             3
           ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Pri terminálnej oxidácii sa elektróny z NADH a FADH₂ prenášajú až na kyslík a protóny sa pumpujú z matrix do medzimembránového priestoru; NADH dáva 2,5 ATP a FADH₂ 1,5 ATP (Turecký I, s. 57, 61).",
+            "byAnswer": [
+              "Áno – elektróny sa prenášajú z redukovaných koenzýmov až na kyslík.",
+              "Áno – protóny sa transportujú z matrix do medzimembránového priestoru.",
+              "Nie – podľa učebnice 2,5 ATP (staršia konvencia 3 ATP).",
+              "Nie – podľa učebnice 1,5 ATP (staršia konvencia 2 ATP)."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -2102,7 +3361,18 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              0,
+              1,
+              2
+            ],
+            "refs": [
+              "Turecký I, s. 50, 53"
+            ],
+            "confidence": "high"
+          }
         },
         "curriculum": {
           "week": 1,
@@ -2116,6 +3386,19 @@
             2,
             3
           ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Cytochrómy dýchacieho reťazca sú hemoproteíny s hémovým železom, ktoré prenášajú iba elektróny (Fe³⁺ ⇌ Fe²⁺) (Turecký I, s. 50, 53).",
+            "byAnswer": [
+              "Áno – sú to hemoproteíny s bielkovinovou časťou.",
+              "Áno – obsahujú hémové železo.",
+              "Áno – prenášajú iba elektróny.",
+              "Nie – celé vodíky prenášajú napr. FMN a koenzým Q."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -2140,7 +3423,16 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              2
+            ],
+            "refs": [
+              "Turecký I, s. 53, 56, 58"
+            ],
+            "confidence": "high"
+          }
         },
         "curriculum": {
           "week": 1,
@@ -2154,6 +3446,19 @@
             2,
             3
           ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Koenzým Q je lipofilný benzochinónový derivát, mobilný vo vnútornej mitochondriovej membráne; elektróny preberá z Fe-S centier komplexu I (nie priamo z NADH) a protóny z matrix (Turecký I, s. 53, 56, 58).",
+            "byAnswer": [
+              "Nie – elektróny z NADH prechádzajú najprv cez FMN a Fe-S centrá komplexu I.",
+              "Nie – Fe-S centrá odovzdávajú iba elektróny, protóny pochádzajú z matrix.",
+              "Áno – oxidovaná forma (ubichinón) má benzochinónové jadro.",
+              "Nie – je pohyblivý vo vnútornej mitochondriovej membráne."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -2179,7 +3484,17 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              0,
+              1
+            ],
+            "refs": [
+              "Turecký I, s. 57, 61"
+            ],
+            "confidence": "high"
+          }
         },
         "curriculum": {
           "week": 1,
@@ -2193,6 +3508,19 @@
             2,
             3
           ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Pri terminálnej oxidácii sa elektróny z NADH a FADH₂ prenášajú až na kyslík a protóny sa pumpujú z matrix do medzimembránového priestoru; NADH dáva 2,5 ATP a FADH₂ 1,5 ATP (Turecký I, s. 57, 61).",
+            "byAnswer": [
+              "Áno – elektróny sa prenášajú z redukovaných koenzýmov až na kyslík.",
+              "Áno – protóny sa transportujú z matrix do medzimembránového priestoru.",
+              "Nie – podľa učebnice 2,5 ATP (staršia konvencia 3 ATP).",
+              "Nie – podľa učebnice 1,5 ATP (staršia konvencia 2 ATP)."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -2218,7 +3546,19 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              2,
+              3
+            ],
+            "refs": [
+              "Turecký I, s. 54, 60",
+              "Turecký I, s. 71"
+            ],
+            "confidence": "medium",
+            "reviewNote": "Možnosť a: GTP z citrátového cyklu je energeticky ekvivalentný ATP (Turecký I, s. 71); kľúč a hodnotí ako nesprávnu, keďže vzniká GTP, nie ATP. Porovnaj otázku 60 a, kde „energia priamo v Krebsovom cykle“ je správna."
+          }
         },
         "curriculum": {
           "week": 1,
@@ -2233,6 +3573,19 @@
           "objectiveRefs": [
             5
           ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Priamo v glykolýze vzniká ATP substrátovou fosforyláciou a NADH; v citrátovom cykle vzniká substrátovou fosforyláciou GTP (nie ATP) a v β-oxidácii len redukované koenzýmy; hlavná časť ATP vzniká z redukovaných koenzýmov oxidačnou fosforyláciou (Turecký I, s. 54, 60, 71). Poznámka: Možnosť a: GTP z citrátového cyklu je energeticky ekvivalentný ATP (Turecký I, s. 71); kľúč a hodnotí ako nesprávnu, keďže vzniká GTP, nie ATP. Porovnaj otázku 60 a, kde „energia priamo v Krebsovom cykle“ je správna.",
+            "byAnswer": [
+              "Nie – v citrátovom cykle vzniká priamo GTP (sukcinyltiokináza), ATP až v dýchacom reťazci.",
+              "Nie – β-oxidácia tvorí NADH a FADH₂, ATP priamo nevzniká.",
+              "Áno – v glykolýze vzniká ATP substrátovou fosforyláciou a NADH.",
+              "Áno – oxidáciou NADH a FADH₂ vzniká ATP oxidačnou fosforyláciou."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -2257,7 +3610,17 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              0
+            ],
+            "refs": [
+              "Turecký I, s. 45–47 (3.5)",
+              "Ďurfinová I, s. 25"
+            ],
+            "confidence": "high"
+          }
         },
         "curriculum": {
           "week": 1,
@@ -2270,6 +3633,19 @@
           "objectiveRefs": [
             4
           ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "UDP-glukóza obsahuje difosfátovú väzbu; cAMP a glukóza-6-fosfát majú nemakroergické fosfoesterové väzby a GTP difosfátové, nie guanidínfosfátové väzby (Turecký I, s. 45–47 (3.5); Ďurfinová I, s. 25).",
+            "byAnswer": [
+              "Áno – UDP-glukóza má makroergickú difosfátovú väzbu.",
+              "Nie – fosfodiesterová väzba nepatrí medzi makroergické typy.",
+              "Nie – fosfoesterová väzba nie je makroergická.",
+              "Nie – GTP má difosfátové väzby, guanidínfosfát je v kreatínfosfáte."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -2295,7 +3671,19 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              2,
+              3
+            ],
+            "refs": [
+              "Turecký I, s. 54",
+              "Turecký I, s. 71"
+            ],
+            "confidence": "low",
+            "reviewNote": "Možnosť b: sukcinyltiokináza (sukcinyl-CoA-syntetáza, staršie „sukcináttiokináza“) tvorí GTP substrátovou fosforyláciou (Turecký I, s. 71). Ak „sukcinátkináza“ znamená tento enzým, b je správna; ak ide o zámerne nesprávny názov, kľúč platí. Overiť u vyučujúceho."
+          }
         },
         "curriculum": {
           "week": 1,
@@ -2310,6 +3698,19 @@
           "objectiveRefs": [
             5
           ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Substrátová fosforylácia prebieha v glykolýze (1,3-bisfosfoglycerát, fosfoenolpyruvát) aj za anaeróbnych podmienok, a v citrátovom cykle pri premene sukcinyl-CoA na sukcinát (sukcinyltiokináza, GTP); β-oxidácia tvorí len redukované koenzýmy (Turecký I, s. 54, 71). ⚠ Na overenie u vyučujúceho: Možnosť b: sukcinyltiokináza (sukcinyl-CoA-syntetáza, staršie „sukcináttiokináza“) tvorí GTP substrátovou fosforyláciou (Turecký I, s. 71). Ak „sukcinátkináza“ znamená tento enzým, b je správna; ak ide o zámerne nesprávny názov, kľúč platí. Overiť u vyučujúceho.",
+            "byAnswer": [
+              "Nie – β-oxidácia tvorí NADH a FADH₂, nie ATP priamo.",
+              "Nie – podľa kľúča; enzým substrátovej fosforylácie citrátového cyklu je sukcinyltiokináza (nie „sukcinátkináza“).",
+              "Áno – v glykolýze vzniká ATP substrátovou fosforyláciou.",
+              "Áno – substrátová fosforylácia nevyžaduje kyslík, prebieha aeróbne aj anaeróbne."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -2336,7 +3737,19 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              0,
+              2,
+              3
+            ],
+            "refs": [
+              "Turecký I, s. 54, 60",
+              "Turecký I, s. 71"
+            ],
+            "confidence": "medium"
+          }
         },
         "curriculum": {
           "week": 1,
@@ -2351,6 +3764,19 @@
           "objectiveRefs": [
             5
           ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Energia (GTP) vzniká priamo v citrátovom cykle substrátovou fosforyláciou, ATP priamo v anaeróbnej glykolýze a hlavne z redukovaných koenzýmov v terminálnej oxidácii a oxidačnej fosforylácii; β-oxidácia tvorí len redukované koenzýmy (Turecký I, s. 54, 60, 71).",
+            "byAnswer": [
+              "Áno – sukcinyltiokináza tvorí GTP, energetický ekvivalent ATP.",
+              "Nie – β-oxidácia tvorí NADH a FADH₂, energia vzniká až ich oxidáciou.",
+              "Áno – v glykolýze vzniká ATP substrátovou fosforyláciou.",
+              "Áno – hlavná časť energie vzniká oxidáciou NADH a FADH₂ a oxidačnou fosforyláciou."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -2376,7 +3802,18 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              0,
+              3
+            ],
+            "refs": [
+              "Ďurfinová I, s. 27–28 (3.1.2)"
+            ],
+            "confidence": "medium",
+            "reviewNote": "Možnosť c: syntéza kreatínu (obličky, pečeň) je hodnotená podľa všeobecnej znalosti; učebnica uvádza tvorbu kreatínfosfátu vo svale."
+          }
         },
         "curriculum": {
           "week": 1,
@@ -2390,6 +3827,19 @@
             4,
             5
           ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Kreatínfosfát je energetická rezerva svalu: v pokoji ho kreatínkináza tvorí z kreatínu a ATP, pri intenzívnej práci (anaeróbne podmienky) regeneruje ATP (Ďurfinová I, s. 27–28 (3.1.2)). Poznámka: Možnosť c: syntéza kreatínu (obličky, pečeň) je hodnotená podľa všeobecnej znalosti; učebnica uvádza tvorbu kreatínfosfátu vo svale.",
+            "byAnswer": [
+              "Áno – slúži ako zásobná forma energie na regeneráciu ATP.",
+              "Nie – donorom fosfátu je ATP, nie GDP.",
+              "Nie – kreatínfosfát sa tvorí v svaloch, nie v tenkom čreve.",
+              "Áno – regeneruje ATP pri intenzívnej práci, keď je oxidačná tvorba ATP obmedzená."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -2414,7 +3864,18 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              0
+            ],
+            "refs": [
+              "Ďurfinová I, s. 27–28 (3.1.2)",
+              "Turecký I, s. 47"
+            ],
+            "confidence": "medium",
+            "reviewNote": "Možnosť c hodnotená podľa všeobecnej znalosti (syntéza kreatínu začína v obličke, kreatínfosfát vzniká vo svale)."
+          }
         },
         "curriculum": {
           "week": 1,
@@ -2428,6 +3889,19 @@
             4,
             5
           ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Kreatínfosfát vzniká vo svale kreatínkinázou z kreatínu a ATP (spotrebúva ATP) a obsahuje guanidínfosfátovú väzbu (Ďurfinová I, s. 27–28 (3.1.2); Turecký I, s. 47). Poznámka: Možnosť c hodnotená podľa všeobecnej znalosti (syntéza kreatínu začína v obličke, kreatínfosfát vzniká vo svale).",
+            "byAnswer": [
+              "Áno – kreatínkináza fosforyluje kreatín pomocou ATP.",
+              "Nie – obsahuje guanidínfosfátovú, nie karboxyfosfátovú väzbu.",
+              "Nie – kreatínfosfát sa tvorí najmä vo svale (v obličke začína len syntéza kreatínu).",
+              "Nie – pri jeho tvorbe sa ATP spotrebúva, regeneruje sa pri jeho rozklade."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -2454,7 +3928,19 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              0,
+              1,
+              2
+            ],
+            "refs": [
+              "Ďurfinová I, s. 27–28 (3.1.2)",
+              "Turecký I, s. 47"
+            ],
+            "confidence": "high"
+          }
         },
         "curriculum": {
           "week": 1,
@@ -2468,6 +3954,19 @@
             4,
             5
           ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Kreatínfosfát s guanidínfosfátovou väzbou sa tvorí z kreatínu a ATP a pri svalovej práci regeneruje ATP; obličkami sa vylučuje odpadový kreatinín (Ďurfinová I, s. 27–28 (3.1.2); Turecký I, s. 47).",
+            "byAnswer": [
+              "Áno – pri práci svalu regeneruje ATP.",
+              "Áno – kreatínkináza pri jeho tvorbe spotrebuje ATP.",
+              "Áno – obsahuje guanidínfosfátovú makroergickú väzbu.",
+              "Nie – obličkami sa vylučuje kreatinín, nie kreatínfosfát."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -2493,7 +3992,18 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              0,
+              3
+            ],
+            "refs": [
+              "Ďurfinová I, s. 27–28 (3.1.2)",
+              "Turecký I, s. 47"
+            ],
+            "confidence": "high"
+          }
         },
         "curriculum": {
           "week": 1,
@@ -2507,6 +4017,19 @@
             4,
             5
           ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Kreatínfosfát obsahuje guanidínfosfátovú väzbu, tvorí sa v pokoji spotrebou ATP a pri svalovej práci regeneruje ATP (Ďurfinová I, s. 27–28 (3.1.2); Turecký I, s. 47).",
+            "byAnswer": [
+              "Áno – má guanidínfosfátovú makroergickú väzbu.",
+              "Nie – vzniká v pokojovej fáze, pri práci sa spotrebúva.",
+              "Nie – pri jeho tvorbe sa ATP spotrebúva.",
+              "Áno – pri svalovej práci odovzdáva fosfát na ADP."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -2532,7 +4055,17 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              0,
+              3
+            ],
+            "refs": [
+              "Ďurfinová I, s. 27–28 (3.1.2)"
+            ],
+            "confidence": "high"
+          }
         },
         "curriculum": {
           "week": 1,
@@ -2546,6 +4079,19 @@
             4,
             5
           ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Kreatínfosfát je makroergická zlúčenina, ktorú kreatínkináza tvorí v pokoji z kreatínu a ATP a ktorá pri práci regeneruje ATP; kreatinín je odpadový produkt (Ďurfinová I, s. 27–28 (3.1.2)).",
+            "byAnswer": [
+              "Áno – obsahuje makroergickú guanidínfosfátovú väzbu.",
+              "Nie – tvorí sa z kreatínu, nie z kreatinínu.",
+              "Nie – v pracujúcom svale sa spotrebúva, tvorí sa v pokoji.",
+              "Áno – pri práci svalu regeneruje ATP."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -2567,7 +4113,18 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              1,
+              2
+            ],
+            "refs": [
+              "Turecký I, s. 58–61"
+            ],
+            "confidence": "medium",
+            "reviewNote": "Možnosť c platí podľa novších pohľadov (6 H⁺, Turecký I, s. 60); podľa pôvodnej Mitchellovej schémy (s. 59) by to boli 4 protóny."
+          }
         },
         "detectedCorrect": [
           1,
@@ -2612,6 +4169,19 @@
             }
           ],
           "note": "Pôvodné detectedCorrect a reviewReasons sú história extrakcie. Platný kľúč je correct."
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Vodíky z FADH₂ (komplex II) prechádzajú na koenzým Q, komplex I s FMN obchádzajú; podľa novších pohľadov sa pri oxidácii FADH₂ prenesie 6 protónov (podľa Mitchella 4) a vznikne 1,5 ATP (Turecký I, s. 58–61). Poznámka: Možnosť c platí podľa novších pohľadov (6 H⁺, Turecký I, s. 60); podľa pôvodnej Mitchellovej schémy (s. 59) by to boli 4 protóny.",
+            "byAnswer": [
+              "Nie – FMN je súčasťou komplexu I, ktorý FADH₂ obchádza.",
+              "Áno – vodíky z FADH₂ sa prenášajú na ubichinón.",
+              "Áno – podľa novších pohľadov 6 protónov (pôvodná Mitchellova schéma uvádza 4).",
+              "Nie – podľa učebnice 1,5 ATP (staršia konvencia 2 ATP)."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -2633,7 +4203,14 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [],
+            "refs": [
+              "Turecký I, s. 45–47 (3.5)"
+            ],
+            "confidence": "high"
+          }
         },
         "detectedCorrect": [],
         "correct": [],
@@ -2670,6 +4247,19 @@
             }
           ],
           "note": "Pôvodné detectedCorrect a reviewReasons sú história extrakcie. Platný kľúč je correct."
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Acylfosfátovú väzbu má napr. 1,3-bisfosfoglycerát alebo acyladenylát; ATP má difosfátové, 3-fosfoglycerát fosfoesterovú, fosfoenolpyruvát enolfosfátovú väzbu a triacylglycerol esterové väzby (Turecký I, s. 45–47 (3.5)).",
+            "byAnswer": [
+              "Nie – ATP má difosfátové väzby.",
+              "Nie – 3-fosfoglycerát má len fosfoesterovú väzbu.",
+              "Nie – fosfoenolpyruvát má enolfosfátovú väzbu.",
+              "Nie – triacylglycerol obsahuje karboxyesterové väzby bez fosfátu."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -2691,7 +4281,14 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [],
+            "refs": [
+              "Turecký I, s. 45–47 (3.5)"
+            ],
+            "confidence": "high"
+          }
         },
         "detectedCorrect": [],
         "correct": [],
@@ -2724,6 +4321,19 @@
             }
           ],
           "note": "Pôvodné detectedCorrect a reviewReasons sú história extrakcie. Platný kľúč je correct."
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Žiadna z uvedených zlúčenín nemá acylfosfátovú väzbu: ATP má difosfátové, 3-fosfoglycerát fosfoesterovú, fosfoenolpyruvát enolfosfátovú a kreatínfosfát guanidínfosfátovú väzbu (Turecký I, s. 45–47 (3.5)).",
+            "byAnswer": [
+              "Nie – ATP má difosfátové väzby.",
+              "Nie – 3-fosfoglycerát má fosfoesterovú väzbu.",
+              "Nie – fosfoenolpyruvát má enolfosfátovú väzbu.",
+              "Nie – kreatínfosfát má guanidínfosfátovú väzbu."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -2745,7 +4355,15 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [],
+            "refs": [
+              "Turecký I, s. 46–47",
+              "Ďurfinová I, s. 25–26"
+            ],
+            "confidence": "high"
+          }
         },
         "detectedCorrect": [],
         "correct": [],
@@ -2782,6 +4400,19 @@
             }
           ],
           "note": "Pôvodné detectedCorrect a reviewReasons sú história extrakcie. Platný kľúč je correct."
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "V 1,3-bisfosfoglyceráte je na C1 fosfát viazaný acylfosfátovou makroergickou väzbou a na C3 fosfoesterovou väzbou; makroergická väzba je len jedna (Turecký I, s. 46–47; Ďurfinová I, s. 25–26).",
+            "byAnswer": [
+              "Nie – na C1 je acylfosfátová, nie fosfomonoesterová väzba.",
+              "Nie – acylfosfátová väzba je na C1, nie na C3.",
+              "Nie – na C3 je fosfomonoesterová, nie fosfodiesterová väzba.",
+              "Nie – makroergická je len jedna väzba (na C1)."
+            ],
+            "sources": []
+          }
         }
       }
     ]
