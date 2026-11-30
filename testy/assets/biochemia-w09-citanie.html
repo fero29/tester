@@ -1,0 +1,334 @@
+<!doctype html>
+<html lang="sk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Biochémia – 09. týždeň – Lipoproteíny a cholesterol: na čítanie</title>
+<style>
+  :root { --ink:#1d1d1f; --muted:#666; --ans:#0a58ca; --ansbg:#e7f0ff; --line:#d0d5dd; --warn:#9a5b00; --warnbg:#fff4e0; --bg:#fff; --head:#f3f5f8; }
+  @media (prefers-color-scheme: dark) { :root { --ink:#e6e6ea; --muted:#a0a0a8; --ans:#8fb8ff; --ansbg:#1d2a44; --line:#444; --warn:#f0b35a; --warnbg:#3a2c14; --bg:#16161a; --head:#22232a; } }
+  .back { font-size:.95rem; } .back a, a { color: var(--ans); }
+  body { font: 16px/1.55 system-ui, -apple-system, "Segoe UI", sans-serif; color:var(--ink); background:var(--bg); margin:0; padding:16px; }
+  main { max-width: 820px; margin: 0 auto; }
+  h1 { font-size: 1.5rem; margin: .2em 0; }
+  h2 { font-size: 1.25rem; margin: 2.2em 0 .3em; padding-top:.6em; border-top: 3px solid var(--ink); }
+  h3 { font-size: 1.05rem; margin: 1.6em 0 .4em; }
+  ol, ul { padding-left: 1.6em; }
+  li { margin: .25em 0; }
+  .intro { color: var(--muted); }
+  .src { font-size:.8rem; color: var(--muted); white-space: nowrap; }
+  .src::before { content:"("; } .src::after { content:")"; }
+  .note { font-size:.92rem; color:var(--warn); background:var(--warnbg); border-radius:6px; padding:6px 10px; margin:.6em 0; }
+  .note b:first-child { margin-right:.3em; }
+  .traps { border-left: 4px solid var(--ans); background: var(--ansbg); border-radius: 6px; padding: 6px 12px 6px 8px; margin: 1em 0; }
+  .traps h3 { margin: .3em 0 .2em .4em; font-size: 1rem; }
+  .scroll { overflow-x: auto; margin: .6em 0; }
+  table { border-collapse: collapse; width:100%; font-size:.93rem; }
+  th, td { border:1px solid var(--line); padding:4px 8px; vertical-align: top; text-align: left; }
+  th { background: var(--head); }
+  figure { margin: .8em 0; }
+  figcaption { font-size: .85rem; color: var(--muted); margin-top: .2em; }
+  img { background:#fff; border-radius:8px; max-width:100%; height:auto; padding:4px; box-sizing: border-box; }
+  .toc { columns: 2; column-gap: 24px; font-size: .95rem; }
+  @media (max-width: 560px) { .toc { columns: 1; } }
+  @media print { body { padding:0; font-size: 11pt; } h2 { break-before: page; } h2:first-of-type { break-before: auto; } .back { display:none; } }
+</style>
+</head>
+<body>
+<main>
+<p class="back"><a href="/">← Späť na testy</a></p>
+<h1>Biochémia – 09. týždeň – Lipoproteíny a cholesterol: na čítanie</h1>
+<p class="intro">Podklad pred testami 9. týždňa: <i>Test – 09. týždeň</i> (lipoproteíny, cholesterol, vyšetrenia, hyperlipoproteinémie), <i>Lipoproteíny a cholesterol (bez porúch)</i> – ten nepotrebuje časť 7, <i>Otázky s 8 možnosťami</i> a <i>Úlohy na písanie</i> (vzorce zložiek lipoproteínov, lecitínu a HMG-CoA). Poradie zodpovedá cieľom týždenného programu: štruktúra a delenie lipoproteínov, apoproteíny, zdroje a syntéza cholesterolu po kyselinu mevalónovú, ateroskleróza, dyslipidémie podľa Fredricksona <span class="src">Týždenné programy ZS 2026/2027, 9. týždeň</span>. Strany sú tlačené strany kníh: <b>Turecký I</b> = Lekárska biochémia I (2023), <b>Ďurfinová I</b> = Praktická a seminárna časť (2025), <b>Prezentácia 9</b> = prezentácia k 9. týždňu.</p>
+
+<ol class="toc">
+<li><a href="#struktura">Štruktúra lipoproteínovej častice</a></li>
+<li><a href="#delenie">Delenie lipoproteínov a triedy</a></li>
+<li><a href="#apo">Apoproteíny</a></li>
+<li><a href="#metabolizmus">Metabolizmus lipoproteínov, LDL-receptor, HDL a LCAT</a></li>
+<li><a href="#cholesterol">Cholesterol: zdroje, syntéza, regulácia, deriváty</a></li>
+<li><a href="#vysetrenia">Vyšetrenie lipidov v sére</a></li>
+<li><a href="#poruchy">Dyslipoproteinémie a ateroskleróza</a></li>
+</ol>
+
+<!-- ============================================================ -->
+<h2 id="struktura">1. Štruktúra lipoproteínovej častice</h2>
+<p>Lipidy sú v plazme nerozpustné, preto sa prenášajú ako sférické častice – lipoproteíny (LP) <span class="src">Turecký I, s. 194</span>:</p>
+<ul>
+<li><b>Jadro (hydrofóbne):</b> triacylglyceroly (TAG) a <b>estery cholesterolu</b> <span class="src">Turecký I, s. 194, obr. 6.49; Ďurfinová I, s. 63, obr. 9.2</span>.</li>
+<li><b>Obal (amfipatický):</b> fosfolipidy, <b>voľný (neesterifikovaný) cholesterol</b> a apoproteíny <span class="src">Turecký I, s. 194; Ďurfinová I, s. 63</span>. Voľná –OH skupina cholesterolu smeruje k vode; po esterifikácii cholesterol stráca polárnu časť a presúva sa do jadra <span class="src">Turecký I, s. 200</span>.</li>
+<li>Apoproteíny sú buď integrálne, trvalé (apoB), alebo voľne asociované a vymieňajú sa medzi časticami (apoA, apoC, apoE) <span class="src">Turecký I, s. 194</span>.</li>
+<li>Rozdielne množstvo lipidov a apoproteínov určuje veľkosť, hustotu a pohyblivosť častice v elektrickom poli <span class="src">Turecký I, s. 194</span>.</li>
+</ul>
+<figure><img src="bio-w09-lipoprotein-shell-component.svg" alt="Vzorec voľného cholesterolu – zložky obalu lipoproteínu, s vyznačenou OH skupinou"><figcaption>Zložka obalu: voľný cholesterol (–OH k vode). Ďalšie zložky obalu: fosfolipidy, apoproteíny.</figcaption></figure>
+<figure><img src="bio-w09-lipoprotein-core-tag.svg" alt="Vzorec triacylglycerolu – zložky jadra lipoproteínu"><figcaption>Zložka jadra: triacylglycerol (prevažuje v chylomikrónoch a VLDL).</figcaption></figure>
+<figure><img src="bio-w09-lipoprotein-core-cholesterol-ester.svg" alt="Vzorec esteru cholesterolu – zložky jadra lipoproteínu"><figcaption>Zložka jadra: ester cholesterolu (prevažuje v LDL a HDL).</figcaption></figure>
+
+<div class="traps"><h3>Typické chyby v testoch</h3><ul>
+<li>„TAG sú umiestnené na povrchu“ – nie, TAG sú v jadre; fosfolipidy sú v obale, esterifikovaný cholesterol v jadre.</li>
+<li>„Voľný cholesterol sa v časticiach nachádza v jadre“ – nie, voľný cholesterol je v obale, v jadre je jeho ester.</li>
+<li>„Jadro obsahuje fosfolipidy / VKK / cholesterol“ – podľa kľúča je zo štyroch možností správne iba TAG (cholesterol bez slova „ester“ je chápaný ako voľný, teda obal).</li>
+<li>„Esterifikovaný cholesterol je stavebnou zložkou membrán“ – nie, v membránach je voľný cholesterol; ester je zásobná a transportná forma.</li>
+</ul></div>
+
+<!-- ============================================================ -->
+<h2 id="delenie">2. Delenie lipoproteínov a ich triedy</h2>
+<p>Tri metódy delenia <span class="src">Turecký I, s. 195; Ďurfinová I, s. 63</span>:</p>
+<ul>
+<li><b>Ultracentrifugácia</b> – podľa <b>hustoty</b> (lipidy &lt; 0,9 g/ml, bielkoviny &gt; 1,28 g/ml; čím viac bielkovín, tým vyššia hustota). Klasické triedy: chylomikróny, VLDL, (IDL), LDL, HDL.</li>
+<li><b>Elektroforéza</b> – podľa <b>pohyblivosti v elektrickom poli</b> (agaróza, pH 8,6, smerom k anóde); pohyblivosť závisí od pomeru lipidov a bielkovín aj od náboja povrchu. Chylomikróny zostávajú na štarte, HDL sú α-lipoproteíny, LDL β-lipoproteíny, VLDL pre-β-lipoproteíny.</li>
+<li><b>Gélová filtrácia</b> – podľa <b>veľkosti</b> častíc; veľké molekuly prechádzajú bez zdržania a vychádzajú prvé.</li>
+</ul>
+<p>Na elektroforeograme je poradie od štartu: chylomikróny (štart) → β (LDL) → pre-β (VLDL) → α (HDL) <span class="src">Ďurfinová I, s. 75, obr. 9.5; Turecký I, s. 196, tab. 6.5</span>.</p>
+
+<div class="scroll"><table>
+<tr><th>Trieda</th><th>Hustota (g/ml)</th><th>Elektroforéza</th><th>Vznik</th><th>Hlavný náklad</th><th>Apoproteíny</th><th>Lipidy : bielkoviny</th></tr>
+<tr><td>Chylomikróny (CM)</td><td>≤ 0,95 (najnižšia)</td><td>štart</td><td>enterocyty → exocytóza do lymfy → ductus thoracicus</td><td>exogénne TAG</td><td>B-48, C, E</td><td>98–99,5 % lipidov; 1 : 100</td></tr>
+<tr><td>VLDL</td><td>≤ 1,006</td><td>pre-β</td><td>pečeň</td><td>endogénne TAG</td><td>B-100, C, E</td><td>≈ 90 % / 10 %; 1 : 9</td></tr>
+<tr><td>IDL</td><td>medzi VLDL a LDL</td><td>–</td><td>z remnantov VLDL (hepatálna lipáza)</td><td>–</td><td>B-100, E</td><td>1 : 6</td></tr>
+<tr><td>LDL</td><td>1,006–1,063</td><td>β</td><td>v plazme z VLDL cez IDL</td><td>cholesterol (endo- aj exogénny) do periférie</td><td>B-100</td><td>≈ 80 % / 20 %; 1 : 4</td></tr>
+<tr><td>HDL</td><td>1,063–1,21 (najvyššia)</td><td>α</td><td>pečeň a tenké črevo (nascentné), dozrievajú v plazme</td><td>cholesterol z periférie do pečene</td><td>A, C, E</td><td>≈ 50 % / 50 %; 1 : 1</td></tr>
+</table></div>
+<p><span class="src">Turecký I, s. 193, 195–197, tab. 6.5; Ďurfinová I, s. 63–65, obr. 9.3</span>. Zloženie v % <span class="src">Prezentácia 9, tab. „Klasifikácia lipoproteínov“</span>: proteíny CM 1 / VLDL 10 / LDL 21 / HDL 50; fosfolipidy 4 / 18 / 23 / <b>30</b>; cholesterol 6 / 12 / <b>45</b> / 18; TAG <b>89</b> / <b>60</b> / 11 / 2.</p>
+<ul>
+<li>Chylomikróny sa pri niekoľkohodinovom státí plazmy pri 4 °C usadia na povrchu ako biela smotanovitá vrstva; v sére zdravého človeka nalačno nie sú <span class="src">Turecký I, s. 195; Ďurfinová I, s. 64</span>.</li>
+<li>LDL nesú asi ⅔ celkového cholesterolu plazmy, HDL asi ¼ <span class="src">Ďurfinová I, s. 71–72</span>; hlavnou lipidovou zložkou LDL je cholesterol <span class="src">Ďurfinová I, s. 65</span>.</li>
+<li>Nascentné HDL sú tvorené hlavne fosfolipidmi a apoA – majú najvyšší obsah fosfolipidov <span class="src">Turecký I, s. 199; Ďurfinová I, s. 65</span>.</li>
+<li>HDL sa delia na subfrakcie HDL<sub>1</sub>, HDL<sub>2</sub>, HDL<sub>3</sub> <span class="src">Turecký I, s. 195</span>.</li>
+</ul>
+<div class="note"><b>Pozor:</b> VLDL podľa Ďurfinovej vznikajú v pečeni a „len malá časť sa tvorí v sliznici tenkého čreva“ <span class="src">Ďurfinová I, s. 64</span>; Turecký uvádza iba pečeň <span class="src">Turecký I, s. 195</span>. Kľúč testu berie ako správne iba „v pečeni“ (možnosť „v tenkom čreve“ je nesprávna).</div>
+
+<div class="traps"><h3>Typické chyby v testoch</h3><ul>
+<li>„Ultracentrifugáciou podľa veľkosti“ a „gélovou filtráciou podľa hustoty“ – obe sú prehodené (ultracentrifugácia = hustota, gélová filtrácia = veľkosť); elektroforéza delí podľa pohyblivosti, ktorá súvisí s nábojom bielkovinovej zložky.</li>
+<li>„HDL flotujú ako prvé“ – nie, majú najvyššiu hustotu; ako prvé (najľahšie) flotujú chylomikróny.</li>
+<li>„HDL sa pohybujú ako albumín / ako β-globulíny“ – nie, sú to α-lipoproteíny; β sú LDL, pre-β VLDL.</li>
+<li>„LDL sú syntetizované hlavne v hepatocytoch“ – nie, LDL vznikajú v plazme z VLDL; „LDL transportujú endogénne TAG“ – nie, to robia VLDL.</li>
+<li>Lipoproteíny s najnižšou hustotou (chylomikróny) sa tvoria v enterocytoch (nie v hepatocytoch ani v adipocytoch), do obehu idú <b>exocytózou</b> (nie endocytózou), nesú exogénne TAG a štiepi ich LPL.</li>
+<li>Elektroforeticky možno stanoviť všetky štyri: chylomikróny, VLDL, LDL, HDL.</li>
+<li>Najviac fosfolipidov: HDL, resp. nascentné HDL (nie LDL, IDL ani chylomikróny).</li>
+<li>„Zvýšené VLDL spôsobia smotanovitú vrstvu“ – nie, smotanovitú vrstvu tvoria chylomikróny; VLDL plazmu zakaľujú.</li>
+</ul></div>
+<div class="note"><b>Pozor:</b> Test (otázka „LDL častice“) má ako správnu možnosť „syntetizujú sa v extrahepatálnych tkanivách“. Učebnice uvádzajú, že LDL vznikajú v <b>krvnej plazme</b> degradáciou VLDL cez IDL <span class="src">Turecký I, s. 195, 197</span>. Kľúč je teda sporný; vyučujúci asi myslí „mimo pečene“.</div>
+
+<!-- ============================================================ -->
+<h2 id="apo">3. Apoproteíny</h2>
+<p>Hlavné apoproteíny sú <b>apoA a apoB</b>, vedľajšie apoC, apoD a apoE. Okrem transportu aktivujú enzýmy metabolizmu lipoproteínov a viažu častice na receptory <span class="src">Turecký I, s. 194</span>.</p>
+<div class="scroll"><table>
+<tr><th>Apo</th><th>Miesto syntézy</th><th>Funkcia</th><th>Kde je</th></tr>
+<tr><td>A-I</td><td>črevo, pečeň</td><td>štruktúrny, <b>aktivácia LCAT</b></td><td>HDL (hlavný), povrchové remnanty CM</td></tr>
+<tr><td>A-II</td><td>črevo, pečeň</td><td>štruktúrny</td><td>HDL</td></tr>
+<tr><td>B-48</td><td>črevo</td><td>štruktúrny, transport TAG, väzba na receptory</td><td>chylomikróny</td></tr>
+<tr><td>B-100</td><td>pečeň</td><td>ako B-48; <b>ligand LDL-receptora</b></td><td>VLDL, IDL, LDL</td></tr>
+<tr><td>C-I</td><td>pečeň</td><td>aktivácia LCAT</td><td>HDL, CM, VLDL</td></tr>
+<tr><td>C-II</td><td>črevo, pečeň</td><td><b>aktivácia LPL</b></td><td>HDL ho odovzdávajú CM a VLDL</td></tr>
+<tr><td>D</td><td>?</td><td>štruktúrny</td><td>–</td></tr>
+<tr><td>E</td><td>pečeň</td><td>štruktúrny, väzba na receptory (E-receptory pečene pre remnanty a IDL)</td><td>CM, VLDL, IDL, HDL</td></tr>
+</table></div>
+<p><span class="src">Turecký I, s. 195, tab. 6.4 a 6.5; s. 196–197; Ďurfinová I, s. 64–66</span></p>
+<ul>
+<li>ApoB-48 aj apoB-100 kóduje ten istý gén; v enterocytoch cytidíndeamináza zmení kodón 2152 (CAA → UAA, stop), preto apoB-48 má 48 % dĺžky <span class="src">Turecký I, s. 196</span>.</li>
+<li>ApoB je nevyhnutný na vylúčenie chylomikrónov aj VLDL. Pri <b>abetalipoproteinémii</b> (defekt syntézy apoB) sa TAG nevstrebávajú ani netransportujú, plazmatické TAG sú extrémne nízke <span class="src">Turecký I, s. 196</span>.</li>
+<li>Chylomikróny a VLDL dostávajú apoC a apoE od HDL <span class="src">Turecký I, s. 196–197</span>.</li>
+</ul>
+<div class="note"><b>Pozor:</b> Turecký (tab. 6.4) uvádza pri apoE aj „inhibítor LPL“ a pri apoC-II syntézu v čreve aj pečeni; prezentácia 9 pri C-II uvádza len pečeň. Pre testy stačí: LPL aktivuje apoC-II, LCAT aktivuje apoA-I (a C-I).</div>
+
+<div class="traps"><h3>Typické chyby v testoch</h3><ul>
+<li>„ApoA aktivuje LPL“ / „apoC je aktivátorom hormón-senzitívnej lipázy“ – nie: LPL aktivuje apoC-II, HSL sa aktivuje fosforyláciou (cAMP/PKA).</li>
+<li>„ApoB aktivuje LCAT“, „apoB je nutný na väzbu HDL na receptory“ – nie; apoB je nevyhnutný pre väzbu <b>LDL</b> na receptor. Väzbu LDL na receptor neumožňuje „hociktorý apoproteín“ a nie je podmienená LCAT.</li>
+<li>LDL-receptor rozpoznáva apoB-100 (a apoE), <b>nie apoC-II</b>.</li>
+<li>ApoA nie je vo VLDL ani v LDL; apoB-100 je vo VLDL a LDL (nie v HDL ani v chylomikrónoch – tam je B-48).</li>
+<li>ApoC je súčasťou HDL, VLDL aj chylomikrónov („nie je súčasťou chylomikrónov“ je nesprávne); deficit apoC zvýši chylomikróny.</li>
+<li>Hlavné apoproteíny = A a B (nie C ani D).</li>
+<li>ApoB odráža LDL, a teda cholesterol a aterogénne riziko; nízke apoA (HDL) znamená vyššie riziko.</li>
+</ul></div>
+<div class="note"><b>Pozor:</b> Pri 8-možnostných otázkach „Apoproteín A“ a „Apoproteín B“ (korelácia s α-globulínmi, s cholesterolom vs. TAG) učebnica priamy údaj nemá; kľúč je odvodený z väzby apoA na HDL (α-frakcia) a apoB na LDL a má nízku istotu <span class="src">Turecký I, s. 194–196; Ďurfinová I, s. 63–65, 72–73</span>.</div>
+
+<!-- ============================================================ -->
+<h2 id="metabolizmus">4. Metabolizmus lipoproteínov, LDL-receptor, HDL a LCAT</h2>
+<h3>Exogénna cesta – chylomikróny</h3>
+<ul>
+<li>Lipidy z potravy (aj vitamíny rozpustné v tukoch) sa v enterocytoch zabudujú do chylomikrónov (apoB-48), tie idú exocytózou do lymfy a cez ductus thoracicus do krvi <span class="src">Turecký I, s. 193, 196</span>.</li>
+<li><b>Lipoproteínová lipáza (LPL)</b> je viazaná na endotel kapilár (tukové tkanivo, svaly), aktivuje ju apoC-II; štiepi TAG na VKK a glycerol <span class="src">Turecký I, s. 196; Ďurfinová I, s. 66, obr. 9.4</span>.</li>
+<li>Vznikajú <b>povrchové remnanty</b> (fosfolipidy, voľný cholesterol, apoA, apoC → prechádzajú do HDL) a <b>jadrové remnanty</b>, ktoré pečeň vychytá cez E-receptory (apoE) v priebehu minút <span class="src">Turecký I, s. 196–197</span>.</li>
+</ul>
+<h3>Endogénna cesta – VLDL → IDL → LDL</h3>
+<ul>
+<li>Pečeň balí endogénne TAG a cholesterol do VLDL (apoB-100, apoC, apoE); LPL z nich štiepi TAG, vznikajú remnanty VLDL. Časť pečeň vychytá cez E-receptory, časť hepatálna lipáza mení na IDL a ďalej na LDL <span class="src">Turecký I, s. 197; Ďurfinová I, s. 64</span>.</li>
+<li>LDL majú polčas 2–3 dni a sú hlavným donorom cholesterolu pre periférne tkanivá (membrány, steroidy) <span class="src">Turecký I, s. 197; Ďurfinová I, s. 65</span>.</li>
+</ul>
+<h3>LDL-receptor a vstup cholesterolu do bunky</h3>
+<ol>
+<li>LDL-receptory sa tvoria v ER, cez Golgiho aparát idú na povrch a zhlukujú sa v jamkách pokrytých klatrínom („coated pits“); rozpoznávajú apoB-100 <span class="src">Turecký I, s. 197–198, obr. 6.52</span>.</li>
+<li>Po väzbe LDL vznikne endozóm, protónová pumpa zníži pH a komplex LDL–receptor sa rozpadne; <b>receptory sa vracajú (recyklujú) na povrch</b> <span class="src">Turecký I, s. 199</span>.</li>
+<li>V lyzozóme sa LDL rozloží, estery cholesterolu sa hydrolyzujú na VKK a voľný cholesterol <span class="src">Turecký I, s. 199</span>.</li>
+</ol>
+<p>Voľný cholesterol uvoľnený z LDL <span class="src">Turecký I, s. 199, obr. 6.53; s. 182</span>:</p>
+<ul>
+<li><b>znižuje aktivitu (aj syntézu) HMG-CoA-reduktázy</b> → menej syntézy cholesterolu de novo,</li>
+<li><b>znižuje syntézu LDL-receptorov</b> → menej vstupu cholesterolu z krvi (pri nedostatku cholesterolu počet receptorov stúpa),</li>
+<li><b>aktivuje ACAT</b> (acyl-CoA:cholesterol-acyltransferázu) → esterifikácia a ukladanie esterov.</li>
+</ul>
+<p>Takto sa metabolizujú asi ⅔ LDL; zvyšnú ⅓ vychytávajú makrofágy cez scavengerové receptory SR-A, čo môže viesť k <b>penovým bunkám</b> a ukladaniu cholesterolu v intime ciev <span class="src">Turecký I, s. 199</span>.</p>
+
+<h3>HDL, LCAT a reverzný transport cholesterolu</h3>
+<ul>
+<li>Nascentné (diskoidné) HDL tvorí pečeň a tenké črevo z fosfolipidov a apoA; v plazme získavajú LCAT, povrchové remnanty, apoC a apoE <span class="src">Turecký I, s. 199; Ďurfinová I, s. 65</span>.</li>
+<li><b>LCAT</b> (lecitín:cholesterol-acyltransferáza) sa <b>syntetizuje v pečeni</b> <span class="src">Turecký I, s. 201</span>, pracuje na povrchu HDL, aktivuje ju apoA-I (aj C-I). Prenáša acyl z <b>fosfatidylcholínu (lecitínu)</b> na –OH cholesterolu → ester cholesterolu + lyzofosfatidylcholín <span class="src">Turecký I, s. 199; Ďurfinová I, s. 65</span>.</li>
+<li>Ester sa presunie do jadra a HDL môže prijať ďalší cholesterol z membrán (transportér ABCA1); diskoidné HDL<sub>3</sub> sa menia na sférické HDL<sub>2</sub> <span class="src">Turecký I, s. 200; Ďurfinová I, s. 65–66</span>.</li>
+<li>HDL<sub>2</sub> vychytáva pečeň (E-receptory, scavengerový receptor SR-B1); cholesterol sa v pečeni mení na žlčové kyseliny. Tento prenos z periférie do pečene je <b>reverzný transport cholesterolu</b> a je podkladom antisklerotického účinku HDL <span class="src">Turecký I, s. 200; Ďurfinová I, s. 65–66</span>.</li>
+</ul>
+<figure><img src="bio-w09-lcat-substrate-lecithin.svg" alt="Vzorec fosfatidylcholínu (lecitínu) s vyznačeným acylom na C2, ktorý LCAT prenáša na cholesterol"><figcaption>Substrát LCAT: fosfatidylcholín (lecitín). Že ide o acyl z polohy C2 (sn-2), učebnice výslovne neuvádzajú – uvádzajú len „lecitín“.</figcaption></figure>
+<p><b>Úlohy pečene</b> v metabolizme lipidov: syntéza VLDL, plazmatického cholesterolu, fosfolipidov plazmy, <b>LCAT</b>, žlče a žlčových kyselín <span class="src">Turecký I, s. 201</span>. LPL nepochádza z pečene (je na endoteli kapilár), chylomikróny netvorí pečeň.</p>
+
+<div class="traps"><h3>Typické chyby v testoch</h3><ul>
+<li>LCAT „umožňuje transport cholesterolu z pečene do periférie“ – nie, opačne (periféria → pečeň).</li>
+<li>LCAT „tvorí glykozidovú väzbu“ – nie, esterovú (–OH cholesterolu + acyl).</li>
+<li>LCAT „je syntetizovaná v krvnej plazme“, „využíva ako substrát cholín“, „reguluje endogénnu tvorbu cholesterolu“ – všetko nie; tvorí ju pečeň, substrátom je acyl z lecitínu.</li>
+<li>HDL „obsahujú najviac cholesterolu zo všetkých LP“ – nie (najviac LDL); „transportujú cholesterol z pečene do tkanív“ – nie; „ich súčasťou je LPL“ – nie (LCAT áno, LPL nie); „obsahujú cholínesterázu“ – nie (Ďurfinová uvádza paraoxonázu).</li>
+<li>Reverzný transport zabezpečujú HDL (nie LDL ani VLDL), smer periféria → pečeň; prenáša sa esterifikovaný cholesterol, produkt LCAT.</li>
+<li>Pri poklese voľného cholesterolu v bunke: stúpa aktivita HMG-CoA-reduktázy, syntéza cholesterolu aj LDL-receptorov; ACAT a LCAT sa „nezvyšujú“ (LCAT je plazmatický enzým). Vstup HDL do bunky ani tvorba chylomikrónov s tým nesúvisia.</li>
+<li>„Zvýšený intracelulárny cholesterol stimuluje syntézu LDL-receptorov“ – nie, tlmí ju. „Voľný cholesterol inhibuje tvorbu esterov“ – nie, ACAT aktivuje.</li>
+<li>Regulácie cholesterolu v bunke sa „priamo“ nezúčastňuje hormón-senzitívna lipáza ani „HDL-receptory“.</li>
+<li>LDL-receptory slúžia na vstup cholesterolu, nie TAG.</li>
+</ul></div>
+<div class="note"><b>Pozor:</b> Možnosť „zvyšuje sa aktivita esterázy esterov cholesterolu“ (pri poklese voľného cholesterolu) kľúč berie ako správnu podľa všeobecnej znalosti; Turecký ju nerieši <span class="src">Turecký I, s. 199</span>.</div>
+
+<!-- ============================================================ -->
+<h2 id="cholesterol">5. Cholesterol: zdroje, syntéza, regulácia, deriváty</h2>
+<h3>Zdroje a význam</h3>
+<ul>
+<li>Potrava 0,3–0,4 g/deň; endogénna syntéza: pečeň ≈ 1 g/deň, črevo ≈ 0,2 g/deň, ostatné tkanivá ≈ 50 mg/deň <span class="src">Turecký I, s. 178</span>.</li>
+<li>Cholesterol je zložkou membrán a prekurzorom steroidných hormónov (až 25 % denne syntetizovaného cholesterolu), vitamínu D a žlčových kyselín <span class="src">Turecký I, s. 178, 183, 186–187</span>.</li>
+<li>Steroidné jadro sa v ľudskom tele nedegraduje; cholesterol sa vylučuje žlčou nezmenený alebo ako žlčové kyseliny <span class="src">Turecký I, s. 183</span>.</li>
+<li>Do buniek prichádza v LDL cez LDL-receptory; v krvi je ho okolo 3,9–5,8 mmol/l <span class="src">Turecký I, s. 182</span>.</li>
+</ul>
+<h3>Syntéza po kyselinu mevalónovú</h3>
+<p>Všetkých 27 uhlíkov cholesterolu pochádza z <b>acetyl-CoA</b> <span class="src">Turecký I, s. 178–179</span>.</p>
+<ol>
+<li>2 acetyl-CoA → <b>acetoacetyl-CoA</b> + CoA (tioláza) <span class="src">Turecký I, s. 178, obr. 6.37</span>.</li>
+<li>acetoacetyl-CoA + acetyl-CoA → <b>3-hydroxy-3-metylglutaryl-CoA (HMG-CoA)</b> + CoA (HMG-CoA-syntáza) <span class="src">Turecký I, s. 178–179</span>.</li>
+<li>HMG-CoA + 2 NADPH + 2 H⁺ → <b>kyselina mevalónová</b> + CoA + 2 NADP⁺ (<b>HMG-CoA-reduktáza</b>, dvojstupňová redukcia) <span class="src">Turecký I, s. 179</span>.</li>
+</ol>
+<figure><img src="bio-w09-hmg-coa.svg" alt="Vzorec 3-hydroxy-3-metylglutaryl-CoA, substrátu HMG-CoA-reduktázy"><figcaption>HMG-CoA – substrát HMG-CoA-reduktázy; redukciou (2 NADPH + H⁺) vzniká kyselina mevalónová.</figcaption></figure>
+<ul>
+<li>Existujú <b>dve hotovosti HMG-CoA</b>: mitochondriová (ketolátky – HMG-CoA sa štiepi na acetoacetát a acetyl-CoA) a extramitochondriová (cholesterol) <span class="src">Turecký I, s. 179</span>.</li>
+<li>Ďalej: mevalonát sa v cytosóle za spotreby <b>ATP</b> fosforyluje kinázami a dekarboxyluje na <b>izopentenyldifosfát = „aktívny izoprén“ (C₅)</b>; izoméria na dimetylallyldifosfát; geranyldifosfát (C₁₀) → farnezyldifosfát (C₁₅) → dva farnezyly „chvost ku chvostu“ → <b>skvalén (C₃₀)</b>; cyklizácia skvalénu v ER (O₂, NADPH) → <b>lanosterol</b> → cholesterol (odštiepenie 3 metylov, presun dvojitej väzby, hydrogenácia bočného reťazca) <span class="src">Turecký I, s. 179–180</span>.</li>
+<li>Syntéza potrebuje dostatok acetyl-CoA, NADPH + H⁺ a ATP <span class="src">Turecký I, s. 181</span>.</li>
+<li>Lokalizácia: cytosól a (hladké) ER; HMG-CoA-reduktáza je enzým ER <span class="src">Turecký I, s. 179–180</span>.</li>
+</ul>
+<h3>Regulácia HMG-CoA-reduktázy</h3>
+<p>Regulácia sa uplatňuje <b>hneď na začiatku</b> syntézy; HMG-CoA-reduktáza je hlavný regulačný enzým (cieľ statínov – <span class="src">Prezentácia 9, schéma „Transport cholesterolu v organizme“</span>). Je regulovaná na troch úrovniach <span class="src">Turecký I, s. 181–182, obr. 6.40</span>:</p>
+<ol>
+<li><b>Syntéza enzýmu (génová expresia):</b> pri nízkom cholesterole sa aktivuje transkripčný faktor <b>SREBP-2</b> a začne sa prepis génu; pri vysokom cholesterole nie.</li>
+<li><b>Kovalentná modifikácia:</b> <b>aktívna je defosforylovaná forma</b>. Glukagón (a adrenalín) cez cAMP → PKA → fosforylácia kinázy HMG-CoA-reduktázy → fosforylácia a <b>inaktivácia</b> reduktázy. Inzulín vedie k defosforylácii a <b>aktivácii</b>. Pri nedostatku energie AMP-dependentná proteínkináza (AMPK) reduktázu priamo fosforyluje a inaktivuje.</li>
+<li><b>Degradácia enzýmu:</b> vysoký cholesterol urýchľuje jeho odbúranie (polčas ≈ 3 h).</li>
+</ol>
+<p>Spätnou väzbou ju inhibuje cholesterol (koncový produkt) aj žlčové kyseliny <span class="src">Turecký I, s. 181, 189</span>. Pri hladovaní je aktivita znížená, pri diabete nie (nadbytok acetyl-CoA → ketolátky aj cholesterol) <span class="src">Turecký I, s. 181</span>.</p>
+
+<h3>Žlčové kyseliny, steroidné hormóny, vitamín D</h3>
+<ul>
+<li>Žlčové kyseliny (C₂₄) sú konečným produktom katabolizmu cholesterolu; tvoria sa <b>len v pečeni</b>. Prvý a rýchlosť určujúci krok je <b>7α-hydroxylácia</b> – monooxygenázový systém (cytochróm P450, O₂, NADPH) v <b>hladkom ER</b>. Primárne: kyselina cholová a chenodeoxycholová, konjugované s glycínom alebo taurínom <span class="src">Turecký I, s. 187</span>.</li>
+<li>7α-hydroxyláza: <b>aktívna je fosforylovaná forma</b>; aktivitu ovplyvňuje aj syntéza/degradácia enzýmu a veľkosť poolu cholesterolu; žlčové kyseliny vracajúce sa portálnou krvou inhibujú 7α-hydroxylázu aj HMG-CoA-reduktázu <span class="src">Turecký I, s. 189</span>.</li>
+<li>Enterohepatálny obeh: v terminálnom ileu sa resorbuje ≈ 95 %; stratou ≈ 500 mg/deň je to hlavná cesta eliminácie cholesterolu <span class="src">Turecký I, s. 187–188</span>.</li>
+<li>Steroidné hormóny: cholesterol → pregnenolón (mitochondriové P450 monooxygenázy, regulačný krok, ACTH) → progesterón → kortizol, aldosterón, androgény, estrogény <span class="src">Turecký I, s. 183–186</span>.</li>
+<li>Vitamín D₃: 7-dehydrocholesterol (medziprodukt metabolizmu cholesterolu) sa v koži UV svetlom mení na cholekalciferol; 25-hydroxylácia v pečeni, 1-hydroxylácia v obličke (kalcitriol) <span class="src">Turecký I, s. 186–187</span>.</li>
+</ul>
+<div class="note"><b>Pozor:</b> Fosforyláciu 7α-hydroxylázy ako aktivačný mechanizmus uvádza Turecký I (s. 189) a staršie učebnice; podľa poznámky ku kľúču ju Turecký II (s. 80–81) neuvádza. Pre test 9. týždňa platí Turecký I: fosforylovaná = aktívna (opačne ako HMG-CoA-reduktáza).</div>
+
+<div class="traps"><h3>Typické chyby v testoch</h3><ul>
+<li>Zdroj uhlíkov steránového kruhu je <b>acetyl-CoA</b>, nie malonyl-CoA (ten patrí syntéze VKK).</li>
+<li>Kyselina mevalónová vzniká z HMG-CoA <b>redukciou</b> (NADPH), nie oxidáciou.</li>
+<li>„Aktívny izoprén“ je izopentenyldifosfát, nie kyselina mevalónová; skvalén je triterpén (C₃₀ = 6 izoprénov).</li>
+<li>Hlavný regulačný enzým je HMG-CoA-<b>reduktáza</b>, nie HMG-CoA-syntáza; syntéza nepotrebuje GTP ako špecifický zdroj energie (potrebuje ATP); HMG-CoA-reduktáza sa nezúčastňuje tvorby ketolátok.</li>
+<li>Reduktáza: fosforylovaná = <b>neaktívna</b>, defosforylovaná = <b>aktívna</b>; glukagón ju inhibuje, inzulín aktivuje; zvýšený cholesterol ju inhibuje (nie aktivuje) a jeho účinok ide cez syntézu a degradáciu enzýmu, nie cez fosforyláciu.</li>
+<li>„Regulácia sa uplatňuje najmä v koncových štádiách“ – nie, hneď na začiatku.</li>
+<li>Z cholesterolu vzniká progesterón, kortizol, aldosterón, kyselina cholová, cholekalciferol; <b>lanosterol nie</b> – ten je medziproduktom syntézy cholesterolu.</li>
+<li>Cholesterol patrí medzi steroidy a (podľa kľúča) jednoduché lipidy, nie medzi zložené lipidy; v nadbytku inhibuje HMG-CoA-reduktázu; je potrebný na syntézu vitamínu D.</li>
+<li>Žlčové kyseliny nie sú produktom katabolizmu bilirubínu; syntézu nezačína „α-ketoacylreduktáza“.</li>
+</ul></div>
+<div class="note"><b>Pozor:</b> Test má pri „Pre cholesterol platí“ správnu aj možnosť „je polárny“. Cholesterol je prevažne hydrofóbny, polárna je len jeho –OH skupina (preto je voľný cholesterol v obale častice) <span class="src">Turecký I, s. 194, 200</span>. Kľúč treba brať ako „má polárnu skupinu“.</div>
+
+<!-- ============================================================ -->
+<h2 id="vysetrenia">6. Vyšetrenie lipidov v sére</h2>
+<h3>Príprava pacienta</h3>
+<p>Krv sa odoberá po štandardnej príprave: 18–24 h bez liekov ovplyvňujúcich metabolizmus tukov, 24 h bez alkoholu, po <b>12-hodinovom lačnení</b>; nie dlhšie ako 12 h, lebo pri dlhšom hladovaní sa mobilizujú lipidy z tukového tkaniva a stúpajú TAG <span class="src">Ďurfinová I, s. 67</span>. Pri podozrení na poruchu sa vyšetruje celkový cholesterol a TAG, pri zmenách elektroforéza lipoproteínov <span class="src">Ďurfinová I, s. 67</span>.</p>
+<h3>Metódy</h3>
+<ul>
+<li><b>Celkový cholesterol</b> – enzymaticky: cholesterolesteráza uvoľní cholesterol z esterov; <b>cholesteroloxidáza</b> ho oxiduje (O₂) na Δ⁴-cholestenón a <b>H₂O₂</b>; peroxidáza s 4-aminofenazónom a fenolom tvorí červené farbivo (510 nm) <span class="src">Ďurfinová I, s. 70</span>.</li>
+<li><b>TAG</b> – enzymaticky (reakčná zmes s esterázou, glycerolkinázou a peroxidázou; meranie pri 510 nm) <span class="src">Ďurfinová I, s. 69</span>.</li>
+<li><b>HDL-cholesterol</b> – po vyzrážaní ostatných LP (kyselina fosfowolfrámová + MgCl₂) a centrifugácii sa v supernatante stanoví cholesterol enzymaticky <span class="src">Ďurfinová I, s. 72–73</span>.</li>
+<li><b>LDL-cholesterol</b> – výpočet podľa <b>Friedewaldovej rovnice</b>: LDL<sub>chol</sub> = TCH − HDL<sub>chol</sub> − TAG/2,2 (v mmol/l; platí pri TAG ≤ 4,6 mmol/l); alebo turbidimetricky (zrážanie LDL heparínom s Mg²⁺/Ca²⁺) <span class="src">Ďurfinová I, s. 71–72</span>.</li>
+<li><b>Aterogénny index</b>: AI = (Chol<sub>celk</sub> − HDL<sub>chol</sub>) / HDL<sub>chol</sub>; vyšší AI = vyššie riziko aterosklerózy <span class="src">Prezentácia 9</span>.</li>
+</ul>
+<h3>Referenčné hodnoty (mmol/l)</h3>
+<div class="scroll"><table>
+<tr><th>Parameter</th><th>Ďurfinová I</th><th>Prezentácia 9</th><th>Poznámka</th></tr>
+<tr><td>Celkový cholesterol</td><td>odporúčané do 5; s vekom stúpa, rozdiely ženy/muži minimálne; hypercholesterolémia &gt; 7 <span class="src">s. 70–71</span></td><td>3,3–5,2 (bez vplyvu pohlavia)</td><td>Turecký I, s. 182: 3,9–5,8; obr. 9.5 (norma): &lt; 5,7</td></tr>
+<tr><td>TAG</td><td>muži 0,57–2,2; ženy 0,57–1,9; u mužov o 0,5–0,6 vyššie; závisí od veku, potravy, hmotnosti <span class="src">s. 69</span></td><td>ženy 0,6–2,0; muži 0,6–2,5</td><td>obr. 9.5 (norma): &lt; 1,7</td></tr>
+<tr><td>LDL-cholesterol</td><td>do 3,4; s vekom stúpa <span class="src">s. 72</span></td><td>≤ 3,4</td><td></td></tr>
+<tr><td>HDL-cholesterol</td><td>muži &gt; 1,4; ženy &gt; 1,6 (nízke riziko); štandardné riziko M 0,9–1,4, Ž 1,15–1,6; vysoké M &lt; 0,9, Ž &lt; 1,15 <span class="src">s. 73</span></td><td>ženy 0,9–2,0; muži 0,8–1,7</td><td></td></tr>
+<tr><td>Fosfolipidy</td><td>2–3,6 <span class="src">s. 74</span></td><td>–</td><td></td></tr>
+</table></div>
+<ul>
+<li>HDL-cholesterol je vyšší u žien (estrogény zvyšujú tvorbu HDL, androgény ju tlmia), stúpa pri pravidelnom telesnom cvičení a po malých dávkach alkoholu. Antiaterogénne mechanizmy HDL: reverzný transport, enzým paraoxonáza (brzdí oxidáciu LDL), odoberanie oxidovaných zložiek LDL, chelácia iónov prechodných kovov <span class="src">Ďurfinová I, s. 73</span>.</li>
+<li>Hypertriacylglycerolémia môže byť alimentárna (tuky, porušená glukózová tolerancia, hyperurikémia), liekmi podmienená (β-blokátory, diuretiká, antikoncepcia), sekundárna (DM, ochorenia pečene, <b>znížená funkcia štítnej žľazy</b>) alebo primárna <span class="src">Ďurfinová I, s. 69</span>.</li>
+<li>Hypercholesterolémia sa vyskytuje aj pri diéte s nasýtenými tukmi, v tehotenstve, pri cholestáze, nefrotickom syndróme, hypotyreóze, DM, hyperfunkcii kôry nadobličiek, glykogenózach a porfýrii <span class="src">Ďurfinová I, s. 71</span>.</li>
+</ul>
+<div class="note"><b>Pozor – rozdielne hodnoty:</b> Test berie ako správne „celkový cholesterol 3,8–5,2 mmol/l“, „3–5 mmol/l“ aj „nie je ovplyvnená pohlavím“; učebnice uvádzajú do 5 mmol/l (Ďurfinová) alebo 3,9–5,8 mmol/l (Turecký) a minimálne rozdiely podľa pohlavia. Pri TAG test berie „približne 1–3 mmol/l“ ako nesprávne. Možnosť „0,5–2 mol/l“ je v kľúči správna – jednotka je v zdroji zjavne chybná (má byť mmol/l). Údaj „LDL nad 4,2 mmol/l je vysoko rizikový“ (kľúč: správne) som v učebniciach nenašiel; Ďurfinová uvádza len referenčnú hodnotu do 3,4 mmol/l.</div>
+
+<div class="traps"><h3>Typické chyby v testoch</h3><ul>
+<li>Pri celkovom cholesterole <b>netreba</b> zohľadniť pohlavie (podľa kľúča); hodnota do 5,2 mmol/l <b>nie je</b> hypercholesterolémia.</li>
+<li>Celkový cholesterol <b>nie je</b> vyšší u žien ako u mužov; je vyšší u dospelých ako u detí, stúpa s vekom a stanovuje sa enzymaticky.</li>
+<li>TAG sú pri type IIa normálne (nie „výrazne zvýšené“); TAG závisia od veku a pohlavia a stanovujú sa po štandardnej príprave pacienta.</li>
+<li>Cholesteroloxidáza oxiduje cholesterol uvoľnený z esterov a vzniká H₂O₂ – obe tvrdenia správne.</li>
+<li>Zvýšené TAG môže vyvolať znížená aktivita LPL, nadbytok sacharidov v potrave, hypotyreóza; <b>nie</b> zvýšená tvorba apoC (apoC LPL aktivuje).</li>
+</ul></div>
+
+<!-- ============================================================ -->
+<h2 id="poruchy">7. Dyslipoproteinémie a ateroskleróza</h2>
+<p class="intro">Táto časť nie je potrebná pre test „Lipoproteíny a cholesterol (bez porúch)“.</p>
+<h3>Lipoproteíny a ateroskleróza</h3>
+<ul>
+<li>Hyperlipoproteinémia a obezita sú závažné rizikové faktory aterosklerózy a ischemickej choroby srdca a posúvajú jej vznik do mladšieho veku <span class="src">Ďurfinová I, s. 67</span>.</li>
+<li>LDL sú aterogénne: nešpecifické vychytávanie LDL makrofágmi (SR-A) vedie k penovým bunkám a ukladaniu cholesterolu v intime <span class="src">Turecký I, s. 199</span>; s rastúcim LDL-cholesterolom stúpa riziko <span class="src">Ďurfinová I, s. 72</span>.</li>
+<li>HDL sú antiaterogénne (reverzný transport, paraoxonáza) <span class="src">Ďurfinová I, s. 73; Turecký I, s. 200</span>; ochranný efekt súvisí s LCAT, esterifikáciou cholesterolu a transportom cholesterolu do pečene.</li>
+</ul>
+<h3>Primárne a sekundárne poruchy</h3>
+<ul>
+<li><b>Primárne</b> – vrodené, genetický defekt (monogénové alebo polygénové); <b>sekundárne</b> – sprievodný znak iného ochorenia (diabetes mellitus, obezita, nefrotický syndróm, endokrinopatie, hepatopatie). Pri sekundárnej poruche sa najprv lieči základné ochorenie <span class="src">Ďurfinová I, s. 74; Turecký I, s. 201</span>.</li>
+<li>Hyperlipoproteinémie = zvýšenie jednej alebo viacerých lipoproteínových frakcií; hypolipoproteinémie = zníženie <span class="src">Ďurfinová I, s. 67, 74</span>. V SR sa predpokladá 1 % prevalencia primárnej hyperlipoproteinémie <span class="src">Ďurfinová I, s. 67</span>.</li>
+<li>Fredricksonova klasifikácia (1965, neskôr WHO) – podľa chladového testu (vzhľad séra), cholesterolu, TAG a elektroforézy; má <b>5 typov</b>, typ II bol rozdelený na IIa a IIb <span class="src">Ďurfinová I, s. 75</span>. Klinický význam má len pre primárne poruchy <span class="src">Ďurfinová I, s. 75</span>.</li>
+</ul>
+<h3>Fredricksonova klasifikácia</h3>
+<div class="scroll"><table>
+<tr><th>Typ</th><th>TAG (mmol/l)</th><th>Chol (mmol/l)</th><th>Sérum</th><th>Elektroforéza</th><th>Podstata</th></tr>
+<tr><td>norma</td><td>&lt; 1,7</td><td>&lt; 5,7</td><td>číre</td><td>β, pre-β, α</td><td>–</td></tr>
+<tr><td>I – hyperchylomikronémia</td><td>&gt; 11,4</td><td>&lt; 6,7</td><td><b>číre</b> + smotanovitá vrstva navrchu</td><td>výrazný pruh na štarte (CM↑), α a β slabšie</td><td>nedostatok LPL (10–20 % aktivity); prezentácia aj deficit apoC</td></tr>
+<tr><td>IIa – hypercholesterolémia</td><td>&lt; 1,7</td><td>&gt; 7,8</td><td>číre</td><td>β↑ (LDL)</td><td>znížený počet LDL-receptorov; <b>najrizikovejší typ pre aterosklerózu</b></td></tr>
+<tr><td>IIb</td><td>1,7–3,4</td><td>&gt; 7,8</td><td>mierne skalené</td><td>β↑ a pre-β↑, α normálna, CM chýbajú</td><td>LDL↑ + VLDL↑</td></tr>
+<tr><td>III</td><td>4,0–5,7</td><td>9,0–12,0</td><td>skalené, slabá krémovitá vrstva</td><td>jeden široký pruh β + pre-β („atypický flotujúci LP“)</td><td>zmnoženie apoE vo VLDL (prezentácia: len izoforma E2); zriedkavý (1 : 5000), vysoké koronárne riziko</td></tr>
+<tr><td>IV – hyperpre-β-lipoproteinémia</td><td>2,3–11,4</td><td>&lt; 6,7 (normálny/mierne ↑)</td><td>skalené</td><td>dominantná pre-β (VLDL↑)</td><td>↑ endogénna syntéza TAG a ↓ ich eliminácia; <b>najčastejší typ primárnej HLP</b></td></tr>
+<tr><td>V</td><td>&gt; 11,4</td><td>&lt; 7,8</td><td>skalené + krémovitá vrstva</td><td>pre-β↑ + CM</td><td>znížené odbúranie CM a VLDL, relatívny deficit apoC</td></tr>
+</table></div>
+<p><span class="src">Ďurfinová I, s. 75–76, obr. 9.5; Prezentácia 9, tab. „Dif. dg. primárnych hyperlipoproteinémií“</span></p>
+<ul>
+<li>Nevýhody Fredricksona: len hyper-, nie hypolipoproteinémie; len LP s apoB; fenotyp ≠ choroba (okrem typu III). Nové delenie: dysalfa- a dysbetalipoproteinémie, každá so zníženou alebo zvýšenou hladinou <span class="src">Ďurfinová I, s. 76–77</span>.</li>
+<li><b>Familiárna hypercholesterolémia</b> – najzávažnejšia vrodená HLP, autozómovo dominantná mutácia génu pre <b>LDL-receptor</b>; predčasná ICHS, hypercholesterolémia od narodenia, fenotyp IIa (zriedka IIb) <span class="src">Ďurfinová I, s. 77</span>.</li>
+<li><b>Polygénová hypercholesterolémia</b> – najbežnejšia príčina zvýšeného cholesterolu, multifaktoriálna (strava, obezita, alkohol) <span class="src">Ďurfinová I, s. 77</span>.</li>
+<li><b>Familiárna kombinovaná hyperlipoproteinémia</b> – najčastejšia geneticky podmienená HLP, AD; fenotyp IV alebo IIb; často s porušenou glukózovou toleranciou, DM a hyperurikémiou <span class="src">Ďurfinová I, s. 77</span>.</li>
+</ul>
+<div class="note"><b>Pozor:</b> Pri otázke so súčasne zvýšeným cholesterolom aj TAG kľúč berie ako správne typ III a skalenú plazmu; typ I (aj „Ia“, „Ib“ – Ďurfinová podtypy nerozlišuje) ako nesprávny, hoci pri type I tabuľka pripúšťa cholesterol až do 6,7 mmol/l. Možnosť „môže byť podmienený vzostupom LDL“ je podľa kľúča nesprávna (samotné LDL zvyšujú len cholesterol; obe hodnoty zvýši až LDL + VLDL pri IIb). Kľúč má nízku istotu. Pri type IV kľúč uvádza zhoršenie po kaloricky bohatej strave a alkohole podľa všeobecnej znalosti; učebnica hovorí len o zvýšenej endogénnej syntéze TAG <span class="src">Ďurfinová I, s. 76</span>.</div>
+
+<div class="traps"><h3>Typické chyby v testoch</h3><ul>
+<li>Sekundárne HLP <b>nie sú</b> podmienené genetickým defektom (to sú primárne), sprevádzajú iné ochorenia, často DM, vyskytujú sa aj pri obezite a <b>nedelia</b> sa podľa Fredricksona.</li>
+<li>HLP sú sprevádzané <b>zvýšením</b> (nie znížením) lipoproteínových frakcií; sú závažným rizikovým faktorom aterosklerózy.</li>
+<li>Typ I: TAG zvýšené (exogénne), sérum <b>číre</b> so smotanovou vrstvou (nie „skalené“), chylomikróny sa nemetabolizujú; <b>nie</b> je to najvyššie riziko aterosklerózy a nejde o zvýšenú endogénnu syntézu TAG.</li>
+<li>Typ IIa: cholesterol ↑, TAG normálne, β-LP ↑, plazma číra, pomer HDL/LDL klesá, HDL-cholesterol nestúpa, atypický LP nemá (ten je pri type III), častý (familiárna aj polygénová forma).</li>
+<li>Zvýšené LDL = vzostup β-frakcie (nie α), zvýšený cholesterol, typ II, vyššie riziko aterosklerózy; môže byť spôsobené geneticky podmieneným defektom LDL-receptorov.</li>
+<li>Typ IV: hypertriacylglycerolémia z <b>endogénnych</b> TAG (VLDL, pre-β), nie z exogénnych; nie „β-frakcia“; je to najčastejší typ, nie „najmenej častý“; cholesterol nie je znížený.</li>
+<li>HDL nestúpajú pri type II, pri defekte LPL ani pri deficite LCAT (bez LCAT HDL nedozrievajú).</li>
+</ul></div>
+<div class="note"><b>Pozor:</b> Pri možnosti „HDL klesá u pacientov s abetalipoproteinémiou“ je kľúč „nesprávne“ (HDL neobsahujú apoB); literatúra uvádza aj mierny pokles HDL a nezávislá kontrola to hodnotí inak. Učebnica túto možnosť priamo nerieši.</div>
+
+</main>
+</body>
+</html>

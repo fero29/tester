@@ -5,6 +5,7 @@
     "year": 2,
     "category": "Biochémia",
     "sortOrder": 9.2,
+    "studyMaterial": "biochemia-w09-citanie.html",
     "generator": "work/biochemia-8moznosti/build.py",
     "questions": [
       {
@@ -875,7 +876,7 @@
         "learning": {
           "status": "reviewed",
           "explanation": {
-            "summary": "Syntézu cholesterolu reguluje hneď na začiatku HMG-CoA-reduktáza: cholesterol potláča jej syntézu (SREBP-2) a urýchľuje jej degradáciu. Glukagón cez PKA ju fosforyluje a inaktivuje, inzulín ju aktivuje. Cholesterol z LDL tlmí aj syntézu LDL-receptorov. (Turecký I, s. 181–182, 199) Poznámka: Možnosť f je formulovaná všeobecne; hodnotená ako správna (Turecký s. 182, 199). Pri g je výklad podľa Tureckého, ktorý fosforyláciu nepripisuje cholesterolu; niektoré zdroje uvádzajú, že steroly podporujú degradáciu. Overiť zámer autora.",
+            "summary": "Syntézu cholesterolu reguluje hneď na začiatku HMG-CoA-reduktáza: cholesterol potláča jej syntézu (SREBP-2) a urýchľuje jej degradáciu. Glukagón cez PKA ju fosforyluje a inaktivuje, inzulín ju aktivuje. Cholesterol z LDL tlmí aj syntézu LDL-receptorov. (Turecký I, s. 181–182, 199) Poznámka: Možnosť f je formulovaná všeobecne; hodnotená ako správna (Turecký s. 182, 199). Pri g je výklad podľa Tureckého, ktorý fosforyláciu nepripisuje cholesterolu; niektoré zdroje uvádzajú, že steroly podporujú degradáciu. Overiť zámer autora. Vypracovaný kľúč študentov (YURO) sa líši pri možnosti g.",
             "byAnswer": [
               "Nie – regulácia sa uplatňuje hneď na začiatku syntézy.",
               "Áno – hlavným regulačným enzýmom je HMG-CoA-reduktáza.",
@@ -908,7 +909,8 @@
             "Turecký I, s. 199 (6.8.4)"
           ],
           "keyConfidence": "medium",
-          "reviewNote": "Možnosť f je formulovaná všeobecne; hodnotená ako správna (Turecký s. 182, 199). Pri g je výklad podľa Tureckého, ktorý fosforyláciu nepripisuje cholesterolu; niektoré zdroje uvádzajú, že steroly podporujú degradáciu. Overiť zámer autora."
+          "reviewNote": "Možnosť f je formulovaná všeobecne; hodnotená ako správna (Turecký s. 182, 199). Pri g je výklad podľa Tureckého, ktorý fosforyláciu nepripisuje cholesterolu; niektoré zdroje uvádzajú, že steroly podporujú degradáciu. Overiť zámer autora.",
+          "crossCheck": "Vypracovaný kľúč študentov (YURO) sa líši pri možnosti g."
         },
         "curriculum": {
           "week": 9

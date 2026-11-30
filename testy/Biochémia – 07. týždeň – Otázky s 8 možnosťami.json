@@ -5,6 +5,7 @@
     "year": 2,
     "category": "Biochémia",
     "sortOrder": 7.2,
+    "studyMaterial": "biochemia-w07-citanie.html",
     "generator": "work/biochemia-8moznosti/build.py",
     "questions": [
       {
@@ -1521,19 +1522,20 @@
           "pri syntéze ketolátok v pečeni katalyzuje tvorbu glutarylCoA"
         ],
         "correct": [
-          0
+          0,
+          5
         ],
         "learning": {
           "status": "reviewed",
           "explanation": {
-            "summary": "Acetoacetyl-CoA-tioláza štiepi pri ketolýze acetoacetyl-CoA na 2 acetyl-CoA. Pečeň ketolátky neutilizuje pre chýbajúcu CoA-transferázu, tiolázu má. (Turecký I, s. 211–213) ⚠ Na overenie u vyučujúceho: Možnosť f: v β-oxidácii štiepi 3-ketoacyl-CoA β-ketotioláza (Turecký s. 142); posledný cyklus β-oxidácie štiepi aj acetoacetyl-CoA, takže autor mohol f považovať za správnu. Možnosť b je nejednoznačne formulovaná (tioláza sa podieľa na syntéze cholesterolu, ale acetyl-CoA netvorí). Kľúč overiť u vyučujúceho. Nezávislá kontrola (Codex) hodnotí inak možnosť f.",
+            "summary": "Acetoacetyl-CoA-tioláza štiepi pri ketolýze acetoacetyl-CoA na 2 acetyl-CoA. Pečeň ketolátky neutilizuje pre chýbajúcu CoA-transferázu, tiolázu má. (Turecký I, s. 211–213) ⚠ Na overenie u vyučujúceho: Možnosť f: v β-oxidácii štiepi 3-ketoacyl-CoA β-ketotioláza (Turecký s. 142); posledný cyklus β-oxidácie štiepi aj acetoacetyl-CoA, takže autor mohol f považovať za správnu. Možnosť b je nejednoznačne formulovaná (tioláza sa podieľa na syntéze cholesterolu, ale acetyl-CoA netvorí). Kľúč overiť u vyučujúceho. f) Kľúč zmenený na správnu: vypracovaný kľúč (YURO) aj Codex; skriptá enzým v β-oxidácii pomenúvajú β-ketotioláza.",
             "byAnswer": [
               "Áno – pri extrahepatálnej utilizácii ketolátok štiepi acetoacetyl-CoA na 2 acetyl-CoA.",
               "Nie – pri syntéze cholesterolu tioláza acetyl-CoA spotrebúva (kondenzuje 2 acetyl-CoA), netvorí ho.",
               "Nie – pečeň má vysokú aktivitu tiolázy; ketolátky neutilizuje pre chýbajúcu sukcinyl-CoA-transferázu.",
               "Nie – prenos VKK do mitochondrie zabezpečuje karnitínový systém.",
               "Nie – z acetoacetyl-CoA vzniká najprv HMG-CoA a až HMG-CoA-reduktáza tvorí mevalonát.",
-              "Nie – v β-oxidácii štiepi 3-ketoacyl-CoA acetyl-CoA-acetyltransferáza (β-ketotioláza), uvádzaná ako samostatný enzým.",
+              "Áno – tiolázová reakcia (tioklastické štiepenie 3-ketoacyl-CoA) je aj posledným krokom β-oxidácie (Turecký I, s. 142); Turecký ju tam označuje ako β-ketotioláza.",
               "Nie – PDH komplex tvoria pyruvátdehydrogenáza, dihydrolipoyltransacetyláza a dihydrolipoyldehydrogenáza.",
               "Nie – v pečeni tvorí acetoacetyl-CoA; HMG-CoA (hydroxymetylglutaryl-CoA) tvorí HMG-CoA-syntáza."
             ],
@@ -1559,8 +1561,7 @@
             "Turecký I, s. 142 (6.2.1.1)"
           ],
           "keyConfidence": "low",
-          "reviewNote": "Možnosť f: v β-oxidácii štiepi 3-ketoacyl-CoA β-ketotioláza (Turecký s. 142); posledný cyklus β-oxidácie štiepi aj acetoacetyl-CoA, takže autor mohol f považovať za správnu. Možnosť b je nejednoznačne formulovaná (tioláza sa podieľa na syntéze cholesterolu, ale acetyl-CoA netvorí). Kľúč overiť u vyučujúceho.",
-          "crossCheck": "Nezávislá kontrola (Codex) hodnotí inak možnosť f."
+          "reviewNote": "Možnosť f: v β-oxidácii štiepi 3-ketoacyl-CoA β-ketotioláza (Turecký s. 142); posledný cyklus β-oxidácie štiepi aj acetoacetyl-CoA, takže autor mohol f považovať za správnu. Možnosť b je nejednoznačne formulovaná (tioláza sa podieľa na syntéze cholesterolu, ale acetyl-CoA netvorí). Kľúč overiť u vyučujúceho. f) Kľúč zmenený na správnu: vypracovaný kľúč (YURO) aj Codex; skriptá enzým v β-oxidácii pomenúvajú β-ketotioláza."
         },
         "curriculum": {
           "week": 7
@@ -1837,7 +1838,7 @@
         "learning": {
           "status": "reviewed",
           "explanation": {
-            "summary": "β-hydroxybutyrátdehydrogenáza (koenzým NADH + H⁺/NAD⁺) redukuje v pečeni acetoacetát vzniknutý z HMG-CoA na β-hydroxybutyrát. Extrahepatálne katalyzuje spätnú oxidáciu β-hydroxybutyrátu na acetoacetát. (Turecký I, s. 211–212; Ďurfinová I, s. 56–57) ⚠ Na overenie u vyučujúceho: Otázka mieša β-hydroxybutyrátdehydrogenázu ketolátok a klinické stanovenie „HBD“ (α-hydroxybutyrátdehydrogenázová aktivita = izoenzýmy LD1 a LD2, dlhý polčas, marker infarktu). Ak autor myslel klinickú HBD, možnosť c je správna a g nesprávna. Možnosti c a g sa v Tureckom I ani v Ďurfinovej I (ch. 8) neoverili. Kľúč overiť u vyučujúceho.",
+            "summary": "β-hydroxybutyrátdehydrogenáza (koenzým NADH + H⁺/NAD⁺) redukuje v pečeni acetoacetát vzniknutý z HMG-CoA na β-hydroxybutyrát. Extrahepatálne katalyzuje spätnú oxidáciu β-hydroxybutyrátu na acetoacetát. (Turecký I, s. 211–212; Ďurfinová I, s. 56–57) ⚠ Na overenie u vyučujúceho: Otázka mieša β-hydroxybutyrátdehydrogenázu ketolátok a klinické stanovenie „HBD“ (α-hydroxybutyrátdehydrogenázová aktivita = izoenzýmy LD1 a LD2, dlhý polčas, marker infarktu). Ak autor myslel klinickú HBD, možnosť c je správna a g nesprávna. Možnosti c a g sa v Tureckom I ani v Ďurfinovej I (ch. 8) neoverili. Kľúč overiť u vyučujúceho. Vypracovaný kľúč študentov (YURO) sa líši pri možnosti c.",
             "byAnswer": [
               "Áno – redukuje acetoacetát, ktorý vzniká z HMG-CoA po odštiepení acetyl-CoA.",
               "Nie – koenzýmom je NAD⁺/NADH (nikotínamid), izoaloxazín obsahuje FAD/FMN.",
@@ -1870,7 +1871,8 @@
             "Ďurfinová I, s. 56–57"
           ],
           "keyConfidence": "low",
-          "reviewNote": "Otázka mieša β-hydroxybutyrátdehydrogenázu ketolátok a klinické stanovenie „HBD“ (α-hydroxybutyrátdehydrogenázová aktivita = izoenzýmy LD1 a LD2, dlhý polčas, marker infarktu). Ak autor myslel klinickú HBD, možnosť c je správna a g nesprávna. Možnosti c a g sa v Tureckom I ani v Ďurfinovej I (ch. 8) neoverili. Kľúč overiť u vyučujúceho."
+          "reviewNote": "Otázka mieša β-hydroxybutyrátdehydrogenázu ketolátok a klinické stanovenie „HBD“ (α-hydroxybutyrátdehydrogenázová aktivita = izoenzýmy LD1 a LD2, dlhý polčas, marker infarktu). Ak autor myslel klinickú HBD, možnosť c je správna a g nesprávna. Možnosti c a g sa v Tureckom I ani v Ďurfinovej I (ch. 8) neoverili. Kľúč overiť u vyučujúceho.",
+          "crossCheck": "Vypracovaný kľúč študentov (YURO) sa líši pri možnosti c."
         },
         "curriculum": {
           "week": 7
@@ -2318,7 +2320,7 @@
         "learning": {
           "status": "reviewed",
           "explanation": {
-            "summary": "β-hydroxybutyrát vzniká v mitochondriách pečene redukciou acetoacetátu (β-HBD, NADH + H⁺) a tvorí asi ¾ ketolátok v krvi. Pri ketolýze sa oxiduje na acetoacetát za vzniku NADH. Nitroprusidový test ho nedokazuje, reaguje len s acetónom a acetoacetátom. (Turecký I, s. 211–213; Ďurfinová I, s. 56, 59) Poznámka: Možnosť b: Turecký (s. 213) uvádza, že β-hydroxybutyrát chemicky nie je ketón, ale patrí medzi ketolátky. Hodnotené ako správne; „typické“ môže byť zámerná pasca.",
+            "summary": "β-hydroxybutyrát vzniká v mitochondriách pečene redukciou acetoacetátu (β-HBD, NADH + H⁺) a tvorí asi ¾ ketolátok v krvi. Pri ketolýze sa oxiduje na acetoacetát za vzniku NADH. Nitroprusidový test ho nedokazuje, reaguje len s acetónom a acetoacetátom. (Turecký I, s. 211–213; Ďurfinová I, s. 56, 59) Poznámka: Možnosť b: Turecký (s. 213) uvádza, že β-hydroxybutyrát chemicky nie je ketón, ale patrí medzi ketolátky. Hodnotené ako správne; „typické“ môže byť zámerná pasca. Vypracovaný kľúč študentov (YURO) sa líši pri možnosti b.",
             "byAnswer": [
               "Nie – z HMG-CoA vzniká acetoacetát; β-hydroxybutyrát vzniká až jeho redukciou.",
               "Áno – zaraďuje sa medzi ketolátky, hoci chemicky nemá oxoskupinu.",
@@ -2351,7 +2353,8 @@
             "Ďurfinová I, s. 56, 59 (8.1.1, 8.2.1)"
           ],
           "keyConfidence": "medium",
-          "reviewNote": "Možnosť b: Turecký (s. 213) uvádza, že β-hydroxybutyrát chemicky nie je ketón, ale patrí medzi ketolátky. Hodnotené ako správne; „typické“ môže byť zámerná pasca."
+          "reviewNote": "Možnosť b: Turecký (s. 213) uvádza, že β-hydroxybutyrát chemicky nie je ketón, ale patrí medzi ketolátky. Hodnotené ako správne; „typické“ môže byť zámerná pasca.",
+          "crossCheck": "Vypracovaný kľúč študentov (YURO) sa líši pri možnosti b."
         },
         "curriculum": {
           "week": 7

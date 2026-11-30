@@ -1,0 +1,339 @@
+<!doctype html>
+<html lang="sk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Biochémia – 08. týždeň – Metabolizmus tukového tkaniva: na čítanie</title>
+<style>
+  :root { --ink:#1d1d1f; --muted:#666; --ans:#0a58ca; --ansbg:#e7f0ff; --line:#d0d5dd; --warn:#9a5b00; --warnbg:#fff4e0; --bg:#fff; --th:#f2f4f7; }
+  @media (prefers-color-scheme: dark) { :root { --ink:#e6e6ea; --muted:#a0a0a8; --ans:#8fb8ff; --ansbg:#1d2a44; --line:#444; --warn:#f0b35a; --warnbg:#3a2c14; --bg:#16161a; --th:#24242c; } }
+  a { color: var(--ans); }
+  body { font: 16px/1.55 system-ui, -apple-system, "Segoe UI", sans-serif; color:var(--ink); background:var(--bg); margin:0; padding:16px; }
+  main { max-width: 820px; margin: 0 auto; }
+  h1 { font-size: 1.5rem; margin: .2em 0; }
+  h2 { font-size: 1.25rem; margin: 2.2em 0 .3em; padding-top:.6em; border-top: 3px solid var(--ink); }
+  h3 { font-size: 1.05rem; margin: 1.6em 0 .4em; }
+  ol, ul { padding-left: 1.6em; }
+  li { margin: .25em 0; }
+  .intro { color: var(--muted); }
+  .src { font-size:.8rem; color: var(--muted); white-space: nowrap; }
+  .src::before { content: "("; } .src::after { content: ")"; }
+  .note { font-size:.92rem; color:var(--warn); background:var(--warnbg); border-radius:6px; padding:6px 10px; margin:.6em 0; }
+  .note b:first-child { margin-right:.3em; }
+  .traps { border-left: 4px solid var(--ans); background: var(--ansbg); border-radius: 0 6px 6px 0; padding: 4px 12px 4px 8px; margin: 1em 0; }
+  .traps h3 { margin: .5em 0 .2em; }
+  .scroll { overflow-x: auto; margin: .6em 0; }
+  table { border-collapse: collapse; width:100%; font-size: .95rem; }
+  th, td { border:1px solid var(--line); padding:4px 8px; text-align:left; vertical-align: top; }
+  th { background: var(--th); }
+  figure { margin: 1em 0; }
+  img { background:#fff; border-radius:8px; max-width:100%; height:auto; display:block; padding:6px; box-sizing:border-box; }
+  figcaption { font-size:.88rem; color:var(--muted); margin-top:.3em; }
+  nav ol { columns: 2; column-gap: 2em; }
+  @media (max-width: 560px) { nav ol { columns: 1; } }
+  @media print { body { padding:0; font-size: 11pt; } }
+</style>
+</head>
+<body>
+<main>
+<h1>Biochémia – 08. týždeň – Metabolizmus tukového tkaniva: na čítanie</h1>
+<p class="intro">Podklad pred testami 8. týždňa: „Biochémia – 08. týždeň – Otázky s 8 možnosťami“ (zložené lipidy, syntéza VKK, chylomikróny, lipoproteínová lipáza, regulácia), „Test – 08. týždeň“ (TAG, HSL, LPL, chylomikróny) a „Úlohy na písanie“ (reakcie LPL, ATGL, CTP, fosfolipáza D). Fakty sú zo skrípt Turecký: Lekárska biochémia I (2023), II (2025) a Ďurfinová: Praktická a seminárna časť (2025, 1. diel); pri každom je strana knihy. Rozpory medzi zdrojmi a kľúčmi sú v rámčekoch „Pozor“.</p>
+
+<p><b>Ciele programu (týždeň 8):</b> napísať reakcie syntézy TAG a vysvetliť tkanivové rozdiely v pôvode glycerol-3-fosfátu; napísať štiepenie zásobných TAG lipázami v adipocyte a opísať transport neesterifikovaných VKK v krvi; opísať štruktúru lipoproteínu, transport exogénnych TAG v chylomikrónoch a úlohu lipoproteínovej lipázy; vysvetliť reguláciu lipolýzy cez hormón-senzitívnu lipázu. Praktická časť: stanovenie neesterifikovaných karboxylových kyselín (NEFA) v sére. Literatúra: Turecký I, podkap. 6.3, 6.8, 6.9, 6.10; Ďurfinová, podkap. 9.2.1. <span class="src">Týždenné programy ZS 2026/27, 8. týždeň</span> 8-možnostný test 8. týždňa navyše obsahuje syntézu VKK a zložené lipidy (Turecký I, 6.2.2 a 6.4) – sú v sekciách 6 a 7.</p>
+
+<nav><ol>
+  <li><a href="#tag">TAG a tukové tkanivo</a></li>
+  <li><a href="#synteza">Syntéza TAG, glycerol-3-fosfát</a></li>
+  <li><a href="#lipolyza">Lipolýza v adipocyte a jej regulácia</a></li>
+  <li><a href="#chylo">Trávenie lipidov, lipoproteíny, chylomikróny</a></li>
+  <li><a href="#lpl">Lipoproteínová lipáza</a></li>
+  <li><a href="#vkk">Syntéza VKK</a></li>
+  <li><a href="#zlozene">Zložené lipidy</a></li>
+  <li><a href="#hormony">Hormóny a orgány v metabolizme lipidov</a></li>
+</ol></nav>
+
+<!-- ============================================================ -->
+<h2 id="tag">1. Triacylglyceroly a tukové tkanivo</h2>
+<ul>
+  <li>TAG (neutrálne tuky) sú estery trojsýtneho alkoholu glycerolu a VKK; nemajú polárnu skupinu. Sú kvantitatívne najvýznamnejšou zásobnou látkou – organizmus má najväčšie zásoby energie vo forme tukov. <span class="src">Turecký I, s. 160, 205</span></li>
+  <li>Sú nerozpustné vo vode (neovplyvňujú osmotický tlak) a vyšší stupeň hydrogenácie im dáva asi 6-krát viac energie na jednotku hmotnosti než glykogén. <span class="src">Turecký I, s. 132</span></li>
+  <li>Tukové tkanivo tvorí 10–15 % telesnej hmotnosti; TAG tvoria až 95 % hmotnosti adipocytov. S výnimkou erytrocytov si určitú zásobu TAG môžu vytvoriť všetky bunky. <span class="src">Turecký I, s. 160, 162</span></li>
+  <li>Tukové tkanivo je metabolicky aktívne, zásobené nervami a cievami, ovplyvňované hormónmi; produkuje aj adipokíny. <span class="src">Turecký I, s. 201; Ďurfinová I, s. 61</span></li>
+  <li>Funkcie TAG podľa kľúčov: zdroj a zásoba energie, tepelná izolácia, mechanická ochrana; stavebnou zložkou membrán sú fosfolipidy, sfingolipidy a cholesterol, nie TAG. <span class="src">Turecký I, s. 167 (membránové lipidy); tepelná izolácia a mechanická ochrana – všeobecná znalosť, kľúč Testu 8. týždňa ot. 15, 22</span></li>
+</ul>
+<div class="traps"><h3>Typické chyby v testoch</h3><ul>
+  <li>Najväčšia zásoba energie nie je glykogén ani bielkoviny, ale tuky.</li>
+  <li>TAG nie sú polárne tuky a nie sú hlavnou stavebnou zložkou membrán.</li>
+</ul></div>
+
+<!-- ============================================================ -->
+<h2 id="synteza">2. Syntéza TAG a pôvod glycerol-3-fosfátu</h2>
+<h3>Glycerolová cesta (syntéza de novo)</h3>
+<ol>
+  <li>Aktivácia: VKK → acyl-CoA (ATP-dependentná acyl-CoA-syntáza); vznik glycerol-3-fosfátu.</li>
+  <li>Glycerol-3-fosfát-acyltransferáza (GPAT) naviaže acyl na C1 → lyzofosfatid (1-acylglycerol-3-fosfát).</li>
+  <li>Lyzofosfatidát-acyltransferáza naviaže acyl na C2 → <b>kyselina fosfatidová</b> (spoločný medziprodukt aj so syntézou zložených lipidov).</li>
+  <li><b>Fosfatidát-fosfohydroláza</b> (fosfatidátfosfatáza) odštiepi fosfát → 1,2-diacylglycerol.</li>
+  <li>Diacylglycerol-acyltransferáza (DGAT, integrálny proteín membrány ER) naviaže tretí acyl → TAG.</li>
+</ol>
+<p><span class="src">Turecký I, s. 160–162, obr. 6.24</span></p>
+
+<h3>Odkiaľ glycerol-3-fosfát – tkanivové rozdiely</h3>
+<div class="scroll"><table>
+<tr><th>Zdroj</th><th>Enzým</th><th>Kde</th></tr>
+<tr><td>redukcia dihydroxyacetónfosfátu (z glykolýzy)</td><td>glycerol-3-fosfát-dehydrogenáza (NADH)</td><td>väčšina tkanív, vrátane <b>tukového tkaniva</b> – závisí od prísunu glukózy (inzulín, GLUT 4)</td></tr>
+<tr><td>fosforylácia voľného glycerolu ATP</td><td><b>glycerolkináza</b></td><td>len <b>pečeň</b>, obličky, sliznica tenkého čreva, laktujúca mliečna žľaza; v adipocytoch veľmi nízka aktivita</td></tr>
+</table></div>
+<p><span class="src">Turecký I, s. 160–161, 165, 201, 210</span> Preto glycerol uvoľnený lipolýzou nemožno v tukovom tkanive znova využiť – ide krvou do pečene a obličiek (napr. na glukoneogenézu). Glukóza v adipocyte cez glycerol-3-fosfát podporuje esterifikáciu VKK a bráni ich uvoľňovaniu. <span class="src">Turecký I, s. 201, 216</span></p>
+
+<h3>Monoacylglycerolová cesta</h3>
+<p>Charakteristická pre <b>enterocyty</b>: 2-monoacylglycerol z trávenia + acyl-CoA (monoacylglycerol-acyltransferáza) → DAG → DGAT → TAG, ktoré sa zabudujú do chylomikrónov. <span class="src">Turecký I, s. 162</span></p>
+
+<h3>Regulácia</h3>
+<p>Pri hladovaní sa TAG nesyntetizujú, po jedle bohatom na sacharidy aktivita enzýmov prudko stúpa. GPAT indukuje inzulín (SREBP-1c), fosforylácia (PKA, AMPK – adrenalín, glukagón, hladovanie) ju inaktivuje; fosfatidát-fosfohydrolázu aktivuje acyl-CoA; DGAT zvyšuje inzulín. Inzulín lipogenézu podporuje, glukagón a katecholamíny ju tlmia. Nedostatok inzulínu znižuje syntézu TAG v tukovom tkanive. <span class="src">Turecký I, s. 162–163, 202</span> Endogénne TAG sa syntetizujú predovšetkým v pečeni a exportujú vo VLDL. <span class="src">Turecký I, s. 195, 197</span></p>
+
+<div class="note"><b>Pozor:</b> Test 8. týždňa ot. 5 („Ktoré bunky syntetizujú a skladujú TAG“) berie ako správne len pečeňové a tukové bunky; enterocyty a „všetky bez výnimky“ sú nesprávne. Skriptá uvádzajú, že TAG si v malom množstve ukladá väčšina buniek (okrem erytrocytov) a enterocyty TAG syntetizujú, ale secernujú v chylomikrónoch <span class="src">Turecký I, s. 160, 162</span>. Ot. 8 toho istého testu však berie syntézu „v adipocytoch, hepatocytoch a tenkom čreve“ ako správnu – rozlišuj <i>syntézu</i> a <i>skladovanie</i>.</div>
+
+<div class="traps"><h3>Typické chyby v testoch</h3><ul>
+  <li>Medziproduktom glycerolovej cesty nie je 2-monoacylglycerol (ten je v enterocyte a pri trávení), ale kyselina fosfatidová a 1,2-DAG.</li>
+  <li>Glycerolkináza: substrát ATP, je v pečeni (nie v tukovom tkanive a nie v mitochondriách), neaktivuje VKK.</li>
+  <li>V pečeni môže byť zdrojom glycerolovej zložky voľný glycerol, v tukovom tkanive dihydroxyacetónfosfát.</li>
+</ul></div>
+
+<!-- ============================================================ -->
+<h2 id="lipolyza">3. Lipolýza v adipocyte a jej regulácia</h2>
+<h3>Enzýmy</h3>
+<div class="scroll"><table>
+<tr><th>Enzým</th><th>Reakcia</th><th>Poznámka</th></tr>
+<tr><td>adipocytová triacylglycerolová lipáza (ATGL)</td><td>TAG + H₂O → DAG + VKK</td><td>prvý krok; nízka aktivita voči DAG a MAG; pri hladovaní výrazne stúpa</td></tr>
+<tr><td>hormón-senzitívna lipáza (HSL)</td><td>DAG + H₂O → MAG + VKK</td><td>široká špecifickosť: aj TAG, MAG, estery cholesterolu, kyseliny retinovej; DAG štiepi asi 10× rýchlejšie ako TAG; <b>aktívna fosforylovaná</b>, defosforylovaná je inaktívna</td></tr>
+<tr><td>monoacylglycerolová lipáza</td><td>MAG + H₂O → glycerol + VKK</td><td>posledný krok</td></tr>
+</table></div>
+<p><span class="src">Turecký I, s. 165</span> Všetky sú hydrolázy (nie fosforolýza). Produktom lipolýzy je voľný glycerol, nie glycerolfosfát.</p>
+<figure><img src="bio-w08-tristearan-diacylglycerol.svg" alt="ATGL: tristearan + H₂O → distearoylglycerol + kyselina stearová"><figcaption>Vznik diacylglycerolu z tristearanu (ATGL): tristearan + H₂O → distearoylglycerol + kyselina stearová. <span class="src">Turecký I, s. 165</span></figcaption></figure>
+
+<h3>Regulácia (cieľ programu č. 4)</h3>
+<ul>
+  <li><b>Katecholamíny</b> sú najdôležitejším aktivátorom lipolýzy (až 100-násobný vzostup uvoľňovania VKK a glycerolu), cez <b>β-adrenergné receptory</b> → Gₛ-proteín → adenylátcykláza → cAMP → <b>proteínkináza A</b>. PKA fosforyluje <b>perilipín</b> (uvoľní CGI-58, ktorý aktivuje ATGL) a <b>HSL</b> (aktivuje sa a viaže na fosforylovaný perilipín). <span class="src">Turecký I, s. 165–166, obr. 6.26</span></li>
+  <li><b>Glukagón</b> (hypoglykémia, hladovanie) pôsobí rovnako cez cAMP. <span class="src">Turecký I, s. 166; Ďurfinová I, s. 61</span></li>
+  <li>Ďalšie aktivátory HSL: <b>rastový hormón</b> a <b>glukokortikoidy</b> (stimulujú syntézu lipázy nezávislej na cAMP a génov cAMP-dráhy). <span class="src">Turecký I, s. 166, 202</span></li>
+  <li><b>Inzulín</b> je antilipolytický: aktivuje fosfodiesterázu (cAMP klesá) a proteínfosfatázu → defosforylácia perilipínu a HSL → HSL neaktívna. Inhibične pôsobia aj prostaglandíny. <span class="src">Turecký I, s. 166, 202</span></li>
+  <li>V tukovom tkanive prebieha stály cyklus lipolýzy a reesterifikácie; ak lipolýza prevýši reesterifikáciu, VKK difundujú do krvi. <span class="src">Turecký I, s. 202</span></li>
+</ul>
+<p><b>Transport:</b> uvoľnené VKK sa v krvi transportujú naviazané na <b>albumín</b> (hydrofóbne), glycerol voľne; VKK slúžia ako zdroj energie pre myokard, sval, pečeň – nie pre CNS, dreň obličky a erytrocyty. <span class="src">Turecký I, s. 165, 209–210; Ďurfinová I, s. 61</span></p>
+
+<h3>Stanovenie NEFA v sére (praktické cvičenie)</h3>
+<p>Lipidy z 1 ml séra sa extrahujú do 9 ml zmesi etanol/dietyléter (3 : 1); NEFA v extrakte sa stanovia neutralizačnou titráciou 1 mol/l NaOH na bromtymolovú modrú (zo žltej do modrej). Fyziologická hladina 0,3–1,2 mmol/l; po jedle &lt; 0,2 mmol/l (inzulín – VKK sa ukladajú); po 12-hodinovom lačnení ~0,4 mmol/l; po niekoľkých dňoch hladovania ~1,5 mmol/l; u diabetika v ketoacidóze až ~5 mmol/l. <span class="src">Ďurfinová I, s. 67–68</span></p>
+
+<div class="note"><b>Pozor:</b> Test 8. týždňa ot. 18 berie „HSL štiepi cholesterolestery“ ako nesprávne (správne je len „TAG“). Turecký uvádza, že HSL hydrolyzuje aj estery cholesterolu <span class="src">Turecký I, s. 165</span>. V tejto otázke ide o výber hlavného substrátu v adipocyte; inde netvrď, že HSL estery cholesterolu nikdy neštiepi.</div>
+
+<div class="traps"><h3>Typické chyby v testoch</h3><ul>
+  <li>HSL: aktívna <b>fosforylovaná</b>; aktivuje ju glukagón, adrenalín (nie inzulín); pri hladovaní je aktívna, nie inhibovaná.</li>
+  <li>HSL nie je v hepatocytoch, neštiepi TAG potravy ani lipoproteínov (chylomikróny, VLDL) – to robí pankreatická lipáza a LPL.</li>
+  <li>Štiepenie TAG je hydrolytické (nie fosforolytické) a uvoľňuje glycerol (nie glycerolfosfát).</li>
+  <li>Katecholamíny lipolýzu aktivujú a zvyšujú VKK aj glycerol v plazme; STH pôsobí synergicky s glukagónom.</li>
+  <li>TAG v tukovom tkanive nehydrolyzuje pankreatická lipáza ani LPL (LPL štiepi TAG lipoproteínov v kapilárach).</li>
+</ul></div>
+
+<!-- ============================================================ -->
+<h2 id="chylo">4. Trávenie lipidov, štruktúra lipoproteínov a chylomikróny</h2>
+<h3>Trávenie a resorpcia</h3>
+<ul>
+  <li>Žlčové kyseliny emulgujú tuky a aktivujú pankreatickú lipázu. Pankreatické enzýmy: lipáza (štiepi VKK len na C1 a C3 → <b>2-monoacylglyceroly</b> + voľné VKK), cholesterolesteráza a <b>fosfolipáza A₂</b>. Produkty tvoria so žlčovými kyselinami micely. <span class="src">Turecký I, s. 164, 193</span></li>
+  <li>Krátke a stredne dlhé VKK a glycerol idú cez sliznicu priamo do portálnej krvi; dlhé VKK sa v enterocyte aktivujú (ATP), resyntetizujú na TAG a fosfolipidy a s apoproteínmi tvoria <b>chylomikróny</b>, ktoré sa <b>exocytózou</b> dostávajú do <b>lymfy</b> a ductus thoracicus do krvi. <span class="src">Turecký I, s. 193, 196</span></li>
+</ul>
+<h3>Štruktúra lipoproteínu</h3>
+<p>Sférická častica: v <b>jadre</b> hydrofóbne TAG a estery cholesterolu, na <b>povrchu</b> fosfolipidy, voľný cholesterol a apoproteíny. Apoproteín B je integrálny (trvalý), apoA, apoC a apoE sa medzi časticami vymieňajú. <span class="src">Turecký I, s. 194, obr. 6.49; Ďurfinová I, s. 63, obr. 9.2</span></p>
+<h3>Chylomikróny</h3>
+<ul>
+  <li>Najväčšie lipoproteíny s <b>najnižšou hustotou</b> (flotujú pri d &lt; 0,95 g/ml – po státí plazmy pri 4 °C biela smotanovitá vrstva navrchu); lipidy 98–99,5 %, bielkoviny : lipidy ≈ 1 : 100. Transportujú <b>exogénne</b> TAG (a cholesterol z potravy). <span class="src">Turecký I, s. 195; Ďurfinová I, s. 64</span></li>
+  <li>Pri elektroforéze na agaróze zostávajú na štarte (HDL = α, LDL = β, VLDL = pre-β). <span class="src">Ďurfinová I, s. 63</span></li>
+  <li>Hlavný apoproteín <b>apoB-48</b> (enterocyt; editácia mRNA – stop kodón); v krvi získavajú <b>apoC-II</b> a <b>apoE</b> od HDL. Bez apoB sa chylomikróny ani VLDL nevylúčia (abetalipoproteinémia). <span class="src">Turecký I, s. 196</span></li>
+  <li>Degradácia prebieha hlavne <b>v krvnom obehu</b>: LPL na endoteli kapilár (aktivovaná apoC-II) hydrolyzuje TAG na VKK + glycerol; VKK idú na albumíne do tukového tkaniva a pečene. Vznikajú <b>povrchové remnanty</b> (fosfolipidy, voľný cholesterol, apoA, apoC → prechádzajú do HDL) a <b>jadrové remnanty</b>, ktoré pečeň rýchlo (polčas minúty) vychytá cez <b>apoE-receptory</b>. Nalačno u zdravého človeka chylomikróny v sére nie sú. <span class="src">Turecký I, s. 196–197, obr. 6.50; Ďurfinová I, s. 64, 66, obr. 9.4</span></li>
+  <li>VLDL (pečeň) transportujú endogénne TAG, degradujú sa rovnako cez LPL → IDL → LDL (hepatálna lipáza). <span class="src">Turecký I, s. 195, 197; Ďurfinová I, s. 64</span></li>
+</ul>
+
+<div class="traps"><h3>Typické chyby v testoch</h3><ul>
+  <li>Chylomikróny sa secernujú do lymfy (nie do portálnej krvi), nemajú albumín, majú najnižšiu (nie najvyššiu) hustotu – pri ultracentrifugácii flotujú, nesedimentujú; pri elektroforéze nie sú α-globulíny.</li>
+  <li>Degraduje ich LPL (nie HSL), nevyhnutné sú apoC (aktivácia LPL) a apoE (vychytanie remnantov); apoA nie je nevyhnutný. Z chylomikrónov nevznikajú LDL (tie vznikajú z VLDL).</li>
+  <li>Základnou zložkou chylomikrónov sú exogénne (nie endogénne) TAG; degradácia prebieha v krvi a pečeni, nie v lymfe.</li>
+  <li>Fosfolipidy potravy štiepi fosfolipáza A₂ (vzniká lyzolecitín, hydrolyticky, bez ATP); fosfoesterová väzba sa pri trávení neštiepi, nie je potrebná fosfolipáza C ani žalúdočný enzým.</li>
+</ul></div>
+<div class="note"><b>Pozor:</b> „Zvýšená hladina chylomikrónov výrazne zvyšuje riziko aterosklerózy“ je v 8-mož. ot. 36 kľúčovaná ako nesprávna podľa všeobecnej znalosti (chylomikróny pre veľkosť nevstupujú do intimy); skriptá to výslovne neuvádzajú.</div>
+
+<!-- ============================================================ -->
+<h2 id="lpl">5. Lipoproteínová lipáza (LPL)</h2>
+<ul>
+  <li>Hydroláza so širokou špecifickosťou: TAG v lipoproteínoch (chylomikróny, VLDL) → voľné VKK + glycerol (najprv rozštiepi časť povrchových fosfolipidov). <span class="src">Turecký I, s. 164, 196</span></li>
+  <li>Syntetizuje sa predovšetkým v <b>tukovom tkanive a kostrovom svale vrátane myokardu</b>; aktívna je po dimerizácii a naviazaní na heparansulfát-proteoglykány na povrchu <b>endotelových buniek kapilár</b>. V pečeni je namiesto nej hepatálna lipáza. <span class="src">Turecký I, s. 164</span></li>
+  <li>Esenciálny kofaktor: <b>apoC-II</b>; lipoproteíny bez apoC LPL neštiepi. Deficit LPL/apoC-II → hyperchylomikronémia (hyperlipoproteinémia typ I). <span class="src">Turecký I, s. 164, 195; Ďurfinová I, s. 66</span></li>
+  <li>Regulácia je tkanivovo odlišná: v <b>tukovom tkanive</b> ju aktivuje <b>inzulín</b> (glukagón a adrenalín inhibujú) – po jedle smeruje VKK do adipocytov na resyntézu TAG; vo <b>svale</b> ju aktivuje <b>adrenalín a glukagón</b>, inzulín ju inhibuje. Neaktivuje sa fosforyláciou. <span class="src">Turecký I, s. 164; Ďurfinová I, s. 62, obr. 9.1</span></li>
+</ul>
+<figure><img src="bio-w08-lpl-tripalmitin.svg" alt="Tripalmitín + 3 H₂O → glycerol + 3 kyselina palmitová, LPL, apoC-II"><figcaption>LPL: tripalmitín + 3 H₂O → glycerol + 3 kyselina palmitová. Rovnako pre tripalmitín VLDL (bio-w08-lpl-vldl-tripalmitin.svg). <span class="src">Turecký I, s. 164, 196</span></figcaption></figure>
+<figure><img src="bio-w08-lpl-tristearan-apoc2.svg" alt="Tristearan + 3 H₂O → glycerol + 3 kyselina stearová, aktivátor apoC-II"><figcaption>Reakcia so substrátom tristearan a aktivátorom apoC-II; produkty sú glycerol a 3 CH₃(CH₂)₁₆COOH (bio-w08-lpl-tristearan-products.svg). <span class="src">Turecký I, s. 164</span></figcaption></figure>
+<figure><img src="bio-w08-lpl-triolein.svg" alt="Trioleín + 3 H₂O → glycerol + 3 kyselina olejová"><figcaption>LPL so substrátom trioleín: glycerol + 3 kyselina olejová (C18:1, cis-Δ⁹). <span class="src">Turecký I, s. 164</span></figcaption></figure>
+
+<h3>Porovnanie lipáz</h3>
+<div class="scroll"><table>
+<tr><th></th><th>pankreatická lipáza</th><th>LPL</th><th>HSL (+ ATGL, MAG-lipáza)</th></tr>
+<tr><td>kde</td><td>lúmen tenkého čreva</td><td>endotel kapilár tukového tkaniva a svalov</td><td>cytosol adipocytu</td></tr>
+<tr><td>substrát</td><td>TAG potravy</td><td>TAG chylomikrónov a VLDL (exogénne aj endogénne)</td><td>zásobné TAG adipocytu</td></tr>
+<tr><td>produkty</td><td>2-MAG + 2 VKK</td><td>glycerol + 3 VKK</td><td>glycerol + 3 VKK (postupne)</td></tr>
+<tr><td>aktivácia</td><td>žlčové kyseliny</td><td>apoC-II; inzulín (tukové tk.), adrenalín/glukagón (sval)</td><td>fosforylácia PKA (adrenalín, glukagón); inzulín inhibuje</td></tr>
+</table></div>
+<p><span class="src">Turecký I, s. 164–166, 193</span></p>
+
+<div class="note"><b>Pozor:</b> „LPL sa nachádza v adipocytoch / je prítomná v adipocytoch“: Test 8. týždňa ot. 19 kľúčuje ako <i>nesprávne</i> (LPL je na endoteli kapilár), 8-mož. ot. 38 ako <i>správne</i> (adipocyty ju syntetizujú). Skriptá: syntetizuje sa predovšetkým v tukovom tkanive a svale, aktívna je na endoteli <span class="src">Turecký I, s. 164</span>. Ak sú v otázke obe možnosti („v adipocytoch“ aj „na endoteli kapilár“), istá je endotelová lokalizácia. Aj 8-mož. ot. 39 (najvyššia aktivita v myokarde, aktivácia tyroxínom) a ot. 49 („aktivátor“ = adrenalín, nie apoC-II) sú kľúčované čiastočne podľa všeobecnej znalosti.</div>
+
+<div class="traps"><h3>Typické chyby v testoch</h3><ul>
+  <li>Aktivátor LPL je apoC (C-II), nie apoA, apoB, apoD ani apoE.</li>
+  <li>LPL nie je v hepatocytoch, nezúčastňuje sa lipolýzy vnútri adipocytu, neštiepi cholesterol v LDL ani v chylomikrónoch a neregulujú ju fosforylácia/defosforylácia.</li>
+  <li>V tukovom tkanive LPL nie je aktivovaná adrenalínom (ten ju tam inhibuje); vo svale áno.</li>
+  <li>LPL produkuje glycerol + 3 VKK, nie 2-monoacylglycerol (to je pankreatická lipáza).</li>
+  <li>Svalová LPL nie je v cytosole a neštiepi hlavne fosfolipidy HDL; adrenalín vzniká z tyrozínu (nie tryptofánu) a pôsobí cez β-receptory.</li>
+</ul></div>
+
+<!-- ============================================================ -->
+<h2 id="vkk">6. Syntéza VKK (lipogenéza)</h2>
+<p>Prebieha v <b>cytosole</b> skoro všetkých buniek, predovšetkým v pečeni, tukovom tkanive a laktujúcej mliečnej žľaze; dôležitá je aj v mozgu (VKK neprejdú hematoencefalickou bariérou). Potrebuje acetyl-CoA, NADPH + H⁺, HCO₃⁻ a Mn²⁺. Štyri systémy: acetyl-CoA-karboxyláza, syntáza VKK, desaturáza, elongačný systém. <span class="src">Turecký I, s. 148–149</span> V pečeni je lipogenéza de novo (ATP-citrátlyáza, ACC, syntáza VKK), syntéza TAG, pravdepodobne sekrécia VLDL a ketogenéza lokalizovaná <b>perivenózne</b>; syntéza cholesterolu a tvorba žlče periportálne. <span class="src">Turecký II, s. 93</span></p>
+
+<h3>β-oxidácia verzus syntéza</h3>
+<div class="scroll"><table>
+<tr><th></th><th>β-oxidácia</th><th>syntéza VKK</th></tr>
+<tr><td>lokalizácia</td><td>mitochondrie</td><td>cytosol</td></tr>
+<tr><td>transportný metabolit</td><td>acylkarnitín</td><td>citrát</td></tr>
+<tr><td>prenášač acylu</td><td>koenzým A</td><td>ACP (acyl carrier protein)</td></tr>
+<tr><td>koenzýmy</td><td>FAD, NAD⁺</td><td>NADPH + H⁺</td></tr>
+<tr><td>limitujúci krok</td><td>CAT I (karnitínový transport)</td><td>acetyl-CoA-karboxyláza</td></tr>
+</table></div>
+<p><span class="src">Turecký I, s. 145, 149, tab. 6.3</span></p>
+
+<h3>Zdroje acetyl-CoA a NADPH</h3>
+<ul>
+  <li>Acetyl-CoA z mitochondrie prechádza ako <b>citrát</b> (mitochondriová citrátsyntáza) a v cytosole ho štiepi <b>ATP-citrátlyáza</b> za spotreby ATP na acetyl-CoA + oxalacetát. <span class="src">Turecký I, s. 149</span></li>
+  <li>NADPH + H⁺: <b>pentózový cyklus</b> (glukóza-6-fosfátdehydrogenáza; 2 NADPH na glukózu), <b>jablčný enzým</b> (cytosólový; malát → pyruvát + CO₂, NADP⁺; malát vzniká redukciou oxalacetátu z ATP-citrátlyázy malátdehydrogenázou) a <b>cytosólová izocitrátdehydrogenáza</b> (NADP⁺). Na palmitát treba 14 NADPH: 8 z citrátového člnku + jablčného enzýmu, zvyšok najmä z pentózového cyklu. <span class="src">Turecký I, s. 149–150, obr. 6.14</span></li>
+</ul>
+
+<h3>Acetyl-CoA-karboxyláza</h3>
+<p>acetyl-CoA + HCO₃⁻ + ATP → malonyl-CoA + ADP + Pᵢ; koenzým <b>biotín</b>; aktivátor <b>citrát</b> (monomér → polymér), inhibítor palmitoyl-CoA. Malonyl-CoA inhibuje CAT I. Podrobne v materiáli 7. týždňa. <span class="src">Turecký I, s. 145, 150–151, 158</span></p>
+<figure><img src="bio-w07-malonyl-coa-tvorba.svg" alt="Acetyl-CoA-karboxyláza: acetyl-CoA + HCO₃⁻ + ATP → malonyl-CoA + ADP + Pᵢ"><figcaption>Tvorba malonyl-CoA – regulačný krok syntézy VKK. <span class="src">Turecký I, s. 150–151</span></figcaption></figure>
+
+<h3>Syntáza VKK</h3>
+<p>Multifunkčný homodimér v cytosole s dvoma –SH skupinami: periférna (cysteín kondenzujúceho enzýmu) a centrálna (4-fosfopanteteín ACP, obsahuje kyselinu pantoténovú). Sumárne: acetyl-CoA + 7 malonyl-CoA + 14 NADPH + H⁺ → palmitoyl-CoA + 14 NADP⁺ + 7 CoA + 7 CO₂ + 7 H₂O. <span class="src">Turecký I, s. 151</span></p>
+<ol>
+  <li>acetyl (primer) → centrálna a potom periférna –SH (acetyltransferáza); malonyl → centrálna –SH (malonyltransferáza);</li>
+  <li><b>kondenzácia</b> (3-ketoacyl-ACP-syntáza, kondenzujúci enzým) za odštiepenia CO₂ → acetoacetyl-ACP (exergonická vďaka dekarboxylácii);</li>
+  <li><b>1. redukcia</b> – β-ketoacyl(3-oxoacyl)-reduktáza, NADPH → D-3-hydroxyacyl-ACP;</li>
+  <li><b>dehydratácia</b> – hydroxyacyl-dehydratáza → enoyl-ACP;</li>
+  <li><b>2. redukcia</b> – enoylreduktáza, NADPH → nasýtený acyl;</li>
+  <li>7 cyklov → C₁₆; <b>tioesteráza</b> (doména III) hydrolyticky uvoľní palmitát. Syntéza končí pri C₁₆, lebo kondenzujúci enzým neviaže hexadekanoyl.</li>
+</ol>
+<p><span class="src">Turecký I, s. 151–153, obr. 6.16, 6.17</span></p>
+
+<h3>Elongácia a desaturácia</h3>
+<ul>
+  <li><b>Mikrozómová elongácia</b> (hladké ER): VKK aspoň C₁₀–C₁₄, zdroj uhlíkov <b>malonyl-CoA</b>, reakcie ako pri syntéze (redukcia oxoskupiny NADPH, dehydratácia, redukcia dvojitej väzby NADPH), prenášačom je <b>CoA</b> namiesto ACP. <span class="src">Turecký I, s. 154</span></li>
+  <li><b>Mitochondriová elongácia</b>: pomocou <b>acetyl-CoA</b>, obrátené reakcie β-oxidácie, dvojitá väzba sa redukuje NADPH (nie flavoproteínom). <span class="src">Turecký I, s. 155</span></li>
+  <li><b>Desaturácia</b> v hladkom ER pečene a tukového tkaniva: stearoyl-CoA → oleyl-CoA (Δ⁹); systém NADPH-cytochróm b₅-reduktáza (flavoproteín, FAD), <b>cytochróm b₅</b> a desaturáza s Fe; potrebuje O₂ a NADPH. Za Δ⁹ dvojitú väzbu zaviesť nevie → kyselina linolová a linolénová sú esenciálne; z linolovej vzniká arachidonová. Podľa obr. 6.21 aj palmitát → kyselina palmitoolejová. <span class="src">Turecký I, s. 156–157, obr. 6.20, 6.21</span></li>
+</ul>
+
+<h3>Regulácia syntézy VKK</h3>
+<ul>
+  <li><b>Inzulín</b>: zvyšuje vstup glukózy do buniek, defosforyláciou (PP1) aktivuje ACC, zvyšuje aktivitu ATP-citrátlyázy a pentózového cyklu (NADPH), indukuje ACC a syntázu VKK (SREBP-1c); dodáva substrát PDH (aktívna defosforylovaná). <span class="src">Turecký I, s. 158–160, 202, 209</span></li>
+  <li><b>Glukagón a adrenalín</b>: adenylátcykláza → cAMP → PKA fosforyluje a inhibuje ACC; tlmia syntézu VKK (glukagón pri hladovaní); AMPK fosforyluje ACC pri nedostatku energie. <span class="src">Turecký I, s. 159, 202</span></li>
+  <li><b>Palmitoyl-CoA</b> inhibuje ACC aj syntázu VKK, transport citrátu z mitochondrie a glukóza-6-fosfátdehydrogenázu. Syntáza VKK sa nereguluje alostericky ani kovalentne, len indukciou/represiou. <span class="src">Turecký I, s. 152, 158–160</span></li>
+</ul>
+<div class="note"><b>Pozor:</b>
+<ul>
+  <li>Mechanizmus aktivácie ATP-citrátlyázy inzulínom (fosforylácia) skriptá neuvádzajú – kľúč (8-mož. ot. 21, 34) ho berie zo všeobecnej literatúry <span class="src">Turecký I, s. 159</span>.</li>
+  <li>8-mož. ot. 45: „vyžaduje účasť 2-oxoacylreduktázy“ – kľúč nesprávne (správny názov 3-oxoacyl). Ot. 25: „acyl-CoA-karboxyláza“ je kľúčovaná ako iný (nesprávny) enzým.</li>
+  <li>8-mož. ot. 41: „malátdehydrogenáza“ je kľúčovaná ako nesprávny zdroj NADPH; NADPH tvorí jablčný enzým (dekarboxylujúca malátdehydrogenáza s NADP⁺), bežná MDH tvorí NADH.</li>
+  <li>8-mož. ot. 19: syntéza VKK „je typická pre tkanivo CNS“ – kľúč nesprávne, hoci skriptá uvádzajú dôležitosť syntézy v mozgu <span class="src">Turecký I, s. 148</span>.</li>
+</ul></div>
+
+<div class="traps"><h3>Typické chyby v testoch</h3><ul>
+  <li>Syntéza VKK nie je v mitochondriách ani v kompartmente β-oxidácie; koenzým NADPH (nie NADH, nie NAD⁺, nie koenzým z Krebsovho cyklu); prenášač ACP (pri β-oxidácii CoA).</li>
+  <li>Acetyl-CoA pre syntézu vzniká v cytosole z citrátu (nie z acylkarnitínu), štiepenie spotrebuje ATP; citrát vzniká v mitochondrii. ATP-citrátlyáza štiepi citrát na acetyl-CoA + oxalacetát (nie malonyl-CoA); aktivuje ju inzulín, nie glukagón.</li>
+  <li>ACC: biotín je koenzým, nie „substrát“; netreba B₁₂ ani PLP; aktivuje ju citrát a inzulín (defosforylácia), glukagón ju fosforyláciou inaktivuje; inzulín sa nevyplavuje pri hladovaní.</li>
+  <li>Jablčný enzým je cytosólový, mení malát na pyruvát (nie na oxalacetát), koenzým NADP⁺. Glykolýza, mitochondriová IDH a glukóza-6-fosfatáza NADPH netvoria.</li>
+  <li>Redukcia 3-oxoacyl-ACP → 3-hydroxyacyl-ACP potrebuje NADPH; dehydratácia (3-hydroxyacyl → enoyl) koenzým nepotrebuje; adícia vody je krok β-oxidácie.</li>
+  <li>Tioesteráza: súčasť syntázy, hydrolýza (voda, nie CoA), uvoľní palmitát; nie je regulačná; olejová vzniká desaturáciou stearátu, linolová v ľudskom tele nevzniká.</li>
+  <li>Desaturáza: hladké ER, cytochróm b₅ (nie P450, nie a₃), NADPH (nie NAD⁺); netvorí linolovú ani iné esenciálne VKK.</li>
+  <li>Mikrozómová elongácia: malonyl-CoA a CoA, nie acetyl-CoA, ACP ani cytochróm b₅; mitochondriová: acetyl-CoA. „V mitochondriách a cytosole“ je nesprávne.</li>
+</ul></div>
+
+<!-- ============================================================ -->
+<h2 id="zlozene">7. Zložené lipidy</h2>
+<h3>Glycerofosfolipidy – štruktúra</h3>
+<p>Základ je <b>kyselina fosfatidová</b>: glycerol s dvoma VKK esterovo na C1 (primárna OH) a C2 (sekundárna OH) a kyselinou fosforečnou esterovo na C3. Na fosfát je viazaný ďalší alkohol: cholín (<b>lecitín</b> = fosfatidylcholín), etanolamín, serín, inozitol, glycerol (kardiolipín = difosfatidylglycerol). Sú amfifilné. <span class="src">Turecký I, s. 132–133, obr. 6.1</span> <b>Fosfatidylinozitol</b> obsahuje cyklický šesťsýtny alkohol inozitol viazaný cez fosfát (nie priamo na glycerol); z PIP₂ uvoľňuje fosfolipáza C druhých poslov DAG a IP₃ (a kyselinu arachidonovú z C2). <span class="src">Turecký I, s. 168–169, 172</span></p>
+
+<h3>Syntéza glycerofosfolipidov</h3>
+<ul>
+  <li>Fosfatidylcholín: cholín + ATP → fosforylcholín (cholínkináza); fosforylcholín + <b>CTP</b> → <b>CDP-cholín</b> + PPᵢ (cytidyltransferáza, rýchlosť limitujúca); CDP-cholín + 1,2-DAG → fosfatidylcholín + CMP. Fosfatidyletanolamín analogicky cez CDP-etanolamín. <span class="src">Turecký I, s. 167–168, obr. 6.27</span></li>
+  <li>Fosfatidyletanolamín sa môže trikrát metylovať (SAM) na fosfatidylcholín; výmenou za serín vzniká fosfatidylserín, ktorý sa dekarboxyluje na fosfatidyletanolamín. <span class="src">Turecký I, s. 167–169</span> Cholín má teda pôvod v seríne (serín → etanolamín → metylácia). <span class="src">kľúč 8-mož. ot. 46; priamy pôvod zo serínu – všeobecná znalosť</span></li>
+  <li>Fosfatidylinozitol: kyselina fosfatidová + CTP → CDP-diacylglycerol + PPᵢ; + inozitol → PI + CMP. <span class="src">Turecký I, s. 168–169</span></li>
+</ul>
+<figure><img src="bio-w08-ctp-phospholipid-synthesis.svg" alt="CTP – donor energie pri syntéze fosfolipidov, vznik CDP-cholínu"><figcaption>CTP – donor energie (aktivácie) pri syntéze fosfolipidov. <span class="src">Turecký I, s. 167–168</span></figcaption></figure>
+
+<h3>Fosfolipázy</h3>
+<p>A₁ a A₂ štiepia esterovú väzbu VKK na C1 / C2 (vznikajú hemolyzujúce lyzofosfatidy); B (lyzofosfolipáza) obe; <b>C</b> štiepi väzbu glycerol–fosfát (vzniká DAG + fosforylovaný alkohol); <b>D</b> štiepi z druhej strany fosfátu (vzniká kyselina fosfatidová + voľný cholín/etanolamín/serín/inozitol). <span class="src">Turecký I, s. 172, obr. 6.31</span></p>
+<figure><img src="bio-w08-phospholipid-pld-site.svg" alt="Fosfatidylcholín, miesto štiepenia fosfolipázou D medzi fosfátom a cholínom"><figcaption>Miesto štiepenia fosfolipázou D (fosfát–cholín). <span class="src">Turecký I, s. 172</span></figcaption></figure>
+
+<h3>Sfingolipidy – štruktúra</h3>
+<ul>
+  <li><b>Sfingozín</b>: 18-uhlíkový nenasýtený aminoalkohol (1 dvojitá väzba, 2 OH skupiny, NH₂ skupina). <span class="src">Turecký I, s. 133, 167, 173</span></li>
+  <li><b>Ceramid</b> = sfingozín + VKK viazaná <b>amidovou</b> väzbou (–CO–NH–) na NH₂ skupinu; je súčasťou všetkých sfingolipidov. <span class="src">Turecký I, s. 133, 173</span></li>
+  <li><b>Sfingomyelíny</b>: ceramid + fosforylcholín (alebo fosforyletanolamín) fosfoesterovo na primárnu OH → patria k <b>fosfolipidom</b>; vo väčšom množstve v nervovom tkanive. <span class="src">Turecký I, s. 133, 173</span></li>
+  <li><b>Glykosfingolipidy</b> (živočíšne glykolipidy sú sfingolipidy, bez fosfátu): <b>cerebrozidy</b> – jeden monosacharid (galaktóza/glukóza) viazaný glykozidovou väzbou na primárnu OH ceramidu; <b>sulfatidy</b> – sulfoestery galaktocerebrozidov; <b>gangliozidy</b> – oligosacharid s kyselinou sialovou (šedá hmota mozgu). <span class="src">Turecký I, s. 134, 173, 175–176</span></li>
+</ul>
+
+<h3>Syntéza sfingolipidov</h3>
+<ol>
+  <li>palmitoyl-CoA + <b>serín</b> → 3-ketosfinganín + CO₂ (serínpalmitoyltransferáza, <b>PLP</b>; energiu dodá tioesterová väzba a dekarboxylácia serínu);</li>
+  <li>3-ketosfinganín → sfinganín (3-ketosfinganínreduktáza, NADH + H⁺ podľa Tureckého);</li>
+  <li>sfinganín + acyl-CoA → dihydroceramid (amidová väzba);</li>
+  <li>dihydroceramid → ceramid (dvojitá väzba, <b>FAD</b>-dependentná dihydroceramid-dehydrogenáza);</li>
+  <li>ceramid + fosfatidylcholín → sfingomyelín + DAG (sfingomyelínsyntáza); ceramid + UDP-galaktóza/UDP-glukóza → cerebrozid; gangliozidy z glukozylceramidu postupne (UDP-hexózy, CMP-NeuAc).</li>
+</ol>
+<p><span class="src">Turecký I, s. 173–176, obr. 6.32</span></p>
+<div class="note"><b>Pozor:</b>
+<ul>
+  <li>Koenzým 3-ketosfinganínreduktázy: Turecký uvádza <b>NADH + H⁺</b> <span class="src">Turecký I, s. 173</span>, staršia Seminárna časť a zahraničné učebnice NADPH + H⁺. Kľúč (8-mož. ot. 6 h, 46 g) je podľa Tureckého – možnosti s NADPH sú nesprávne; na overenie u vyučujúceho.</li>
+  <li>„Peptidová väzba“: v 8-mož. ot. 3 e a 46 d kľúčovaná ako nesprávna, v ot. 10 g („ten istý typ väzby ako v glukagóne“) ako správna. Chemicky ide o amidovú väzbu; v teste uprednostni pojem „amidová“.</li>
+  <li>„Koenzýmy troch vitamínov skupiny B“ pri tvorbe sfingozínu (8-mož. ot. 12 h): kľúč počíta PLP (B₆), NAD(P)H (niacín) a FAD (B₂); ak by sa rátal aj CoA (kyselina pantoténová), boli by štyri.</li>
+  <li>Sfingomyelíny „v tukovom tkanive“ (8-mož. ot. 5 h) kľúč berie ako nesprávne, hoci sfingolipidy tvoria 10–20 % lipidov všetkých membrán <span class="src">Turecký I, s. 173</span>.</li>
+</ul></div>
+
+<div class="traps"><h3>Typické chyby v testoch</h3><ul>
+  <li>Alkoholová zložka sfingolipidov je sfingozín, nie glycerol (lecitíny a TAG majú glycerol). Sfingozín nie je nasýtený, VKK viaže na NH₂ (nie na OH, nie esterovo), cholín sa viaže cez fosfát na primárnu OH (nie na NH₂).</li>
+  <li>Ceramid nie je fosfolipid ani zložka všetkých fosfolipidov či neutrálneho tuku, neobsahuje glycerol ani esterovo viazanú VKK; nevzniká fosforyláciou.</li>
+  <li>Glykolipidy nepatria k fosfolipidom, sacharid je viazaný glykozidovo (nie esterovo); cerebrozid má monosacharid, gangliozid oligosacharid.</li>
+  <li>Syntéza sfingozínu: serín (neesenciálna AK) a palmitoyl-CoA – nie glycín, metionín, sukcinyl-CoA („kyselina jantárová“); dvojitá väzba vzniká s FAD.</li>
+  <li>Lecitín: VKK na C1 a C2 (nie obe na primárnej OH), cholín nie je z glycínu, rozpustnosť iná ako TAG (amfifilný).</li>
+  <li>Inozitolfosfatidy: jeden fosfát na C3 glycerolu (nie dva, nie na C1/C2), inozitol cez fosfát (nie priamo na glycerol); glycerol nie je šesťsýtny a inozitol nemá primárnu OH.</li>
+</ul></div>
+
+<!-- ============================================================ -->
+<h2 id="hormony">8. Hormóny a orgány v metabolizme lipidov</h2>
+<div class="scroll"><table>
+<tr><th>Hormón</th><th>Lipolýza (HSL)</th><th>Syntéza VKK/TAG</th><th>Ďalšie</th></tr>
+<tr><td>inzulín</td><td>inhibuje (defosforylácia HSL, fosfodiesteráza)</td><td>aktivuje (ACC, ATP-citrátlyáza, pentózový cyklus, GPAT, DGAT)</td><td>aktivuje LPL v tukovom tkanive; inhibuje sekréciu TAG z pečene</td></tr>
+<tr><td>glukagón</td><td>aktivuje (cAMP/PKA)</td><td>inhibuje (fosforylácia ACC)</td><td>aktivuje svalovú LPL; ketogenéza</td></tr>
+<tr><td>adrenalín (katecholamíny)</td><td>najdôležitejší aktivátor (β-receptory)</td><td>inhibuje v pečeni</td><td>aktivuje svalovú LPL, zvyšuje VKK aj glycerol v plazme</td></tr>
+<tr><td>rastový hormón</td><td>aktivuje</td><td>– (antagonista inzulínu)</td><td>zvyšuje oxidáciu VKK a ketogenézu</td></tr>
+<tr><td>glukokortikoidy (ACTH)</td><td>aktivujú</td><td>–</td><td>presun lipidov z periférie do pečene, zvýšené odbúranie TAG</td></tr>
+<tr><td>tyroxín</td><td>–</td><td>–</td><td>zvyšuje katabolizmus lipidov, znižuje lipémiu a cholesterol; hypotyreóza lipémiu zvyšuje</td></tr>
+</table></div>
+<p><span class="src">Turecký I, s. 159, 162, 164–166, 202</span></p>
+<p><b>Pečeň</b>: vychytávanie lipidov potravy (remnanty), ketogenéza, syntéza fosfolipidov a cholesterolu plazmy, endogénnych TAG (VLDL), apoproteínov a LCAT, tvorba žlče. <b>Tukové tkanivo</b>: vychytáva glukózu (substrát pre VKK aj glycerol-3-fosfát), syntetizuje a ukladá TAG z VKK vlastných, z chylomikrónov a VLDL; glycerol z lipolýzy nevyužije. <span class="src">Turecký I, s. 201</span> Postprandiálne (inzulín) je HSL inhibovaná a LPL aktívna; postabsorpčne je HSL aktívna, VKK stúpajú a v pečeni vstupujú do β-oxidácie, lebo malonyl-CoA je nízky. <span class="src">Ďurfinová I, s. 62, obr. 9.1</span></p>
+
+<div class="traps"><h3>Typické chyby v testoch</h3><ul>
+  <li>Hlavným lipolytickým hormónom sú katecholamíny (adrenalín), nie kortizol; inzulín je antilipolytický. Lipidy sú dôležitým palivom myokardu a kostrového svalu, nie CNS.</li>
+  <li>Glukagón nepôsobí priamo na ATP-citrátlyázu; adrenalín nefosforyluje syntázu VKK (tá sa kovalentne nereguluje); inzulín a glukagón nepôsobia rovnakým smerom.</li>
+  <li>Zvýšenú lipémiu spôsobuje hypofunkcia štítnej žľazy, nie prištítnych teliesok.</li>
+  <li>Glukagón aktivuje adenylátcyklázu (cAMP stúpa); hlavným antagonistom glukagónu pri syntéze VKK je inzulín, nie kortizol.</li>
+</ul></div>
+
+</main>
+</body>
+</html>

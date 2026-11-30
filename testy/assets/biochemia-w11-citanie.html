@@ -1,0 +1,342 @@
+<!doctype html>
+<html lang="sk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Biochémia – 11. týždeň – Amoniak a močovina: na čítanie</title>
+<style>
+  :root { --ink:#1d1d1f; --muted:#666; --ans:#0a58ca; --ansbg:#e7f0ff; --line:#d0d5dd; --warn:#9a5b00; --warnbg:#fff4e0; --bg:#fff; --trap:#b42318; --trapbg:#fdecea; }
+  @media (prefers-color-scheme: dark) { :root { --ink:#e6e6ea; --muted:#a0a0a8; --ans:#8fb8ff; --ansbg:#1d2a44; --line:#444; --warn:#f0b35a; --warnbg:#3a2c14; --bg:#16161a; --trap:#ff9b8f; --trapbg:#3a1a17; } }
+  .back { font-size:.95rem; } .back a, a { color: var(--ans); }
+  body { font: 16px/1.55 system-ui, -apple-system, "Segoe UI", sans-serif; color:var(--ink); background:var(--bg); margin:0; padding:16px; }
+  main { max-width: 820px; margin: 0 auto; }
+  h1 { font-size: 1.5rem; margin: .2em 0; }
+  h2 { font-size: 1.25rem; margin: 2.2em 0 .3em; padding-top:.6em; border-top: 3px solid var(--ink); }
+  h3 { font-size: 1.05rem; margin: 1.6em 0 .4em; }
+  ol, ul { padding-left: 1.6em; }
+  li { margin: .25em 0; }
+  .intro { color: var(--muted); }
+  .src { font-size:.8rem; color:var(--muted); white-space:nowrap; }
+  .src::before { content:"("; } .src::after { content:")"; }
+  .note { font-size:.92rem; color:var(--warn); background:var(--warnbg); border-radius:6px; padding:6px 10px; margin:.6em 0; }
+  .traps { background:var(--trapbg); border-radius:8px; padding:8px 12px; margin:1em 0; }
+  .traps h3 { margin:.2em 0 .4em; color:var(--trap); }
+  table { border-collapse: collapse; width:100%; font-size:.95rem; }
+  .scroll { overflow-x: auto; margin:.6em 0; }
+  th, td { border:1px solid var(--line); padding:4px 8px; vertical-align:top; text-align:left; }
+  th { background:var(--ansbg); }
+  figure { margin:.8em 0; }
+  img { background:#fff; border-radius:8px; max-width:100%; height:auto; display:block; padding:6px; box-sizing:border-box; }
+  figcaption { font-size:.85rem; color:var(--muted); margin-top:.2em; }
+  b.k { color: var(--ans); }
+  @media print { body { padding:0; font-size: 12pt; } }
+</style>
+</head>
+<body>
+<main>
+<p class="back"><a href="/">← Späť na testy</a> · <a href="#toxicita">Toxicita</a> · <a href="#transport">Transport</a> · <a href="#cyklus">Cyklus</a> · <a href="#regulacia">Regulácia</a> · <a href="#zonacia">Acinus</a> · <a href="#poruchy">Poruchy</a> · <a href="#diagnostika">Diagnostika</a> · <a href="#bilancia">Bilancia N</a></p>
+<h1>Biochémia – 11. týždeň – Amoniak a močovina: na čítanie</h1>
+<p class="intro">Orgánová a bunková kompartmentácia detoxikácie amoniaku, cyklus tvorby močoviny (Krebsov-Henseleitov), hyperamonémie, stanovenie močoviny a dusíková bilancia. Stránka pokrýva fakty, na ktorých stoja testy „Biochémia – 11. týždeň – Otázky s 8 možnosťami“, „Test – 11. týždeň“ a úloha na písanie (karbamoylfosfát). Zdroje: Turecký: Lekárska biochémia I (2023), kap. 8.2.1.2–8.3; Ďurfinová: Praktická a seminárna časť (2025), kap. 11; zonácia acinu: Turecký: Lekárska biochémia II, kap. 2.7. Strany sú tlačené strany knihy.</p>
+
+<h3>Ciele týždňa (program 2026/27)</h3>
+<ol>
+<li>Vysvetliť mechanizmy toxicity amoniaku a jej následky.</li>
+<li>Napísať reakcie Krebs-Henseleitovho cyklu, ich orgánovú a subcelulárnu lokalizáciu a reguláciu.</li>
+<li>Uviesť patologické stavy spojené s poruchou detoxikácie amoniaku.</li>
+<li>Vysvetliť význam stanovenia močoviny v sére a moči v klinicko-biochemickej diagnostike.</li>
+<li>Vysvetliť dusíkovú bilanciu, jej zmeny a vypočítať ju podľa vzorca.</li>
+</ol>
+
+<!-- ============================================================ -->
+<h2 id="toxicita">1. Zdroje a toxicita amoniaku</h2>
+<h3>Odkiaľ amoniak pochádza</h3>
+<ul>
+<li>V tkanivách vzniká deamináciou aminokyselín (hlavne nepriamou: transaminácia + glutamátdehydrogenáza) a deamináciou nukleotidov a nukleozidov (AMP → IMP adenylátdeaminázou, adenozín → inozín, guanín → xantín). <span class="src">Turecký I, s. 229</span></li>
+<li><b>Tráviaci trakt</b> (hlavne hrubé črevo) je ďalší dôležitý zdroj:
+  <ul>
+  <li>štiepenie <b>močoviny ureázou</b> mikroorganizmov črevnej flóry – močovina sa do čreva dostáva z krvi aj z potravy;</li>
+  <li>mikrobiálne deaminázy pôsobiace na AK z hydrolýzy bielkovín potravy (množstvo závisí od bielkovín v čreve a proteolytickej aktivity šťiav).</li>
+  </ul>
+  Vzniká asi <b>0,23 mol (4 g) amoniaku za deň</b>; v portálnej krvi je preto koncentrácia NH₃ <b>5- až 10-násobne vyššia</b> ako v ostatnej krvi. <span class="src">Turecký I, s. 232</span> <span class="src">Ďurfinová I, s. 84</span></li>
+<li>Pri krvácaní do tráviaceho traktu sa do čreva dostane veľa bielkovín (krv) – stúpa amoniak aj močovina. <span class="src">Turecký I, s. 242</span></li>
+</ul>
+
+<h3>Prečo je amoniak toxický</h3>
+<ul>
+<li>Toxický je v <b>milimolárnych koncentráciách</b> (rádovo 10⁻³ mol/l); fyziologická koncentrácia je <b>do 55 µmol/l</b>. Najcitlivejšie sú <b>bunky CNS</b>. <span class="src">Turecký I, s. 240</span></li>
+<li>Voľný elektrónový pár na dusíku viaže <b>protóny → pH sa posúva k alkalickým hodnotám</b>. <span class="src">Turecký I, s. 240</span></li>
+<li>Väzba NH₃ na <b>2-oxoglutarát</b> (redukčná aminácia, GDH) odčerpáva intermediát Krebsovho cyklu → pokles aktivity cyklu a ATP. <span class="src">Turecký I, s. 240</span></li>
+<li>Novšie poznatky zdôrazňujú väzbu NH₃ na glutamát za tvorby <b>glutamínu</b> v glii (vysoká aktivita glutamínsyntetázy, spotreba ATP); hromadiaci sa glutamín vedie k <b>edému mozgu</b> a zvýšeniu vnútrolebečného tlaku. <span class="src">Turecký I, s. 240</span></li>
+<li>Klinické príznaky: zvracanie, ospalosť, poruchy rastu, kŕče, zmeny EEG, zastavenie duševného vývoja, letargia, ťažká mentálna retardácia. <span class="src">Turecký I, s. 240</span></li>
+</ul>
+
+<h3>Ako sa živočíchy amoniaku zbavujú</h3>
+<div class="scroll"><table>
+<tr><th>Skupina</th><th>Konečná forma</th><th>Poznámka</th></tr>
+<tr><td>amonotelné (väčšina rýb, obojživelníky, červy)</td><td>NH₃ priamo do prostredia</td><td>povrch tela priepustný pre malé molekuly</td></tr>
+<tr><td>urikotelné (vtáky, plazy)</td><td>kyselina močová</td><td>málo rozpustná, osmoticky nevýznamná (vývoj vo vajci); N tvorí len 33 % hmotnosti, syntéza stojí 9 ATP</td></tr>
+<tr><td>ureotelné (cicavce)</td><td>močovina</td><td><b>46,6 % dusíka</b>, syntéza stojí 3 ATP; bez náboja, ľahko difunduje, dobre sa vylučuje obličkami</td></tr>
+</table></div>
+<p><span class="src">Ďurfinová I, s. 84–85</span> U človeka je kyselina močová konečný produkt degradácie <b>purínov</b>, nie detoxikácie amoniaku. <span class="src">Ďurfinová I, s. 85</span></p>
+
+<div class="traps"><h3>Typické chyby v testoch</h3>
+<ul>
+<li>Amoniak <b>zvyšuje</b> pH (viaže protóny), neznižuje ho.</li>
+<li>Viaže sa na <b>2-oxoglutarát</b> (GDH), nie na oxalacetát.</li>
+<li>Toxicita: „10⁻³ <b>mol</b>/l“ = milimolárna. Pozor na jednotky – „10⁻³ mmol/l“ je mikromolárna hodnota.</li>
+<li>„Toxický <b>hlavne</b> pre CNS“ áno, „<b>len</b> pre CNS“ nie.</li>
+<li>Väčšina N sa nevylučuje ako kyselina močová; zažívací trakt netvorí „23 mol“, ale 0,23 mol za deň.</li>
+</ul></div>
+<p class="note">Pozor: pôvodný „Test – 11. týždeň“ má ako správnu možnosť „pri koncentrácii rádovo 10⁻³ mmol/l“, 8-možnostný test ju hodnotí ako nesprávnu. Učebnica uvádza milimolárne koncentrácie, teda 10⁻³ mol/l <span class="src">Turecký I, s. 240</span>. Rozdiel pravdepodobne vznikol preklepom v jednotke v pôvodnom teste.</p>
+
+<!-- ============================================================ -->
+<h2 id="transport">2. Fixácia a transport amoniaku do pečene</h2>
+<h3>Glutamín – hlavná transportná forma</h3>
+<p>Amoniak sa v tkanivách (v <b>cytosóle</b>) rýchlo viaže na glutamát enzýmom <b>glutamínsyntetáza</b> za spotreby <b>ATP</b>. Vzniká glutamín – amid kyseliny glutámovej, netoxická transportná forma. <span class="src">Turecký I, s. 229</span></p>
+<figure><img src="bio-w10-glutaminsyntetaza.svg" alt="Glutamát + NH₃ + ATP → glutamín + ADP + Pᵢ (glutamínsyntetáza)"><figcaption>Syntéza glutamínu glutamínsyntetázou (spotreba ATP).</figcaption></figure>
+<ul>
+<li>Za fyziologických podmienok (pH 7,4) vychytáva <b>pečeň 95 %</b> glutamínu z krvi, <b>do obličky ide asi 5 %</b>. <span class="src">Turecký I, s. 229</span></li>
+<li>V obličke ho <b>glutamináza</b> štiepi a uvoľnený NH₃ slúži na <b>reguláciu acidobázickej rovnováhy</b> (vylučovanie H⁺ ako NH₄⁺). Asi 5 % dusíka sa vylučuje ako NH₄⁺ močom. <span class="src">Turecký I, s. 229</span></li>
+<li>Glutamín je aj donor dusíka pri syntéze purínov (fosforibozylamín z PRPP a glutamínu). <span class="src">Turecký I, s. 252</span></li>
+</ul>
+<figure><img src="bio-w10-glutaminaza.svg" alt="Glutamín + H₂O → glutamát + NH₃ (glutamináza)"><figcaption>Glutamináza – v obličke (ABR) a v periportálnych hepatocytoch (zdroj NH₃ pre CPS I).</figcaption></figure>
+
+<h3>Alanín a glukózo-alanínový cyklus</h3>
+<ul>
+<li>Druhou transportnou formou je <b>alanín</b> – hlavne z kostrového svalu, ale aj z mozgu pri hypoxii. Glutamín a alanín tvoria 60–70 % AK uvoľnených zo svalu (hoci v bielkovinách svalu sú len asi 15 %) a asi <b>80 %</b> AK, ktoré privádzajú amoniak do pečene. <span class="src">Turecký I, s. 229–230</span></li>
+<li>Vo svale prenáša <b>ALT</b> (koenzým PLP) aminoskupinu z glutamátu na pyruvát → alanín. Výhoda: neuvoľňuje sa toxický NH₃ a nespotrebuje sa ATP. <span class="src">Turecký I, s. 230</span></li>
+<li>V pečeni alanín transamináciou odovzdá N (na 2-oxoglutarát alebo oxalacetát), vzniknutý pyruvát sa glukoneogenézou mení na glukózu, ktorá sa vracia do svalu – <b>glukózo-alanínový cyklus</b> (systém sval – krv – <b>pečeň</b>). <span class="src">Turecký I, s. 230–231</span></li>
+</ul>
+<figure><img src="bio-w10-transportne-formy-nh3.svg" alt="Vzorce glutamínu a alanínu"><figcaption>Transportné formy amoniaku v krvi: glutamín a alanín.</figcaption></figure>
+
+<div class="traps"><h3>Typické chyby v testoch</h3>
+<ul>
+<li>Glutamínsyntetáza potrebuje <b>ATP</b>, nie GTP/ITP; je <b>cytosólová</b>, nie mitochondriová.</li>
+<li>Glutamín z 2-oxoglutarátu nevzniká a glutamináza ho <b>štiepi</b>, nie tvorí.</li>
+<li>95 % glutamínu → pečeň, 5 % → oblička (nie naopak).</li>
+<li>Močovina ani kyselina močová nie sú transportné formy amoniaku z tkanív do pečene.</li>
+<li>Glukózo-alanínový cyklus: sval – krv – <b>pečeň</b> (nie oblička); potrebuje <b>ALT</b>; glukóza vzniká v pečeni, nie vo svale.</li>
+</ul></div>
+<p class="note">Pozor: 8-možnostný test hodnotí „látka potrebná na neutralizáciu moču“ (glutamín) ako správnu, hoci učebnica hovorí o regulácii ABR a vylučovaní H⁺, nie o „neutralizácii“. Rovnako výrok „5 % glutamínu prichádzajúceho do obličky slúži ABR“ je hodnotený podľa zámeru autora (správne je: asi 5 % glutamínu sa dostáva do obličky) <span class="src">Turecký I, s. 229</span>. Pri glukózo-alanínovom cykle je nejednoznačné, či autor počíta aj s GDH (obr. 8.8 ju ukazuje v pečeni aj vo svale).</p>
+
+<!-- ============================================================ -->
+<h2 id="cyklus">3. Cyklus tvorby močoviny (Krebsov-Henseleitov)</h2>
+<h3>Základné čísla</h3>
+<ul>
+<li>Do močoviny sa pretransformuje približne <b>95 % aminodusíka</b> uvoľneného deaminačnými reakciami. Miestom tvorby je u človeka <b>pečeň</b>; kompletný cyklus je len v pečeni. <span class="src">Turecký I, s. 231–232</span></li>
+<li>Zúčastňuje sa <b>6 aminokyselín</b>: 5 priamo (ornitín, citrulín, aspartát, argininosukcinát, arginín) a <b>N-acetylglutamát ako aktivátor</b>. Ornitín, citrulín a argininosukcinát sa v bielkovinách nevyskytujú. <span class="src">Turecký I, s. 231</span></li>
+<li>Na 1 molekulu močoviny treba <b>3 ATP</b>, ale hydrolyzujú sa <b>4 makroergické väzby</b> (pri tvorbe argininosukcinátu vzniká AMP + PPᵢ). <span class="src">Turecký I, s. 231, 234</span></li>
+<li>Cyklus popísali Krebs a Henseleit v roku 1932, päť rokov pred citrátovým cyklom. <span class="src">Turecký I, s. 231</span></li>
+</ul>
+
+<h3>Odkiaľ sú atómy močoviny</h3>
+<ul>
+<li><b>1. dusík – voľný amoniak</b> (NH₄⁺): prichádza do pečene voľný, alebo sa v hepatocyte uvoľňuje z glutamínu <b>glutaminázou</b>, z glutamátu <b>GDH</b>, z nukleotidov a nukleozidov. <span class="src">Turecký I, s. 232</span></li>
+<li><b>2. dusík – aminoskupina aspartátu</b>, ktorý vzniká transamináciou oxalacetátu s glutamátom aktivitou <b>AST</b> (PLP). Na každú molekulu NH₃ treba jednu molekulu aspartátu. <span class="src">Turecký I, s. 232</span></li>
+<li><b>Uhlík – HCO₃⁻</b>. <span class="src">Turecký I, s. 233</span></li>
+<li>Z aspartátu vzniká <b>fumarát</b>, ktorý sa cez malát vracia do mitochondrie a v Krebsovom cykle obnovuje oxalacetát. <span class="src">Turecký I, s. 232</span></li>
+</ul>
+<figure><img src="bio-w10-tvorba-aspartatu-plp.svg" alt="Oxalacetát + glutamát → aspartát + 2-oxoglutarát (AST, PLP)"><figcaption>Aspartát – donor druhého dusíka močoviny – vzniká aktivitou AST s PLP.</figcaption></figure>
+<p>Súhrnne: <b>NH₄⁺ + HCO₃⁻ + aspartát + H₂O + 3 ATP</b> → močovina + fumarát + 2 ADP + AMP + 2 Pᵢ + PPᵢ <span class="src">Turecký I, s. 233–234</span></p>
+
+<h3>Reakcie a ich lokalizácia</h3>
+<p>Prvé dve reakcie prebiehajú v <b>matrix mitochondrií</b>, ostatné tri v <b>cytosóle</b> hepatocytov (periportálnych). <span class="src">Turecký I, s. 232</span> <span class="src">Ďurfinová I, s. 85–86</span></p>
+<div class="scroll"><table>
+<tr><th>#</th><th>Enzým</th><th>Reakcia</th><th>Kde</th><th>Energia / poznámka</th></tr>
+<tr><td>1</td><td>karbamoylfosfátsyntetáza I (CPS I)</td><td>NH₃ + HCO₃⁻ + H₂O + 2 ATP → karbamoylfosfát + 2 ADP + Pᵢ</td><td>mitochondria</td><td>2 ATP (1 aktivuje HCO₃⁻, 1 na naviazanie NH₃); aktivátory Mg²⁺ a N-acetylglutamát</td></tr>
+<tr><td>2</td><td>ornitíntranskarbamyláza (ornitínkarbamoyltransferáza, OTC)</td><td>karbamoylfosfát + ornitín → citrulín + Pᵢ</td><td>mitochondria</td><td>bez NTP</td></tr>
+<tr><td>3</td><td>argininosukcinátsyntetáza (AS)</td><td>citrulín + aspartát + ATP → argininosukcinát + AMP + PPᵢ</td><td>cytosól</td><td>endergonická, 1 ATP (2 makroergické väzby); <b>najpomalší enzým – limituje rýchlosť</b></td></tr>
+<tr><td>4</td><td>argininosukcinátlyáza (AL)</td><td>argininosukcinát → arginín + fumarát</td><td>cytosól</td><td>lyáza, nie hydrolýza; fumarát → Krebsov cyklus</td></tr>
+<tr><td>5</td><td>argináza (ARG)</td><td>arginín + H₂O → močovina + ornitín</td><td>cytosól</td><td>hydroláza; inhibovaná ornitínom</td></tr>
+</table></div>
+<p><span class="src">Turecký I, s. 233–234</span> <span class="src">Ďurfinová I, s. 85–86, obr. 11.1</span></p>
+<ul>
+<li>Ornitín vstupuje do mitochondrie špecifickým transportérom <b>vyžadujúcim energiu</b>; citrulín vystupuje prenášačom <b>nezávislým od energie</b>. <span class="src">Turecký I, s. 234</span></li>
+<li>Ostatné enzýmy cyklu majú 3- až 30-krát vyššiu aktivitu ako argininosukcinátsyntetáza. <span class="src">Turecký I, s. 234</span></li>
+</ul>
+
+<h3>Úloha na písanie: tvorba karbamoylfosfátu</h3>
+<figure><img src="bio-w11-carbamoyl-phosphate-cps1.svg" alt="NH₃ + HCO₃⁻ + H₂O + 2 ATP → karbamoylfosfát + 2 ADP + Pᵢ, karbamoylfosfátsyntetáza I, mitochondria, aktivátory N-acetylglutamát a Mg²⁺"><figcaption>Karbamoylfosfátsyntetáza I v matrix mitochondrií hepatocytov.</figcaption></figure>
+<p class="note">Pozor: Turecký uvádza vodu ako substrát (text aj obr. 8.10) <span class="src">Turecký I, s. 233</span>; niektoré učebnice ju v rovnici nepíšu.</p>
+
+<h3>CPS I verzus CPS II</h3>
+<div class="scroll"><table>
+<tr><th></th><th>CPS I</th><th>CPS II</th></tr>
+<tr><td>Lokalizácia</td><td>mitochondrie hepatocytov</td><td>cytosól buniek</td></tr>
+<tr><td>Zdroj dusíka</td><td>voľný amoniak</td><td>glutamín</td></tr>
+<tr><td>N-acetylglutamát</td><td>aktivuje</td><td>neaktivuje</td></tr>
+<tr><td>Produkt slúži na</td><td>syntézu močoviny</td><td>syntézu pyrimidínových nukleotidov</td></tr>
+</table></div>
+<p><span class="src">Turecký I, s. 233</span></p>
+<figure><img src="bio-x-arginin-glycin-transamidinaza.svg" alt="Arginín + glycín → guanidínacetát + ornitín (arginín:glycín transamidináza)"><figcaption>V obličke chýba aktivita arginázy, takže arginín slúži ako donor guanidínovej skupiny pre guanidínacetát (prekurzor kreatínu).</figcaption></figure>
+<ul>
+<li>Aktivita enzýmov cyklu je <b>najvyššia v pečeni</b>. V obličke, mozgu a sliznici tenkého čreva je neúplná výbava s <b>minimálnou aktivitou arginázy</b> – tam časť reakcií slúži syntéze arginínu: v obličke ako donor guanidínovej skupiny pre <b>guanidínacetát</b> (z arginínu a <b>glycínu</b>), v mozgu a endoteli ako substrát NO-syntázy. <span class="src">Turecký I, s. 232</span></li>
+<li>Arginín je v dospelosti neesenciálny, v období rastu má charakter esenciálnej AK. <span class="src">Turecký I, s. 239</span></li>
+</ul>
+
+<div class="traps"><h3>Typické chyby v testoch</h3>
+<ul>
+<li>Energia: <b>3 ATP</b> (2 v mitochondrii na karbamoylfosfát, 1 v cytosóle na argininosukcinát), 4 makroergické väzby. Nikde nie je GTP. Cyklus energiu netvorí, spotrebúva ju.</li>
+<li>Citrulín vzniká v <b>mitochondrii</b> (OTC), nie v cytosóle a nie pôsobením CPS I. Citrulín nie je medziprodukt Krebsovho cyklu ani bežná AK bielkovín.</li>
+<li>Argininosukcinátlyáza dáva <b>arginín + fumarát</b> (nie citrulín, nie močovinu) a štiepi <b>nehydrolyticky</b>.</li>
+<li>Argináza štiepi <b>arginín</b> (nie argininosukcinát) na <b>ornitín + močovinu</b> (nie kyselinu močovú); nie je enzýmom Krebsovho cyklu; v obličke nie je kompletná výbava.</li>
+<li>Rýchlosť limituje <b>argininosukcinátsyntetáza</b>, lebo má najnižšiu aktivitu. Je v cytosóle periportálnych hepatocytov, nie v každej bunke.</li>
+<li>Aspartát má <b>4 uhlíky</b> (kyselina aminojantárová) a je kyslá AK; vzniká <b>transamináciou</b> oxalacetátu s glutamátom (AST), nie redukčnou amináciou a nie z pyruvátu.</li>
+<li>Substrátom nie je kyselina jantárová; „uvoľnený <b>len</b> GDH / <b>len</b> glutaminázou“ je nesprávne.</li>
+<li>„Využíva sa 95 % aminodusíka z deaminácií“, nie 50 % a nie z pyrimidínov.</li>
+<li>Močovina sa tvorí len v pečeni („pečeň a oblička“ je chyba).</li>
+</ul></div>
+<p class="note">Pozor: pri otázke „Pre syntézu močoviny sú potrebné substráty“ sú neúplné zoznamy (NH₄⁺, HCO₃⁻; resp. aspartát, NH₄⁺, HCO₃⁻) v kľúči hodnotené ako správne – ide o potrebné substráty, nie o úplný zoznam. Pri „Rýchlosť tvorby močoviny limituje argininosukcinátsyntetáza, lebo katalyzuje endergonickú reakciu s 1 ATP“ je kľúč tiež „správne“, hoci učebnica ako dôvod uvádza najnižšiu aktivitu <span class="src">Turecký I, s. 234</span>.</p>
+
+<!-- ============================================================ -->
+<h2 id="regulacia">4. Regulácia tvorby močoviny</h2>
+<ul>
+<li><b>Koncentrácia substrátov:</b> intenzita tvorby močoviny je úmerná dennému prívodu bielkovín. Zvyšuje sa pri vysokom príjme bielkovín, pri <b>hladovaní</b> a po <b>glukokortikoidoch</b> (zvýšená degradácia bielkovín, AK idú do glukoneogenézy). <span class="src">Turecký I, s. 234</span></li>
+<li><b>N-acetylglutamát</b> aktivuje CPS I (zvyšuje afinitu enzýmu k ATP). Vzniká v mitochondriách z <b>glutamátu a acetyl-CoA</b> N-acetylglutamátsyntázou, ktorú <b>špecificky aktivuje arginín</b>. Arginín aktivuje aj uvoľňovanie ornitínu arginázou; arginázu <b>inhibuje ornitín</b>. <span class="src">Turecký I, s. 234</span></li>
+<li><b>Glutamátdehydrogenáza</b> (mitochondriový enzým, koenzým NAD⁺ resp. NADP⁺) spája cyklus tvorby močoviny s tvorbou amoniaku a metabolizmom AK: uvoľnený NH₃ ide na karbamoylfosfát, 2-oxoglutarát do Krebsovho cyklu. Odčerpávanie produktov posúva vratnú reakciu smerom k uvoľňovaniu NH₃. GDH <b>aktivujú ADP a GDP</b>, <b>inhibujú ATP a GTP</b>. <span class="src">Turecký I, s. 235</span></li>
+<li><b>Indukcia enzýmov:</b> enzýmy cyklu sú <b>indukovateľné</b>. Ich množstvo stúpa pri zvýšenom príjme alebo katabolizme bielkovín (hladovanie, glukokortikoidy). Aktivácia tvorby bielkovín (<b>rastový hormón, inzulín</b>) vedie k <b>poklesu</b> syntézy močoviny. <span class="src">Turecký I, s. 235</span></li>
+</ul>
+<figure><img src="bio-w10-glutamatdehydrogenaza.svg" alt="Glutamát + H₂O + NAD⁺ → 2-oxoglutarát + NH₃ + NADH + H⁺ (glutamátdehydrogenáza)"><figcaption>Oxidačná deaminácia glutamátu (GDH, NAD⁺) – vratná reakcia; NADH ide do dýchacieho reťazca.</figcaption></figure>
+
+<div class="traps"><h3>Typické chyby v testoch</h3>
+<ul>
+<li>N-acetylglutamát CPS I <b>aktivuje</b>, neinhibuje; arginín syntézu N-acetylglutamátu <b>aktivuje</b>.</li>
+<li>Enzýmy sú <b>indukovateľné</b>, nie konštitutívne; pri zvýšenom katabolizme bielkovín ich množstvo stúpa.</li>
+<li>Arginázu inhibuje <b>ornitín</b>, nie citrulín.</li>
+<li>GDH je mitochondriová; koenzým NAD⁺/NADP⁺ (nie FAD/FMN); pri deaminácii glutamátu vzniká 2-oxoglutarát (nie oxalacetát); 2-oxoglutarátdehydrogenáza ani PDH nie sú „regulačným mechanizmom cyklu“.</li>
+<li>CPS II nie je v mitochondriách a nereguluje syntézu močoviny.</li>
+</ul></div>
+<p class="note">Pozor: Turecký uvádza ako inhibítory GDH len ATP a GTP; možnosť „inhibovaná ATP, GTP, NADH, NADPH“ je v 8-možnostnom teste hodnotená ako nesprávna, kľúč autorov zbierky sa tu líši <span class="src">Turecký I, s. 235</span>. Pri výroku „rastový hormón a inzulín inhibujú tvorbu enzýmov“ učebnica priamo hovorí len o poklese syntézy močoviny.</p>
+
+<!-- ============================================================ -->
+<h2 id="zonacia">5. Zonácia pečeňového acinu</h2>
+<p>Oba detoxikačné procesy sú v acine rozdelené. <span class="src">Turecký II, s. 93, 96</span></p>
+<div class="scroll"><table>
+<tr><th></th><th>Periportálne hepatocyty (vyšší pO₂)</th><th>Perivenózne hepatocyty (okolo v. centralis)</th></tr>
+<tr><td>Amoniak</td><td>ureogenéza (CPS I, OTC, argináza) + <b>glutamináza</b></td><td><b>glutamínsyntetáza</b> (len niekoľko vrstiev buniek)</td></tr>
+<tr><td>Vlastnosti systému</td><td>vysokokapacitný, <b>nízkoafinitný</b> (vysoká Km CPS pre NH₃)</td><td>nízkokapacitný, <b>vysokoafinitný</b> (nízka Km)</td></tr>
+<tr><td>Sacharidy</td><td>glukoneogenéza, uvoľňovanie glukózy</td><td>vychytávanie glukózy, glykolýza</td></tr>
+<tr><td>Lipidy</td><td>syntéza cholesterolu, tvorba žlče</td><td>lipogenéza (ATP-citrátlyáza, ACC, syntáza VKK), ketogenéza</td></tr>
+<tr><td>Iné</td><td>antioxidačný systém</td><td>biotransformácia (P450, UDP-glukuronyltransferáza)</td></tr>
+</table></div>
+<p><span class="src">Turecký II, s. 93–96</span> <span class="src">Turecký I, s. 232</span></p>
+<ul>
+<li>Glutamináza v periportálnej zóne zvyšuje lokálnu koncentráciu NH₃ a tým zlepšuje podmienky pre CPS. Amoniak, ktorý „unikne“, zachytí perivenózna glutamínsyntetáza s glutamátom uvoľneným periportálne – <b>intercelulárny glutamínový cyklus</b>. Sériové zapojenie nízkoafinitný → vysokoafinitný systém zabezpečí dokonalú extrakciu NH₃. <span class="src">Turecký II, s. 96–97</span> <span class="src">Ďurfinová I, s. 87</span></li>
+<li>Tvorba glutamínu je len dočasný detoxikačný mechanizmus; rozhodujúca pre vylúčenie N je močovina. <span class="src">Turecký II, s. 95</span></li>
+<li>Syntéza plazmatických bielkovín nevykazuje výraznú zonálnosť. <span class="src">Turecký II, s. 93</span></li>
+</ul>
+
+<div class="traps"><h3>Typické chyby v testoch</h3>
+<ul>
+<li>Ureogenéza je <b>periportálna</b>, nie perivenózna; glutamináza je periportálna.</li>
+<li>Km CPS pre amoniak je <b>vyššia</b> ako Km glutamínsyntetázy; ureogenéza je „vysokokapacitný nízkoafinitný“ systém.</li>
+<li>Ureáza nie je enzým pečene – majú ju baktérie čreva; močovina vzniká hydrolýzou arginínu.</li>
+<li>Ureogenéza spracúva aj NH₃ z čreva, nielen amoniak vytvorený v pečeni.</li>
+</ul></div>
+
+<!-- ============================================================ -->
+<h2 id="poruchy">6. Hyperamonémie a poruchy cyklu</h2>
+<h3>Získané príčiny hyperamonémie</h3>
+<ol>
+<li><b>Porucha funkcie pečene</b>: pečeň má veľkú rezervu – <b>25 % funkčného parenchýmu</b> ešte stačí na detoxikáciu. Vzostup NH₃ a pokles močoviny nastane až po vyradení <b>viac ako 75 %</b> parenchýmu. <span class="src">Turecký I, s. 240</span></li>
+<li><b>Znížený prietok portálnej krvi pečeňou</b> (portálna hypertenzia – krv ide anastomózami do veľkého obehu). <span class="src">Turecký I, s. 240</span></li>
+<li><b>Ťažké poškodenie obličiek</b>: hromadenie močoviny znižuje jej syntézu a NH₃ stúpa. <span class="src">Turecký I, s. 240</span></li>
+<li>Zvýšený prívod alebo odbúravanie bielkovín (napr. horúčka). <span class="src">Turecký I, s. 240</span></li>
+</ol>
+<p>Rozsiahle poškodenie pečene sa nahradiť nedá, kým zlyhanie obličiek sa dá liečiť dialýzou alebo transplantáciou. <span class="src">Turecký I, s. 232</span></p>
+
+<h3>Vrodené poruchy enzýmov cyklu</h3>
+<p>Poruchy sú zriedkavé. Prežívajú len pacienti s <b>čiastočným</b> znížením aktivity – úplná strata nie je zlučiteľná so životom. Charakterizuje ich <b>hyperamonémia, encefalopatia a alkalóza</b>; prejavujú sa už u novorodencov. <span class="src">Turecký I, s. 240–241</span></p>
+<div class="scroll"><table>
+<tr><th>Porucha</th><th>Chýbajúci enzým / defekt</th><th>Charakteristika</th></tr>
+<tr><td>hyperamonémia typ I</td><td>CPS I (aj deficit N-acetylglutamátsyntázy)</td><td>vzostup NH₃ v krvi</td></tr>
+<tr><td>hyperamonémia typ II</td><td>ornitíntranskarbamyláza</td><td>karbamoylfosfát prechádza do cytosólu → viac pyrimidínov v moči (orotová kyselina, uracil, uridín); jediná porucha viazaná na <b>X-chromozóm</b>; vysoký glutamín v likvore a krvi</td></tr>
+<tr><td>HHH-syndróm</td><td>transportér ornitínu (gén ORNT1)</td><td>hyperornitinémia, hyperamonémia, homocitrulinémia; autozómovo recesívna</td></tr>
+<tr><td>citrulinémia</td><td>argininosukcinátsyntetáza</td><td>citrulinúria</td></tr>
+<tr><td>argininosukcinátúria</td><td>argininosukcinátlyáza</td><td>argininosukcinát v moči, poruchy rastu a štruktúry vlasov (trichorrhexis nodosa)</td></tr>
+<tr><td>argininúria</td><td>argináza</td><td>v moči aj lyzín, ornitín, cystín</td></tr>
+</table></div>
+<p><span class="src">Turecký I, s. 241</span></p>
+<p>Liečba: obmedzenie prívodu dusíkatých látok (bielkovín), diéta s viac glukózy a nízkym prívodom neesenciálnych AK – NH₃ sa fixuje do neesenciálnych AK (GDH na 2-oxoglutarát, potom transaminácie). <span class="src">Turecký I, s. 241</span></p>
+
+<div class="traps"><h3>Typické chyby v testoch</h3>
+<ul>
+<li>Poruchy vedú k <b>vzostupu</b> amoniaku (rádovo až nad 10⁻³ mol/l), nie k poklesu a nie k „10⁻⁶ mol/l“.</li>
+<li>Prejavujú sa <b>už u novorodencov a detí</b>, nie až v staršom veku; typická je alkalóza, nie acidóza.</li>
+<li>Typ II = OTC (nie CPS); pri argininosukcinátúrii sa vylučuje argininosukcinát, nie arginín.</li>
+<li>25 % kapacity <b>pečene</b>, nie obličky.</li>
+</ul></div>
+
+<!-- ============================================================ -->
+<h2 id="diagnostika">7. Močovina: vylučovanie a diagnostika</h2>
+<h3>Vlastnosti a vylučovanie</h3>
+<ul>
+<li>Malá molekula, <b>bez náboja</b>, ľahko difunduje cez membrány, dobre rozpustná vo vode → transport krvou do obličky. <span class="src">Turecký I, s. 235</span></li>
+<li>V obličke sa <b>filtruje</b> do primárneho moču a v tubuloch sa <b>spätne resorbuje</b> (Turecký uvádza 99,5 %). Nevylučuje sa teda „len glomerulárnou filtráciou“. <span class="src">Turecký I, s. 235</span></li>
+<li>Za 24 h sa vylúči asi <b>30 g močoviny (320–560 mmol), čo zodpovedá 14 g dusíka</b>; ako močovina odchádza viac ako 80 % dusíka. <span class="src">Turecký I, s. 235</span></li>
+<li>Zloženie N v moči: močovina 86 %, kreatinín 4,5 %, amoniak 2,8 %, kyselina močová 1,7 %, ostatné 5 %. <span class="src">Turecký I, s. 242</span></li>
+</ul>
+
+<h3>Referenčné hodnoty (praktikum)</h3>
+<div class="scroll"><table>
+<tr><th>Vzorka</th><th>Hodnota</th></tr>
+<tr><td>sérum</td><td><b>2,5–8,4 mmol/l</b> (15–50 mg/100 ml)</td></tr>
+<tr><td>moč</td><td><b>320–568 mmol/24 h</b> (19–34 g/24 h)</td></tr>
+</table></div>
+<p><span class="src">Ďurfinová I, s. 87</span> Metóda: močovina s diacetylmonoxímom v kyslom prostredí (tiosemikarbazid, Fe³⁺) dáva červený komplex, meria sa pri 525 nm. <span class="src">Ďurfinová I, s. 87</span></p>
+<p class="note">Pozor: Turecký uvádza v plazme 2,5–8,1 mmol/l a v moči 320–560 mmol/24 h <span class="src">Turecký I, s. 235</span>; testy používajú hodnoty z praktika (2,5–8,4 mmol/l; 320–568 mmol/24 h).</p>
+
+<h3>Od čoho závisí koncentrácia močoviny v plazme</h3>
+<ol>
+<li>tvorba voľného amoniaku a miera jeho detoxikácie,</li>
+<li>intenzita syntézy močoviny,</li>
+<li>vylučovanie obličkami. <span class="src">Turecký I, s. 242</span></li>
+</ol>
+<p><b>Zvýšenie</b> (kreatinín normálny alebo len mierne zvýšený) <span class="src">Ďurfinová I, s. 87</span> <span class="src">Turecký I, s. 242</span>:</p>
+<ul>
+<li>zvýšený prívod bielkovín, masívne krvácanie do tráviaceho traktu, infúzie AK;</li>
+<li>zvýšený katabolizmus bielkovín: horúčky, popáleniny, vysoké dávky glukokortikoidov, operácie, dlhodobé hladovanie;</li>
+<li>nedostatočný prívod krvi do obličiek: únik tekutiny z ciev, straty solí, zlyhanie srdca, straty krvi, dehydratácia;</li>
+<li>poškodenie obličiek.</li>
+</ul>
+<p><b>Zníženie</b> (menej časté): porucha syntézy močoviny pri deficite enzýmu cyklu alebo terminálnom poškodení pečene (viac ako 75 % parenchýmu); zvýšené straty močom. <span class="src">Ďurfinová I, s. 88</span> Anabolické stavy (rastový hormón, inzulín) syntézu močoviny znižujú. <span class="src">Turecký I, s. 235</span></p>
+
+<h3>Funkcia obličiek a oligúria</h3>
+<ul>
+<li>Močovina v sére začne stúpať až pri poklese glomerulárnej filtrácie pod <b>30 ml/min</b>; kreatinín už pri 50–60 ml/min – <b>kreatinín je na poškodenie obličiek dvakrát citlivejší</b>. <span class="src">Ďurfinová I, s. 88</span></li>
+<li>Oligúria (diuréza &lt; 500 ml): pomer <b>močovina v moči / močovina v sére</b> nad 10 → extrarenálna (prerenálna) príčina, pod 10 → renálna príčina. <span class="src">Ďurfinová I, s. 88</span></li>
+<li>Stanovenie močoviny v sére a v moči teda informuje o katabolizme bielkovín aj o funkcii obličiek: vyššie vylučovanie = vyšší katabolizmus; vysoká v sére + nízke vylučovanie = poškodenie obličiek. <span class="src">Ďurfinová I, s. 87–88</span></li>
+</ul>
+
+<div class="traps"><h3>Typické chyby v testoch</h3>
+<ul>
+<li>Sérum: <b>mmol/l</b>, nie µmol/l a nie „1,5–5 mmol/l“; moč: <b>mmol/24 h</b> (320–568), nie 2,5–8,4.</li>
+<li>Pomer pre oligúriu je <b>moč/sérum</b>, nie sérum/moč, a nie kyselina močová.</li>
+<li>Močovina nie je „výborný“ ani „najvýznamnejší“ parameter funkcie obličiek – citlivejší je kreatinín.</li>
+<li>Pri poškodení obličiek sa močovina vylučuje <b>menej</b>, v sére stúpa.</li>
+<li>Rast, rastový hormón, inzulín, infúzie glukózy, vyšší prívod krvi do obličky ani nízke glukokortikoidy močovinu nezvyšujú.</li>
+<li>Močovinu štiepi <b>ureáza</b> baktérií, nie urátoxidáza; urátoxidáza štiepi kyselinu močovú (u človeka chýba).</li>
+</ul></div>
+<p class="note">Pozor – rozpory medzi kľúčmi:
+<br>• „Močovina obsahuje 40 % dusíka“: pôvodný „Test – 11. týždeň“ ju má ako správnu, 8-možnostný test ako nesprávnu. Učebnica: <b>46,6 %</b> <span class="src">Ďurfinová I, s. 85</span>.
+<br>• „Koncentrácia močoviny závisí <b>hlavne</b> od potreby detoxikovať amoniak“: pôvodný test áno, 8-možnostný nie (Turecký uvádza tri rovnocenné procesy <span class="src">Turecký I, s. 242</span>).
+<br>• „Klesá po vyplavení inzulínu“: pôvodný test nie, 8-možnostný áno (inzulín znižuje syntézu močoviny <span class="src">Turecký I, s. 235</span>).
+<br>• „Pomer močoviny v sére ku kreatinínu v sére informuje o“: pôvodný test má ako jedinú správnu „katabolizme bielkovín“; učebnica tento pomer výslovne neuvádza, len to, že pri zvýšenom katabolizme stúpa prednostne močovina pri normálnom kreatiníne <span class="src">Turecký I, s. 242</span>.</p>
+
+<!-- ============================================================ -->
+<h2 id="bilancia">8. Dusíková bilancia</h2>
+<p>Rozdiel medzi príjmom dusíka (N<sub>in</sub>, hlavne AK) a jeho výdajom (N<sub>out</sub>, hlavne močom; močovina tvorí 80–84 % vylúčeného N). Meria sa v gramoch za 24 h. <span class="src">Ďurfinová I, s. 88</span></p>
+<p><b>N<sub>bil</sub> = N<sub>in</sub> − N<sub>out</sub></b></p>
+<p><b>N<sub>out</sub> = U + Z + (ΔS<sub>močovina</sub> · TH · F)</b>, kde U – straty N močom (g/l), Z – extrarenálne straty (pot, stolica; závisí od teploty), TH – hmotnosť pacienta (kg), F – faktor telesnej vody (muži 0,6; ženy 0,55), ΔS – rozdiel koncentrácie močoviny v sére na konci a na začiatku obdobia (mmol/l) × 0,028. <span class="src">Ďurfinová I, s. 88–89</span></p>
+<p><b>U = U<sub>močovina</sub> · V · 0,028 · 1,2</b> – U<sub>močovina</sub> v mmol/l, V diuréza v litroch/24 h, 0,028 prepočet mmol močoviny na g N (1 mol močoviny = 60 g a obsahuje 28 g N), 1,2 koriguje N močoviny na celkový N v moči. <span class="src">Ďurfinová I, s. 89</span></p>
+<ul>
+<li><b>Negatívna</b> bilancia: katabolizmus prevažuje (nedostatok živín, stres, akútne stavy, imobilizácia, sepsa, nádory). Neliečená vedie k poklesu plazmatických bielkovín, edémom, zlému hojeniu rán, imunosupresii, úbytku svalstva vrátane dýchacieho. <span class="src">Ďurfinová I, s. 88</span></li>
+<li><b>Pozitívna</b> bilancia: deti v raste, športovci budujúci svalovú hmotu. <span class="src">Ďurfinová I, s. 88</span></li>
+<li>1 g N z katabolizmu = 6,25 g AK = 25 g svalovej hmoty. Strata 20 g N/24 h = 125 g AK = 500 g svalu denne. <span class="src">Ďurfinová I, s. 89</span></li>
+</ul>
+
+<p class="intro">K dusíkovej bilancii testy tohto týždňa otázky nemajú; vzorce sú tu pre praktické cvičenie.</p>
+
+</main>
+</body>
+</html>

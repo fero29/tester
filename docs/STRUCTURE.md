@@ -86,6 +86,8 @@ Príprava pomôcok biochémie je v `work/biochemia-learning/`; pri pokračovaní
 
 Testy `testy/Biochémia – WW. týždeň – Otázky s 8 možnosťami.json` (týždne 7–12) generuje `work/biochemia-8moznosti/build.py` z overených výstupov `out/*.json` (prepis zo zbierky „biochem 8 možnosti“ v `sources/testy-mix/`, kľúč overený v učebniciach a nezávislou slepou kontrolou `verify/`). Súbory nesú značku `generator`; skript neprepíše cudzí súbor. Kľúč je porovnaný aj s kľúčom autorov v `sources/testy-mix/…/cvicne otazky.pdf` (typový prepis tej istej zbierky, S/N na konci; energetické bilancie podľa starého prepočtu) a so slepou kontrolou Codexom; rozdiely sú v poli `source.crossCheck` a vo vysvetlení. Otázky s neistým kľúčom majú vo vysvetlení upozornenie a zoznam pre kontrolu je v `work/biochemia-8moznosti/review.md`.
 
+Stránky na čítanie biochémie `testy/assets/biochemia-wNN-citanie.html` (týždne 7–12) vznikajú v `work/biochemia-citanie/` (zadanie v `BRIEF.md`): výťah zo skrípt so stranami, vložené SVG z úloh na písanie a upozornenia na rozpory kľúčov. Generátory testov 8 možností a úloh na písanie im pridávajú `studyMaterial`.
+
 Úlohy na písanie biochémie pre týždne 7–12 a mimo týždňov majú prekreslené riešenia: `work/biochemia-kreativne/chem.py` kreslí vzorce a reakcie do SVG, zadania s odpoveďou, „Prečo“ a zdrojom sú v `work/biochemia-kreativne/v2/tasks_*.py` a `v2/build.py` (beží v dočasnom kontajneri s RDKit) zapisuje `testy/assets/bio-<kľúč>.svg` a príslušné testy `selfcheck`. Pokrýva všetky týždne 1–12, úlohy z kariet aj zo zošita (s. 42–61, prepis v `v2/notebook_tasks.json`); cukry a nukleotidy kreslí `Haworth`. Pôvodné strany `kreativne-sNN.jpg` už žiadny test nepoužíva, zostávajú v `testy/assets/` ako história.
 
 ## Ručné nástroje

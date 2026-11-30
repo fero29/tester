@@ -1,0 +1,323 @@
+<!doctype html>
+<html lang="sk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Biochémia – 12. týždeň – Vitamíny a koenzýmy: na čítanie</title>
+<style>
+  :root { --ink:#1d1d1f; --muted:#666; --ans:#0a58ca; --ansbg:#e7f0ff; --line:#d0d5dd; --warn:#9a5b00; --warnbg:#fff4e0; --bg:#fff; --trap:#b42318; --trapbg:#fdecea; }
+  @media (prefers-color-scheme: dark) { :root { --ink:#e6e6ea; --muted:#a0a0a8; --ans:#8fb8ff; --ansbg:#1d2a44; --line:#444; --warn:#f0b35a; --warnbg:#3a2c14; --bg:#16161a; --trap:#ff9b8f; --trapbg:#3a1a17; } }
+  .back { font-size:.95rem; } .back a, a { color: var(--ans); }
+  body { font: 16px/1.55 system-ui, -apple-system, "Segoe UI", sans-serif; color:var(--ink); background:var(--bg); margin:0; padding:16px; }
+  main { max-width: 820px; margin: 0 auto; }
+  h1 { font-size: 1.5rem; margin: .2em 0; }
+  h2 { font-size: 1.25rem; margin: 2.2em 0 .3em; padding-top:.6em; border-top: 3px solid var(--ink); }
+  h3 { font-size: 1.05rem; margin: 1.6em 0 .4em; }
+  ol, ul { padding-left: 1.6em; }
+  li { margin: .25em 0; }
+  .intro { color: var(--muted); }
+  .src { font-size:.8rem; color:var(--muted); white-space:nowrap; }
+  .src::before { content:"("; } .src::after { content:")"; }
+  .note { font-size:.92rem; color:var(--warn); background:var(--warnbg); border-radius:6px; padding:6px 10px; margin:.6em 0; }
+  .traps { background:var(--trapbg); border-radius:8px; padding:8px 12px; margin:1em 0; }
+  .traps h3 { margin:.2em 0 .4em; color:var(--trap); }
+  table { border-collapse: collapse; width:100%; font-size:.95rem; }
+  .scroll { overflow-x: auto; margin:.6em 0; }
+  th, td { border:1px solid var(--line); padding:4px 8px; vertical-align:top; text-align:left; }
+  th { background:var(--ansbg); }
+  figure { margin:.8em 0; }
+  img { background:#fff; border-radius:8px; max-width:100%; height:auto; display:block; padding:6px; box-sizing:border-box; }
+  figcaption { font-size:.85rem; color:var(--muted); margin-top:.2em; }
+  @media print { body { padding:0; font-size: 12pt; } }
+</style>
+</head>
+<body>
+<main>
+<p class="back"><a href="/">← Späť na testy</a> · <a href="#delenie">Delenie</a> · <a href="#prehlad">Prehľad</a> · <a href="#b1">B₁</a> · <a href="#b2">B₂</a> · <a href="#b3">B₃</a> · <a href="#b5">B₅</a> · <a href="#b6">B₆</a> · <a href="#biotin">Biotín</a> · <a href="#folat">Folát</a> · <a href="#b12">B₁₂</a> · <a href="#c">C</a> · <a href="#adek">A, D, E, K</a> · <a href="#anemia">Megaloblastická anémia</a></p>
+<h1>Biochémia – 12. týždeň – Vitamíny a koenzýmy: na čítanie</h1>
+<p class="intro">Delenie vitamínov, koenzýmové formy vitamínov B-komplexu a reakcie, v ktorých pôsobia, prenos jednouhlíkových zvyškov (THF, B₁₂), hypovitaminózy a diferenciálna diagnostika megaloblastickej anémie. Stránka slúži k testom „Biochémia – 12. týždeň – Otázky s 8 možnosťami“, „Test – 12. týždeň“ a k úlohe na písanie (vzorec niacínu). Testy 12. týždňa majú málo otázok, preto stránka vychádza hlavne z Ďurfinovej kap. 13 a dopĺňa vitamínové fakty, ktoré skúšajú otázky 10. a 11. týždňa (PLP, NAD, FAD, biotín, B₁₂, THF). Zdroje: Ďurfinová: Praktická a seminárna časť (2025), kap. 13 – „Ďurfinová I“ s. 98–103 a „Ďurfinová II“ s. 104–125; Turecký: Lekárska biochémia I (2023). Strany sú tlačené strany knihy.</p>
+
+<h3>Ciele týždňa (program 2026/27)</h3>
+<ol>
+<li>Rozdeliť vitamíny podľa rozpustnosti, uviesť význam delenia, príčiny a následky hypo- a hypervitaminóz.</li>
+<li>Vymenovať koenzýmové formy vitamínov B-komplexu a napísať typické reakcie v metabolizme sacharidov, lipidov a aminokyselín, ktorých sú súčasťou.</li>
+<li>Vysvetliť úlohu kyseliny listovej pri prenose jednouhlíkových zvyškov, význam vitamínu B₁₂ a následky ich deficitu.</li>
+<li>Aplikovať vedomosti pri diferenciálnej diagnostike megaloblastickej anémie (praktikum: kyselina metylmalónová v moči).</li>
+</ol>
+
+<!-- ============================================================ -->
+<h2 id="delenie">1. Delenie vitamínov, hypo- a hypervitaminózy</h2>
+<ul>
+<li>Vitamíny sú pre človeka <b>esenciálne</b> – organizmus ich nevie vytvoriť (alebo nie v dostatočnom množstve) a je závislý od prívodu ich samotných alebo ich prekurzorov. Časť niektorých syntetizujú mikroorganizmy črevnej flóry. <span class="src">Ďurfinová I, s. 98</span></li>
+<li><b>Rozpustné vo vode</b> (9): tiamín, riboflavín, niacín, kyselina pantoténová, biotín, pyridoxín, kyselina listová, kobalamín a vitamín C. Pri zvýšenom príjme sa ľahko vylučujú močom → <b>toxicita nízka</b>, skôr sa prejaví ich nedostatok. <span class="src">Ďurfinová I, s. 98</span></li>
+<li><b>Rozpustné v tukoch</b>: A, D, E, K. Vstrebávajú sa s tukmi, krvou ich prenášajú chylomikróny, viaceré sa ukladajú do zásob a vylučujú sa ťažšie → vysoké dávky môžu byť toxické; známe sú najmä <b>hypervitaminózy A a D</b>. <span class="src">Ďurfinová I, s. 98</span></li>
+<li>Vitamíny rozpustné vo vode sa menia na <b>koenzýmy</b> (nebielkovinová zložka enzýmov); väčšina vitamínov B-komplexu pôsobí v intermediárnom metabolizme, vitamín C v hydroxylačných reakciách. <span class="src">Ďurfinová I, s. 98–99</span></li>
+</ul>
+<p><b>Príčiny nedostatku</b> <span class="src">Ďurfinová I, s. 98</span>:</p>
+<ol type="a">
+<li>znížený prívod,</li>
+<li>porucha vstrebávania (ochorenia sliznice GIT, znížená sekrécia žlče),</li>
+<li>liečivá (potlačenie črevných mikroorganizmov, antivitamíny),</li>
+<li>ochorenia pečene (menšie zásoby, znížená aktivácia vitamínov),</li>
+<li>vyššia potreba (rast, gravidita, dojčenie, infekcie).</li>
+</ol>
+
+<!-- ============================================================ -->
+<h2 id="prehlad">2. Prehľad: vitamín → koenzým → reakcia</h2>
+<div class="scroll"><table>
+<tr><th>Vitamín</th><th>Koenzýmová forma</th><th>Typ reakcie a príklady</th><th>Nedostatok</th></tr>
+<tr><td>B₁ tiamín</td><td>tiamíndifosfát (TDP, TPP)</td><td>oxidačná dekarboxylácia 2-oxokyselín (pyruvátdehydrogenáza, 2-oxoglutarátdehydrogenáza, dehydrogenáza rozvetvených 2-oxokyselín); transketoláza</td><td>beri-beri, Wernickeho-Korsakovov syndróm, laktátová acidóza</td></tr>
+<tr><td>B₂ riboflavín</td><td>FMN, FAD</td><td>flavoproteíny: dehydrogenázy (sukcinátdehydrogenáza, acyl-CoA-dehydrogenáza, E3 v PDH), oxidázy AK, xantínoxidáza</td><td>zápaly kože a slizníc, kútikov úst</td></tr>
+<tr><td>B₃ niacín</td><td>NAD⁺, NADP⁺</td><td>vratné dehydrogenázy: glykolýza, Krebsov cyklus, β-oxidácia, oxidačná dekarboxylácia, GDH; NADPH v redukčných syntézach</td><td>pelagra („3D“)</td></tr>
+<tr><td>B₅ kyselina pantoténová</td><td>koenzým A, (ACP)</td><td>prenos acylov: acetyl-CoA, acyl-CoA, sukcinyl-CoA, syntéza VKK</td><td>zriedkavý</td></tr>
+<tr><td>B₆ pyridoxín</td><td>pyridoxal-5′-fosfát (PLP)</td><td>transaminácie, dekarboxylácie AK, aldolázy, seríndehydratáza, cysteíndesulfhydráza, cystationínsyntáza, ALA-syntáza</td><td>dermatitída, kŕče, xanturénová kyselina v moči</td></tr>
+<tr><td>B₇ biotín</td><td>biotín viazaný na lyzín enzýmu (karboxybiotín)</td><td>karboxylácie: acetyl-CoA-karboxyláza, pyruvátkarboxyláza, propionyl-CoA-karboxyláza</td><td>zriedkavý</td></tr>
+<tr><td>B₉ kyselina listová</td><td>tetrahydrofolát (THF)</td><td>prenos jednouhlíkových zvyškov: puríny, dTMP, metionín z homocysteínu</td><td>megaloblastická anémia</td></tr>
+<tr><td>B₁₂ kobalamín</td><td>metylkobalamín, deoxyadenozylkobalamín</td><td>metionínsyntáza; metylmalonyl-CoA-mutáza</td><td>perniciózna (megaloblastická) anémia, neurologické poruchy</td></tr>
+<tr><td>C kyselina askorbová</td><td>(redukčné činidlo, nie klasický koenzým)</td><td>hydroxylácie: prolyl- a lyzylhydroxyláza, dopamín-β-hydroxyláza, kortikoidy, žlčové kyseliny</td><td>skorbut</td></tr>
+</table></div>
+<p><span class="src">Ďurfinová I, s. 98–103</span> <span class="src">Ďurfinová II, s. 104–113</span></p>
+<p>Ďurfinová (obr. 13.1) zhŕňa koenzýmy podľa úlohy: <b>oxidoreduktázy</b> – NAD⁺, NADP⁺, FAD; <b>PLP</b> – reakcie aminokyselín (serín → pyruvát, alanín ⇄ pyruvát, aspartát ⇄ oxalacetát, glykogénfosforyláza); <b>prenos jednouhlíkových zvyškov alebo CO₂</b> – THF, B₁₂, biotín; <b>prenos acylu alebo aldehydovej skupiny</b> – B₅ (CoA, ACP) a TDP. <span class="src">Ďurfinová I, s. 99</span></p>
+<p class="note">Pozor: „Test – 12. týždeň“ v otázke „Ktorý z vitamínov môže byť zložkou koenzýmov oxidoreduktáz“ uznáva okrem riboflavínu aj <b>tiamín</b>. TDP je koenzýmom E1 pyruvátdehydrogenázového komplexu a 2-oxoglutarátdehydrogenázy, teda oxidoreduktáz <span class="src">Ďurfinová I, s. 100–101</span>, hoci obr. 13.1 ho radí k prenosu aldehydovej skupiny. Pyridoxín ani vitamín D nie sú zložkou koenzýmov oxidoreduktáz.</p>
+
+<!-- ============================================================ -->
+<h2 id="b1">3. Vitamín B₁ (tiamín)</h2>
+<ul>
+<li>Aktívna forma <b>tiamíndifosfát (TDP)</b> vzniká fosforyláciou tiamínu pomocou ATP už v bunkách črevnej sliznice; fosforyluje sa aj vo svaloch, pečeni, obličkách, myokarde a nervovom tkanive. Tiamíntrifosfát je v nervovom systéme. <span class="src">Ďurfinová I, s. 100</span></li>
+<li>Zdroje: obilné zrná (hlavne vonkajšia vrstva – celozrnný chlieb), strukoviny, pečeň, srdce, obličky, chudé mäso. Potreba stúpa pri vyššom metabolizme cukrov (rast, tehotenstvo, horúčka, hypertyreóza). <span class="src">Ďurfinová I, s. 100</span></li>
+<li><b>Funkcia:</b> koenzým <b>oxidačnej dekarboxylácie 2-oxokyselín</b> – pyruvátu (pyruvát → acetyl-CoA, spojenie glykolýzy s Krebsovým cyklom a syntézou VKK), 2-oxoglutarátu (→ sukcinyl-CoA v Krebsovom cykle) a 2-oxokyselín z rozvetvených AK (leucín, izoleucín, valín). Koenzým <b>transketolázy</b> (pentózový cyklus → ribóza a NADPH). <span class="src">Ďurfinová I, s. 100</span></li>
+<li>Pyruvátdehydrogenázový komplex: E1 pyruvátdehydrogenáza (TDP), E2 dihydrolipoyltransacetyláza (lipoát, CoA), E3 dihydrolipoyldehydrogenáza (FAD, NAD⁺). <span class="src">Ďurfinová I, s. 101, obr. 13.2</span></li>
+<li>Nedostatok postihuje tkanivá s vysokou spotrebou energie: mozog, srdce, obličky. Príčiny: nízky prívod (lúpaná ryža, alkoholizmus – aj znížené vstrebávanie), antitiamínové faktory (tiaminázy v čaji, káve, niektorých rybách). Následky: <b>laktátová acidóza</b> (pyruvát ide na laktát), ketoacidúria rozvetvených 2-oxokyselín; <b>beri-beri</b> (suchá forma – nervový systém; vlhká – edém, srdcové zlyhanie); pri alkoholizme <b>Wernickeho-Korsakovov syndróm</b>. <span class="src">Ďurfinová I, s. 100–101</span></li>
+</ul>
+<div class="traps"><h3>Typické chyby v testoch</h3>
+<ul>
+<li>TDP nie je koenzýmom <b>dekarboxyláz aminokyselín</b> – tie majú PLP. TDP pôsobí pri oxidačnej dekarboxylácii 2-<b>oxo</b>kyselín.</li>
+<li>Dehydrogenáza rozvetvených 2-oxokyselín potrebuje TDP, NAD⁺, FAD, CoA a kyselinu lipoovú (podobne ako PDH); jej porucha je choroba javorového sirupu. <span class="src">Turecký I, s. 256–258</span></li>
+</ul></div>
+
+<!-- ============================================================ -->
+<h2 id="b2">4. Vitamín B₂ (riboflavín) – FMN, FAD</h2>
+<ul>
+<li>Aktívne formy <b>flavínmononukleotid (FMN)</b> a <b>flavínadeníndinukleotid (FAD)</b>; tvoria sa s ATP v cytoplazme tkanív (pečeň, oblička, sliznica čreva, srdce). Zdroje: mlieko, vajíčka, pečeň, zelená listová zelenina; potreba asi 1,5 mg denne. <span class="src">Ďurfinová I, s. 102</span></li>
+<li>FMN a FAD reverzibilne viažu <b>2 vodíky na 2 atómy dusíka izoaloxazínového kruhu</b> (FMNH₂, FADH₂). Sú prostetickou skupinou enzýmov, ktoré oxidujú substrát (napr. Krebsov cyklus, oxidačná deaminácia AK) alebo redukujú substrát (syntéza VKK). <span class="src">Ďurfinová I, s. 102</span></li>
+<li>Sú súčasťou dehydrogenáz (terminálna oxidácia, Krebsov cyklus, odbúranie VKK), <b>xantínoxidázy</b> a <b>oxidáz aminokyselín</b>. <span class="src">Ďurfinová I, s. 102</span></li>
+<li><b>Oxidázy aminokyselín</b> (peroxizómy pečene a obličky): koenzým <b>D-oxidáz je FAD</b>, <b>L-oxidáz FMN</b>. Redukovaný koenzým odovzdá vodíky <b>priamo kyslíku za vzniku H₂O₂</b> – ATP sa netvorí. <span class="src">Turecký I, s. 225</span></li>
+<li>FADH₂ z dehydrogenáz (napr. acyl-CoA-dehydrogenáza v β-oxidácii) dáva v dýchacom reťazci <b>1,5 ATP</b>. <span class="src">Turecký I, s. 144</span></li>
+<li>Izolovaný nedostatok je zriedkavý, zvyčajne spolu s inými vitamínmi B; zápaly kože a slizníc, kútikov úst, anogenitálnej oblasti; uvádza sa vzťah k poškodeniu rohovky. <span class="src">Ďurfinová I, s. 102</span></li>
+</ul>
+<div class="traps"><h3>Typické chyby v testoch</h3>
+<ul>
+<li>Izoaloxazín <b>nie je pyrimidínová</b> báza a FAD nie je „dinukleotid s pyrimidínovou a purínovou bázou“ v zmysle NAD.</li>
+<li>Koenzým oxidáz D-AK je FAD (vitamín B₂), nie NAD⁺/NADP⁺ a nie kyselina nikotínová; vodíky idú na O₂ → H₂O₂, nie do dýchacieho reťazca (nie „3 ATP“).</li>
+</ul></div>
+<p class="note">Pozor: 8-možnostný test hodnotí ako správne aj „FAD, FMN“ a „mononukleotid, resp. dinukleotid s B₂“ pri oxidázach D-AK, hoci D-oxidázy majú len FAD (FMN majú L-oxidázy) <span class="src">Turecký I, s. 225</span>. Kľúč počíta s tým, že možnosť obsahuje FAD.</p>
+
+<!-- ============================================================ -->
+<h2 id="b3">5. Vitamín B₃ (niacín, kyselina nikotínová) – NAD⁺, NADP⁺</h2>
+<figure><img src="bio-w12-niacin-nad.svg" alt="Vzorec kyseliny nikotínovej (niacínu), resp. nikotínamidu – pyridín s karboxylovou, resp. amidovou skupinou v polohe 3"><figcaption>Úloha na písanie: vitamínová zložka NAD⁺ – kyselina nikotínová, resp. nikotínamid (derivát pyridínu).</figcaption></figure>
+<ul>
+<li>Kyselina nikotínová je <b>derivát pyridínu</b>. Aktívne formy: <b>nikotínamidadeníndinukleotid (NAD⁺)</b> a <b>NADP⁺</b>; pri redukcii sa na nikotínamid viaže jeden vodík a jeden elektrón (hydrid = 2 e⁻ + H⁺; druhý H⁺ ide do roztoku → NADH + H⁺). <span class="src">Ďurfinová I, s. 102</span></li>
+<li>NAD⁺ obsahuje <b>adenín (purín)</b> a <b>nikotínamid (pyridín)</b> – nie pyrimidín. <span class="src">Ďurfinová I, s. 102</span></li>
+<li>Cicavce, mikroorganizmy a rastliny tvoria B₃ z <b>tryptofánu</b> za účasti tiamínu, riboflavínu a pyridoxínu; u človeka sa 1/60 tryptofánu premení na kyselinu nikotínovú (asi 2/3 dennej potreby). Potreba 10–15 mg denne. <span class="src">Ďurfinová I, s. 102</span></li>
+<li><b>NAD⁺</b> je koenzým mnohých vratných dehydrogenáz: glykolýza, Krebsov cyklus, oxidačná dekarboxylácia 2-oxokyselín, β-oxidácia VKK, deaminácia AK. NADH + H⁺ odovzdáva vodík do terminálnej oxidácie (tvorba ATP). <span class="src">Ďurfinová I, s. 102–103</span></li>
+<li><b>NADPH + H⁺</b> sa v terminálnej oxidácii nevyužíva; vzniká hlavne v pentózovom cykle a slúži redukčným syntézam (VKK, steroidy). <span class="src">Ďurfinová I, s. 103</span></li>
+<li>NADH dáva v dýchacom reťazci <b>2,5 ATP</b>, FADH₂ 1,5 ATP (starší prepočet: 3 a 2 ATP). <span class="src">Turecký I, s. 144</span></li>
+<li><b>Glutamátdehydrogenáza</b> – mitochondriový enzým oxidačnej deaminácie glutamátu; koenzým NAD⁺ resp. NADP⁺; reakcia je vratná (redukčná aminácia 2-oxoglutarátu s NAD(P)H). <span class="src">Turecký I, s. 226, 235, 239</span></li>
+<li>Nedostatok (často spolu s nedostatkom tryptofánu a iných vitamínov): <b>pelagra</b> – „3 D“: dermatitída, diarrhoe, demencia; zápaly GIT, pigmentácie kože, poruchy CNS. <span class="src">Ďurfinová I, s. 103</span></li>
+</ul>
+<figure><img src="bio-w10-glutamatdehydrogenaza.svg" alt="Glutamát + H₂O + NAD⁺ → 2-oxoglutarát + NH₃ + NADH + H⁺ (glutamátdehydrogenáza)"><figcaption>Glutamátdehydrogenáza – typická NAD⁺-dependentná reakcia metabolizmu AK.</figcaption></figure>
+<div class="traps"><h3>Typické chyby v testoch</h3>
+<ul>
+<li>Nikotínamid obsahuje <b>pyridínový</b> kruh – nie pyrimidínový, imidazolový ani purínový.</li>
+<li>Vitamínová zložka NAD⁺ je nikotínamid (B₃), nie tiamín, riboflavín ani B₅; NAD je <b>dinukleotid</b>, nie mononukleotid.</li>
+<li>NAD⁺ nie je koenzýmom transamináz (tie majú PLP). GDH je mitochondriová a katalyzuje <b>vratnú</b> reakciu.</li>
+<li>Počet ATP z NADH: 2,5 (starší prepočet 3) – nie 2. NADPH sa v dýchacom reťazci nereoxiduje.</li>
+</ul></div>
+<p class="note">Pozor: kľúč 8-možnostného testu je podľa skrípt (NADH = 2,5 ATP <span class="src">Turecký I, s. 144</span>). Otázky sú však písané podľa staršieho prepočtu (NADH = 3 ATP), takže výrok „GDH, ktorej redukovaná forma dáva 3 ATP“ by podľa starého prepočtu platil; kľúč autorov zbierky sa tu líši.</p>
+
+<!-- ============================================================ -->
+<h2 id="b5">6. Vitamín B₅ (kyselina pantoténová) – koenzým A</h2>
+<ul>
+<li>Kyselina pantoténová = kyselina pantoová (α,γ-dihydroxy-β,β-dimetylmaslová) spojená amidovou väzbou s <b>β-alanínom</b>. Je súčasťou <b>koenzýmu A</b> (3′-fosfo-ADP + kyselina pantoténová + cysteamín s reaktívnou –SH skupinou). <span class="src">Ďurfinová I, s. 103, obr. 13.3</span></li>
+<li>β-alanín vzniká dekarboxyláciou <b>aspartátu</b>, cysteamín dekarboxyláciou <b>cysteínu</b> (obe PLP). <span class="src">Turecký I, s. 228</span></li>
+<li>CoA nesie acyly: acetyl-CoA (z PDH, β-oxidácie, AK), acyl-CoA, sukcinyl-CoA, acetoacetyl-CoA; acetyl-CoA je východisko syntézy VKK a cholesterolu. Potreba 4–7 mg denne; nedostatok je zriedkavý (vracanie, kŕče v bruchu, únava, poruchy koordinácie). <span class="src">Ďurfinová I, s. 103</span></li>
+</ul>
+<div class="traps"><h3>Typické chyby v testoch</h3>
+<ul>
+<li>Aktívna forma B₅ nie je koenzýmom dekarboxyláz AK.</li>
+<li>β-alanín pre CoA vzniká z <b>aspartátu</b>, nie z glutamátu (z glutamátu vzniká GABA).</li>
+</ul></div>
+
+<!-- ============================================================ -->
+<h2 id="b6">7. Vitamín B₆ (pyridoxín, pyridoxal, pyridoxamín) – PLP</h2>
+<figure><img src="bio-w10-plp.svg" alt="Vzorec pyridoxal-5′-fosfátu (PLP)"><figcaption>Pyridoxal-5′-fosfát – aktívna forma vitamínu B₆.</figcaption></figure>
+<ul>
+<li>Tri formy obsahujú <b>pyridínový</b> kruh a líšia sa funkčnou skupinou (–CH₂OH, –CHO, –CH₂NH₂). Fosfátové estery z potravy hydrolyzujú v GIT alkalické fosfatázy; v črevnej mukóze sa s ATP opäť fosforylujú (<b>pyridoxínkináza, pyridoxalkináza, pyridoxamínkináza</b>). V bunkách vzniká <b>FMN-závislými oxidázami pyridoxal-5′-fosfát (PLP)</b>. Močom sa vylučuje neaktívna kyselina 4-pyridoxínová. <span class="src">Ďurfinová II, s. 104</span> <span class="src">Turecký I, s. 227</span></li>
+<li>Potreba asi 2 mg denne pri príjme 100 g bielkovín. Znížený účinok pri poškodení pečene (alkoholici), obličiek, pri liekoch – antituberkulotiká (deriváty hydrazínu), antikonvulzíva, cykloserín, penicilamín, perorálne antikoncepčné látky. <span class="src">Ďurfinová II, s. 104–105</span></li>
+<li>Mechanizmus: na aldehydovú skupinu PLP sa viaže aminokyselina za tvorby <b>Schiffovej bázy</b>; typ reakcie určuje bielkovinová zložka enzýmu. <span class="src">Turecký I, s. 227–228</span></li>
+</ul>
+<p><b>Enzýmy s PLP</b> <span class="src">Ďurfinová II, s. 105</span> <span class="src">Turecký I, s. 226–228</span>:</p>
+<ul>
+<li><b>transaminázy</b> (ALT, AST…) – 1. krok nepriamej deaminácie, syntéza neesenciálnych AK;</li>
+<li><b>dekarboxylázy AK</b> (vznik biogénnych amínov);</li>
+<li><b>aldolázy</b> (treonínaldoláza: treonín → glycín + acetaldehyd);</li>
+<li>priama deaminácia: <b>seríndehydratáza</b> (serín → pyruvát), <b>cysteíndesulfhydráza</b> (cysteín → pyruvát);</li>
+<li><b>cystationínsyntáza</b>; tvorba nikotínamidu z tryptofánu; <b>δ-aminolevulinátsyntáza</b> (syntéza porfyrínov);</li>
+<li>štruktúrna úloha v <b>glykogénfosforyláze</b>;</li>
+<li>v CNS: syntéza serotonínu (dekarboxylácia 5-hydroxytryptofánu) a GABA (dekarboxylácia glutamátu).</li>
+</ul>
+<figure><img src="bio-w10-tvorba-aspartatu-plp.svg" alt="Oxalacetát + glutamát → aspartát + 2-oxoglutarát (AST, PLP)"><figcaption>Transaminácia (AST, PLP) – typická PLP-reakcia.</figcaption></figure>
+<p><b>Produkty dekarboxylácie AK (PLP)</b> <span class="src">Turecký I, s. 228</span>:</p>
+<div class="scroll"><table>
+<tr><th>Aminokyselina</th><th>Amín</th><th>Význam</th></tr>
+<tr><td>serín</td><td>etanolamín</td><td>cholín, fosfolipidy, acetylcholín</td></tr>
+<tr><td>treonín</td><td>propanolamín</td><td>vitamín B₁₂</td></tr>
+<tr><td>cysteín</td><td>cysteamín</td><td>koenzým A</td></tr>
+<tr><td>kyselina asparágová</td><td>β-alanín</td><td>koenzým A, kyselina pantoténová</td></tr>
+<tr><td>kyselina glutámová</td><td>GABA</td><td>inhibičný neuromediátor CNS</td></tr>
+<tr><td>histidín</td><td>histamín</td><td>sekrécia HCl, alergia, tlak krvi</td></tr>
+<tr><td>5-hydroxytryptofán</td><td>serotonín</td><td>mediátor CNS, hormón</td></tr>
+<tr><td>DOPA</td><td>dopamín</td><td>→ noradrenalín, adrenalín</td></tr>
+</table></div>
+<figure><img src="bio-w10-gaba.svg" alt="Vzorec γ-aminobutyrátu (GABA)"><figcaption>GABA – produkt PLP-dependentnej dekarboxylácie glutamátu.</figcaption></figure>
+<ul>
+<li><b>Nedostatok:</b> stúpa vylučovanie metabolitov AK – kyselina xanturénová, kynurenín, 3-hydroxykynurenín (z tryptofánu), hyperoxalúria (glycín), homocystinúria; zápaly kože a slizníc, hyperpigmentácia; neskôr poruchy CNS – depresie, dráždivosť, zápaly nervov, <b>kŕče</b>. <span class="src">Ďurfinová II, s. 105</span></li>
+</ul>
+<div class="traps"><h3>Typické chyby v testoch</h3>
+<ul>
+<li>Koenzýmom je <b>pyridoxal-5′-fosfát</b>, nie pyridoxín (pyridoxín je vitamín). PLP nemá pyrimidínové, ale pyridínové jadro.</li>
+<li>PLP <b>nie je</b> koenzýmom glutamátdehydrogenázy (NAD⁺) ani glutamínsyntetázy (ATP).</li>
+<li>β-alanín nevzniká z glutamátu; „dekarboxylácia alanínu“ sa v učebniciach neuvádza.</li>
+<li>Koenzýmom dekarboxyláz AK nie je TDP ani forma B₅.</li>
+</ul></div>
+<p class="note">Pozor: pôvodný „Test – 12. týždeň“ (otázka o koenzýme dekarboxyláz AK) uznáva ako správnu aj odpoveď „<b>pyridoxín</b>“, 8-možnostný test ju hodnotí ako nesprávnu. Podľa učebnice je koenzýmom PLP, pyridoxín je len vitamínová forma <span class="src">Ďurfinová II, s. 104–105</span>. Pri „dekarboxylácii alanínu“ je kľúč „nesprávne“ podľa toho, že ju učebnice neuvádzajú; nezávislá kontrola to hodnotí inak.</p>
+
+<!-- ============================================================ -->
+<h2 id="biotin">8. Biotín (vitamín B₇) – karboxylácie</h2>
+<ul>
+<li>Biotín je <b>derivát imidazolu</b>; biologicky aktívna forma vzniká naviazaním jeho karboxyskupiny kovalentnou väzbou na <b>ε-aminoskupinu lyzínu</b> v enzýmoch karboxyláz. Potreba 100–200 µg denne, časť tvorí črevná flóra; deficit je zriedkavý (depresie, nechutenstvo, bolesti svalov, zápaly kože, zmeny EKG). <span class="src">Ďurfinová II, s. 105</span></li>
+<li>Je prenášačom aktivovaného CO₂ (karboxybiotín; spotreba ATP). Enzýmy s biotínom <span class="src">Ďurfinová II, s. 105–106, obr. 13.5</span>:
+  <ul>
+  <li><b>acetyl-CoA-karboxyláza</b> – acetyl-CoA → malonyl-CoA, rýchlosť určujúca reakcia syntézy VKK (cytosól);</li>
+  <li><b>pyruvátkarboxyláza</b> – pyruvát → oxalacetát (mitochondria), dôležitá pre glukoneogenézu;</li>
+  <li><b>propionyl-CoA-karboxyláza</b> – propionyl-CoA → metylmalonyl-CoA → (B₁₂) sukcinyl-CoA. Propionyl-CoA vzniká z VKK s nepárnym počtom uhlíkov, z metionínu, treonínu (Ďurfinová uvádza aj tymín), izoleucínu, valínu a z bočného reťazca cholesterolu.</li>
+  </ul></li>
+</ul>
+<figure><img src="bio-w07-malonyl-coa-tvorba.svg" alt="Acetyl-CoA + HCO₃⁻ + ATP → malonyl-CoA + ADP + Pᵢ (acetyl-CoA-karboxyláza, biotín)"><figcaption>Acetyl-CoA-karboxyláza – biotínová karboxylácia.</figcaption></figure>
+<div class="traps"><h3>Typické chyby v testoch</h3>
+<ul>
+<li>Úplné využitie valínu, izoleucínu, metionínu a treonínu (cez propionyl-CoA) vyžaduje <b>biotín aj B₁₂</b>. <span class="src">Turecký I, s. 250–251, 256–258</span></li>
+<li>Pyruvátkarboxyláza potrebuje biotín, CO₂ (HCO₃⁻) a ATP a je mitochondriová. <span class="src">Ďurfinová II, s. 105–106</span></li>
+</ul></div>
+
+<!-- ============================================================ -->
+<h2 id="folat">9. Kyselina listová a prenos jednouhlíkových zvyškov</h2>
+<ul>
+<li>Kyselina listová (folát, pteroylglutamát, B₉) = <b>pterín + kyselina para-aminobenzoová (PABA) + jedna alebo viac molekúl glutamátu</b>. PABA sa u človeka nesyntetizuje. Asi 50 % folátu je uložených v pečeni ako polyglutamáty. Vylučuje sa močom, stolicou a žlčou. <span class="src">Ďurfinová II, s. 105</span></li>
+<li>Zdroje: kvasnice, pečeň, vnútornosti, čerstvá listová zelenina, ovocie; folát ničí oxidácia a varenie (50–90 %). Potreba 100 µg denne, v tehotenstve a pri laktácii 500–800 µg. <span class="src">Ďurfinová II, s. 106</span></li>
+<li>Aktivácia: <b>dihydrofolátreduktáza (DHFR)</b> s NADPH + H⁺ redukuje folát → dihydrofolát (DHF) → <b>tetrahydrofolát (THF)</b>. <span class="src">Ďurfinová II, s. 109, obr. 13.6</span></li>
+<li><b>Zdroje C₁ zvyškov</b>: β-uhlík serínu (serínhydroxymetyltransferáza, PLP → N⁵,N¹⁰-metylén-THF + glycín), α-uhlík glycínu, histidín (formimínový zvyšok) a tryptofán (formyl). <span class="src">Ďurfinová II, s. 106, 109</span></li>
+<li><b>Využitie C₁ zvyškov</b> <span class="src">Ďurfinová II, s. 106</span>:
+  <ul>
+  <li><i>de novo</i> syntéza purínov (C2 a C8 purínového kruhu – N¹⁰-formyl-THF);</li>
+  <li>syntéza <b>dTMP</b> z dUMP (tymidylátsyntáza, donor metylén-THF; vzniká DHF, ktorý DHFR obnovuje);</li>
+  <li>premena <b>homocysteínu na metionín</b> (metyl-THF, potrebný je aj <b>B₁₂</b>);</li>
+  <li>metylácia transferovej RNA.</li>
+  </ul></li>
+<li>Formy THF (formyl-, metenyl-, metylén-) sa menia vratne; <b>redukcia metylén-THF na metyl-THF (MTHFR) je nevratná</b>, preto sa metyl-THF musí regenerovať na THF v reakcii metionínsyntázy s B₁₂. <span class="src">Ďurfinová II, s. 109</span></li>
+<li><b>Nedostatok</b> (nízky prívod, porucha vstrebávania): <b>megaloblastická anémia</b> – slabosť, únava, dušnosť, hnačky, podráždenosť, bolesti hlavy; ďalej zápaly slizníc, poruchy rastu kostí, pokles leukocytov a trombocytov. Príčina: porucha delenia buniek pri nedostatku purínov a dTMP → potlačená syntéza DNA. <span class="src">Ďurfinová II, s. 107</span></li>
+<li><b>Inhibítory DHFR</b> (analógy folátu) – <b>metotrexát, aminopterín</b> – potláčajú syntézu DNA, liečba leukémie. <b>Sulfónamidy</b> (analógy PABA) potláčajú tvorbu folátu v mikroorganizmoch; človeka neovplyvnia, lebo folát nesyntetizuje. <span class="src">Ďurfinová II, s. 107</span></li>
+</ul>
+<figure><img src="bio-x-sam.svg" alt="Vzorec S-adenozylmetionínu (SAM)"><figcaption>S-adenozylmetionín – „aktívny metyl“; metionín pre jeho tvorbu sa regeneruje z homocysteínu metyl-THF a B₁₂.</figcaption></figure>
+<ul>
+<li>Metionín s ATP tvorí <b>S-adenozylmetionín</b> (trojväzbová síra), donor metylu pre kreatín, cholín, adrenalín, karnitín; po prenose metylu vzniká homocysteín, z ktorého sa metionín obnoví metyl-THF za účasti B₁₂. <span class="src">Turecký I, s. 250–251</span></li>
+</ul>
+<div class="traps"><h3>Typické chyby v testoch</h3>
+<ul>
+<li>Metylové skupiny karnitínu pochádzajú z SAM (metionín), nie priamo z metyl-THF. <span class="src">Turecký I, s. 140–141</span></li>
+<li>Metionín vzniká z homocysteínu, <b>metyl-THF a vitamínu B₁₂</b> (nie z cysteínu – tvorba metionínu z cysteínu neprebieha). <span class="src">Turecký I, s. 240, 250</span></li>
+</ul></div>
+
+<!-- ============================================================ -->
+<h2 id="b12">10. Vitamín B₁₂ (kobalamín)</h2>
+<ul>
+<li>4 pyrolové kruhy (korínový systém) s <b>kobaltom</b> v strede; piata koordinačná väzba – 5,6-dimetylbenzimidazolribonukleotid, šiesta – v tkanivách hlavne <b>deoxyadenozyl</b> alebo <b>metyl</b>. <span class="src">Ďurfinová II, s. 107, obr. 13.7</span></li>
+<li>Vstrebávanie: v žalúdku sa viaže na <b>vnútorný faktor (IF)</b> parietálnych buniek; komplex sa vstrebáva v <b>terminálnom ileu</b>; v krvi ho prenáša <b>transkobalamín (II)</b>. Ďurfinová uvádza metylkobalamín ako hlavnú transportnú a deoxyadenozylkobalamín ako hlavnú zásobnú formu. Zásoby 4–5 mg najmä v pečeni; vylučuje sa močom a žlčou. <span class="src">Ďurfinová II, s. 107, 110</span></li>
+<li>Produkujú ho len <b>mikroorganizmy</b>; je v živočíšnej potrave (mäso, vnútornosti, menej mlieko). <b>Rastliny ho neobsahujú.</b> <span class="src">Ďurfinová II, s. 107</span></li>
+<li><b>Koenzým dvoch enzýmov</b> <span class="src">Ďurfinová II, s. 107, obr. 13.7</span>:
+  <ul>
+  <li><b>metylmalonyl-CoA-mutáza</b>: metylmalonyl-CoA → sukcinyl-CoA (odbúranie Val, Ile, Met, Thr, VKK s nepárnym počtom C);</li>
+  <li><b>metionínsyntáza</b> (homocysteín/metyl-THF metyltransferáza): homocysteín + metyl-THF → metionín + THF.</li>
+  </ul></li>
+<li><b>Nedostatok</b>: zdravý dospelý má veľké zásoby, deficit sa prejaví až po rokoch. Príčiny: vegánstvo, alkoholizmus, chýbanie IF (autoimunitná gastritída, resekcia žalúdka), malabsorpcia (M. Crohn, resekcia ilea, parazity – <i>Diphyllobothrium latum</i>), deficit transkobalamínu II. <span class="src">Ďurfinová II, s. 107, 110</span></li>
+<li>Dôsledky: <b>perniciózna (megaloblastická) anémia</b> a <b>neurologické poruchy</b>. <span class="src">Ďurfinová II, s. 107–108</span>
+  <ul>
+  <li><b>„Metylfolátová pasca“</b>: bez B₁₂ sa metyl-THF nemení späť na THF, hromadí sa, chýba metylén- a formyl-THF → menej dTMP a purínov → porucha replikácie DNA → megaloblasty. <span class="src">Ďurfinová II, s. 107</span></li>
+  <li><b>Hromadenie metylmalonyl-CoA</b> → kyselina metylmalónová v krvi a moči; metylmalonyl-CoA inhibuje využitie malonyl-CoA a zabudováva sa do rozvetvených VKK → porucha myelínu (demyelinizácia v mieche). <span class="src">Ďurfinová II, s. 108</span></li>
+  </ul></li>
+</ul>
+<div class="traps"><h3>Typické chyby v testoch</h3>
+<ul>
+<li>Metylmalonyl-CoA-mutáza potrebuje <b>B₁₂</b>; propionyl-CoA-karboxyláza <b>biotín</b>.</li>
+<li>Zvýšená kyselina metylmalónová v krvi a moči svedčí o nedostatku <b>B₁₂</b> (nie folátu).</li>
+</ul></div>
+
+<!-- ============================================================ -->
+<h2 id="c">11. Vitamín C (kyselina askorbová)</h2>
+<ul>
+<li>Derivát cukrov; redukovaná forma <b>kyselina askorbová</b>, oxidovaná <b>dehydroaskorbová</b>. Oxidácia je neenzýmová, prebieha cez kovy (Fe, Cu). Dehydroaskorbát sa späť redukuje hlavne dehydroaskorbátreduktázou (glutatión). <span class="src">Ďurfinová II, s. 111</span></li>
+<li>Esenciálny je pre <b>človeka, opice a morča</b>; ostatné živočíchy ho tvoria z glukózy. 10 mg denne chráni pred skorbutom, odporúča sa 60–80 mg. „Megadávky“ (1–4 g denne) môžu viesť k <b>oxalátovým obličkovým kameňom</b>. <span class="src">Ďurfinová II, s. 112</span></li>
+<li>Koenzým oxidačno-redukčných reakcií vrátane <b>hydroxylácií</b> <span class="src">Ďurfinová II, s. 112</span>:
+  <ul>
+  <li><b>dopamín-β-hydroxyláza</b> (dopamín → noradrenalín; Cu²⁺);</li>
+  <li><b>prolylhydroxyláza</b> a lyzylhydroxyláza – posttranslačná hydroxylácia v kolagéne; prolín sa hydroxyluje, 2-oxoglutarát sa oxiduje na sukcinát; askorbát chráni <b>Fe²⁺</b> enzýmu pred oxidáciou;</li>
+  <li>hydroxylácie pri syntéze niektorých kortikoidov nadobličky;</li>
+  <li>hydroxylácie pri premene cholesterolu na žlčové kyseliny.</li>
+  </ul></li>
+<li>Ďalej: antioxidant (chráni vitamín E, A a nenasýtené VKK), zlepšuje absorpciu železa (redukcia Fe³⁺ → Fe²⁺), redukuje methemoglobín. <span class="src">Ďurfinová II, s. 112–113</span></li>
+<li><b>Nedostatok</b>: mierny – fragilita kapilár; ťažký – <b>skorbut</b>: krvácavosť ďasien, suchá koža, pomalé hojenie rán, ľahká lámavosť kostí (porucha spojiva). <span class="src">Ďurfinová II, s. 114</span></li>
+</ul>
+<div class="traps"><h3>Typické chyby v testoch</h3>
+<ul>
+<li>Prolínhydroxyláza potrebuje <b>Fe²⁺, O₂, 2-oxoglutarát a vitamín C</b>; hydroxylácia prebieha až na úrovni bielkoviny (kolagénu). <span class="src">Ďurfinová II, s. 112–113</span></li>
+<li>Hydroxylácia tyrozínu na DOPA nevyžaduje vitamín C, ale <b>tetrahydrobiopterín</b> a O₂ (tyrozínhydroxyláza); vitamín C je v ďalšom kroku (dopamín-β-hydroxyláza). <span class="src">Turecký I, s. 247–248</span> <span class="src">Ďurfinová II, s. 112</span></li>
+</ul></div>
+<p class="note">Pozor: otázka „Koenzýmy využívané pri degradácii katecholamínov“ (kľúč: S-adenozylmetionín, NADH₂, FADH₂) nie je v Tureckom I ani v Ďurfinovej overená – kľúč je podľa všeobecných znalostí (COMT so SAM, MAO s FAD, aldehyddehydrogenáza s NAD⁺); nezávislá kontrola hodnotí niektoré možnosti inak.</p>
+
+<!-- ============================================================ -->
+<h2 id="adek">12. Vitamíny rozpustné v tukoch (A, D, E, K)</h2>
+<div class="scroll"><table>
+<tr><th>Vitamín</th><th>Formy a aktivácia</th><th>Funkcia</th><th>Nedostatok / nadbytok</th></tr>
+<tr><td>A</td><td>retinol, retinal, kyselina retinová; β-karotén (provitamín) štiepi 15,15′-dioxygenáza na retinal. Zásoba ako retinylestery v pečeni, transport s RBP. Potreba 1 mg retinolu denne.</td><td>videnie (11-<i>cis</i>-retinal + opsín = rodopsín; svetlo → all-<i>trans</i>), rast, diferenciácia epitelov, mukózna sekrécia, antioxidant (β-karotén)</td><td>šeroslepota, keratinizácia kože, keratinizácia rohovky až strata zraku, infekcie, anémia. Hypervitaminóza (15–50 mg denne mesiace): bolesti kostí, kožné zmeny, zväčšenie pečene a sleziny</td></tr>
+<tr><td>D</td><td>D₃ cholekalciferol (v koži zo 7-dehydrocholesterolu UV), D₂ ergokalciferol; <b>25-hydroxylácia v pečeni</b>, <b>1α-hydroxylácia v obličke</b> (stimuluje PTH) → 1,25-diOH-D₃ (kalcitriol); 24,25-diOH-D₃ je neúčinný. Dávka 5 µg = 200 IU denne.</td><td>udržiava Ca²⁺ v plazme: vstrebávanie Ca a fosfátov v čreve (kalbindín), uvoľnenie Ca z kosti, spätná resorpcia Ca v obličke</td><td>u detí rachitída, u dospelých demineralizácia kostí (lámavosť)</td></tr>
+<tr><td>E</td><td>tokoferoly, najúčinnejší α-tokoferol; v rastlinných olejoch</td><td>membránový antioxidant – chráni polynenasýtené VKK pred lipoperoxidáciou (erytrocyty, myelín)</td><td>novorodenci: edémy, hemolytická anémia; dospelí pri malabsorpcii tukov</td></tr>
+<tr><td>K</td><td>K₁ fylochinón (rastliny), K₂ menachinón (baktérie čreva – polovica potreby); potreba 70 µg denne</td><td>koenzým <b>γ-glutamylkarboxylázy</b>: γ-karboxylácia glutamátu vo faktoroch <b>II, VII, IX, X</b> (väzba Ca²⁺); kumaríny (warfarín) blokujú regeneráciu vitamínu K</td><td>krvácanie; riziko: dlhá podvýživa, antibiotiká, antikoagulanciá; novorodencom sa podáva i.m.</td></tr>
+</table></div>
+<p><span class="src">Ďurfinová II, s. 114–122</span></p>
+
+<h3>Vitamíny v antioxidačnej ochrane</h3>
+<ul>
+<li>Enzýmová ochrana: superoxiddismutáza, kataláza, peroxidáza (glutatiónperoxidáza). Neenzýmové antioxidanty: <b>vitamín E, β-karotén, vitamín C</b>, glutatión, kyselina močová, transferín a ceruloplazmín. <span class="src">Ďurfinová II, s. 123</span></li>
+<li>Vitamín C môže byť antioxidant aj prooxidant (redukuje Fe³⁺ na Fe²⁺) a regeneruje vitamíny A a E; vitamín E je membránový antioxidant. <span class="src">Ďurfinová II, s. 123–124</span></li>
+</ul>
+
+<!-- ============================================================ -->
+<h2 id="anemia">13. Diferenciálna diagnostika megaloblastickej anémie (praktikum)</h2>
+<ul>
+<li>Megaloblastická anémia vzniká pri nedostatku <b>folátu</b> aj <b>B₁₂</b> – oba vedú k poruche syntézy dTMP a purínov. <span class="src">Ďurfinová II, s. 107–108</span></li>
+<li><b>Kyselina metylmalónová</b> v sére alebo v moči je citlivý ukazovateľ <b>hypovitaminózy B₁₂</b>; pri nedostatku kyseliny listovej <b>nestúpa</b>. <span class="src">Ďurfinová II, s. 124</span></li>
+<li><b>Homocysteín</b> v sére stúpa pri deficite B₁₂ <b>aj</b> folátu. Vzostup kyseliny metylmalónovej spolu s homocysteínom ukazuje na B₁₂; samotný vzostup homocysteínu pri normálnej kyseline metylmalónovej na folát. <span class="src">Ďurfinová II, s. 125</span></li>
+<li>Bez deficitu B₁₂ sa kyseliny metylmalónovej vylúči menej ako 20 mg/l, t. j. <b>menej ako 0,2 mmol/24 h</b>, resp. 3,6 mmol/mol kreatinínu. <span class="src">Ďurfinová II, s. 125</span></li>
+<li>Dlhodobý deficit B₁₂ sprevádzajú neurologické komplikácie, najčastejšie <b>subakútna kombinovaná degenerácia miechy</b> (porucha rovnováhy v stoji a pri chôdzi, parestézie). <span class="src">Ďurfinová II, s. 125</span></li>
+<li>Princíp: kyselina metylmalónová sa z moču izoluje na anexe (Dowex), eluuje 0,1 mol/l HCl a s diazotačným činidlom dáva modrý produkt meraný pri 620 nm. <span class="src">Ďurfinová II, s. 124–125</span></li>
+</ul>
+<div class="scroll"><table>
+<tr><th>Deficit</th><th>Kyselina metylmalónová</th><th>Homocysteín</th><th>Neurologické príznaky</th></tr>
+<tr><td>B₁₂</td><td>↑</td><td>↑</td><td>áno (demyelinizácia)</td></tr>
+<tr><td>folát</td><td>normálna</td><td>↑</td><td>neuvádzajú sa</td></tr>
+</table></div>
+<p><span class="src">Ďurfinová II, s. 107–108, 124–125</span></p>
+
+</main>
+</body>
+</html>

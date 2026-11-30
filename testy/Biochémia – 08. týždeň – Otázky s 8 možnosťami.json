@@ -5,6 +5,7 @@
     "year": 2,
     "category": "Biochémia",
     "sortOrder": 8.2,
+    "studyMaterial": "biochemia-w08-citanie.html",
     "generator": "work/biochemia-8moznosti/build.py",
     "questions": [
       {
@@ -1968,7 +1969,7 @@
         "learning": {
           "status": "reviewed",
           "explanation": {
-            "summary": "Inzulín zvyšuje vstup glukózy do buniek a defosforyláciou aktivuje acetyl-CoA-karboxylázu; glukagón a adrenalín cez cAMP/PKA fosforylujú a inhibujú acetyl-CoA-karboxylázu. Syntáza VKK sa kovalentne nereguluje (Turecký I, s. 158–159, 181)",
+            "summary": "Inzulín zvyšuje vstup glukózy do buniek a defosforyláciou aktivuje acetyl-CoA-karboxylázu; glukagón a adrenalín cez cAMP/PKA fosforylujú a inhibujú acetyl-CoA-karboxylázu. Syntáza VKK sa kovalentne nereguluje (Turecký I, s. 158–159, 181) Poznámka: Vypracovaný kľúč študentov (YURO) sa líši pri možnosti c.",
             "byAnswer": [
               "Nie – glukagón syntézu VKK tlmí, ATP-citrátlyázu aktivuje inzulín.",
               "Áno – inzulín vedie k defosforylovanej, aktívnej acetyl-CoA-karboxyláze.",
@@ -2000,7 +2001,8 @@
             "Turecký I, s. 158–159 (6.2.2.7)",
             "Turecký I, s. 181 (inzulín znižuje cAMP)"
           ],
-          "keyConfidence": "high"
+          "keyConfidence": "medium",
+          "crossCheck": "Vypracovaný kľúč študentov (YURO) sa líši pri možnosti c."
         },
         "curriculum": {
           "week": 8
@@ -2751,7 +2753,7 @@
         "learning": {
           "status": "reviewed",
           "explanation": {
-            "summary": "Cholín vzniká dekarboxyláciou serínu na etanolamín a jeho trojnásobnou metyláciou (SAM). Sfingolipidy vznikajú z palmitoyl-CoA a serínu (PLP); 3-ketosfinganín sa redukuje na sfinganín, VKK sa viaže amidovou väzbou a vzniká ceramid (N-acylsfingozín); cerebrozidy fosfát neobsahujú (Turecký I, s. 246, 173–174) ⚠ Na overenie u vyučujúceho: Možnosť g: Turecký I (s. 173, obr. 6.32) uvádza ako koenzým 3-ketosfinganínreduktázy NADH + H⁺, väčšina zahraničných učebníc (Harper, Lippincott) uvádza NADPH – rozpor, pravdepodobne autor otázky považoval g za správnu; overiť. Možnosť d: amidová väzba je chemicky rovnakého typu ako peptidová, hodnotené ako nesprávne podľa terminológie učebnice – overiť. Možnosť h: podľa učebnice sa VKK viaže už na sfinganín (dihydroceramid), výsledný ceramid je však N-acylsfingozín.",
+            "summary": "Cholín vzniká dekarboxyláciou serínu na etanolamín a jeho trojnásobnou metyláciou (SAM). Sfingolipidy vznikajú z palmitoyl-CoA a serínu (PLP); 3-ketosfinganín sa redukuje na sfinganín, VKK sa viaže amidovou väzbou a vzniká ceramid (N-acylsfingozín); cerebrozidy fosfát neobsahujú (Turecký I, s. 246, 173–174) ⚠ Na overenie u vyučujúceho: Možnosť g: Turecký I (s. 173, obr. 6.32) uvádza ako koenzým 3-ketosfinganínreduktázy NADH + H⁺, väčšina zahraničných učebníc (Harper, Lippincott) uvádza NADPH – rozpor, pravdepodobne autor otázky považoval g za správnu; overiť. Možnosť d: amidová väzba je chemicky rovnakého typu ako peptidová, hodnotené ako nesprávne podľa terminológie učebnice – overiť. Možnosť h: podľa učebnice sa VKK viaže už na sfinganín (dihydroceramid), výsledný ceramid je však N-acylsfingozín. Vypracovaný kľúč študentov (YURO) sa líši pri možnosti b, g.",
             "byAnswer": [
               "Nie – cholín pochádza zo serínu, nie z alanínu.",
               "Áno – serín → etanolamín → (3× metylácia) cholín.",
@@ -2784,7 +2786,8 @@
             "Turecký I, s. 173–174 (6.4.2.1)"
           ],
           "keyConfidence": "low",
-          "reviewNote": "Možnosť g: Turecký I (s. 173, obr. 6.32) uvádza ako koenzým 3-ketosfinganínreduktázy NADH + H⁺, väčšina zahraničných učebníc (Harper, Lippincott) uvádza NADPH – rozpor, pravdepodobne autor otázky považoval g za správnu; overiť. Možnosť d: amidová väzba je chemicky rovnakého typu ako peptidová, hodnotené ako nesprávne podľa terminológie učebnice – overiť. Možnosť h: podľa učebnice sa VKK viaže už na sfinganín (dihydroceramid), výsledný ceramid je však N-acylsfingozín."
+          "reviewNote": "Možnosť g: Turecký I (s. 173, obr. 6.32) uvádza ako koenzým 3-ketosfinganínreduktázy NADH + H⁺, väčšina zahraničných učebníc (Harper, Lippincott) uvádza NADPH – rozpor, pravdepodobne autor otázky považoval g za správnu; overiť. Možnosť d: amidová väzba je chemicky rovnakého typu ako peptidová, hodnotené ako nesprávne podľa terminológie učebnice – overiť. Možnosť h: podľa učebnice sa VKK viaže už na sfinganín (dihydroceramid), výsledný ceramid je však N-acylsfingozín.",
+          "crossCheck": "Vypracovaný kľúč študentov (YURO) sa líši pri možnosti b, g."
         },
         "curriculum": {
           "week": 8
@@ -2934,7 +2937,7 @@
         "learning": {
           "status": "reviewed",
           "explanation": {
-            "summary": "LPL je viazaná na heparansulfát na endoteli kapilár a štiepi TAG chylomikrónov a VLDL. Svalovú LPL aktivuje adrenalín (a glukagón), inzulín ju inhibuje. Adrenalín vzniká z tyrozínu a cez β-receptory stimuluje aj glykogenolýzu vo svale. (Turecký I, s. 164, 196, 209) Poznámka: „Aktivátor“ LPL môže znamenať aj apoproteín C-II (Turecký s. 164, 196). Ten sa pri svalovej práci nevylučuje, takže pri tomto výklade by b a f boli nesprávne. Kľúč je postavený na hormonálnom aktivátore adrenalíne (Turecký s. 164); overiť zámer autora.",
+            "summary": "LPL je viazaná na heparansulfát na endoteli kapilár a štiepi TAG chylomikrónov a VLDL. Svalovú LPL aktivuje adrenalín (a glukagón), inzulín ju inhibuje. Adrenalín vzniká z tyrozínu a cez β-receptory stimuluje aj glykogenolýzu vo svale. (Turecký I, s. 164, 196, 209) Poznámka: „Aktivátor“ LPL môže znamenať aj apoproteín C-II (Turecký s. 164, 196). Ten sa pri svalovej práci nevylučuje, takže pri tomto výklade by b a f boli nesprávne. Kľúč je postavený na hormonálnom aktivátore adrenalíne (Turecký s. 164); overiť zámer autora. Vypracovaný kľúč študentov (YURO) sa líši pri možnosti g.",
             "byAnswer": [
               "Nie – LPL je na vonkajšej strane membrány endotelových buniek kapilár.",
               "Áno – svalovú LPL aktivuje adrenalín, ktorý sa pri práci vyplavuje do krvi.",
@@ -2968,7 +2971,8 @@
             "Turecký I, s. 209 (7.2.1)"
           ],
           "keyConfidence": "medium",
-          "reviewNote": "„Aktivátor“ LPL môže znamenať aj apoproteín C-II (Turecký s. 164, 196). Ten sa pri svalovej práci nevylučuje, takže pri tomto výklade by b a f boli nesprávne. Kľúč je postavený na hormonálnom aktivátore adrenalíne (Turecký s. 164); overiť zámer autora."
+          "reviewNote": "„Aktivátor“ LPL môže znamenať aj apoproteín C-II (Turecký s. 164, 196). Ten sa pri svalovej práci nevylučuje, takže pri tomto výklade by b a f boli nesprávne. Kľúč je postavený na hormonálnom aktivátore adrenalíne (Turecký s. 164); overiť zámer autora.",
+          "crossCheck": "Vypracovaný kľúč študentov (YURO) sa líši pri možnosti g."
         },
         "curriculum": {
           "week": 8

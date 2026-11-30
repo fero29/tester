@@ -5,6 +5,7 @@
     "year": 2,
     "category": "Biochémia",
     "sortOrder": 12.2,
+    "studyMaterial": "biochemia-w12-citanie.html",
     "generator": "work/biochemia-8moznosti/build.py",
     "questions": [
       {
@@ -214,7 +215,7 @@
         "learning": {
           "status": "reviewed",
           "explanation": {
-            "summary": "Pyridoxal-5′-fosfát je koenzýmom transamináz, dekarboxyláz AK (etanolamín, GABA, serotonín), aldoláz (treonínaldoláza), seríndehydratázy a cysteíndesulfhydrázy (Ďurfinová II, s. 105; Turecký I, s. 226–229, 247). ⚠ Na overenie u vyučujúceho: Možnosť a: PLP je koenzým všetkých dekarboxyláz AK, ale dekarboxylácia alanínu sa v učebniciach neuvádza (pravdepodobne pasca na β-alanín). Označená ako nesprávna, overiť zámer autora. Nezávislá kontrola (Codex) hodnotí inak možnosť a.",
+            "summary": "Pyridoxal-5′-fosfát je koenzýmom transamináz, dekarboxyláz AK (etanolamín, GABA, serotonín), aldoláz (treonínaldoláza), seríndehydratázy a cysteíndesulfhydrázy (Ďurfinová II, s. 105; Turecký I, s. 226–229, 247). ⚠ Na overenie u vyučujúceho: Možnosť a: PLP je koenzým všetkých dekarboxyláz AK, ale dekarboxylácia alanínu sa v učebniciach neuvádza (pravdepodobne pasca na β-alanín). Označená ako nesprávna, overiť zámer autora. Vypracovaný kľúč študentov (YURO) sa líši pri možnosti c. Nezávislá kontrola (Codex) hodnotí inak možnosť a.",
             "byAnswer": [
               "Nie – dekarboxylácia alanínu nie je fyziologická reakcia; β-alanín vzniká z aspartátu.",
               "Áno – seríndehydratáza aj cysteíndesulfhydráza majú PLP.",
@@ -249,7 +250,7 @@
           ],
           "keyConfidence": "low",
           "reviewNote": "Možnosť a: PLP je koenzým všetkých dekarboxyláz AK, ale dekarboxylácia alanínu sa v učebniciach neuvádza (pravdepodobne pasca na β-alanín). Označená ako nesprávna, overiť zámer autora.",
-          "crossCheck": "Nezávislá kontrola (Codex) hodnotí inak možnosť a."
+          "crossCheck": "Vypracovaný kľúč študentov (YURO) sa líši pri možnosti c. Nezávislá kontrola (Codex) hodnotí inak možnosť a."
         },
         "curriculum": {
           "week": 12
@@ -336,7 +337,7 @@
         "learning": {
           "status": "reviewed",
           "explanation": {
-            "summary": "Katecholamíny sa degradujú metyláciou (COMT, donor metylu S-adenozylmetionín) a oxidačnou deamináciou (MAO, flavoproteín s FAD). Vzniknutý aldehyd oxiduje aldehyddehydrogenáza s NAD⁺. (všeobecné znalosti; Turecký I, s. 248) ⚠ Na overenie u vyučujúceho: Degradáciu katecholamínov som v Tureckom I ani v Ďurfinovej neoveril (pravdepodobne Turecký II, kap. 7.2.7, s. 280 a ďalej). Kľúč je podľa všeobecných znalostí. Nejasné je, či autor pri dvojiciach koenzýmov (NADH₂, FADH₂) myslí redukovanú formu ako produkt. Týždeň 12 je priradený, lebo ide o koenzýmy; téma patrí skôr k hormónom. Nezávislá kontrola (Codex) hodnotí inak možnosť a, g.",
+            "summary": "Katecholamíny sa degradujú metyláciou (COMT, donor metylu S-adenozylmetionín) a oxidačnou deamináciou (MAO, flavoproteín s FAD). Vzniknutý aldehyd oxiduje aldehyddehydrogenáza s NAD⁺. (všeobecné znalosti; Turecký I, s. 248) ⚠ Na overenie u vyučujúceho: Degradáciu katecholamínov som v Tureckom I ani v Ďurfinovej neoveril (pravdepodobne Turecký II, kap. 7.2.7, s. 280 a ďalej). Kľúč je podľa všeobecných znalostí. Nejasné je, či autor pri dvojiciach koenzýmov (NADH₂, FADH₂) myslí redukovanú formu ako produkt. Týždeň 12 je priradený, lebo ide o koenzýmy; téma patrí skôr k hormónom. Vypracovaný kľúč študentov (YURO) sa líši pri možnosti f, g. Nezávislá kontrola (Codex) hodnotí inak možnosť a, g.",
             "byAnswer": [
               "Nie – NADPH sa pri degradácii katecholamínov nevyužíva.",
               "Áno – COMT prenáša metyl z S-adenozylmetionínu.",
@@ -369,7 +370,7 @@
           ],
           "keyConfidence": "low",
           "reviewNote": "Degradáciu katecholamínov som v Tureckom I ani v Ďurfinovej neoveril (pravdepodobne Turecký II, kap. 7.2.7, s. 280 a ďalej). Kľúč je podľa všeobecných znalostí. Nejasné je, či autor pri dvojiciach koenzýmov (NADH₂, FADH₂) myslí redukovanú formu ako produkt. Týždeň 12 je priradený, lebo ide o koenzýmy; téma patrí skôr k hormónom.",
-          "crossCheck": "Nezávislá kontrola (Codex) hodnotí inak možnosť a, g."
+          "crossCheck": "Vypracovaný kľúč študentov (YURO) sa líši pri možnosti f, g. Nezávislá kontrola (Codex) hodnotí inak možnosť a, g."
         },
         "curriculum": {
           "week": 12

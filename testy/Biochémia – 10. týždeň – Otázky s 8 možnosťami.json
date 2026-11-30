@@ -5,6 +5,7 @@
     "year": 2,
     "category": "Biochémia",
     "sortOrder": 10.2,
+    "studyMaterial": "biochemia-w10-citanie.html",
     "generator": "work/biochemia-8moznosti/build.py",
     "questions": [
       {
@@ -1567,7 +1568,7 @@
         "learning": {
           "status": "reviewed",
           "explanation": {
-            "summary": "D-aminokyseliny deaminujú D-oxidázy s FAD v peroxizómoch pečene a obličky za vzniku oxokyseliny, NH₃ a FADH₂, ktorý sa reoxiduje kyslíkom na H₂O₂ (Turecký I, s. 225; Ďurfinová I, s. 80). ⚠ Na overenie u vyučujúceho: Podľa učebníc je koenzýmom D-oxidáz FAD (FMN majú L-oxidázy). Možnosť b („FMN, resp. FAD“) je označená ako správna, f (konkrétne FMN) ako nesprávna; ak autor flavíny nerozlišuje, môže považovať za správnu aj f. Overiť. Nezávislá kontrola (Codex) hodnotí inak možnosť f.",
+            "summary": "D-aminokyseliny deaminujú D-oxidázy s FAD v peroxizómoch pečene a obličky za vzniku oxokyseliny, NH₃ a FADH₂, ktorý sa reoxiduje kyslíkom na H₂O₂ (Turecký I, s. 225; Ďurfinová I, s. 80). ⚠ Na overenie u vyučujúceho: Podľa učebníc je koenzýmom D-oxidáz FAD (FMN majú L-oxidázy). Možnosť b („FMN, resp. FAD“) je označená ako správna, f (konkrétne FMN) ako nesprávna; ak autor flavíny nerozlišuje, môže považovať za správnu aj f. Overiť. Vypracovaný kľúč študentov (YURO) sa líši pri možnosti f. Nezávislá kontrola (Codex) hodnotí inak možnosť f.",
             "byAnswer": [
               "Nie – oxidázy AK majú flavínové, nie nikotínamidové koenzýmy.",
               "Áno – flavínový koenzým (pre D-oxidázy FAD).",
@@ -1601,7 +1602,7 @@
           ],
           "keyConfidence": "low",
           "reviewNote": "Podľa učebníc je koenzýmom D-oxidáz FAD (FMN majú L-oxidázy). Možnosť b („FMN, resp. FAD“) je označená ako správna, f (konkrétne FMN) ako nesprávna; ak autor flavíny nerozlišuje, môže považovať za správnu aj f. Overiť.",
-          "crossCheck": "Nezávislá kontrola (Codex) hodnotí inak možnosť f."
+          "crossCheck": "Vypracovaný kľúč študentov (YURO) sa líši pri možnosti f. Nezávislá kontrola (Codex) hodnotí inak možnosť f."
         },
         "curriculum": {
           "week": 10

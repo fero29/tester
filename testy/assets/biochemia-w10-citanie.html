@@ -1,0 +1,313 @@
+<!doctype html>
+<html lang="sk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Biochémia – 10. týždeň – Metabolizmus aminokyselín: na čítanie</title>
+<style>
+  :root { --ink:#1d1d1f; --muted:#666; --ans:#0a58ca; --ansbg:#e7f0ff; --line:#d0d5dd; --warn:#9a5b00; --warnbg:#fff4e0; --bg:#fff; --head:#f3f5f8; }
+  @media (prefers-color-scheme: dark) { :root { --ink:#e6e6ea; --muted:#a0a0a8; --ans:#8fb8ff; --ansbg:#1d2a44; --line:#444; --warn:#f0b35a; --warnbg:#3a2c14; --bg:#16161a; --head:#22232a; } }
+  .back { font-size:.95rem; } .back a, a { color: var(--ans); }
+  body { font: 16px/1.55 system-ui, -apple-system, "Segoe UI", sans-serif; color:var(--ink); background:var(--bg); margin:0; padding:16px; }
+  main { max-width: 820px; margin: 0 auto; }
+  h1 { font-size: 1.5rem; margin: .2em 0; }
+  h2 { font-size: 1.25rem; margin: 2.2em 0 .3em; padding-top:.6em; border-top: 3px solid var(--ink); }
+  h3 { font-size: 1.05rem; margin: 1.6em 0 .4em; }
+  ol, ul { padding-left: 1.6em; }
+  li { margin: .25em 0; }
+  .intro { color: var(--muted); }
+  .src { font-size:.8rem; color: var(--muted); white-space: nowrap; }
+  .src::before { content:"("; } .src::after { content:")"; }
+  .note { font-size:.92rem; color:var(--warn); background:var(--warnbg); border-radius:6px; padding:6px 10px; margin:.6em 0; }
+  .note b:first-child { margin-right:.3em; }
+  .traps { border-left: 4px solid var(--ans); background: var(--ansbg); border-radius: 6px; padding: 6px 12px 6px 8px; margin: 1em 0; }
+  .traps h3 { margin: .3em 0 .2em .4em; font-size: 1rem; }
+  .scroll { overflow-x: auto; margin: .6em 0; }
+  table { border-collapse: collapse; width:100%; font-size:.93rem; }
+  th, td { border:1px solid var(--line); padding:4px 8px; vertical-align: top; text-align: left; }
+  th { background: var(--head); }
+  figure { margin: .8em 0; }
+  figcaption { font-size: .85rem; color: var(--muted); margin-top: .2em; }
+  img { background:#fff; border-radius:8px; max-width:100%; height:auto; padding:4px; box-sizing: border-box; }
+  .toc { columns: 2; column-gap: 24px; font-size: .95rem; }
+  @media (max-width: 560px) { .toc { columns: 1; } }
+  @media print { body { padding:0; font-size: 11pt; } h2 { break-before: page; } h2:first-of-type { break-before: auto; } .back { display:none; } }
+</style>
+</head>
+<body>
+<main>
+<p class="back"><a href="/">← Späť na testy</a></p>
+<h1>Biochémia – 10. týždeň – Metabolizmus aminokyselín: na čítanie</h1>
+<p class="intro">Podklad pred testami 10. týždňa: <i>Test – 10. týždeň</i> (transaminácia, deaminácia, dekarboxylácia, ALT a AST, glutamín a transport amoniaku), <i>Otázky s 8 možnosťami</i> (navyše gluko- a ketogénne AK, glukoneogenéza z AK a jednotlivé aminokyseliny) a <i>Úlohy na písanie</i> (reakcie GDH, ALT, AST, glutamínsyntetázy, glutaminázy, vzorce PLP, etanolamínu, GABA). Poradie zodpovedá cieľom týždenného programu: zdroje a rozdelenie AK, funkcie, dekarboxylácia, deaminácia, osud amoniaku a uhlíkovej kostry, transport amoniaku, ALT a AST <span class="src">Týždenné programy ZS 2026/2027, 10. týždeň</span>. Strany sú tlačené strany kníh: <b>Turecký I</b> = Lekárska biochémia I (2023), <b>Ďurfinová I/II</b> = Praktická a seminárna časť 1/2 (2025), <b>Prezentácia 10</b> = prezentácia k 10. týždňu. ATP: NADH + H⁺ = 2,5 ATP, FADH₂ = 1,5 ATP <span class="src">Turecký I, s. 144</span>; starší prepočet 3 a 2 ATP sa v niektorých otázkach ešte objavuje (pozri časť 3).</p>
+
+<ol class="toc">
+<li><a href="#zdroje">Zdroje, trávenie a funkcie AK</a></li>
+<li><a href="#rozdelenie">Esenciálne, gluko- a ketogénne AK</a></li>
+<li><a href="#deaminacia">Deaminácia a transaminácia</a></li>
+<li><a href="#dekarboxylacia">Dekarboxylácia, biogénne amíny</a></li>
+<li><a href="#amoniak">Fixácia a transport amoniaku</a></li>
+<li><a href="#altast">ALT a AST v diagnostike</a></li>
+<li><a href="#kostra">Osud uhlíkovej kostry</a></li>
+<li><a href="#jednotlive">Jednotlivé aminokyseliny</a></li>
+</ol>
+
+<!-- ============================================================ -->
+<h2 id="zdroje">1. Zdroje, trávenie a funkcie aminokyselín</h2>
+<ul>
+<li>Aminokyseliny (AK) sa neukladajú do zásoby. Pochádzajú z bielkovín potravy (70–100 g/deň), z degradácie endogénnych bielkovín (obrat 300–400 g/deň) a neesenciálne AK sa syntetizujú de novo z 2-oxokyselín a NH₃ <span class="src">Turecký I, s. 219–222</span>.</li>
+<li><b>Trávenie:</b> v žalúdku pepsín (proenzým aktivovaný HCl, pH 1–3; HCl aj denaturuje bielkoviny a ničí baktérie), v tenkom čreve pankreatické trypsín, chymotrypsín, elastáza a karboxypeptidázy v zásaditom prostredí (HCO₃⁻). AK sa vstrebávajú Na⁺-dependentným (sekundárne aktívnym) transportom a idú portálnou krvou hlavne do pečene <span class="src">Turecký I, s. 219–220</span>.</li>
+<li>Pri hladovaní sa najskôr odbúravajú plazmatické bielkoviny (albumín) a bielkoviny pečene, pankreasu a črevnej sliznice, pri dlhšom hladovaní kortizolom aktivovaná proteolýza vo svaloch (svaly majú až 60 % bielkovín tela) <span class="src">Turecký I, s. 221–222</span>.</li>
+<li><b>Využitie AK:</b> syntéza bielkovín (~400 g/deň); prekurzory nebielkovinových dusíkatých látok (~30 g/deň: kreatín, purínové a pyrimidínové nukleotidy, porfyríny, neurotransmitery, sfingozín, hormóny, biogénne amíny, cholín, NO); zdroj uhlíkovej kostry pre glukózu, ketolátky a VKK, resp. energie (CO₂ + H₂O) <span class="src">Turecký I, s. 221; Ďurfinová I, s. 78</span>.</li>
+<li>Dusík sa vylučuje hlavne močom ako močovina (&gt; 80 % dusíka; z dusíka v moči: močovina 86 %, kreatinín 4,5 %, amoniak 2,8 %) <span class="src">Turecký I, s. 235, 242</span>. Približne 1 g dusíka zodpovedá 6,25 g AK, t. j. bielkoviny obsahujú asi 16 % dusíka <span class="src">Ďurfinová I, s. 89</span>.</li>
+</ul>
+<div class="traps"><h3>Typické chyby v testoch</h3><ul>
+<li>Hlavným zdrojom dusíka sú <b>bielkoviny</b> (≈ 16 % N, nie 10 %); nie fosfolipidy, glykolipidy, nukleotidy či kyselina močová (tá je odpadový produkt).</li>
+</ul></div>
+
+<!-- ============================================================ -->
+<h2 id="rozdelenie">2. Esenciálne, glukogénne a ketogénne aminokyseliny</h2>
+<div class="scroll"><table>
+<tr><th>Glukogénne (14)</th><th>Ketogénne (2)</th><th>Gluko- aj ketogénne (4)</th></tr>
+<tr><td>alanín, arginín**, cysteín, glycín, histidín*, kyselina asparágová, asparagín, kyselina glutámová, glutamín, metionín*, prolín, serín, treonín*, valín*</td><td>leucín*, lyzín*</td><td>izoleucín*, fenylalanín*, tyrozín, tryptofán*</td></tr>
+</table></div>
+<p>* esenciálne (9): His, Met, Thr, Val, Leu, Lys, Ile, Phe, Trp; ** arginín je esenciálny v období rastu <span class="src">Turecký I, s. 221, tab. 8.1</span>.</p>
+<ul>
+<li>Esenciálne AK si organizmus nevie syntetizovať (netvorí ich 2-oxokyseliny), musia byť v potrave <span class="src">Turecký I, s. 221</span>.</li>
+<li>Organizmus si vie vytvoriť: alanín, aspartát, asparagín, glutamát, glutamín, glycín, serín, cysteín, tyrozín, prolín a arginín <span class="src">Turecký I, s. 238, tab. 8.3</span>.</li>
+<li><b>Podmienečne esenciálne:</b> cysteín (z metionínu) a tyrozín (z fenylalanínu) sú neesenciálne len pri dostatku metionínu, resp. fenylalanínu <span class="src">Turecký I, s. 239–240</span>.</li>
+<li>Glukogénne AK poskytujú pyruvát alebo medziprodukty Krebsovho cyklu (2-oxoglutarát, sukcinyl-CoA, fumarát, oxalacetát); ketogénne acetyl-CoA alebo acetoacetyl-CoA, z ktorých glukóza nevznikne, lebo oxidačná dekarboxylácia pyruvátu je nevratná <span class="src">Turecký I, s. 224</span>.</li>
+<li>Lyzín a metionín sú „limitné“ AK: lyzínu je málo v obilninách, metionínu v strukovinách <span class="src">Turecký I, s. 256</span>.</li>
+</ul>
+<div class="note"><b>Pozor:</b> Turecký je pri treoníne nekonzistentný – tab. 8.1 ho radí medzi glukogénne (s. 221), text na s. 247 ho volá „gluko- aj ketogénny“. Výrok „treonín je glukogénny“ platí v oboch prípadoch. Učebnica uvádza 4 gluko- a ketogénne AK; niektoré zdroje počítajú 5 (s treonínom) – kľúč berie „patrí sem päť AK“ ako nesprávne.</div>
+<div class="traps"><h3>Typické chyby v testoch</h3><ul>
+<li>Leucín a lyzín sú <b>čisto ketogénne</b> („alanín, leucín“ nie sú obe glukogénne; „izoleucín, lyzín, fenylalanín“ nie sú všetky gluko- a ketogénne; „všetky rozvetvené AK“ nie – valín je glukogénny).</li>
+<li>Gluko- aj ketogénne: izoleucín, fenylalanín, tyrozín, tryptofán – napr. „aromatické AK, substráty katecholamínov“ (Phe, Tyr).</li>
+<li>Histidín je podľa Tureckého esenciálny (nie „neesenciálny“); arginín je esenciálny len v raste, v dospelosti neesenciálny.</li>
+<li>Esenciálne AK nevznikajú transamináciou, organizmus ich nesyntetizuje a glutamát nie je zdrojom ich aminoskupiny; môžu byť substrátom pre podmienečne esenciálne AK (Met → Cys, Phe → Tyr).</li>
+</ul></div>
+
+<!-- ============================================================ -->
+<h2 id="deaminacia">3. Deaminácia a transaminácia</h2>
+<p>Deaminácia je odstránenie aminoskupiny (na α-uhlíku, C2); prebieha <b>priamo</b> alebo <b>nepriamo</b> <span class="src">Turecký I, s. 224; Prezentácia 10</span>.</p>
+<h3>Priama deaminácia</h3>
+<div class="scroll"><table>
+<tr><th>Enzým</th><th>Koenzým</th><th>Substrát → produkt</th><th>Kde / poznámka</th></tr>
+<tr><td>oxidázy D-aminokyselín</td><td>FAD</td><td>D-AK (aj glycín) → 2-oxokyselina + NH₃; FADH₂ + O₂ → H₂O₂</td><td>peroxizómy pečene a obličky; H₂O₂ rozkladá kataláza; <b>netvorí ATP</b> (obchádza dýchací reťazec)</td></tr>
+<tr><td>oxidázy L-aminokyselín</td><td>FMN</td><td>L-AK → 2-oxokyselina + NH₃ + H₂O₂</td><td>fyziologický význam nie je známy</td></tr>
+<tr><td><b>glutamátdehydrogenáza (GDH)</b></td><td>NAD⁺ (NADP⁺)</td><td>glutamát → (iminoglutarát) → 2-oxoglutarát + NH₃ + NADH + H⁺</td><td>mitochondrie; <b>vratná</b>; 2. krok nepriamej deaminácie</td></tr>
+<tr><td>seríndehydratáza</td><td>PLP</td><td>serín → pyruvát + NH₃ (odštiepi H₂O)</td><td>cez iminokyselinu</td></tr>
+<tr><td>cysteíndesulfhydráza</td><td>PLP</td><td>cysteín → pyruvát + NH₃ (odštiepi H₂S)</td><td>cez iminokyselinu</td></tr>
+<tr><td>histidáza (lyáza)</td><td>–</td><td>histidín → kyselina urokánová + NH₃</td><td>„desaturačná“ deaminácia</td></tr>
+</table></div>
+<p><span class="src">Turecký I, s. 225–226, obr. 8.4; Ďurfinová I, s. 79–80, obr. 10.2; Prezentácia 10</span>. Oxidázy AK sú autooxidatívne flavoproteíny – redukovaný FMNH₂/FADH₂ sa oxiduje priamo kyslíkom <span class="src">Ďurfinová I, s. 80</span>. Len priamo sa deaminujú arginín, treonín a lyzín <span class="src">Prezentácia 10</span>.</p>
+
+<h3>Nepriama deaminácia (transdeaminácia)</h3>
+<ol>
+<li><b>Transaminácia</b> (aminotransferáza, koenzým <b>PLP</b>): AK + 2-oxoglutarát ⇌ 2-oxokyselina + glutamát. Tok aminoskupín sa sústredí do <b>glutamátu</b>.</li>
+<li><b>Oxidačná deaminácia glutamátu</b> (GDH, NAD⁺): glutamát + NAD⁺ + H₂O ⇌ 2-oxoglutarát + NH₃ + NADH + H⁺; 2-oxoglutarát sa regeneruje.</li>
+</ol>
+<p><span class="src">Turecký I, s. 226, obr. 8.5; Ďurfinová I, s. 79, obr. 10.1</span></p>
+<figure><img src="bio-w10-nepriama-deaminacia-2-krok.svg" alt="Reakcia glutamátdehydrogenázy: glutamát + NAD+ + H2O na 2-oxoglutarát + NH3 + NADH + H+"><figcaption>2. krok nepriamej deaminácie = reakcia GDH (rovnaká ako úloha „reakcia glutamátdehydrogenázy“).</figcaption></figure>
+<ul>
+<li>Akceptorom aminoskupiny môže byť pyruvát, oxalacetát alebo 2-oxoglutarát; <b>najčastejší (univerzálny) je 2-oxoglutarát</b> <span class="src">Turecký I, s. 226</span>. Donorom môžu byť AK okrem lyzínu a treonínu <span class="src">Prezentácia 10</span>; Turecký medzi AK nevstupujúce do transaminácie radí treonín, lyzín a prolín <span class="src">Turecký I, s. 226</span>.</li>
+<li>Transaminácia je 1. stupeň nepriamej deaminácie a posledný krok syntézy neesenciálnych AK; reakcie sú <b>vratné</b> <span class="src">Prezentácia 10; Turecký I, s. 228</span>.</li>
+<li>V extrahepatálnych tkanivách asi polovica glutamátu uvoľní NH₃ (GDH) a na druhú polovicu sa NH₃ fixuje do glutamínu <span class="src">Turecký I, s. 226</span>.</li>
+<li>Aminotransferázy sú <b>transferázy</b> (2. trieda); sú v cytosóle, mitochondriách a niektoré v peroxizómoch <span class="src">Turecký I, s. 227; Ďurfinová I, s. 80</span>.</li>
+</ul>
+<h3>Pyridoxal-5′-fosfát (PLP)</h3>
+<ul>
+<li>PLP je koenzýmová forma <b>vitamínu B₆</b> (potrava: pyridoxín, pyridoxamín, pyridoxal); vzniká v bunkách FMN-závislými oxidázami, resp. pyridoxalkinázou (ATP) <span class="src">Turecký I, s. 227; Prezentácia 10</span>.</li>
+<li>AK sa viaže aminoskupinou na aldehydovú skupinu PLP – <b>Schiffova báza (aldimín)</b>; PLP sa pri transaminácii prechodne mení na pyridoxamínfosfát a späť <span class="src">Turecký I, s. 227, obr. 8.6</span>.</li>
+<li>PLP je koenzýmom aj dekarboxyláz AK; typ reakcie určuje bielkovinová zložka enzýmu <span class="src">Turecký I, s. 228</span>.</li>
+</ul>
+<figure><img src="bio-w10-plp.svg" alt="Vzorec pyridoxal-5′-fosfátu s vyznačenou aldehydovou skupinou"><figcaption>Pyridoxal-5′-fosfát – koenzým aminotransferáz (aj dekarboxyláz AK).</figcaption></figure>
+<h3>Glutamátdehydrogenáza</h3>
+<ul>
+<li>Mitochondriový enzým, koenzým NAD⁺ (pri redukčnej aminácii NADH + H⁺ resp. NADPH + H⁺) <span class="src">Turecký I, s. 226, 235, 252</span>.</li>
+<li>Reakcia je <b>vratná</b>; smer určuje koncentrácia substrátov a produktov – odčerpanie NH₃ (močovina) a 2-oxoglutarátu (Krebsov cyklus) posúva rovnováhu k uvoľneniu NH₃ <span class="src">Turecký I, s. 235, 239</span>.</li>
+<li>Aktivujú ju <b>ADP a GDP</b>, inhibujú <b>ATP a GTP</b> – pri nedostatku energie sa zrýchli odbúranie AK <span class="src">Turecký I, s. 235</span>.</li>
+<li><b>Redukčná aminácia</b> 2-oxoglutarátu (2-oxoglutarát + NH₃ + NAD(P)H + H⁺ → glutamát) je ústrednou reakciou syntézy neesenciálnych AK; pre vysokú K<sub>m</sub> pre NH₃ (~1 mM) prebieha len pri vysokom NH₃ <span class="src">Turecký I, s. 239, obr. 8.14</span>.</li>
+</ul>
+<div class="note"><b>Pozor – ATP a NADH:</b> Pôvodný test má pri GDH ako správne „redukovaná forma jej koenzýmu poskytuje v dýchacom reťazci 3 ATP“ a pri oxidačnej deaminácii glutamátu „vedie k tvorbe ATP“ (nepriamo, cez NADH). 8-možnostný test pri rovnakej formulácii (3 ATP) dáva <b>nesprávne</b>, lebo podľa skrípt NADH + H⁺ = 2,5 ATP <span class="src">Turecký I, s. 144</span>; 3 ATP je starší prepočet. Priama deaminácia oxidázami AK ATP netvorí <span class="src">Turecký I, s. 225</span>.</div>
+<div class="note"><b>Pozor – rozpory medzi kľúčmi:</b> Pri „aminoskupiny sa naviažu na spoločný medziprodukt“ pôvodný test berie ako správne aj „v medziprodukte metabolizmu VKK“, 8-možnostný test rovnakú možnosť ako nesprávnu (2-oxoglutarát nie je medziproduktom metabolizmu VKK). Pri „ktoré zlúčeniny sú potrebné pre nepriamu deamináciu“ pôvodný test berie PLP, 2-oxoglutarát a NAD ako správne, ale glutamát nie (glutamát v procese vzniká). Presne vzaté sa aminoskupiny sústreďujú v glutamáte, akceptorom je 2-oxoglutarát <span class="src">Turecký I, s. 226–227</span>.</div>
+<div class="traps"><h3>Typické chyby v testoch</h3><ul>
+<li>Koenzým transamináz je <b>PLP</b>, nie tiamíndifosfát ani NAD; koenzým GDH je <b>NAD(P)</b>, nie FAD ani PLP; koenzým oxidáz AK je FAD/FMN, nie PLP.</li>
+<li>D-oxidázy majú <b>FAD</b>, L-oxidázy FMN (kľúč: „FMN, resp. FAD“ správne, „H₂O₂ a FMN“ pri D-AK nesprávne); produktom je oxokyselina, NH₃ a <b>H₂O₂</b> (nie H₂O, nie NAD); sú v <b>peroxizómoch</b>, nie v mitochondriách; nedeaminujú „všetky L-AK“.</li>
+<li>Priama deaminácia oxidázami: „vodíky sa prenášajú na NAD a z neho priamo na kyslík“ – nie; netvorí ATP.</li>
+<li>Pri priamej deaminácii serínu a cysteínu vzniká <b>pyruvát</b> (nie oxalacetát, laktát ani 2-oxoglutarát), koenzýmom je PLP; enzým je seríndehydra<b>táza</b>, nie dehydrogenáza. Desaturačnou deamináciou sa deaminuje histidín, nie serín.</li>
+<li>Alanín sa deaminuje <b>nepriamo</b> (transamináciou), nie priamo.</li>
+<li>V 1. kroku nepriamej deaminácie vzniká AK (glutamát), nie amid; spoločným medziproduktom je glutamát, nie aspartát; TDP sa nezúčastňuje.</li>
+<li>GDH je mitochondriová (nie cytoplazmatická), reakcia je vratná (nie nevratná); pri vysokom NADH ide smerom k tvorbe glutamátu (nie oxoglutarátu), pri vysokom NAD⁺ a ADP k tvorbe 2-oxoglutarátu a NH₃.</li>
+<li>Pre redukčnú amináciu treba 2-oxoglutarát, NH₃ a NADH + H⁺ (NADPH + H⁺) a GDH – nie PLP a nie oxidovaný NAD⁺.</li>
+<li>Pre oxidačnú deamináciu glutamátu netreba nedostatok kyslíka, NADPH (je produkt), O₂ ani cytosólovú GDH, ani inzulín.</li>
+<li>Aminotransferázy nie sú dôležité pre syntézu <b>esenciálnych</b> AK (tie sa nesyntetizujú), ale neesenciálnych.</li>
+</ul></div>
+
+<!-- ============================================================ -->
+<h2 id="dekarboxylacia">4. Dekarboxylácia aminokyselín, biogénne amíny</h2>
+<p>Dekarboxyláciou AK stráca karboxyl na α-uhlíku a záporný náboj; vznikajú kladne nabité <b>primárne amíny</b> s výrazne zmenenými vlastnosťami. Koenzýmom je <b>PLP</b>, mechanizmus začína tvorbou <b>Schiffovej bázy</b>; ATP sa nespotrebúva <span class="src">Turecký I, s. 228; Prezentácia 10</span>.</p>
+<div class="scroll"><table>
+<tr><th>Aminokyselina</th><th>Amín</th><th>Význam</th></tr>
+<tr><td>serín</td><td><b>etanolamín</b> → (3× metylácia, SAM) cholín</td><td>fosfolipidy (kefalíny, lecitíny), acetylcholín</td></tr>
+<tr><td>treonín</td><td>propanolamín</td><td>vitamín B₁₂</td></tr>
+<tr><td>cysteín</td><td>cysteamín</td><td>koenzým A</td></tr>
+<tr><td>kyselina asparágová</td><td><b>β-alanín</b></td><td>koenzým A, kyselina pantoténová (aj karnozín)</td></tr>
+<tr><td>kyselina glutámová</td><td><b>GABA</b> (kyselina γ-aminomaslová)</td><td>inhibičný neuromediátor v CNS</td></tr>
+<tr><td>lyzín</td><td>kadaverín</td><td>ribozómy: stabilizácia NK (vzniká hlavne posmrtne)</td></tr>
+<tr><td>ornitín</td><td>putrescín</td><td>ribozómy: stimulácia delenia buniek (polyamíny)</td></tr>
+<tr><td>tyrozín</td><td>tyramín</td><td>kontrakcia maternice, tlak krvi</td></tr>
+<tr><td>DOPA</td><td>dopamín → adrenalín</td><td>hormón, mediátor sympatiku</td></tr>
+<tr><td>histidín</td><td><b>histamín</b></td><td>hormón: sekrécia HCl, alergia, tlak krvi; prenos nervového vzruchu</td></tr>
+<tr><td>tryptofán</td><td>tryptamín</td><td>hormón, mediátor</td></tr>
+<tr><td>5-hydroxytryptofán</td><td>serotonín → melatonín</td><td>mediátor v CNS, hormón, tlak krvi</td></tr>
+</table></div>
+<p><span class="src">Turecký I, s. 228–229, tab. 8.2; s. 245, 253, 255–256</span></p>
+<figure><img src="bio-w10-etanolamin.svg" alt="Vzorec etanolamínu HO–CH2–CH2–NH2"><figcaption>Dekarboxylácia serínu → etanolamín (HO–CH₂–CH₂–NH₂). Enzým učebnica v tab. 8.2 nemenuje; na s. 246 uvádza seríndekarboxylázu (PLP).</figcaption></figure>
+<figure><img src="bio-w10-gaba-nazov.svg" alt="Dekarboxylácia kyseliny glutámovej na kyselinu gama-aminomaslovú (GABA) glutamátdekarboxylázou s PLP"><figcaption>Glutamát → GABA (glutamátdekarboxyláza, PLP). Aminoskupina zostáva v polohe γ.</figcaption></figure>
+<ul>
+<li>GABA sa degraduje transamináciou s 2-oxoglutarátom na <b>semialdehyd sukcinátu</b> (poloaldehyd kyseliny jantárovej) a ďalej na sukcinát (Krebsov cyklus) <span class="src">Turecký I, s. 253</span>.</li>
+<li>Glutamát a aspartát sú excitačné neurotransmitery <span class="src">Turecký I, s. 252</span> (glutamát ako hlavný excitačný – v 8-možnostnom kľúči podľa všeobecnej znalosti).</li>
+</ul>
+<div class="traps"><h3>Typické chyby v testoch</h3><ul>
+<li>Biogénne amíny vznikajú <b>dekarboxyláciou</b> (napr. glutamátu), nie dehydratáciou, dehydrogenáciou GDH ani transamináciou.</li>
+<li>Dekarboxylácia glutamátu: PLP, vzniká GABA; <b>nie</b> GDH a nesúvisí s etanolamínom. GABA nevzniká z glutamínu, aspartátu, transamináciou ani deamináciou.</li>
+<li>Dekarboxylácia aspartátu → β-alanín (nie α-alanín, nie etanolamín), potrebný pre CoA; nevyžaduje NAD.</li>
+<li>Dekarboxylácia serínu → etanolamín (fosfolipidy); vyžaduje PLP a prebieha cez Schiffovu bázu, ATP nevyžaduje; etanolamín je primárny amín, nie neuromediátor.</li>
+<li>Histamín sekréciu HCl <b>stimuluje</b> (nie inhibuje) a ovplyvňuje krvný tlak; mediátor sympatika je noradrenalín, parasympatika acetylcholín.</li>
+<li>Serotonín vzniká z <b>5-hydroxytryptofánu</b>; z tryptofánu dekarboxyláciou vzniká tryptamín.</li>
+<li>DOPA dekarboxyláciou dáva dopamín (priamy produkt nie je noradrenalín); DOPA vzniká hydroxyláciou tyrozínu (tetrahydrobiopterín, nie FAD).</li>
+<li>Súčasťou CoA sú β-alanín a cysteamín – nie GABA ani etanolamín.</li>
+</ul></div>
+<div class="note"><b>Pozor:</b> Tab. 8.2 uvádza pri DOPA „dopamín → adrenalín – mediátor sympatiku“, takže autor môže pokladať aj „dekarboxyláciou DOPA vzniká mediátor sympatika“ za správne; kľúč 8-možnostného testu to berie ako nesprávne (priamy produkt je dopamín).</div>
+
+<!-- ============================================================ -->
+<h2 id="amoniak">5. Fixácia a transport amoniaku</h2>
+<ul>
+<li>NH₃ vzniká hlavne nepriamou deamináciou AK a deamináciou nukleotidov a nukleozidov (AMP → IMP adenylátdeaminázou); pre toxicitu sa rýchlo viaže v cytosóle <span class="src">Turecký I, s. 229</span>.</li>
+<li><b>Glutamínsyntetáza</b>: glutamát + NH₃ + <b>ATP</b> → glutamín + ADP + Pᵢ. Glutamín (amid kyseliny glutámovej) je <b>hlavná netoxická transportná forma NH₃</b> z extrahepatálnych tkanív; nesie 2 atómy N (amidový a aminový) <span class="src">Turecký I, s. 229, obr. 8.7; Ďurfinová I, s. 82</span>.</li>
+<li>Pečeň vychytá ~95 % glutamínu, ~5 % ide do obličky; tam <b>glutamináza</b> uvoľní NH₃, ktorý ako NH₄⁺ slúži acidobázickej rovnováhe (≈ 5 % dusíka sa vylučuje ako NH₄⁺) <span class="src">Turecký I, s. 229</span>.</li>
+<li><b>Glutamináza</b>: glutamín + H₂O → glutamát + NH₃ (v pečeni a obličke; ATP nevzniká ani sa nespotrebúva) <span class="src">Turecký I, s. 229, 253; Ďurfinová I, s. 82</span>.</li>
+<li><b>Alanín</b> je druhá transportná forma, hlavne z kostrového svalu (rozvetvené AK) a z mozgu pri hypoxii. Tvorí ho ALT z pyruvátu a glutamátu – bez uvoľnenia NH₃ a bez spotreby ATP. Glutamín + alanín tvoria asi 80 % AK prinášajúcich NH₃ do pečene <span class="src">Turecký I, s. 229–230</span>.</li>
+<li><b>Glukózo-alanínový cyklus:</b> sval: pyruvát (z glukózy) + glutamát → alanín (ALT) → krv → pečeň: alanín → pyruvát (ALT) → glukoneogenéza → glukóza → späť do svalu; NH₂ v pečeni → močovina <span class="src">Turecký I, s. 230–231, obr. 8.9; Prezentácia 10</span>.</li>
+<li>Ďalší zdroj NH₃ pre pečeň je <b>tráviaci trakt</b> (hlavne hrubé črevo): bakteriálna <b>ureáza</b> štiepi močovinu, mikrobiálne deaminázy AK; ≈ 0,23 mol NH₃/deň (≈ 4 g), v portálnej krvi 5–10× viac NH₃ <span class="src">Turecký I, s. 232; Ďurfinová I, s. 81, obr. 10.3</span>.</li>
+<li>Fyziologická koncentrácia NH₃ je do ~55 µmol/l; toxický je v milimolárnych koncentráciách, najcitlivejší je CNS <span class="src">Turecký I, s. 240</span>.</li>
+</ul>
+<figure><img src="bio-w10-glutaminsyntetaza-transport.svg" alt="Reakcia glutamínsyntetázy: glutamát + NH3 + ATP na glutamín + ADP + Pi"><figcaption>Glutamínsyntetáza (glutamínsyntáza): vznik hlavnej transportnej formy NH₃, spotreba ATP.</figcaption></figure>
+<figure><img src="bio-w10-glutaminaza.svg" alt="Reakcia glutaminázy: glutamín + H2O na glutamát + NH3"><figcaption>Glutamináza: hydrolýza amidovej skupiny glutamínu (pečeň, oblička).</figcaption></figure>
+<figure><img src="bio-w10-transportne-formy-nh3.svg" alt="Vzorce glutamínu a alanínu – transportných foriem amoniaku"><figcaption>Transportné formy NH₃ z periférie do pečene: glutamín a alanín.</figcaption></figure>
+<div class="traps"><h3>Typické chyby v testoch</h3><ul>
+<li>Glutamín <b>nevzniká</b> glutaminázou (tá ho štiepi) a na jeho tvorbu netreba „glutaminázu a ATP“ – treba glutamínsyntetázu a ATP.</li>
+<li>Glutamín vzniká väzbou NH₃ na kyselinu <b>glutámovú</b> (nie glutárovú, nie 2-oxoglutarát); NH₃ sa neviaže na alanín „za vzniku amidu“.</li>
+<li>Glutamín transportuje NH₃ <b>do</b> pečene a obličky (nie z pečene do tkanív); v pečeni ho štiepi glutamináza.</li>
+<li>Glutamínsyntetáza netvorí glutamát ani neuvoľňuje NH₃; je potrebná na detoxikáciu NH₃.</li>
+<li>NH₃ sa krvou neprenáša ako močovina ani kyselina močová, ale ako glutamín (amidová väzba) a alanín.</li>
+<li>V tráviacom trakte vzniká ≈ 0,23 mol NH₃ za deň, <b>nie 23 mol</b>.</li>
+<li>Hlavným substrátom ketogenézy sú VKK, nie leucín; ketolátky nevyužívajú erytrocyty (nemajú mitochondrie).</li>
+</ul></div>
+<div class="note"><b>Pozor – nekonzistentný kľúč:</b> V pôvodnom teste je „tvorba glutamínu je katalyzovaná glutamínsyntázou“ raz nesprávne (otázka „Glutamín: … vyžaduje pre svoju tvorbu enzým glutaminázu a ATP …“) a v dvoch iných otázkach správne („vzniká v reakcii katalyzovanej glutamínsyntázou“, „… glutamínsyntetázou“). Podľa učebnice je tvrdenie správne – enzým je glutamínsyntetáza <span class="src">Turecký I, s. 229</span>.</div>
+
+<!-- ============================================================ -->
+<h2 id="altast">6. ALT a AST v klinickej diagnostike</h2>
+<figure><img src="bio-w10-alt.svg" alt="Reakcia ALT: alanín + 2-oxoglutarát ⇌ pyruvát + glutamát, koenzým PLP"><figcaption>ALT (PLP): alanín + 2-oxoglutarát ⇌ pyruvát + glutamát.</figcaption></figure>
+<figure><img src="bio-w10-ast.svg" alt="Reakcia AST: aspartát + 2-oxoglutarát ⇌ oxalacetát + glutamát, koenzým PLP"><figcaption>AST (PLP): aspartát + 2-oxoglutarát ⇌ oxalacetát + glutamát. V opačnom smere vzniká aspartát z oxalacetátu a glutamátu.</figcaption></figure>
+<div class="scroll"><table>
+<tr><th></th><th>ALT (alanínaminotransferáza)</th><th>AST (aspartátaminotransferáza)</th></tr>
+<tr><td>Reakcia (vratná, PLP)</td><td>alanín + 2-oxoglutarát ⇌ pyruvát + glutamát</td><td>aspartát + 2-oxoglutarát ⇌ oxalacetát + glutamát</td></tr>
+<tr><td>Bunková lokalizácia</td><td>cytosól (Ďurfinová: „iba v cytosóle“; prezentácia: cytoplazma 85 %, mitochondrie 15 %)</td><td>mitochondrie ≈ 80 %, cytosól ≈ 20 %</td></tr>
+<tr><td>Orgány</td><td>najviac v pečeni (10× viac než sval a myokard)</td><td>myokard, kostrový sval, pečeň, oblička, mozog, pankreas, erytrocyty</td></tr>
+<tr><td>Význam v metabolizme</td><td>vo svale tvorí alanín (transport NH₃), v pečeni pyruvát pre glukoneogenézu (glukózo-alanínový cyklus); syntéza neesenciálnej AK alanínu</td><td>malát-aspartátový člnok (podľa kľúča testu; v kapitole 8 Turecký neuvádza); oxalacetát pre glukoneogenézu a Krebsov cyklus; aspartát pre močovinový cyklus</td></tr>
+<tr><td>Diagnostika</td><td>↑ pri ochoreniach pečene (najmä hepatocelulárne poškodenie)</td><td>↑ pri ochoreniach pečene, svalov a myokardu; elevácia signalizuje nekrózu bunky</td></tr>
+<tr><td>Referenčné hodnoty (µkat/l)</td><td>ženy 0,08–0,32; muži 0,08–0,38</td><td>ženy 0,08–0,25; muži 0,08–0,28</td></tr>
+</table></div>
+<p><span class="src">Ďurfinová I, s. 82–83; Prezentácia 10; Turecký I, s. 230, 251–253</span></p>
+<ul>
+<li>ALT a AST sú <b>bunkové enzýmy</b>, <b>nepatria k funkčným enzýmom plazmy</b>; v sére zdravého človeka je ich aktivita veľmi nízka a stúpa pri poškodení buniek <span class="src">Ďurfinová I, s. 82–83</span>.</li>
+<li>Pri väčšine ochorení pečene je ALT vyššia ako AST (výnimka: alkoholové poškodenie, Reyov syndróm). <b>De Ritisov index</b> AST/ALT &gt; 2 signalizuje závažnejšie poškodenie hepatocytov; pri vírusovej hepatitíde je &lt; 1 <span class="src">Ďurfinová I, s. 83</span>.</li>
+<li>Stanovenie: z pyruvátu (pri AST vznikne spontánnou dekarboxyláciou oxalacetátu) a 2,4-dinitrofenylhydrazínu vzniká hydrazón, v NaOH hnedý; 505 nm <span class="src">Ďurfinová I, s. 82–83</span>.</li>
+</ul>
+<div class="note"><b>Pozor:</b> Test berie ako správne „aktivita AST stúpa hlavne pri poškodení myokardu“. Ďurfinová píše, že zvýšená aktivita môže byť príznakom ochorenia „svalového tkaniva a myokardu, najmä AST“ (s. 82), ale zároveň, že AST je zvýšená pri väčšine ochorení pečene a pri infarkte sa „využívala“ (historicky) (s. 83).</div>
+<div class="traps"><h3>Typické chyby v testoch</h3><ul>
+<li>ALT netvorí „pyruvát a glutamín“ ani „oxalacetát a glutamát“; podľa kľúča tvorí „alanín a 2-oxoglutarát“ (spätný smer vratnej reakcie). AST tvorí oxalacetát + glutamát aj aspartát + 2-oxoglutarát.</li>
+<li>Substráty ALT: alanín + 2-oxoglutarát, alebo pyruvát + glutamát – <b>nie</b> „pyruvát a 2-oxoglutarát“ (dve oxokyseliny). Substráty AST: aspartát + 2-oxoglutarát – nie „aspartát a glutamát“.</li>
+<li>ALT nie je súčasťou malát-aspartátového člnku (AST áno).</li>
+<li>Koenzým oboch je PLP (vitamín B₆), nie NAD ani TDP; aminotransferázy patria do II. triedy (transferázy), nie III. (hydrolázy).</li>
+<li>Pri infarkte myokardu stúpa najmä AST, nie ALT; ALT sa nezúčastňuje Coriho cyklu (ten je laktát–glukóza), ale glukózo-alanínového.</li>
+</ul></div>
+
+<!-- ============================================================ -->
+<h2 id="kostra">7. Osud uhlíkovej kostry: glukoneogenéza a ketogenéza</h2>
+<ul>
+<li>Hlavným zdrojom uhlíkovej kostry pre glukoneogenézu pri hladovaní sú <b>bielkoviny</b> (laktát vzniká z glukózy a glycerolu je v TAG málo). Glukoneogenéza z AK prebieha v pečeni a obličke <span class="src">Turecký I, s. 235–236</span>.</li>
+<li>Hlavným mechanizmom zapojenia AK je <b>transaminácia</b> s 2-oxoglutarátom; GDH potom regeneruje 2-oxoglutarát <span class="src">Turecký I, s. 236–237</span>.</li>
+<li>Kľúčový krok: pyruvát → <b>oxalacetát</b> (pyruvátkarboxyláza, mitochondrie, biotín, ATP) → fosfoenolpyruvát (PEP-karboxykináza, GTP, odštiepi CO₂) <span class="src">Turecký I, s. 100, 237</span>. Gény pyruvátkarboxylázy a PEP-karboxykinázy indukujú <b>glukokortikoidy</b> (kortizol), inzulín ich expresiu potláča <span class="src">Turecký I, s. 106–107</span>.</li>
+</ul>
+<div class="scroll"><table>
+<tr><th>Medziprodukt</th><th>Aminokyseliny (alebo ich časť)</th></tr>
+<tr><td>pyruvát</td><td>alanín, serín, cysteín, glycín (cez serín), časť treonínu a tryptofánu (cez alanín), hydroxyprolín</td></tr>
+<tr><td>oxalacetát</td><td>aspartát, asparagín</td></tr>
+<tr><td>2-oxoglutarát</td><td>glutamát, glutamín, prolín, arginín, histidín (cez glutamát)</td></tr>
+<tr><td>sukcinyl-CoA (cez propionyl-CoA a metylmalonyl-CoA)</td><td>valín, metionín, časť izoleucínu (a treonín cez 2-oxobutyrát)</td></tr>
+<tr><td>fumarát</td><td>časť fenylalanínu a tyrozínu</td></tr>
+<tr><td>acetyl-CoA / acetoacetyl-CoA (ketogénne)</td><td>leucín, lyzín; časť izoleucínu, tryptofánu, fenylalanínu, tyrozínu</td></tr>
+</table></div>
+<p><span class="src">Turecký I, s. 236–237, obr. 8.12 a 8.13; s. 247</span></p>
+<ul>
+<li>Propionyl-CoA → (karboxylácia, <b>biotín</b>) metylmalonyl-CoA → (metylmalonyl-CoA-mutáza, <b>vitamín B₁₂</b>) sukcinyl-CoA <span class="src">Turecký I, s. 251, 257</span>.</li>
+<li>Pri hladovaní je v tkanivách nedostatok oxalacetátu (v pečeni a obličke sa odčerpáva do glukoneogenézy) <span class="src">Turecký I, s. 214</span>.</li>
+</ul>
+<div class="traps"><h3>Typické chyby v testoch</h3><ul>
+<li>Prvá reakcia zapojenia glukogénnych AK je transaminácia s PLP (nie TDP), akceptorom je medziprodukt Krebsovho cyklu (2-oxoglutarát), nie acetoacetát; nie dekarboxylácia.</li>
+<li>Pyruvát (C₃) pre glukoneogenézu vzniká transamináciou alanínu, priamou deamináciou serínu (PLP), cysteíndesulfhydrázou (PLP, nie TDP) a z laktátu LDH s NAD⁺ (oxidáciou, nie redukciou); nie z aspartátu.</li>
+<li>Pyruvátkarboxyláza: biotín, CO₂, <b>ATP</b> (GTP spotrebúva PEP-karboxykináza); je v mitochondrii hepatocytu (nie v cytoplazme svalu); oxalacetát nedekarboxyluje.</li>
+<li>Substrát PEP-karboxykinázy je oxalacetát (C₄ dikarboxylová 2-oxokyselina, produkt transaminácie aspartátu a karboxylácie pyruvátu); nie 2-oxoglutarát ani acetoacetát. Oxalacetát z pyruvátu tvorí pyruvátkarboxyláza, nie PEP-karboxykináza.</li>
+<li>Acetyl-CoA (z leucínu, izoleucínu) sa na glukózu premeniť nedá; propionyl-CoA nevstupuje do Krebsovho cyklu priamo, ale cez sukcinyl-CoA (biotín, B₁₂); leucín propionyl-CoA neposkytuje.</li>
+<li>Arginín vstupuje do glukoneogenézy cez <b>2-oxoglutarát</b> (arginín → ornitín → glutamát), nie cez oxalacetát; histidín tiež cez 2-oxoglutarát; glycín cez serín a pyruvát.</li>
+</ul></div>
+
+<!-- ============================================================ -->
+<h2 id="jednotlive">8. Jednotlivé aminokyseliny</h2>
+<p class="intro">Väčšina 8-možnostných otázok sa pýta na systematické názvy, počet uhlíkov, triedu a špecifické produkty. Počet uhlíkov vyplýva zo vzorca.</p>
+<div class="scroll"><table>
+<tr><th>AK (systematický názov)</th><th>Trieda</th><th>Najdôležitejšie fakty</th></tr>
+<tr><td><b>Glycín</b> (kyselina aminooctová)</td><td>neesenciálny, glukogénny; jediný bez chirálneho uhlíka</td><td>vzniká zo serínu (serínhydroxymetyltransferáza, PLP, THF), z treonínu (treonínaldoláza), transamináciou glyoxylátu; puríny (C4, C5, N7), porfyríny (+ sukcinyl-CoA, ALA-syntáza), guanidínacetát → kreatín, glutatión, kolagén (~30 %), inhibičný mediátor v mieche (Cl⁻ kanál), konjugácia žlčových kyselín (glykocholová) a kyseliny benzoovej (hippurová); deaminuje ho D-oxidáza (→ glyoxylát → oxalát); deficit glycíntransaminázy → hyperoxalúria, oxalátové kamene <span class="src">Turecký I, s. 225, 243–244</span></td></tr>
+<tr><td><b>Alanín</b> (α-aminopropiónová)</td><td>neesenciálny, glukogénny</td><td>ALT z pyruvátu + glutamátu; glukózo-alanínový cyklus; β-alanín (z aspartátu) je v karnozíne (β-alanyl-histidín) a kyseline pantoténovej <span class="src">Turecký I, s. 244–245</span></td></tr>
+<tr><td><b>Serín</b> (2-amino-3-hydroxypropiónová)</td><td>neesenciálny, glukogénny</td><td>z 3-fosfoglycerátu; seríndehydratáza (PLP) → pyruvát; seríndekarboxyláza (PLP) → etanolamín → cholín; hlavný donor C₁ (hydroxymetyl) na THF; s palmitoyl-CoA → 3-ketosfinganín (sfingozín, ceramid); aktívne miesto serínových proteáz; fosforylácia –OH reguluje enzýmy <span class="src">Turecký I, s. 245–247</span></td></tr>
+<tr><td><b>Treonín</b> (2-amino-3-hydroxymaslová)</td><td>esenciálny; pozri Pozor v časti 2</td><td>netransaminuje sa; treonínaldoláza → glycín + acetaldehyd (→ acetát → acetyl-CoA); treonínhydratáza → 2-oxobutyrát → propionyl-CoA → sukcinyl-CoA; dekarboxylácia → propanolamín (B₁₂); fosforylácia –OH <span class="src">Turecký I, s. 226, 228, 247</span></td></tr>
+<tr><td><b>Cysteín</b> (2-amino-3-sulfanylpropiónová)</td><td>glukogénny, podmienečne esenciálny</td><td>z homocysteínu + serínu cez cystationín (cystationínsyntáza); cysteíndesulfhydráza (PLP) → pyruvát + H₂S + NH₃; glutatión; taurín (konjugácia žlčových kyselín); cysteamín (CoA); cystín (disulfidy); cystínúria (porucha tubulárnej resorpcie Cys, Lys, Arg, Orn → kamene), cystinóza (cystín v lyzozómoch) <span class="src">Turecký I, s. 226, 249–250</span></td></tr>
+<tr><td><b>Metionín</b></td><td>esenciálny, glukogénny</td><td>s ATP → <b>S-adenozylmetionín</b> (SAM, „aktívny metyl“, <b>trojväzbová</b> síra, labilný); metyly napr. noradrenalín → adrenalín (N-metylácia), COMT pri degradácii katecholamínov, etanolamín → cholín, guanidínacetát → kreatín, syntéza karnitínu (s lyzínom); po prenose → SAH → homocysteín + adenozín; remetylácia homocysteínu metyl-THF s <b>vitamínom B₁₂</b>; cez cystationín a homoserín → propionyl-CoA → sukcinyl-CoA (biotín, B₁₂); homocystinúria I (deficit cystationínsyntázy: ↑ homocysteín v moči, ↑ metionín v plazme; trombózy, osteoporóza, poruchy zraku, mentálna retardácia), II (nedostatok B₁₂) <span class="src">Turecký I, s. 250–251, 256</span></td></tr>
+<tr><td><b>Kyselina asparágová</b> (2-aminojantárová)</td><td>kyslá, neesenciálna, glukogénna</td><td>AST z oxalacetátu + glutamátu; → oxalacetát (glukoneogenéza); asparagín (asparagínsyntetáza); N1 purínov a aminoskupina AMP z IMP (adenylosukcinát); karbamoylaspartát (pyrimidíny); β-alanín; s citrulínom argininosukcinát (močovinový cyklus); excitačný neurotransmiter <span class="src">Turecký I, s. 251–252</span></td></tr>
+<tr><td><b>Kyselina glutámová</b> (2-aminoglutárová)</td><td>kyslá, neesenciálna, glukogénna; C₅</td><td>redukčná aminácia 2-oxoglutarátu (GDH); vzniká aj z arginínu, prolínu, histidínu a transamináciou; → glutamín (glutamínsyntetáza, ATP); → 2-oxoglutarát (GDH alebo AST/ALT); → GABA; súčasť glutatiónu a kyseliny listovej; ústredná AK metabolizmu NH₃ <span class="src">Turecký I, s. 227, 252–253</span></td></tr>
+<tr><td><b>Arginín</b></td><td>bázický (guanidínová skupina), glukogénny, esenciálny v raste; C₆</td><td>vzniká v močovinovom cykle (argininosukcinátlyáza); argináza → <b>močovina + ornitín</b> (pečeň); ornitín → semialdehyd glutamátu → glutamát / prolín; ornitín → putrescín; s glycínom v <b>obličke</b> (arginín-glycín-transamidináza) → guanidínacetát → v <b>pečeni</b> metylácia (SAM) → kreatín; NO-syntáza → NO; špecificky aktivuje tvorbu N-acetylglutamátu (aktivátor karbamoylfosfátsyntetázy I) <span class="src">Turecký I, s. 231, 234, 254–255</span></td></tr>
+<tr><td><b>Histidín</b> (α-amino-β-imidazolylpropiónová)</td><td>bázický, esenciálny, glukogénny; imidazolový kruh</td><td>histidáza (desaturačná deaminácia) → kyselina urokánová → imidazolpropionát → FIGLU → glutamát + formimino skupina na THF; histidíndekarboxyláza → histamín; karnozín (s β-alanínom); histidinémia (↓ histidáza; mentálna retardácia, spomalený vývoj reči) <span class="src">Turecký I, s. 226, 255–256</span></td></tr>
+<tr><td><b>Lyzín</b></td><td>bázický, esenciálny, <b>čisto ketogénny</b>; C₆</td><td>netransaminuje sa (s 2-oxoglutarátom tvorí sacharopín); málo v obilninách (limitná AK); 5-hydroxylyzín v kolagéne (lyzínhydroxyláza: O₂, askorbát, Fe); dekarboxylácia → kadaverín; s metionínom (SAM) → <b>karnitín</b> <span class="src">Turecký I, s. 256</span></td></tr>
+<tr><td><b>Valín, leucín, izoleucín</b> (rozvetvené)</td><td>esenciálne; Val glukogénny (C₅), Leu čisto ketogénny (C₆), Ile gluko- aj ketogénny (C₆)</td><td>metabolizuje ich hlavne <b>kostrový sval</b> (pečeň má nízku aktivitu ich transamináz); aminodusík ide do glutamátu, glutamínu a hlavne alanínu; transaminácia → 2-oxokyseliny → oxidačná dekarboxylácia (komplex ako pyruvátdehydrogenáza); Val → propionyl-CoA → sukcinyl-CoA; Ile → acetyl-CoA + propionyl-CoA; Leu → HMG-CoA → acetyl-CoA + acetoacetát. <b>Choroba javorového sirupu</b>: defekt dehydrogenázy rozvetvených 2-oxokyselín, hromadia sa všetky tri AK a ich 2-oxokyseliny, moč vonia po pálenom cukre, prejaví sa týždeň po narodení, ťažké poškodenie mozgu; liečba zmesou AK bez rozvetvených. Hypervalinémia = neschopnosť transaminovať valín; izovalérová acidúria (Leu) <span class="src">Turecký I, s. 229, 256–258</span></td></tr>
+<tr><td><b>Fenylalanín</b> (2-amino-3-fenylpropiónová)</td><td>esenciálny, aromatický, gluko- aj ketogénny</td><td>fenylalanínhydroxyláza (pečeň, monooxygenáza: O₂, NADPH, tetrahydrobiopterín) → tyrozín (nevratne); <b>fenylketonúria</b> – defekt fenylalanínhydroxylázy, hromadí sa fenylalanín, fenylpyruvát, fenyllaktát, fenylacetát; oneskorený mentálny vývoj; diéta s nízkym Phe <span class="src">Turecký I, s. 248–249, 258</span></td></tr>
+<tr><td><b>Tyrozín</b> (p-hydroxyfenylalanín)</td><td>podmienečne esenciálny, gluko- aj ketogénny</td><td>tyrozínhydroxyláza (THBP, O₂) → DOPA → dopamín → noradrenalín → (SAM) adrenalín; melanín; tyreoglobulín → T₃, T₄; fosforylácia tyrozínkinázami; degradácia cez 4-hydroxyfenylpyruvát a homogentisát na <b>fumarát a acetoacetát</b> <span class="src">Turecký I, s. 247–249</span></td></tr>
+<tr><td><b>Tryptofán</b> (2-amino-3-indolylpropiónová)</td><td>esenciálny, gluko- aj ketogénny; indol = benzopyrol</td><td>tryptofán-2,3-dioxygenáza (indukujú glukokortikoidy) → kynurenín → … alanín + acetoacetyl-CoA; malé, nedostatočné množstvo kyseliny nikotínovej (NAD, NADP); tryptofánhydroxyláza (THBP, O₂) → 5-hydroxytryptofán → serotonín (vazokonstrikcia, hladké svaly GIT, mediátor v mozgu) → melatonín; indolové deriváty sa konjugujú hlavne s kyselinou sírovou <span class="src">Turecký I, s. 258–259</span></td></tr>
+<tr><td><b>Prolín, hydroxyprolín</b></td><td>neesenciálny, glukogénny; jediná proteinogénna iminokyselina</td><td>prolín vzniká z glutamátu cez semialdehyd glutamátu a prolínkarboxylát, degraduje sa späť na glutamát; hydroxylácia až v bielkovine (kolagén) – <b>prolylhydroxyláza</b>: O₂, <b>2-oxoglutarát</b> (→ sukcinát + CO₂), <b>Fe²⁺</b>, ktorý udržiava <b>askorbát</b>; nedostatok vitamínu C → porucha kolagénu (skorbut) <span class="src">Turecký I, s. 221, 238, 254; Ďurfinová II, s. 113, obr. 13.10</span></td></tr>
+</table></div>
+<ul>
+<li><b>Glutatión</b> = γ-glutamyl-cysteinyl-glycín: chráni bielkoviny, nukleové kyseliny a lipidy pred oxidáciou (H₂O₂, radikály), regeneruje –SH skupiny; GSSG regeneruje glutatiónreduktáza z NADPH + H⁺ alebo NADH + H⁺; γ-glutamyltransferázový systém prenáša AK do buniek (hepatocyty, tubuly obličky) <span class="src">Turecký I, s. 244, 249</span>.</li>
+<li><b>Kreatín</b>: arginín + glycín → guanidínacetát (oblička) → metylácia SAM (pečeň) → kreatín → kreatínfosfát vo svale; kreatinín slúži na posúdenie funkcie obličky <span class="src">Turecký I, s. 243, 254–255</span>.</li>
+</ul>
+<div class="note"><b>Pozor – sporné kľúče 8-možnostného testu (nízka istota):</b> karnozín obsahuje <b>β-alanín</b>, preto „histidín spolu s alanínom je súčasťou karnozínu“ je podľa kľúča nesprávne; „serín sa môže tvoriť z glycínu a kyseliny metyltetrahydrolistovej“ je nesprávne (správne je metylén-THF, <span class="src">Turecký I, s. 246</span>); „C₁ zvyšok z treonínu“ nesprávne (z THF). Pri tyrozinóze, tyrozinémii, alkaptonúrii, glycínúrii, hyperglycinémii, leukotriénoch a zložení histónov sa kľúč opiera o všeobecnú znalosť – Turecký I tieto údaje neuvádza. Rýchlosť limitujúcu reakciu syntézy katecholamínov (tyrozínhydroxyláza: O₂, tetrahydrobiopterín) Turecký výslovne nemenuje.</div>
+<div class="traps"><h3>Typické chyby v testoch</h3><ul>
+<li>Počet uhlíkov: Gly 2, Ala/Ser/Cys 3, Thr/Asp 4, Val/Glu/Met/Pro 5, Leu/Ile/Lys/Arg 6. „Metionín má 6 uhlíkov“, „arginín 5“, „leucín 5“, „treonín 3“ – nesprávne.</li>
+<li>Guanidínová (nie guanínová) skupina je v arginíne; guanidínacetát vzniká v <b>obličke</b>, kreatín v pečeni; argináza dáva ornitín (nie citrulín) a pracuje v pečeni.</li>
+<li>Aktívna forma metionínu je SAM (nie SAH), síra je trojväzbová; SAM vzniká metionínadenozyltransferázou (nie „S-adenozylmetyltransferázou“, nie N-metyltransferázou); metyl pre tymidylát dáva metylén-THF, nie SAM; glutatión neobsahuje metionín.</li>
+<li>Histidín má imidazolový (nie pyrazolový) kruh; histidáza nepotrebuje PLP (PLP má histidíndekarboxyláza); histamín nie je aminokyselina; históny sú bohaté na lyzín a arginín.</li>
+<li>Lyzín: esenciálny, čisto ketogénny, netransaminuje sa, v obilninách ho je málo, dekarboxyláciou kadaverín (putrescín je z ornitínu), slúži na syntézu karnitínu (nie sfingozínu – ten je zo serínu a palmitoyl-CoA).</li>
+<li>Choroba javorového sirupu = defekt dehydrogenázy rozvetvených 2-oxokyselín (nie transaminázy, nie pyruvátdehydrogenázy); hromadia sa všetky tri rozvetvené AK. Metylmalonyl-CoA-mutáza potrebuje B₁₂ (nie B₆ ani B₃); propionyl-CoA má 3 uhlíky.</li>
+<li>Rozvetvené AK pečeň takmer nevychytáva – metabolizuje ich sval.</li>
+<li>Fenylketonúria = defekt fenylalanín<b>hydroxylázy</b> (nie „transferázy“), nie tyrozinóza; pri hydroxylácii je kofaktor NADPH + tetrahydrobiopterín (podľa učebnice nie NADH); fenylalanín nemá heterocyklus.</li>
+<li>Tyrozín sa degraduje na fumarát a acetoacetát (nie 2-oxoglutarát); je substrátom mediátorov sympatika a hormónov štítnej žľazy a drene nadobličky, nie parasympatika ani prištítnych teliesok.</li>
+<li>Glycín konjuguje žlčové <b>kyseliny</b> (nie žlčové farbivá – bilirubín sa konjuguje s kyselinou glukurónovou); hippurová kyselina je z kyseliny benzoovej (nie p-aminobenzoovej); glycín je substrátom purínov, nie pyrimidínov; z alanínu nevzniká.</li>
+<li>Aspartát: neesenciálny, vzniká transamináciou oxalacetátu (nie 2-oxoglutarátu, nie pyruvátu), AST má PLP a je v cytosóle aj mitochondriách; dekarboxylácia → β-alanín; asparagín je v bielkovinách.</li>
+<li>Glutamát: kyslý (nie neutrálny, nie bázický), excitačný (inhibičná je GABA); transamináciou dáva 2-oxoglutarát (oxalacetát dáva aspartát); redukčnou amináciou nevzniká z oxalacetátu; oxidázy AK ho nedeaminujú.</li>
+<li>Cysteín: glukogénny, redukčné (nie oxidačné) vlastnosti –SH; vzniká z homocysteínu a <b>serínu</b> (nie glycínu); podľa učebnice sa deaminuje priamo (desulfhydráza), nie transamináciou; taurín konjuguje žlčové kyseliny, nie farbivá.</li>
+<li>Prolylhydroxyláza potrebuje Fe²⁺ (nie Cu²⁺), vitamín C a 2-oxoglutarát (nie oxalacetát, nie biotín); hydroxyprolín je hlavne v kolagéne (nie „len v elastíne“).</li>
+</ul></div>
+
+</main>
+</body>
+</html>
