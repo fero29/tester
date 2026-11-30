@@ -1522,20 +1522,19 @@
           "pri syntéze ketolátok v pečeni katalyzuje tvorbu glutarylCoA"
         ],
         "correct": [
-          0,
-          5
+          0
         ],
         "learning": {
           "status": "reviewed",
           "explanation": {
-            "summary": "Acetoacetyl-CoA-tioláza štiepi pri ketolýze acetoacetyl-CoA na 2 acetyl-CoA. Pečeň ketolátky neutilizuje pre chýbajúcu CoA-transferázu, tiolázu má. (Turecký I, s. 211–213) ⚠ Na overenie u vyučujúceho: Možnosť f: v β-oxidácii štiepi 3-ketoacyl-CoA β-ketotioláza (Turecký s. 142); posledný cyklus β-oxidácie štiepi aj acetoacetyl-CoA, takže autor mohol f považovať za správnu. Možnosť b je nejednoznačne formulovaná (tioláza sa podieľa na syntéze cholesterolu, ale acetyl-CoA netvorí). Kľúč overiť u vyučujúceho. f) Kľúč zmenený na správnu: vypracovaný kľúč (YURO) aj Codex; skriptá enzým v β-oxidácii pomenúvajú β-ketotioláza.",
+            "summary": "Acetoacetyl-CoA-tioláza štiepi pri ketolýze acetoacetyl-CoA na 2 acetyl-CoA. Pečeň ketolátky neutilizuje pre chýbajúcu CoA-transferázu, tiolázu má. (Turecký I, s. 211–213) ⚠ Na overenie u vyučujúceho: f) Skriptá uvádzajú v β-oxidácii samostatný enzým β-ketotiolázu; vypracovaný kľúč (YURO) a Codex považujú f za správnu. Zosúladené s pôvodným testom 7. týždňa (rovnaké tvrdenie nesprávne). Vypracovaný kľúč študentov (YURO) sa líši pri možnosti f. Nezávislá kontrola (Codex) hodnotí inak možnosť f.",
             "byAnswer": [
               "Áno – pri extrahepatálnej utilizácii ketolátok štiepi acetoacetyl-CoA na 2 acetyl-CoA.",
               "Nie – pri syntéze cholesterolu tioláza acetyl-CoA spotrebúva (kondenzuje 2 acetyl-CoA), netvorí ho.",
               "Nie – pečeň má vysokú aktivitu tiolázy; ketolátky neutilizuje pre chýbajúcu sukcinyl-CoA-transferázu.",
               "Nie – prenos VKK do mitochondrie zabezpečuje karnitínový systém.",
               "Nie – z acetoacetyl-CoA vzniká najprv HMG-CoA a až HMG-CoA-reduktáza tvorí mevalonát.",
-              "Áno – tiolázová reakcia (tioklastické štiepenie 3-ketoacyl-CoA) je aj posledným krokom β-oxidácie (Turecký I, s. 142); Turecký ju tam označuje ako β-ketotioláza.",
+              "Nie (podľa skrípt) – v β-oxidácii štiepi 3-ketoacyl-CoA samostatný enzým β-ketotioláza (acetyl-CoA-acyltransferáza) (Turecký I, s. 142); vypracovaný kľúč študentov aj Codex túto možnosť uznávajú.",
               "Nie – PDH komplex tvoria pyruvátdehydrogenáza, dihydrolipoyltransacetyláza a dihydrolipoyldehydrogenáza.",
               "Nie – v pečeni tvorí acetoacetyl-CoA; HMG-CoA (hydroxymetylglutaryl-CoA) tvorí HMG-CoA-syntáza."
             ],
@@ -1561,7 +1560,8 @@
             "Turecký I, s. 142 (6.2.1.1)"
           ],
           "keyConfidence": "low",
-          "reviewNote": "Možnosť f: v β-oxidácii štiepi 3-ketoacyl-CoA β-ketotioláza (Turecký s. 142); posledný cyklus β-oxidácie štiepi aj acetoacetyl-CoA, takže autor mohol f považovať za správnu. Možnosť b je nejednoznačne formulovaná (tioláza sa podieľa na syntéze cholesterolu, ale acetyl-CoA netvorí). Kľúč overiť u vyučujúceho. f) Kľúč zmenený na správnu: vypracovaný kľúč (YURO) aj Codex; skriptá enzým v β-oxidácii pomenúvajú β-ketotioláza."
+          "reviewNote": "f) Skriptá uvádzajú v β-oxidácii samostatný enzým β-ketotiolázu; vypracovaný kľúč (YURO) a Codex považujú f za správnu. Zosúladené s pôvodným testom 7. týždňa (rovnaké tvrdenie nesprávne).",
+          "crossCheck": "Vypracovaný kľúč študentov (YURO) sa líši pri možnosti f. Nezávislá kontrola (Codex) hodnotí inak možnosť f."
         },
         "curriculum": {
           "week": 7

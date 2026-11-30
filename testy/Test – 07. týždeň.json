@@ -32,7 +32,16 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              0
+            ],
+            "refs": [
+              "Turecký I, s. 203"
+            ],
+            "confidence": "high"
+          }
         },
         "curriculum": {
           "week": 7,
@@ -45,6 +54,19 @@
           "objectiveRefs": [
             1
           ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Spoločným medziproduktom je acetyl-CoA, ktorý vstupuje do Krebsovho cyklu; vzniká v mitochondriách (Turecký I, s. 203).",
+            "byAnswer": [
+              "Áno – acetyl-CoA vstupuje do Krebsovho cyklu a je spoločným medziproduktom živín.",
+              "Nie – acetyl-CoA vzniká v mitochondriách (PDH, β-oxidácia), nie v cytosole.",
+              "Nie – CO₂ a H₂O sú koncové produkty oxidácie, nie medziprodukt.",
+              "Nie – laktát je produkt anaeróbnej glykolýzy, nie spoločný medziprodukt tukov a bielkovín."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -71,7 +93,19 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              1,
+              2,
+              3
+            ],
+            "refs": [
+              "Turecký I, s. 203–204"
+            ],
+            "confidence": "medium",
+            "reviewNote": "Možnosť a: ak autor chápe „aeróbnu glykolýzu“ ako celú dráhu glukóza → acetyl-CoA, mohol ju považovať za správnu; učebnica pripisuje vznik acetyl-CoA PDH komplexu po prechode pyruvátu do mitochondrie."
+          }
         },
         "curriculum": {
           "week": 7,
@@ -84,6 +118,19 @@
           "objectiveRefs": [
             1
           ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Acetyl-CoA vzniká z cukrov (oxidačnou dekarboxyláciou pyruvátu), z tukov (β-oxidácia) aj z aminokyselín a v Krebsovom cykle sa oxiduje na CO₂ a H₂O (Turecký I, s. 203–204). Poznámka: Možnosť a: ak autor chápe „aeróbnu glykolýzu“ ako celú dráhu glukóza → acetyl-CoA, mohol ju považovať za správnu; učebnica pripisuje vznik acetyl-CoA PDH komplexu po prechode pyruvátu do mitochondrie.",
+            "byAnswer": [
+              "Nie – glykolýza končí pyruvátom; acetyl-CoA vzniká až v mitochondrii pyruvátdehydrogenázovým komplexom.",
+              "Áno – vzniká oxidačnou dekarboxyláciou pyruvátu.",
+              "Áno – vzniká β-oxidáciou VKK.",
+              "Áno – v Krebsovom cykle sa oxiduje na CO₂ a H₂O."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -109,7 +156,17 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              0,
+              2
+            ],
+            "refs": [
+              "Turecký I, s. 207, 213"
+            ],
+            "confidence": "high"
+          }
         },
         "curriculum": {
           "week": 7,
@@ -127,6 +184,19 @@
             4,
             5
           ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Pri dlhodobom hladovaní sval využíva hlavne VKK, mozog ketolátky popri glukóze; erytrocyty bez mitochondrií využívajú len glukózu (Turecký I, s. 207, 213).",
+            "byAnswer": [
+              "Áno – kostrový sval po asi 3 dňoch hladovania oxiduje hlavne VKK.",
+              "Nie – glukóza sa šetrí pre mozog a erytrocyty; sval využíva VKK a ketolátky.",
+              "Áno – mozog pri dlhšom hladovaní kryje ketolátkami až 70 % potreby, zvyšok glukózou.",
+              "Nie – erytrocyty nemajú mitochondrie, VKK neoxidujú, využívajú len glukózu."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -152,7 +222,17 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              2,
+              3
+            ],
+            "refs": [
+              "Turecký I, s. 210–211, 218"
+            ],
+            "confidence": "high"
+          }
         },
         "curriculum": {
           "week": 7,
@@ -171,6 +251,19 @@
             4,
             5
           ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Ketogenéza je syntéza ketolátok v mitochondriách pečene; prebieha aj fyziologicky, napr. pri hladovaní či fyzickej práci (Turecký I, s. 210–211, 218).",
+            "byAnswer": [
+              "Nie – utilizácia ketolátok je ketolýza.",
+              "Nie – ketolátky vznikajú aj fyziologicky (hladovanie, práca, postabsorpčný stav).",
+              "Áno – fyziologická hladina ketolátok je do 0,25 mmol/l a pri hladovaní stúpa.",
+              "Áno – enzýmy ketogenézy (HMG-CoA-syntáza) sú v mitochondriách pečene."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -196,7 +289,17 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              1,
+              3
+            ],
+            "refs": [
+              "Turecký I, s. 212"
+            ],
+            "confidence": "high"
+          }
         },
         "curriculum": {
           "week": 7,
@@ -215,6 +318,19 @@
             4,
             5
           ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Acetoacetát sa v extrahepatálnych tkanivách aktivuje sukcinyl-CoA-transferázou na acetoacetyl-CoA, ktorý tioláza štiepi na 2 acetyl-CoA pre Krebsov cyklus (Turecký I, s. 212).",
+            "byAnswer": [
+              "Nie – Coriho cyklus je výmena laktátu a glukózy medzi svalom a pečeňou.",
+              "Áno – sukcinyl-CoA-transferáza prenáša CoA zo sukcinyl-CoA na acetoacetát.",
+              "Nie – acetoacetát sa mení na acetoacetyl-CoA, nie na HS-CoA.",
+              "Áno – acetoacetyl-CoA sa štiepi na 2 acetyl-CoA, ktoré sa oxidujú v Krebsovom cykle."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -240,7 +356,18 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              0,
+              1
+            ],
+            "refs": [
+              "Turecký I, s. 212"
+            ],
+            "confidence": "high",
+            "crossCheck": "Kľúč z 1 z 3 zozbieraných Moodle testov sa líši pri možnostiach a, d."
+          }
         },
         "curriculum": {
           "week": 7,
@@ -259,6 +386,19 @@
             4,
             5
           ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Sukcinyl-CoA-transferáza aktivuje acetoacetát na acetoacetyl-CoA pri extrahepatálnej utilizácii ketolátok; pečeň ju nemá (Turecký I, s. 212). Kľúč z 1 z 3 zozbieraných Moodle testov sa líši pri možnostiach a, d.",
+            "byAnswer": [
+              "Áno – prenáša CoA zo sukcinyl-CoA na acetoacetát.",
+              "Áno – je kľúčovým enzýmom ketolýzy v extrahepatálnych tkanivách.",
+              "Nie – štiepenie acetoacetyl-CoA na 2 acetyl-CoA katalyzuje tioláza.",
+              "Nie – pečeň, kde prebieha syntéza ketolátok, tento enzým nemá."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -285,7 +425,18 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              0,
+              1,
+              3
+            ],
+            "refs": [
+              "Turecký I, s. 211–212, 214"
+            ],
+            "confidence": "high"
+          }
         },
         "curriculum": {
           "week": 7,
@@ -304,6 +455,19 @@
             4,
             5
           ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Ketolátky vznikajú v mitochondriách pečene cez acetoacetyl-CoA a HMG-CoA, pričom sa uvoľňuje CoA; z acetoacetátu môže spontánne vznikať acetón (Turecký I, s. 211–212, 214).",
+            "byAnswer": [
+              "Áno – acetoacetát môže spontánne dekarboxylovať na acetón.",
+              "Áno – HMG-CoA-syntáza je len v pečeni.",
+              "Nie – extrahepatálne tkanivá ketolátky utilizujú, netvoria.",
+              "Áno – pri tiolázovej, syntázovej a lyázovej reakcii sa uvoľňuje CoA, ktorý pečeň potrebuje na aktiváciu VKK."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -328,7 +492,16 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              1
+            ],
+            "refs": [
+              "Turecký I, s. 212–213"
+            ],
+            "confidence": "high"
+          }
         },
         "curriculum": {
           "week": 7,
@@ -347,6 +520,19 @@
             4,
             5
           ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Kyselina β-hydroxymaslová tvorí asi ¾ ketolátok uvoľnených z pečene, acetoacetát asi ¼ (Turecký I, s. 212).",
+            "byAnswer": [
+              "Nie – acetoacetát tvorí asi ¼ ketolátok.",
+              "Áno – β-hydroxybutyrát tvorí asi ¾ uvoľnených ketolátok.",
+              "Nie – acetónu vzniká len malé množstvo.",
+              "Nie – acetoacetát s acetónom netvoria väčšinu."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -373,7 +559,18 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              0,
+              1,
+              2
+            ],
+            "refs": [
+              "Turecký I, s. 203–204"
+            ],
+            "confidence": "high"
+          }
         },
         "curriculum": {
           "week": 7,
@@ -386,6 +583,19 @@
           "objectiveRefs": [
             1
           ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Spájajúcim metabolitom je acetyl-CoA – vzniká β-oxidáciou VKK aj oxidačnou dekarboxyláciou pyruvátu PDH komplexom (Turecký I, s. 203–204).",
+            "byAnswer": [
+              "Áno – acetyl-CoA vzniká β-oxidáciou karboxylových kyselín.",
+              "Áno – acetyl-CoA je produktom pyruvátdehydrogenázového komplexu.",
+              "Áno – vzniká (oxidačnou) dekarboxyláciou pyruvátu.",
+              "Nie – acyl-CoA je aktivovaná VKK, nie spoločný metabolit cukrov a bielkovín."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -411,7 +621,17 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              0,
+              2
+            ],
+            "refs": [
+              "Turecký I, s. 212"
+            ],
+            "confidence": "high"
+          }
         },
         "curriculum": {
           "week": 7,
@@ -430,6 +650,19 @@
             4,
             5
           ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Ketolátky sa utilizujú v extrahepatálnych tkanivách po premene na acetyl-CoA; pečeň ich pre chýbajúcu CoA-transferázu neutilizuje (Turecký I, s. 212).",
+            "byAnswer": [
+              "Áno – utilizujú ich sval, myokard, obličky, pri hladovaní aj mozog.",
+              "Nie – pečeň nemá sukcinyl-CoA-transferázu.",
+              "Áno – acetoacetyl-CoA sa štiepi na 2 acetyl-CoA.",
+              "Nie – ketogenéza je ich tvorba, nie utilizácia."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -456,7 +689,18 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              0,
+              2,
+              3
+            ],
+            "refs": [
+              "Turecký I, s. 204, 210, 214"
+            ],
+            "confidence": "high"
+          }
         },
         "curriculum": {
           "week": 7,
@@ -475,6 +719,19 @@
             4,
             5
           ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Ketogenézu podporuje zvýšená lipolýza, prísun VKK do pečene a nevyužitie acetyl-CoA na syntézu VKK (neaktívna ATP-citrátlyáza a acetyl-CoA-karboxyláza) (Turecký I, s. 204, 210, 214).",
+            "byAnswer": [
+              "Áno – lipolýza uvoľňuje VKK, ktoré pečeň β-oxiduje na acetyl-CoA.",
+              "Nie – acetyl-CoA sa krvou netransportuje; vzniká v pečeni z VKK.",
+              "Áno – VKK prinášané krvou (na albumíne) sú substrátom pre acetyl-CoA v pečeni.",
+              "Áno – pri prevahe glukagónu sa acetyl-CoA nevyužíva na syntézu VKK a ide do ketogenézy."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -500,7 +757,17 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              2,
+              3
+            ],
+            "refs": [
+              "Turecký I, s. 211–212"
+            ],
+            "confidence": "high"
+          }
         },
         "curriculum": {
           "week": 7,
@@ -519,6 +786,19 @@
             4,
             5
           ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Acetón vzniká spontánnou (neenzýmovou) dekarboxyláciou acetoacetátu a nemá metabolický význam – vydychuje sa (Turecký I, s. 211–212).",
+            "byAnswer": [
+              "Nie – acetón vzniká z acetoacetátu, nie z β-hydroxybutyrátu.",
+              "Nie – dekarboxylácia prebieha neenzýmovo (spontánne).",
+              "Áno – acetón vzniká dekarboxyláciou acetoacetátu.",
+              "Áno – podľa učebnice nemá žiaden metabolický význam a vylučuje sa."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -544,7 +824,17 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              0,
+              3
+            ],
+            "refs": [
+              "Turecký I, s. 213–214, 218"
+            ],
+            "confidence": "high"
+          }
         },
         "curriculum": {
           "week": 7,
@@ -563,6 +853,19 @@
             4,
             5
           ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Hladina ketolátok stúpa pri hladovaní (až 30-násobne) aj pri diabetes mellitus (Turecký I, s. 213, 218).",
+            "byAnswer": [
+              "Áno – pri hladovaní ketolátky výrazne stúpajú.",
+              "Nie – pri DM pre nedostatok inzulínu stúpajú.",
+              "Nie – pri hladovaní stúpajú, neklesajú.",
+              "Áno – pri DM sa hromadia, môže vzniknúť ketoacidóza."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -588,7 +891,17 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              2,
+              3
+            ],
+            "refs": [
+              "Turecký I, s. 212–213"
+            ],
+            "confidence": "high"
+          }
         },
         "curriculum": {
           "week": 7,
@@ -607,6 +920,19 @@
             4,
             5
           ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Pečeň nemá sukcinyl-CoA-transferázu, ktorá aktivuje acetoacetát na acetoacetyl-CoA, preto ketolátky neutilizuje (Turecký I, s. 212–213).",
+            "byAnswer": [
+              "Nie – pečeň enzýmy ketogenézy má, ketolátky tvorí.",
+              "Nie – ketolátky sú rozpustné vo vode a nepotrebujú aktivovaný transport.",
+              "Áno – pečeň nemá sukcinyl-CoA-transferázu.",
+              "Áno – práve táto aktivita (acetoacetát → acetoacetyl-CoA) pečeni chýba."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -631,7 +957,16 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              2
+            ],
+            "refs": [
+              "Turecký I, s. 212"
+            ],
+            "confidence": "high"
+          }
         },
         "curriculum": {
           "week": 7,
@@ -650,6 +985,19 @@
             4,
             5
           ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Pri utilizácii sa β-hydroxybutyrát najprv oxiduje β-hydroxybutyrátdehydrogenázou na acetoacetát (NADH + H⁺) (Turecký I, s. 212).",
+            "byAnswer": [
+              "Nie – jantaryl- (sukcinyl-)CoA-transferáza pôsobí až na acetoacetát.",
+              "Nie – tioláza štiepi až acetoacetyl-CoA.",
+              "Áno – β-hydroxybutyrát sa najprv oxiduje na acetoacetát.",
+              "Nie – CoA-transferáza je druhý krok."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -675,7 +1023,17 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              0,
+              2
+            ],
+            "refs": [
+              "Turecký I, s. 213–214, 218"
+            ],
+            "confidence": "high"
+          }
         },
         "curriculum": {
           "week": 7,
@@ -694,6 +1052,19 @@
             4,
             5
           ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Ketolátky vznikajú v pečeni aj fyziologicky; pri DM sa ich tvorba zvyšuje (Turecký I, s. 213–214, 218).",
+            "byAnswer": [
+              "Áno – tvoria sa aj fyziologicky (napr. po fyzickej práci, v postabsorpčnom stave).",
+              "Nie – nielen pri hladovaní, aj po práci, po tučnom jedle a pod.",
+              "Áno – pri nedostatku inzulínu sa ketogenéza zvyšuje.",
+              "Nie – tvorba je lokalizovaná v pečeni."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -718,7 +1089,16 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              1
+            ],
+            "refs": [
+              "Turecký I, s. 212"
+            ],
+            "confidence": "high"
+          }
         },
         "curriculum": {
           "week": 7,
@@ -737,6 +1117,19 @@
             4,
             5
           ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Tioláza štiepi acetoacetyl-CoA s HS-CoA na 2 molekuly acetyl-CoA (Turecký I, s. 212).",
+            "byAnswer": [
+              "Nie – produktom je acetyl-CoA, nie acetoacetát.",
+              "Áno – vznikajú 2 molekuly acetyl-CoA.",
+              "Nie – acetón vzniká spontánne z acetoacetátu.",
+              "Nie – oxalacetát nie je produktom tiolázy."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -762,7 +1155,17 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              0,
+              3
+            ],
+            "refs": [
+              "Turecký I, s. 214"
+            ],
+            "confidence": "high"
+          }
         },
         "curriculum": {
           "week": 7,
@@ -781,6 +1184,19 @@
             4,
             5
           ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Pri DM sa zvyšuje β-oxidácia VKK a acetyl-CoA sa nevyužíva na syntézu VKK ani dostatočne v Krebsovom cykle (nedostatok oxalacetátu) (Turecký I, s. 214).",
+            "byAnswer": [
+              "Áno – zvýšená oxidácia VKK vedie k hromadeniu acetyl-CoA.",
+              "Nie – hladina acetyl-CoA v pečeni stúpa.",
+              "Nie – využitie v citrátovom cykle je znížené pre nedostatok oxalacetátu.",
+              "Áno – acetyl-CoA-karboxyláza je neaktívna a chýba NADPH."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -807,7 +1223,18 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              0,
+              1,
+              2
+            ],
+            "refs": [
+              "Turecký I, s. 203–204"
+            ],
+            "confidence": "high"
+          }
         },
         "curriculum": {
           "week": 7,
@@ -820,6 +1247,19 @@
           "objectiveRefs": [
             1
           ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Acetyl-CoA vzniká z glukogénnych aminokyselín cez glukózu a z ketogénnych priamo; využíva sa v ketogenéze; jeho oxidácia v Krebsovom cykle dáva 10 ATP (Turecký I, s. 203–204).",
+            "byAnswer": [
+              "Áno – glukogénne aminokyseliny cez medzitvorbu glukózy (pyruvátu).",
+              "Áno – je substrátom ketogenézy v pečeni.",
+              "Áno – ketogénne aminokyseliny sa priamo metabolizujú na acetyl-CoA.",
+              "Nie – oxidáciou 1 acetyl-CoA vzniká cez dýchací reťazec 10 ATP."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -845,7 +1285,17 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              2,
+              3
+            ],
+            "refs": [
+              "Turecký I, s. 211–212"
+            ],
+            "confidence": "high"
+          }
         },
         "curriculum": {
           "week": 7,
@@ -864,6 +1314,19 @@
             4,
             5
           ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "β-hydroxybutyrátdehydrogenáza s NAD⁺/NADH redukuje v pečeni acetoacetát na β-hydroxybutyrát a v periférnych tkanivách ho spätne oxiduje (Turecký I, s. 211–212).",
+            "byAnswer": [
+              "Nie – koenzýmom je NAD⁺/NADH + H⁺, nie FAD.",
+              "Nie – premena acetoacetátu na β-hydroxybutyrát je redukcia, nie oxidácia.",
+              "Áno – redukuje acetoacetát na β-hydroxybutyrát.",
+              "Áno – pri ketolýze oxiduje β-hydroxybutyrát na acetoacetát."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -891,7 +1354,19 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "refs": [
+              "Turecký I, s. 204–205"
+            ],
+            "confidence": "high"
+          }
         },
         "curriculum": {
           "week": 7,
@@ -904,6 +1379,19 @@
           "objectiveRefs": [
             1
           ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Acetyl-CoA reaguje s oxalacetátom v Krebsovom cykle, je substrátom HMG-CoA a cholesterolu a transacylačných reakcií, napr. syntézy acetylcholínu (Turecký I, s. 204–205).",
+            "byAnswer": [
+              "Áno – kondenzuje s oxalacetátom, ktorý vzniká oxidáciou malátu.",
+              "Áno – HMG-CoA je medziproduktom syntézy kyseliny mevalónovej.",
+              "Áno – acetylcholín vzniká transacylačnou reakciou (cholínacetyltransferáza).",
+              "Áno – cholesterol sa syntetizuje z acetyl-CoA."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -928,7 +1416,16 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              3
+            ],
+            "refs": [
+              "Turecký I, s. 165, 213–214"
+            ],
+            "confidence": "high"
+          }
         },
         "curriculum": {
           "week": 7,
@@ -947,6 +1444,19 @@
             4,
             5
           ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Ketogenézu podmieňuje β-oxidácia VKK po ich prenose do mitochondrií hepatocytov; HSL je aktívna fosforylovaná (Turecký I, s. 165, 213–214).",
+            "byAnswer": [
+              "Nie – β-oxidácia prebieha v mitochondriách, nie v cytosole.",
+              "Nie – pri diabete je intracelulárnej glukózy málo.",
+              "Nie – HSL sa aktivuje fosforyláciou, defosforylácia ju inaktivuje.",
+              "Áno – acetyl-CoA z β-oxidácie v mitochondriách pečene je substrátom ketogenézy."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -973,7 +1483,18 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              1,
+              2,
+              3
+            ],
+            "refs": [
+              "Turecký I, s. 211–212, 215"
+            ],
+            "confidence": "high"
+          }
         },
         "curriculum": {
           "week": 7,
@@ -992,6 +1513,19 @@
             4,
             5
           ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Acetoacetát vzniká v mitochondriách pečene z HMG-CoA (β-hydroxy-β-metylglutaryl-CoA) a extrahepatálne oxidáciou β-hydroxybutyrátu; ako kyselina prispieva k ketoacidóze (Turecký I, s. 211–212, 215).",
+            "byAnswer": [
+              "Nie – vzniká v mitochondriách z HMG-CoA (glutaryl-, nie sukcinyl-derivátu).",
+              "Áno – obsahuje karboxylovú aj oxo (karbonylovú) skupinu.",
+              "Áno – hromadenie ketokyselín vyvoláva metabolickú acidózu.",
+              "Áno – v periférnych tkanivách vzniká oxidáciou β-hydroxybutyrátu."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -1018,7 +1552,19 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              0,
+              2,
+              3
+            ],
+            "refs": [
+              "Turecký I, s. 149, 159, 209"
+            ],
+            "confidence": "medium",
+            "reviewNote": "Možnosť d: Turecký I uvádza len, že inzulín zvyšuje aktivitu ATP-citrátlyázy; mechanizmus fosforylácie je zo všeobecnej literatúry (Akt). Rovnaké hodnotenie má overená 8-možnostná otázka týždňa 8."
+          }
         },
         "curriculum": {
           "week": 7,
@@ -1031,6 +1577,19 @@
           "objectiveRefs": [
             1
           ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Acetyl-CoA v cytosole vzniká štiepením citrátu z mitochondrie ATP-citrátlyázou za spotreby ATP; inzulín jej aktivitu zvyšuje (Turecký I, s. 149, 159, 209). Poznámka: Možnosť d: Turecký I uvádza len, že inzulín zvyšuje aktivitu ATP-citrátlyázy; mechanizmus fosforylácie je zo všeobecnej literatúry (Akt). Rovnaké hodnotenie má overená 8-možnostná otázka týždňa 8.",
+            "byAnswer": [
+              "Áno – citrát v cytosole štiepi ATP-citrátlyáza.",
+              "Nie – reakcia spotrebúva ATP.",
+              "Áno – citrát vzniká citrátsyntázou v mitochondrii.",
+              "Áno – inzulín zvyšuje aktivitu ATP-citrátlyázy (podľa literatúry fosforyláciou)."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -1055,7 +1614,17 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              0
+            ],
+            "refs": [
+              "Turecký I, s. 142, 212–213"
+            ],
+            "confidence": "low",
+            "reviewNote": "Možnosť d: v overenej 8-možnostnej otázke týždňa 7 s rovnakým textom („v priebehu beta-oxidácie štiepi ketoacylCoA“) je kľúč zmenený na správnu (kľúč autorov a Codex; Turecký s. 142 – β-ketotioláza). Tu ponechaný pôvodný kľúč (nesprávna); nejednotnosť overiť u vyučujúceho."
+          }
         },
         "curriculum": {
           "week": 7,
@@ -1074,6 +1643,19 @@
             4,
             5
           ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Acetoacetyl-CoA-tioláza štiepi pri ketolýze acetoacetyl-CoA na 2 acetyl-CoA; pečeň má vysokú aktivitu tiolázy, chýba jej CoA-transferáza (Turecký I, s. 212–213). ⚠ Na overenie u vyučujúceho: Možnosť d: v overenej 8-možnostnej otázke týždňa 7 s rovnakým textom („v priebehu beta-oxidácie štiepi ketoacylCoA“) je kľúč zmenený na správnu (kľúč autorov a Codex; Turecký s. 142 – β-ketotioláza). Tu ponechaný pôvodný kľúč (nesprávna); nejednotnosť overiť u vyučujúceho.",
+            "byAnswer": [
+              "Áno – pri ketolýze štiepi acetoacetyl-CoA na 2 acetyl-CoA.",
+              "Nie – pečeň má vysokú aktivitu tiolázy; chýba jej sukcinyl-CoA-transferáza.",
+              "Nie – z acetoacetyl-CoA vzniká najprv HMG-CoA, mevalonát až HMG-CoA-reduktázou.",
+              "Nie – podľa kľúča; 3-ketoacyl-CoA v β-oxidácii štiepi β-ketotioláza (pozri poznámku)."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -1100,7 +1682,18 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              0,
+              2,
+              3
+            ],
+            "refs": [
+              "Turecký I, s. 204–205, 211"
+            ],
+            "confidence": "high"
+          }
         },
         "curriculum": {
           "week": 7,
@@ -1113,6 +1706,19 @@
           "objectiveRefs": [
             1
           ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Acetyl-CoA sa využíva na syntézu ketolátok, cholesterolu a acetylcholínu; noradrenalín vzniká z tyrozínu (Turecký I, s. 204–205, 211).",
+            "byAnswer": [
+              "Áno – ketolátky sa tvoria v mitochondriách pečene z acetyl-CoA.",
+              "Nie – noradrenalín sa syntetizuje z tyrozínu, nie z acetyl-CoA.",
+              "Áno – acetylcholín vzniká transacylačnou reakciou z acetyl-CoA.",
+              "Áno – cholesterol sa syntetizuje z acetyl-CoA."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -1137,7 +1743,16 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              3
+            ],
+            "refs": [
+              "Turecký I, s. 209, 211, 215"
+            ],
+            "confidence": "high"
+          }
         },
         "curriculum": {
           "week": 7,
@@ -1156,6 +1771,19 @@
             4,
             5
           ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Ketogenéza prebieha aj fyziologicky, cez HMG-CoA; hromadenie ketolátok spôsobuje acidózu; stimuluje ju glukagón, ktorý aktivuje aj HSL (Turecký I, s. 209, 211, 215).",
+            "byAnswer": [
+              "Nie – medziproduktom je HMG-CoA (glutaryl-, nie sukcinyl-derivát) a nie je výsledným produktom.",
+              "Nie – prebieha aj fyziologicky.",
+              "Nie – ketokyseliny môžu vyvolať metabolickú acidózu.",
+              "Áno – glukagón aktivuje HSL v adipocytoch aj ketogenézu v pečeni."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -1180,7 +1808,17 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              2
+            ],
+            "refs": [
+              "Turecký I, s. 212"
+            ],
+            "confidence": "medium",
+            "reviewNote": "Možnosť d: transferáza pri svojej reakcii sukcinyl-CoA na sukcinát skutočne mení, ale nie ako súčasť Krebsovho cyklu; ponechané podľa kľúča ako nesprávne."
+          }
         },
         "curriculum": {
           "week": 7,
@@ -1199,6 +1837,19 @@
             4,
             5
           ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Jantaryl- (sukcinyl-)CoA-transferáza aktivuje acetoacetát na acetoacetyl-CoA v extrahepatálnych tkanivách; v pečeni chýba (Turecký I, s. 212). Poznámka: Možnosť d: transferáza pri svojej reakcii sukcinyl-CoA na sukcinát skutočne mení, ale nie ako súčasť Krebsovho cyklu; ponechané podľa kľúča ako nesprávne.",
+            "byAnswer": [
+              "Nie – sukcinyl-CoA z metylmalonyl-CoA tvorí metylmalonyl-CoA-mutáza.",
+              "Nie – pečeň tento enzým nemá; patrí ketolýze.",
+              "Áno – katalyzuje premenu acetoacetátu na acetoacetyl-CoA extrahepatálne.",
+              "Nie – v Krebsovom cykle mení sukcinyl-CoA na sukcinát sukcinyl-CoA-syntetáza (tiokináza)."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -1224,7 +1875,18 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              0,
+              3
+            ],
+            "refs": [
+              "Turecký I, s. 149, 159"
+            ],
+            "confidence": "medium",
+            "reviewNote": "Možnosť d: mechanizmus (fosforylácia) učebnica neopisuje, len zvýšenie aktivity inzulínom; zo všeobecnej literatúry."
+          }
         },
         "curriculum": {
           "week": 7,
@@ -1237,6 +1899,19 @@
           "objectiveRefs": [
             1
           ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Acetyl-CoA pre syntézu VKK vzniká v cytosole z mitochondriového citrátu účinkom ATP-citrátlyázy, ktorej aktivitu inzulín zvyšuje (Turecký I, s. 149, 159). Poznámka: Možnosť d: mechanizmus (fosforylácia) učebnica neopisuje, len zvýšenie aktivity inzulínom; zo všeobecnej literatúry.",
+            "byAnswer": [
+              "Áno – citrát štiepi ATP-citrátlyáza.",
+              "Nie – acetyl-CoA-karboxyláza acetyl-CoA spotrebúva (tvorí malonyl-CoA).",
+              "Nie – citrát vzniká v mitochondriách, do cytosolu sa len prenáša.",
+              "Áno – inzulín zvyšuje aktivitu ATP-citrátlyázy (podľa literatúry fosforyláciou)."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -1249,8 +1924,7 @@
         ],
         "correct": [
           0,
-          1,
-          3
+          1
         ],
         "source": {
           "file": "Biochémia 1 otázky.pdf",
@@ -1263,7 +1937,18 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              0,
+              1,
+              3
+            ],
+            "refs": [
+              "Turecký I, s. 210, 214"
+            ],
+            "confidence": "high"
+          }
         },
         "curriculum": {
           "week": 7,
@@ -1282,6 +1967,19 @@
             4,
             5
           ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Malonyl-CoA vzniká karboxyláciou acetyl-CoA a inhibuje karnitín-acyltransferázu I; pri nedostatku inzulínu ho je málo, VKK vstupujú do mitochondrií a stúpa ketogenéza – má teda v regulácii ketogenézy kľúčový význam (Turecký I, s. 210, 214).",
+            "byAnswer": [
+              "Áno – vzniká z acetyl-CoA acetyl-CoA-karboxylázou.",
+              "Áno – inhibuje karnitín-acyltransferázu I.",
+              "Nie – pri hladovaní je malonyl-CoA málo; ketogenézu umožňuje jeho pokles, nie on sám.",
+              "Nie – cez inhibíciu karnitín-acyltransferázy I je dôležitým regulátorom ketogenézy."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -1306,7 +2004,17 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              2
+            ],
+            "refs": [
+              "Turecký I, s. 149"
+            ],
+            "confidence": "low",
+            "reviewNote": "Možnosť b: „hydroxybutántriová kyselina“ nie je správny názov citrátu; môže ísť o tlačovú chybu za citrát (potom by bola správna). Možnosť d: charakter transportu citrátu učebnica neuvádza (všeobecná znalosť). Rovnaké hodnotenie v overenej 8-možnostnej otázke týždňa 8."
+          }
         },
         "curriculum": {
           "week": 7,
@@ -1319,6 +2027,19 @@
           "objectiveRefs": [
             1
           ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Acetyl-CoA pre syntézu VKK vzniká v cytosole z citrátu, ktorý v mitochondriách tvorí citrátsyntáza (Turecký I, s. 149). ⚠ Na overenie u vyučujúceho: Možnosť b: „hydroxybutántriová kyselina“ nie je správny názov citrátu; môže ísť o tlačovú chybu za citrát (potom by bola správna). Možnosť d: charakter transportu citrátu učebnica neuvádza (všeobecná znalosť). Rovnaké hodnotenie v overenej 8-možnostnej otázke týždňa 8.",
+            "byAnswer": [
+              "Nie – acylkarnitín prenáša acyly do mitochondrie.",
+              "Nie – podľa kľúča; citrát je 2-hydroxypropán-1,2,3-trikarboxylová kyselina (pozri poznámku).",
+              "Áno – citrát vzniká citrátsyntázou v mitochondriách.",
+              "Nie – citrát sa prenáša výmenným prenášačom (antiport), nie aktívnym transportom."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -1343,7 +2064,17 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              0
+            ],
+            "refs": [
+              "Turecký I, s. 150, 212–213"
+            ],
+            "confidence": "medium",
+            "reviewNote": "Možnosť b je nejednoznačná (tioláza sa podieľa na syntéze cholesterolu, ale acetyl-CoA netvorí); rovnako hodnotená v overenej 8-možnostnej otázke."
+          }
         },
         "curriculum": {
           "week": 7,
@@ -1362,6 +2093,19 @@
             4,
             5
           ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Acetoacetyl-CoA-tioláza štiepi pri ketolýze acetoacetyl-CoA na 2 acetyl-CoA (Turecký I, s. 212–213). Poznámka: Možnosť b je nejednoznačná (tioláza sa podieľa na syntéze cholesterolu, ale acetyl-CoA netvorí); rovnako hodnotená v overenej 8-možnostnej otázke.",
+            "byAnswer": [
+              "Áno – pri ketolýze štiepi acetoacetyl-CoA na 2 acetyl-CoA.",
+              "Nie – pri syntéze cholesterolu tioláza acetyl-CoA spotrebúva (kondenzuje 2 acetyl-CoA), netvorí ho.",
+              "Nie – pečeň má vysokú aktivitu tiolázy; chýba jej sukcinyl-CoA-transferáza.",
+              "Nie – prenos VKK do mitochondrie zabezpečuje karnitínový systém."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -1387,7 +2131,17 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              0,
+              3
+            ],
+            "refs": [
+              "Turecký I, s. 211"
+            ],
+            "confidence": "high"
+          }
         },
         "curriculum": {
           "week": 7,
@@ -1406,6 +2160,19 @@
             4,
             5
           ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "β-hydroxybutyrátdehydrogenáza je oxidoreduktáza s NAD⁺/NADH, ktorá redukuje acetoacetát vzniknutý z HMG-CoA po odštiepení acetyl-CoA (Turecký I, s. 211).",
+            "byAnswer": [
+              "Áno – HMG-CoA-lyáza z HMG-CoA uvoľní acetyl-CoA a acetoacetát, ktorý tento enzým redukuje.",
+              "Nie – izoaloxazínovú štruktúru má FAD/FMN; koenzýmom je NAD⁺.",
+              "Nie – LD 1,2 sú izoenzýmy laktátdehydrogenázy.",
+              "Áno – dehydrogenázy sú oxidoreduktázy."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -1431,7 +2198,17 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              2,
+              3
+            ],
+            "refs": [
+              "Turecký I, s. 159, 214"
+            ],
+            "confidence": "high"
+          }
         },
         "curriculum": {
           "week": 7,
@@ -1450,6 +2227,19 @@
             4,
             5
           ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Pri ketogenéze je glukagón zvýšený, acetyl-CoA-karboxyláza je fosforylovaná (neaktívna), malonyl-CoA klesá a karnitín-acyltransferáza I je aktívna; v tukovom tkanive sa zvýšene štiepia TAG (Turecký I, s. 159, 214).",
+            "byAnswer": [
+              "Nie – lipolýzu aktivuje zvýšená hladina glukagónu.",
+              "Nie – znížený malonyl-CoA karnitín-acyltransferázu neinhibuje, ale uvoľní.",
+              "Áno – glukagón cez PKA fosforyluje acetyl-CoA-karboxylázu na neaktívnu formu.",
+              "Áno – HSL v tukovom tkanive zvýšene štiepi TAG."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -1474,7 +2264,16 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              1
+            ],
+            "refs": [
+              "Turecký I, s. 149, 159"
+            ],
+            "confidence": "high"
+          }
         },
         "curriculum": {
           "week": 7,
@@ -1487,6 +2286,19 @@
           "objectiveRefs": [
             1
           ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Citrátsyntáza (mitochondria) a ATP-citrátlyáza (cytosol) spolu prenášajú acetylové zvyšky z mitochondrie do cytosolu (Turecký I, s. 149).",
+            "byAnswer": [
+              "Nie – oxidácie VKK sa nezúčastňujú.",
+              "Áno – spolu zabezpečujú prenos acetyl-CoA vo forme citrátu.",
+              "Nie – inzulín aktivuje ATP-citrátlyázu, citrátsyntázu nie.",
+              "Nie – ATP neinhibuje ATP-citrátlyázu (je jej substrátom)."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -1498,8 +2310,7 @@
           "prebieha najmä pri noninzulíndependentnom diabete"
         ],
         "correct": [
-          1,
-          3
+          1
         ],
         "source": {
           "file": "Biochémia 1 otázky.pdf",
@@ -1512,7 +2323,19 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              1,
+              3
+            ],
+            "refs": [
+              "Turecký I, s. 209, 212, 214–215",
+              "Ďurfinová I, s. 59"
+            ],
+            "confidence": "medium",
+            "reviewNote": "Možnosť d (NIDDM): Turecký (s. 214) uvádza ako príčinu aj zníženú citlivosť na inzulín pri DM 2. typu, ale „najmä“ pri NIDDM nepíše; Ďurfinová (s. 59) spája ketonúriu pri DM s nedostatkom inzulínu. Zmena zosúladí kľúč s overenou 8-možnostnou otázkou týždňa 7 (rovnaký text, „najmä pri NIDDM“ = nesprávne); overiť u vyučujúceho."
+          }
         },
         "curriculum": {
           "week": 7,
@@ -1531,6 +2354,19 @@
             4,
             5
           ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Ketogenézu stimuluje glukagón (aktivuje aj HSL); hromadenie ketolátok vedie k acidóze; ketoacidóza je typická pre nedostatok inzulínu (DM 1. typu, inzulíndependentný) (Turecký I, s. 209, 214–215; Ďurfinová I, s. 59). Poznámka: Možnosť d (NIDDM): Turecký (s. 214) uvádza ako príčinu aj zníženú citlivosť na inzulín pri DM 2. typu, ale „najmä“ pri NIDDM nepíše; Ďurfinová (s. 59) spája ketonúriu pri DM s nedostatkom inzulínu. Zmena zosúladí kľúč s overenou 8-možnostnou otázkou týždňa 7 (rovnaký text, „najmä pri NIDDM“ = nesprávne); overiť u vyučujúceho.",
+            "byAnswer": [
+              "Nie – nahromadené ketokyseliny vyvolávajú metabolickú acidózu.",
+              "Áno – glukagón aktivuje HSL v adipocytoch aj ketogenézu v pečeni.",
+              "Nie – sukcinyl-CoA-transferáza patrí ketolýze, pečeň ju nemá.",
+              "Nie – výrazná ketogenéza je typická najmä pre inzulíndependentný diabetes (1. typu) a hladovanie."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -1557,7 +2393,18 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              0,
+              1,
+              2
+            ],
+            "refs": [
+              "Turecký I, s. 211–212"
+            ],
+            "confidence": "high"
+          }
         },
         "curriculum": {
           "week": 7,
@@ -1576,6 +2423,19 @@
             4,
             5
           ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Acetoacetyl-CoA vzniká v ketolýze z acetoacetátu sukcinyl-CoA-transferázou a štiepi sa tiolázou na 2 acetyl-CoA; v ketogenéze sa mení na HMG-CoA (Turecký I, s. 211–212).",
+            "byAnswer": [
+              "Áno – sukcinyl-CoA-transferáza prenáša CoA zo sukcinyl-CoA na acetoacetát.",
+              "Áno – HMG-CoA-syntáza ho s acetyl-CoA mení na HMG-CoA.",
+              "Áno – tioláza ho tioklasticky štiepi na 2 acetyl-CoA.",
+              "Nie – v ketogenéze vzniká kondenzáciou 2 acetyl-CoA tiolázou; transferáza patrí ketolýze."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -1600,7 +2460,17 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              1
+            ],
+            "refs": [
+              "Turecký I, s. 211–212",
+              "Ďurfinová I, s. 59"
+            ],
+            "confidence": "high"
+          }
         },
         "curriculum": {
           "week": 7,
@@ -1619,6 +2489,19 @@
             4,
             5
           ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "β-hydroxybutyrát vzniká aj sa oxiduje v mitochondriách; jeho oxidácia na acetoacetát dáva NADH + H⁺; nitroprusidový test ho nedokazuje (Turecký I, s. 211–212; Ďurfinová I, s. 59).",
+            "byAnswer": [
+              "Nie – degradáciou pyrimidínov vzniká β-alanín a β-aminoizomaslová kyselina.",
+              "Áno – ketogenéza aj ketolýza prebiehajú v mitochondriách.",
+              "Nie – oxidáciou vzniká NADH + H⁺, z ktorého sa získa ATP.",
+              "Nie – nitroprusidová reakcia dokazuje acetón a acetoacetát, β-hydroxybutyrát nie."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -1644,7 +2527,18 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              2,
+              3
+            ],
+            "refs": [
+              "Turecký I, s. 211"
+            ],
+            "confidence": "high",
+            "crossCheck": "Kľúč zo zozbieraných Moodle testov sa líši pri možnostiach a, d."
+          }
         },
         "curriculum": {
           "week": 7,
@@ -1663,6 +2557,19 @@
             4,
             5
           ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "β-hydroxybutyrátdehydrogenáza s koenzýmom NAD⁺/NADH redukuje acetoacetát na β-hydroxybutyrát; acetón vzniká neenzýmovo (Turecký I, s. 211). Kľúč zo zozbieraných Moodle testov sa líši pri možnostiach a, d.",
+            "byAnswer": [
+              "Nie – acetón vzniká spontánnou dekarboxyláciou acetoacetátu.",
+              "Nie – vznik β-hydroxybutyrátu z acetoacetátu je redukcia.",
+              "Áno – katalyzuje redukciu acetoacetátu na β-hydroxybutyrát.",
+              "Áno – koenzýmom je NAD⁺/NADH + H⁺."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -1687,7 +2594,16 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              0
+            ],
+            "refs": [
+              "Turecký I, s. 142, 203–204"
+            ],
+            "confidence": "high"
+          }
         },
         "curriculum": {
           "week": 7,
@@ -1700,6 +2616,19 @@
           "objectiveRefs": [
             1
           ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Acetyl-CoA vzniká aj z ketogénnych aminokyselín; β-oxidácia prebieha v mitochondriách; oxidácia 1 acetyl-CoA dáva 10 ATP (staršie 12) (Turecký I, s. 142, 203–204).",
+            "byAnswer": [
+              "Áno – ketogénne aminokyseliny sa metabolizujú priamo na acetyl-CoA.",
+              "Nie – β-oxidácia prebieha v mitochondriách.",
+              "Nie – 1 acetyl-CoA dáva 10 ATP (podľa staršej konvencie 12), nie 24.",
+              "Nie – vo forme acylkarnitínu sa do mitochondrie prenášajú acyly VKK, nie acetyl-CoA."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -1711,8 +2640,7 @@
           "prebieha najmä pri noninzulíndependentnom diabete"
         ],
         "correct": [
-          1,
-          3
+          1
         ],
         "source": {
           "file": "Biochémia 1 otázky.pdf",
@@ -1725,7 +2653,19 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              1,
+              3
+            ],
+            "refs": [
+              "Turecký I, s. 209, 212, 214–215",
+              "Ďurfinová I, s. 59"
+            ],
+            "confidence": "medium",
+            "reviewNote": "Duplikát otázky i=35. Možnosť d (NIDDM): Turecký (s. 214) uvádza ako príčinu aj zníženú citlivosť na inzulín pri DM 2. typu, ale „najmä“ pri NIDDM nepíše; Ďurfinová (s. 59) spája ketonúriu pri DM s nedostatkom inzulínu. Zmena zosúladí kľúč s overenou 8-možnostnou otázkou týždňa 7; overiť u vyučujúceho."
+          }
         },
         "curriculum": {
           "week": 7,
@@ -1744,6 +2684,19 @@
             4,
             5
           ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Ketogenézu stimuluje glukagón (aktivuje aj HSL); hromadenie ketolátok vedie k acidóze; ketoacidóza je typická pre nedostatok inzulínu (DM 1. typu, inzulíndependentný) (Turecký I, s. 209, 214–215; Ďurfinová I, s. 59). Poznámka: Duplikát otázky i=35. Možnosť d (NIDDM): Turecký (s. 214) uvádza ako príčinu aj zníženú citlivosť na inzulín pri DM 2. typu, ale „najmä“ pri NIDDM nepíše; Ďurfinová (s. 59) spája ketonúriu pri DM s nedostatkom inzulínu. Zmena zosúladí kľúč s overenou 8-možnostnou otázkou týždňa 7; overiť u vyučujúceho.",
+            "byAnswer": [
+              "Nie – nahromadené ketokyseliny vyvolávajú metabolickú acidózu.",
+              "Áno – glukagón aktivuje HSL v adipocytoch aj ketogenézu v pečeni.",
+              "Nie – sukcinyl-CoA-transferáza patrí ketolýze, pečeň ju nemá.",
+              "Nie – výrazná ketogenéza je typická najmä pre inzulíndependentný diabetes (1. typu) a hladovanie."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -1770,7 +2723,19 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              0,
+              1,
+              2
+            ],
+            "refs": [
+              "Turecký I, s. 211–212"
+            ],
+            "confidence": "high",
+            "reviewNote": "Duplikát otázky i=36."
+          }
         },
         "curriculum": {
           "week": 7,
@@ -1784,6 +2749,19 @@
             3,
             4
           ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Acetoacetyl-CoA vzniká v ketolýze z acetoacetátu sukcinyl-CoA-transferázou a štiepi sa tiolázou na 2 acetyl-CoA; v ketogenéze sa mení na HMG-CoA (Turecký I, s. 211–212).",
+            "byAnswer": [
+              "Áno – sukcinyl-CoA-transferáza prenáša CoA zo sukcinyl-CoA na acetoacetát.",
+              "Áno – HMG-CoA-syntáza ho s acetyl-CoA mení na HMG-CoA.",
+              "Áno – tioláza ho tioklasticky štiepi na 2 acetyl-CoA.",
+              "Nie – v ketogenéze vzniká kondenzáciou 2 acetyl-CoA tiolázou; transferáza patrí ketolýze."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -1808,7 +2786,18 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              1
+            ],
+            "refs": [
+              "Turecký I, s. 211–212",
+              "Ďurfinová I, s. 59"
+            ],
+            "confidence": "high",
+            "reviewNote": "Duplikát otázky i=37."
+          }
         },
         "curriculum": {
           "week": 7,
@@ -1827,6 +2816,19 @@
             4,
             5
           ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "β-hydroxybutyrát vzniká aj sa oxiduje v mitochondriách; jeho oxidácia na acetoacetát dáva NADH + H⁺; nitroprusidový test ho nedokazuje (Turecký I, s. 211–212; Ďurfinová I, s. 59).",
+            "byAnswer": [
+              "Nie – degradáciou pyrimidínov vzniká β-alanín a β-aminoizomaslová kyselina.",
+              "Áno – ketogenéza aj ketolýza prebiehajú v mitochondriách.",
+              "Nie – oxidáciou vzniká NADH + H⁺, z ktorého sa získa ATP.",
+              "Nie – nitroprusidová reakcia dokazuje acetón a acetoacetát, β-hydroxybutyrát nie."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -1839,7 +2841,8 @@
         ],
         "correct": [
           0,
-          1
+          1,
+          2
         ],
         "source": {
           "file": "Biochémia 1 otázky.pdf",
@@ -1852,7 +2855,20 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              0,
+              1
+            ],
+            "refs": [
+              "Turecký I, s. 214",
+              "Ďurfinová I, s. 58"
+            ],
+            "confidence": "medium",
+            "reviewNote": "Možnosť c: Turecký (s. 214) aj Ďurfinová (s. 58, obr. 8.3) výslovne uvádzajú, že oxalacetát je v pečeni a obličkách odčerpávaný do glukoneogenézy, čo znižuje využitie acetyl-CoA; pôvodný kľúč ju mal ako nesprávnu. Overiť u vyučujúceho.",
+            "crossCheck": "Kľúč v balíku kartičiek Anki sa líši pri možnosti c."
+          }
         },
         "curriculum": {
           "week": 7,
@@ -1866,8 +2882,22 @@
             3,
             4
           ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Pri diabete chýba inzulín a acetyl-CoA sa nevyužíva pre nedostatok oxalacetátu, ktorý je v pečeni a obličkách odčerpávaný do glukoneogenézy (Turecký I, s. 214; Ďurfinová I, s. 58). Poznámka: Možnosť c: Turecký (s. 214) aj Ďurfinová (s. 58, obr. 8.3) výslovne uvádzajú, že oxalacetát je v pečeni a obličkách odčerpávaný do glukoneogenézy, čo znižuje využitie acetyl-CoA; pôvodný kľúč ju mal ako nesprávnu. Overiť u vyučujúceho. Kľúč v balíku kartičiek Anki sa líši pri možnosti c.",
+            "byAnswer": [
+              "Áno – nedostatok inzulínu inaktivuje syntézu VKK a znižuje utilizáciu glukózy.",
+              "Áno – bez oxalacetátu sa acetyl-CoA nemôže zapojiť do Krebsovho cyklu.",
+              "Áno – zvýšená glukoneogenéza odčerpáva oxalacetát, čím obmedzuje využitie acetyl-CoA v Krebsovom cykle.",
+              "Nie – pri diabete je glukagón relatívne zvýšený."
+            ],
+            "sources": []
+          }
         }
       }
-    ]
+    ],
+    "studyMaterial": "biochemia-w07-citanie.html"
   }
 ]

@@ -32,7 +32,16 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              2
+            ],
+            "refs": [
+              "Turecký I, s. 160, 205, 216"
+            ],
+            "confidence": "high"
+          }
         },
         "curriculum": {
           "week": 8,
@@ -46,6 +55,19 @@
             1,
             2
           ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Organizmus má oveľa väčšie zásoby energie vo forme tukov (TAG v tukovom tkanive) ako vo forme glukózy a glykogénu (Turecký I, s. 160, 205).",
+            "byAnswer": [
+              "Nie – voľnej glukózy je v organizme len málo.",
+              "Nie – zásoby glykogénu vystačia asi na 15–20 hodín hladovania.",
+              "Áno – TAG sú kvantitatívne najvýznamnejšou zásobnou látkou.",
+              "Nie – bielkoviny nie sú zásobnou formou energie; ich odbúravanie ohrozuje funkcie buniek."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -72,7 +94,18 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              1,
+              2,
+              3
+            ],
+            "refs": [
+              "Turecký I, s. 165–166, 202"
+            ],
+            "confidence": "high"
+          }
         },
         "curriculum": {
           "week": 8,
@@ -89,6 +122,19 @@
             2,
             4
           ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Lipolýzu v tukovom tkanive aktivujú pri hladovaní a strese glukagón a adrenalín (fosforylácia HSL cez cAMP/PKA); inzulín ju inhibuje defosforyláciou HSL. Produktom je glycerol, nie glycerolfosfát (Turecký I, s. 165–166).",
+            "byAnswer": [
+              "Nie – lipolýzou vzniká voľný glycerol, nie glycerolfosfát.",
+              "Áno – pri hladovaní sa lipolýza v tukovom tkanive aktivuje.",
+              "Áno – adrenalín cez cAMP a PKA fosforyluje HSL na aktívnu formu.",
+              "Áno – inzulín aktivuje fosfodiesterázu a proteínfosfatázu, HSL sa defosforyluje a inaktivuje."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -113,7 +159,16 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              2
+            ],
+            "refs": [
+              "Turecký I, s. 165–166, 202"
+            ],
+            "confidence": "high"
+          }
         },
         "curriculum": {
           "week": 8,
@@ -130,6 +185,19 @@
             2,
             4
           ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "HSL hydrolyticky štiepi zásobné TAG v adipocytoch; glukagón ju cez cAMP/PKA fosforyluje na aktívnu formu, preto je pri hladovaní aktívna (Turecký I, s. 165–166, 202).",
+            "byAnswer": [
+              "Nie – štiepenie je hydrolytické, nie fosforolytické.",
+              "Nie – TAG z potravy štiepi pankreatická lipáza.",
+              "Áno – glukagón ju aktivuje fosforyláciou.",
+              "Nie – pri hladovaní je HSL aktivovaná (fosforylovaná)."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -156,7 +224,19 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              0,
+              1,
+              3
+            ],
+            "refs": [
+              "Turecký I, s. 160–162, 201"
+            ],
+            "confidence": "medium",
+            "reviewNote": "Možnosť c: v enterocytoch (monoacylglycerolová cesta) je 2-monoacylglycerol východiskovým substrátom resyntézy TAG; ak autor myslel aj túto cestu, formulácia je nejednoznačná. Ponechané podľa kľúča."
+          }
         },
         "curriculum": {
           "week": 8,
@@ -170,6 +250,19 @@
             1,
             2
           ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Pri syntéze TAG glycerolovou cestou sa acyly z acyl-CoA viažu na glycerol-3-fosfát, fosfatidát fosfohydroláza tvorí diacylglycerol; glycerol-3-fosfát v pečeni vzniká aj z voľného glycerolu (glycerolkináza), v tukovom tkanive z dihydroxyacetónfosfátu (Turecký I, s. 160–162, 201). Poznámka: Možnosť c: v enterocytoch (monoacylglycerolová cesta) je 2-monoacylglycerol východiskovým substrátom resyntézy TAG; ak autor myslel aj túto cestu, formulácia je nejednoznačná. Ponechané podľa kľúča.",
+            "byAnswer": [
+              "Áno – VKK sa využívajú ako acyl-CoA.",
+              "Áno – fosfatidát fosfohydroláza (fosfatáza) odštiepi fosfát z kyseliny fosfatidovej.",
+              "Nie – medziproduktmi sú lyzofosfatid, kyselina fosfatidová a 1,2-diacylglycerol; 2-monoacylglycerol je produkt trávenia.",
+              "Áno – pečeň má glycerolkinázu, tukové tkanivo len redukciu dihydroxyacetónfosfátu."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -195,7 +288,18 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              1,
+              2
+            ],
+            "refs": [
+              "Turecký I, s. 160, 162"
+            ],
+            "confidence": "low",
+            "reviewNote": "Možnosť d: Turecký (s. 162) píše, že s výnimkou erytrocytov sú všetky bunky schopné vytvoriť si určitú zásobu TAG, teda aj enterocyty; ich hlavnou úlohou je však resyntéza a export v chylomikrónoch. Formulácia nejednoznačná, ponechaný pôvodný kľúč."
+          }
         },
         "curriculum": {
           "week": 8,
@@ -209,6 +313,19 @@
             1,
             2
           ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Adipocyty sú špecializované na syntézu a skladovanie TAG; pečeň TAG syntetizuje a čiastočne ukladá; učebnica uvádza, že okrem erytrocytov si určitú zásobu TAG vytvoria všetky bunky (Turecký I, s. 160, 162). ⚠ Na overenie u vyučujúceho: Možnosť d: Turecký (s. 162) píše, že s výnimkou erytrocytov sú všetky bunky schopné vytvoriť si určitú zásobu TAG, teda aj enterocyty; ich hlavnou úlohou je však resyntéza a export v chylomikrónoch. Formulácia nejednoznačná, ponechaný pôvodný kľúč.",
+            "byAnswer": [
+              "Nie – erytrocyty si zásobu TAG nevytvoria.",
+              "Áno – hepatocyty syntetizujú TAG (VLDL) a ukladajú ich.",
+              "Áno – adipocyty sú bunky špecializované na syntézu a skladovanie TAG.",
+              "Nie – podľa kľúča; enterocyty TAG resyntetizujú, ale vylučujú v chylomikrónoch, neskladujú."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -233,7 +350,17 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              3
+            ],
+            "refs": [
+              "Turecký I, s. 164–165, 195–196"
+            ],
+            "confidence": "high",
+            "crossCheck": "Kľúč zo zozbieraných Moodle testov sa líši pri možnostiach a, b, c."
+          }
         },
         "curriculum": {
           "week": 8,
@@ -248,6 +375,19 @@
           "objectiveRefs": [
             3
           ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Lipoproteínová lipáza na endoteli kapilár štiepi TAG lipoproteínov; jej esenciálnym kofaktorom je apoproteín C-II; nie je regulovaná fosforyláciou ako HSL (Turecký I, s. 164, 196). Kľúč zo zozbieraných Moodle testov sa líši pri možnostiach a, b, c.",
+            "byAnswer": [
+              "Nie – intracelulárnu lipolýzu v adipocytoch zabezpečujú ATGL, HSL a MAG-lipáza.",
+              "Nie – fosforyláciou/defosforyláciou sa reguluje HSL, nie LPL.",
+              "Nie – štiepi TAG v lipoproteínoch, nie v glykoproteínoch.",
+              "Áno – apoproteín C-II je jej esenciálny aktivátor."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -274,7 +414,18 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              0,
+              1,
+              3
+            ],
+            "refs": [
+              "Turecký I, s. 196"
+            ],
+            "confidence": "high"
+          }
         },
         "curriculum": {
           "week": 8,
@@ -289,6 +440,19 @@
           "objectiveRefs": [
             3
           ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Chylomikróny vznikajú v enterocytoch, obsahujú apoB-48, vylučujú sa do lymfy a LPL z nich štiepi TAG, čím vznikajú remnanty (Turecký I, s. 196).",
+            "byAnswer": [
+              "Áno – z enterocytov sa vylučujú do lymfy.",
+              "Áno – hlavným apoproteínom je apoB-48.",
+              "Nie – štiepi ich lipoproteínová lipáza, HSL je v adipocytoch.",
+              "Áno – po hydrolýze TAG zostávajú povrchové a jadrové remnanty."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -314,7 +478,17 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              1,
+              3
+            ],
+            "refs": [
+              "Turecký I, s. 160, 166, 195"
+            ],
+            "confidence": "high"
+          }
         },
         "curriculum": {
           "week": 8,
@@ -328,6 +502,19 @@
             1,
             2
           ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "TAG nemajú polárnu skupinu (neutrálne tuky), syntetizujú sa v adipocytoch, pečeni a čreve; exogénne sa transportujú v chylomikrónoch; lipolýzu inzulín inhibuje (Turecký I, s. 160, 166, 195).",
+            "byAnswer": [
+              "Nie – nemajú polárnu funkčnú skupinu, preto „neutrálne tuky“.",
+              "Áno – syntetizujú sa v adipocytoch, hepatocytoch aj enterocytoch.",
+              "Nie – inzulín lipolýzu inhibuje.",
+              "Áno – exogénne TAG transportujú chylomikróny."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -353,7 +540,18 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              1,
+              3
+            ],
+            "refs": [
+              "Turecký I, s. 165–166, 202"
+            ],
+            "confidence": "high",
+            "reviewNote": "Možnosť a: HSL sa vyskytuje aj v iných tkanivách; učebnica ju opisuje v tukovom tkanive, ponechané podľa kľúča."
+          }
         },
         "curriculum": {
           "week": 8,
@@ -370,6 +568,19 @@
             2,
             4
           ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "HSL v adipocytoch hydrolyzuje zásobné (endogénne) TAG; aktívna je fosforylovaná forma; inzulín ju inhibuje (Turecký I, s. 165–166, 202).",
+            "byAnswer": [
+              "Nie – HSL zabezpečuje lipolýzu v tukovom tkanive; pečeň má hepatálnu lipázu.",
+              "Áno – hydrolyzuje zásobné TAG v adipocytoch.",
+              "Nie – inzulín ju inaktivuje defosforyláciou.",
+              "Áno – fosforylovaná forma je aktívna."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -394,7 +605,16 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              2
+            ],
+            "refs": [
+              "Turecký I, s. 164, 195"
+            ],
+            "confidence": "high"
+          }
         },
         "curriculum": {
           "week": 8,
@@ -409,6 +629,19 @@
           "objectiveRefs": [
             3
           ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Esenciálnym aktivátorom LPL je apoproteín C-II; apoE LPL neaktivuje (Turecký I, s. 164, 195).",
+            "byAnswer": [
+              "Nie – apoB je štruktúrny apoproteín a ligand LDL-receptora.",
+              "Nie – apoE slúži na väzbu na receptory.",
+              "Áno – apoC-II aktivuje LPL.",
+              "Nie – apoA-I aktivuje LCAT."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -433,7 +666,16 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              1
+            ],
+            "refs": [
+              "Turecký I, s. 164, 195"
+            ],
+            "confidence": "high"
+          }
         },
         "curriculum": {
           "week": 8,
@@ -448,6 +690,19 @@
           "objectiveRefs": [
             3
           ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "LPL aktivuje apoproteín C-II (Turecký I, s. 164, 195).",
+            "byAnswer": [
+              "Nie – apoA-I aktivuje LCAT.",
+              "Áno – apoC-II je esenciálny aktivátor LPL.",
+              "Nie – apoB je štruktúrny apoproteín.",
+              "Nie – apoD nie je aktivátorom LPL."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -472,7 +727,17 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              1
+            ],
+            "refs": [
+              "Turecký I, s. 161, 165, 201, 210"
+            ],
+            "confidence": "medium",
+            "reviewNote": "Možnosť d: lokalizáciu glycerolkinázy učebnica výslovne neuvádza; hodnotené zo všeobecnej znalosti."
+          }
         },
         "curriculum": {
           "week": 8,
@@ -486,6 +751,19 @@
             1,
             2
           ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Glycerolkináza fosforyluje glycerol pomocou ATP; je v pečeni, obličkách a čreve, v adipocytoch takmer chýba (Turecký I, s. 161, 165, 201). Poznámka: Možnosť d: lokalizáciu glycerolkinázy učebnica výslovne neuvádza; hodnotené zo všeobecnej znalosti.",
+            "byAnswer": [
+              "Nie – VKK aktivuje acyl-CoA-syntáza (tiokináza).",
+              "Áno – fosfát prenáša z ATP na glycerol.",
+              "Nie – v tukovom tkanive je jej aktivita veľmi nízka.",
+              "Nie – je cytosolovým enzýmom (všeobecná znalosť)."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -512,7 +790,18 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              0,
+              2,
+              3
+            ],
+            "refs": [
+              "Turecký I, s. 195–196"
+            ],
+            "confidence": "high"
+          }
         },
         "curriculum": {
           "week": 8,
@@ -527,6 +816,19 @@
           "objectiveRefs": [
             3
           ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Chylomikróny prenášajú exogénne TAG a cholesterol z potravy; LPL z nich uvoľňuje TAG a jadrové remnanty s cholesterolom vychytáva pečeň; majú najnižšiu hustotu (Turecký I, s. 195–196).",
+            "byAnswer": [
+              "Áno – remnanty s cholesterolom z potravy vychytáva pečeň cez E-receptory.",
+              "Nie – obsahujú exogénne TAG; endogénne prenášajú VLDL.",
+              "Áno – TAG z nich hydrolyzuje lipoproteínová lipáza.",
+              "Áno – flotujú pri hustote < 0,95 g/ml, najnižšej zo všetkých lipoproteínov."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -551,7 +853,16 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              2
+            ],
+            "refs": [
+              "Turecký I, s. 165–166, 202"
+            ],
+            "confidence": "high"
+          }
         },
         "curriculum": {
           "week": 8,
@@ -568,6 +879,19 @@
             2,
             4
           ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "HSL je enzým adipocytov, aktívny vo fosforylovanej forme; aktivuje ju glukagón a adrenalín; štiepi zásobné, nie exogénne TAG (Turecký I, s. 165–166, 202).",
+            "byAnswer": [
+              "Nie – HSL zabezpečuje lipolýzu v tukovom tkanive.",
+              "Nie – aktívna je fosforylovaná forma.",
+              "Áno – glukagón ju aktivuje cez cAMP a PKA.",
+              "Nie – exogénne TAG štiepi pankreatická lipáza a v krvi LPL."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -594,7 +918,19 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              1,
+              2,
+              3
+            ],
+            "refs": [
+              "Turecký I, s. 160"
+            ],
+            "confidence": "medium",
+            "reviewNote": "Možnosti b, d: učebnica (s. 160) zdôrazňuje energetickú funkciu; tepelná izolácia a mechanická ochrana sú zo všeobecnej znalosti."
+          }
         },
         "curriculum": {
           "week": 8,
@@ -608,6 +944,19 @@
             1,
             2
           ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "TAG sú najväčšou energetickou zásobou; tukové tkanivo zároveň tepelne izoluje a mechanicky chráni orgány; stavebnou zložkou membrán sú fosfolipidy a cholesterol (Turecký I, s. 160). Poznámka: Možnosti b, d: učebnica (s. 160) zdôrazňuje energetickú funkciu; tepelná izolácia a mechanická ochrana sú zo všeobecnej znalosti.",
+            "byAnswer": [
+              "Nie – membrány tvoria hlavne fosfolipidy a cholesterol, nie TAG.",
+              "Áno – podkožný tuk slúži ako tepelná izolácia.",
+              "Áno – TAG sú kvantitatívne najvýznamnejšou zásobou energie.",
+              "Áno – tukové tkanivo mechanicky chráni niektoré orgány."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -632,7 +981,16 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              3
+            ],
+            "refs": [
+              "Turecký I, s. 195, 197, 201"
+            ],
+            "confidence": "high"
+          }
         },
         "curriculum": {
           "week": 8,
@@ -646,6 +1004,19 @@
             1,
             2
           ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Endogénne TAG sa syntetizujú najmä v pečeni a transportujú vo VLDL (Turecký I, s. 195, 197, 201).",
+            "byAnswer": [
+              "Nie – tenké črevo resyntetizuje exogénne TAG (chylomikróny).",
+              "Nie – oblička nie je hlavným miestom syntézy TAG.",
+              "Nie – pankreas tvorí lipázu na trávenie TAG.",
+              "Áno – pečeň tvorí endogénne TAG a vylučuje ich vo VLDL."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -671,7 +1042,17 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              1,
+              3
+            ],
+            "refs": [
+              "Turecký I, s. 161, 165, 201"
+            ],
+            "confidence": "high"
+          }
         },
         "curriculum": {
           "week": 8,
@@ -685,6 +1066,19 @@
             1,
             2
           ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Glycerolkináza je v pečeni (a obličkách, čreve), v tukovom tkanive takmer chýba; fosforyluje glycerol pomocou ATP (Turecký I, s. 161, 165, 201).",
+            "byAnswer": [
+              "Nie – v tukovom tkanive je jej aktivita veľmi nízka.",
+              "Áno – pečeň má vysokú aktivitu glycerolkinázy.",
+              "Nie – VKK aktivuje acyl-CoA-syntáza.",
+              "Áno – ATP je donorom fosfátu."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -696,6 +1090,7 @@
           "TAG"
         ],
         "correct": [
+          0,
           3
         ],
         "source": {
@@ -709,7 +1104,16 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              3
+            ],
+            "refs": [
+              "Turecký I, s. 165"
+            ],
+            "confidence": "high"
+          }
         },
         "curriculum": {
           "week": 8,
@@ -726,6 +1130,19 @@
             2,
             4
           ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "HSL má širokú substrátovú špecificitu: okrem di- a triacylglycerolov hydrolyzuje aj monoacylglyceroly a estery cholesterolu (Turecký I, s. 165).",
+            "byAnswer": [
+              "Áno – učebnica výslovne uvádza, že HSL hydrolyzuje aj estery cholesterolu.",
+              "Nie – TAG chylomikrónov štiepi lipoproteínová lipáza.",
+              "Nie – TAG VLDL štiepi lipoproteínová lipáza.",
+              "Áno – štiepi zásobné TAG (najrýchlejšie diacylglyceroly)."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -752,7 +1169,19 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              0,
+              1,
+              2
+            ],
+            "refs": [
+              "Turecký I, s. 164, 196, 202"
+            ],
+            "confidence": "low",
+            "reviewNote": "Možnosť d: Turecký (s. 164) uvádza, že LPL sa syntetizuje predovšetkým v tukovom tkanive a svale, teda v adipocytoch sa nachádza počas syntézy; aktívna je až na endoteli. Kľúč zrejme mieri na rozdiel oproti HSL; nejednoznačné, ponechaný pôvodný kľúč."
+          }
         },
         "curriculum": {
           "week": 8,
@@ -767,6 +1196,19 @@
           "objectiveRefs": [
             3
           ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "LPL sa syntetizuje v tukovom tkanive a svale, aktívna je naviazaná na endoteli kapilár; štiepi TAG chylomikrónov a VLDL a uvoľnené VKK sa v adipocytoch reesterifikujú (Turecký I, s. 164, 196, 202). ⚠ Na overenie u vyučujúceho: Možnosť d: Turecký (s. 164) uvádza, že LPL sa syntetizuje predovšetkým v tukovom tkanive a svale, teda v adipocytoch sa nachádza počas syntézy; aktívna je až na endoteli. Kľúč zrejme mieri na rozdiel oproti HSL; nejednoznačné, ponechaný pôvodný kľúč.",
+            "byAnswer": [
+              "Áno – uvoľnené VKK sa v adipocytoch využívajú na resyntézu TAG.",
+              "Áno – aktívna je naviazaná na heparansulfát endotelových buniek kapilár.",
+              "Áno – hydrolyzuje TAG chylomikrónov (exogénne TAG).",
+              "Nie – podľa kľúča; LPL pôsobí na endoteli kapilár, nie vnútri adipocytov (tam pôsobí HSL)."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -791,7 +1233,16 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              1
+            ],
+            "refs": [
+              "Turecký I, s. 165–166, 196"
+            ],
+            "confidence": "high"
+          }
         },
         "curriculum": {
           "week": 8,
@@ -807,6 +1258,19 @@
             3,
             4
           ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "HSL štiepi zásobné TAG adipocytov, aktívna je fosforylovaná; inzulín ju inhibuje; TAG chylomikrónov štiepi LPL (Turecký I, s. 165–166).",
+            "byAnswer": [
+              "Nie – aktívna je fosforylovaná forma.",
+              "Áno – štiepi TAG v adipocytoch.",
+              "Nie – TAG chylomikrónov štiepi lipoproteínová lipáza.",
+              "Nie – inzulín HSL defosforyluje a inaktivuje."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -832,7 +1296,18 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              0,
+              1
+            ],
+            "refs": [
+              "Turecký I, s. 160, 195–196"
+            ],
+            "confidence": "high",
+            "reviewNote": "Možnosť b: mechanizmus exocytózy učebnica výslovne neuvádza (len sekréciu do lymfy); všeobecná znalosť."
+          }
         },
         "curriculum": {
           "week": 8,
@@ -848,6 +1323,19 @@
             3,
             4
           ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Chylomikróny vznikajú v enterocytoch, do lymfy sa vylučujú exocytózou, prenášajú exogénne lipidy a štiepi ich LPL (Turecký I, s. 160, 195–196).",
+            "byAnswer": [
+              "Áno – tvoria sa v enterocytoch tenkého čreva.",
+              "Áno – z enterocytov sa vylučujú do lymfy (exocytózou).",
+              "Nie – prenášajú exogénne lipidy; endogénne prenášajú VLDL.",
+              "Nie – štiepi ich lipoproteínová lipáza."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -874,7 +1362,19 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              0,
+              1,
+              3
+            ],
+            "refs": [
+              "Turecký I, s. 160, 205"
+            ],
+            "confidence": "medium",
+            "reviewNote": "Možnosť d: funkcia tepelnej izolácie je zo všeobecnej znalosti."
+          }
         },
         "curriculum": {
           "week": 8,
@@ -890,6 +1390,19 @@
             3,
             4
           ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Neutrálne tuky (TAG) sú hlavnou zásobou energie a tepelným izolátorom; membrány tvoria hlavne fosfolipidy a cholesterol (Turecký I, s. 160). Poznámka: Možnosť d: funkcia tepelnej izolácie je zo všeobecnej znalosti.",
+            "byAnswer": [
+              "Áno – TAG sú najvýznamnejšou zásobnou látkou.",
+              "Áno – ich oxidácia poskytuje veľa energie (asi 2× viac na gram ako glukóza).",
+              "Nie – membrány tvoria fosfolipidy a cholesterol, TAG nemajú polárnu skupinu.",
+              "Áno – podkožný tuk slúži ako tepelná izolácia."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -916,7 +1429,18 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              0,
+              1,
+              3
+            ],
+            "refs": [
+              "Turecký I, s. 165–166, 202"
+            ],
+            "confidence": "high"
+          }
         },
         "curriculum": {
           "week": 8,
@@ -932,6 +1456,19 @@
             3,
             4
           ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "HSL zabezpečuje lipolýzu v tukovom tkanive, aktivuje sa fosforyláciou (glukagón, adrenalín) a defosforylovaná je neaktívna; lipidy lipoproteínov štiepi LPL (Turecký I, s. 165–166, 202).",
+            "byAnswer": [
+              "Áno – je kľúčovým enzýmom lipolýzy v adipocytoch.",
+              "Áno – defosforylovaná forma je neaktívna.",
+              "Nie – lipidy lipoproteínov štiepi lipoproteínová lipáza.",
+              "Áno – glukagón ju aktivuje cez cAMP a PKA."
+            ],
+            "sources": []
+          }
         }
       },
       {
@@ -957,7 +1494,17 @@
             "b",
             "c",
             "d"
-          ]
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              2,
+              3
+            ],
+            "refs": [
+              "Turecký I, s. 165, 202"
+            ],
+            "confidence": "high"
+          }
         },
         "curriculum": {
           "week": 8,
@@ -973,8 +1520,22 @@
             3,
             4
           ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Zásobné TAG v tukovom tkanive štiepi HSL (s ATGL); pri nedostatku inzulínu ich syntéza klesá a prevažuje lipolýza (Turecký I, s. 165, 202).",
+            "byAnswer": [
+              "Nie – pankreatická lipáza štiepi TAG v lúmene čreva.",
+              "Nie – LPL štiepi TAG lipoproteínov na endoteli, nie zásobné TAG v adipocytoch.",
+              "Áno – HSL zabezpečuje lipolýzu v adipocytoch.",
+              "Áno – nedostatok inzulínu znižuje syntézu TAG v tukovom tkanive."
+            ],
+            "sources": []
+          }
         }
       }
-    ]
+    ],
+    "studyMaterial": "biochemia-w08-citanie.html"
   }
 ]
