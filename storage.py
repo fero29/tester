@@ -98,8 +98,10 @@ def validate_tests(data):
             if 'questions' in test or 'vocabulary' in test:
                 raise StoreError('Položka na čítanie nemá otázky.')
             continue
-        if 'studyMaterial' in test:
-            raise StoreError('Materiál na čítanie je samostatná položka typu reading.')
+        # Older tests may still carry studyMaterial (pre-1.19 link under a test); the list ignores it,
+        # but it must not make the whole catalogue invalid.
+        if 'studyMaterial' in test and not (isinstance(test['studyMaterial'], str) and STUDY_MATERIAL.fullmatch(test['studyMaterial'])):
+            raise StoreError('Materiál na čítanie musí byť názov HTML súboru z priečinka assets.')
         vocab = test.get('testType') == 'vocabulary'
         field = 'vocabulary' if vocab else 'questions'
         entries = test.get(field)

@@ -171,7 +171,7 @@ archive/                   historické testy sledované Gitom
 ```
 Študent napíše riešenie na papier, odkryje ukážku a sám označí, či úlohu vedel. Výsledok sa ukladá iba za prvý prechod testu; opakovanie nevedených úloh sa nezapočítava. `solutionImages` sú názvy súborov (`.jpg`/`.png`/`.svg`, bez ciest) v priečinku `testy/assets/`, ktoré aplikácia poskytuje na `/api/assets/<názov>`; SVG sa posiela so zákazom skriptov. `solutionNote` je text riešenia, zalomenia riadkov sa zachovajú (napr. „Odpoveď: …“, „Prečo: …“, zdroj). Tieto testy sa nespájajú s inými a editor ich neupravuje.
 
-Položka na čítanie je samostatný záznam v zozname: `{"title": "…", "testType": "reading", "studyMaterial": "stranka.html", "year": 2, "category": "…"}` bez otázok, kde `studyMaterial` je HTML stránka v `testy/assets/` (voliteľne s kotvou `#…`). Ťuknutím sa stránka otvorí na tej istej karte. Testy s otázkami pole `studyMaterial` nemajú. Stránku pripravuje správca mimo aplikácie.
+Položka na čítanie je samostatný záznam v zozname: `{"title": "…", "testType": "reading", "studyMaterial": "stranka.html", "year": 2, "category": "…"}` bez otázok, kde `studyMaterial` je HTML stránka v `testy/assets/` (voliteľne s kotvou `#…`). Ťuknutím sa stránka otvorí na tej istej karte. Testy s otázkami pole `studyMaterial` nepoužívajú (staršie súbory ho môžu mať, zoznam ho ignoruje). Stránku pripravuje správca mimo aplikácie.
 
 ## Použitie
 

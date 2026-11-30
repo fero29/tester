@@ -200,7 +200,7 @@ def test_selfcheck_tests_and_assets(client, tmp_path):
         upload = client.post('/api/import', headers=headers, data={'file': (io.BytesIO(json.dumps({**material, **bad}).encode()), 'm.json')})
         assert upload.status_code == 400
     on_test = {'title': 'T', 'studyMaterial': 'zadanie.html', 'questions': [{'question': 'Q', 'answers': ['a', 'b'], 'correct': 0}]}
-    assert client.post('/api/import', headers=headers, data={'file': (io.BytesIO(json.dumps(on_test).encode()), 't.json')}).status_code == 400
+    assert client.post('/api/import', headers=headers, data={'file': (io.BytesIO(json.dumps(on_test).encode()), 't.json')}).status_code == 200
     bad_image = {**good, 'questions': [{'question': 'X', 'solutionImages': ['zadanie.html']}]}
     assert client.post('/api/import', headers=headers, data={'file': (io.BytesIO(json.dumps(bad_image).encode()), 'i.json')}).status_code == 400
     upload = client.post('/api/import', headers=headers, data={'file': (io.BytesIO(json.dumps(material).encode()), 'm.json')})
