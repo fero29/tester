@@ -520,6 +520,20 @@ function displayTestList() {
 }
 
 function renderTestListItem(test, index) {
+    if (test.testType === 'reading') {
+        // Samostatná položka na čítanie: otvorí statickú stránku na tej istej karte (stránka má odkaz späť).
+        return `
+        <div class="test-item-wrapper">
+            <span class="test-checkbox-spacer" aria-hidden="true"></span>
+            <a class="test-item reading-item" href="/api/assets/${escapeHtml(test.studyMaterial)}">
+                <div class="test-main-info">
+                    <h3>📖 ${escapeHtml(test.title)}</h3>
+                    <p>${escapeHtml(test.description || '')}</p>
+                    <p><strong>Na čítanie</strong></p>
+                </div>
+            </a>
+        </div>`;
+    }
     const stats = getTestStatistics(test.title || 'Test ' + (index + 1), test.previousTitles);
     const filename = test.filename || '';
 
@@ -531,7 +545,6 @@ function renderTestListItem(test, index) {
                 <div class="test-main-info">
                     <h3>${escapeHtml(test.title || 'Test ' + (index + 1))}</h3>
                     <p>${escapeHtml(test.description || '')}</p>
-                    ${test.studyMaterial ? `<a class="study-link" href="/api/assets/${escapeHtml(test.studyMaterial)}" target="_blank" rel="noopener" onclick="event.stopPropagation()">📖 Na čítanie</a>` : ''}
                     <p><strong>${test.testType === 'vocabulary'
                         ? (test.vocabulary ? test.vocabulary.length : 0) + ' slovíčok'
                         : (test.questions ? test.questions.length : 0) + (test.testType === 'selfcheck' ? ' úloh na písanie' : ' otázok')}</strong></p>

@@ -1,14 +1,12 @@
 [
   {
     "title": "Biochémia – 06. týždeň – Skúškové otázky",
-    "description": "Otázky z fotiek skúškových testov (T-8, SK-T10) a z rekonštrukcie testu č. 11. Kľúč je overený v skriptách; značky študenta na hárku nie sú kľúč.",
     "year": 2,
     "category": "Biochémia",
-    "sortOrder": 6.35,
-    "generator": "work/biochemia-moodle/build.py",
+    "sortOrder": 6.1,
     "sectionLabel": "Týždeň",
     "section": "06. týždeň",
-    "studyMaterial": "biochemia-w06-citanie.html",
+    "description": "Otázky z fotiek skúškových testov (T-8, SK-T10) a z rekonštrukcie testu č. 11. Kľúč je overený v skriptách; značky študenta na hárku nie sú kľúč.",
     "questions": [
       {
         "id": "bioS-023-001",

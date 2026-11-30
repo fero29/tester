@@ -1,0 +1,119 @@
+[
+ {
+  "title": "Biochémia – 09. týždeň – Tvorivé úlohy",
+  "description": "Úlohy na písanie vzorcov a reakcií z kariet „Tvorivé otázky“ (otvorené otázky kontrolných testov). Napíš riešenie na papier a porovnaj ho s prekresleným riešením podľa skrípt (Turecký, Ďurfinová): odpoveď, vzorce, „Prečo“ a strana v učebnici.",
+  "testType": "selfcheck",
+  "year": 2,
+  "category": "Biochémia",
+  "sortOrder": 9.3,
+  "sectionLabel": "Týždeň",
+  "section": "09. týždeň",
+  "questions": [
+   {
+    "question": "Napíšte vzorec zložky obalu lipoproteínovej častice, ktorá obsahuje cholín.",
+    "solutionImages": [
+     "bio-nb-w09-lecitin-obal-lipoproteinu.svg"
+    ],
+    "solutionNote": "Odpoveď: Fosfatidylcholín (lecitín); cholín (červený) je viazaný esterovo na fosfát.\nPrečo: Obal lipoproteínov tvoria amfipatické fosfolipidy, voľný cholesterol a apoproteíny; fosfatidylcholín je zároveň zdrojom acylu pre LCAT v HDL.\nZdroj: Turecký I, s. 194 (obr. 6.49); Ďurfinová I, s. 63 (obr. 9.2); Ďurfinová I, s. 65\nPozor: Cholín obsahuje aj sfingomyelín, ktorý je tiež fosfolipidom obalu; očakávaná odpoveď (aj v zošite) je lecitín. Kvartérny dusík kreslený s nábojom N⁺(CH₃)₃ a fosfát ako P–OH (ako v tasks_w08_12).",
+    "source": {
+     "file": "Kreatívne otázky.pdf",
+     "variants": [
+      "zošit s. 42 č. 95"
+     ]
+    }
+   },
+   {
+    "question": "Napíšte vzorec zlúčeniny, ktorá je najviac zastúpenou lipidovou zložkou nascentných HDL₃.",
+    "solutionImages": [
+     "bio-nb-w09-hdl3-fosfolipid.svg"
+    ],
+    "solutionNote": "Odpoveď: Fosfolipidy – fosfatidylcholín (lecitín).\nPrečo: Nascentné HDL z pečene a tenkého čreva sú diskoidné častice z fosfolipidovej dvojvrstvy a apoA-I; neobsahujú ešte estery cholesterolu ani TAG. Lecitín je substrátom LCAT, ktorá z nich robí sférické HDL.\nZdroj: Ďurfinová I, s. 65; Turecký I, s. 199\nPozor: Zošit odpoveď neuvádza. Učebnice píšu len „fosfolipidy“ (Ďurfinová: nascentná forma = fosfolipidová dvojvrstva + apoA-I, z nej vzniká HDL₃); konkrétne lecitín je odvodený z toho, že je hlavným fosfolipidom a substrátom LCAT. Turecký uvádza v novovytvorených HDL aj neesterifikovaný cholesterol.",
+    "source": {
+     "file": "Kreatívne otázky.pdf",
+     "variants": [
+      "zošit s. 49 č. 94"
+     ]
+    }
+   },
+   {
+    "question": "Napíšte regulačnú reakciu endogénnej syntézy cholesterolu (reakciu katalyzovanú HMG-CoA reduktázou).",
+    "solutionImages": [
+     "bio-nb-w09-hmg-coa-reduktaza.svg"
+    ],
+    "solutionNote": "Odpoveď: HMG-CoA-reduktáza: HMG-CoA + 2 NADPH + 2 H⁺ → kyselina mevalonová + 2 NADP⁺ + CoA-SH.\nPrečo: Rýchlosť limitujúci krok syntézy cholesterolu v endoplazmatickom retikule; aktívna je defosforylovaná forma, enzým inhibuje cholesterol (aj z LDL) a statíny. Dvojstupňová redukcia tioesteru na primárny alkohol (CH₂OH, červená).\nZdroj: Turecký I, s. 178–179 (obr. 6.37)",
+    "source": {
+     "file": "Kreatívne otázky.pdf",
+     "variants": [
+      "zošit s. 42 č. 98"
+     ]
+    }
+   },
+   {
+    "question": "Napíšte vzorec jednej zložky obalu lipoproteínových častíc.",
+    "solutionImages": [
+     "bio-w09-lipoprotein-shell-component.svg"
+    ],
+    "solutionNote": "Odpoveď: Napr. voľný (neesterifikovaný) cholesterol; ďalšie zložky obalu: fosfolipidy (fosfatidylcholín), apoproteíny.\nPrečo: Obal tvoria amfipatické látky – voľná OH skupina cholesterolu (červená) smeruje k vode. Esterifikovaný cholesterol a TAG sú hydrofóbne a patria do jadra.\nZdroj: Turecký I, s. 194 (obr. 6.49); Ďurfinová I, s. 63 (obr. 9.2)",
+    "source": {
+     "file": "Kreatívne otázky.pdf",
+     "variants": [
+      "U27",
+      "G28"
+     ]
+    }
+   },
+   {
+    "question": "Napíšte vzorec jednej zo zložiek jadra lipoproteínových častíc.",
+    "solutionImages": [
+     "bio-w09-lipoprotein-core-tag.svg"
+    ],
+    "solutionNote": "Odpoveď: Napr. triacylglycerol (R = zvyšky VKK, napr. tripalmitín); druhou zložkou jadra sú estery cholesterolu.\nPrečo: Jadro lipoproteínu je hydrofóbne: TAG (prevažujú v chylomikrónoch a VLDL) a estery cholesterolu (prevažujú v LDL a HDL). Voľný cholesterol a fosfolipidy sú v obale.\nZdroj: Turecký I, s. 194 (obr. 6.49); Ďurfinová I, s. 63 (obr. 9.2)",
+    "source": {
+     "file": "Kreatívne otázky.pdf",
+     "variants": [
+      "R27"
+     ]
+    }
+   },
+   {
+    "question": "Napíšte vzorec jednej lipidovej zložky tvoriacej jadro lipoproteínovej častice.",
+    "solutionImages": [
+     "bio-w09-lipoprotein-core-cholesterol-ester.svg"
+    ],
+    "solutionNote": "Odpoveď: Napr. ester cholesterolu (R-CO- = acyl VKK, napr. kyseliny linolovej alebo palmitovej); druhou zložkou jadra sú triacylglyceroly.\nPrečo: Esterifikáciou OH skupiny (červená) stráca cholesterol polárnu časť a presúva sa do jadra; v HDL ho esterifikuje LCAT (acyl z lecitínu), v bunkách ACAT.\nZdroj: Turecký I, s. 194 (obr. 6.49) a 199; Ďurfinová I, s. 63 (obr. 9.2)",
+    "source": {
+     "file": "Kreatívne otázky.pdf",
+     "variants": [
+      "K29"
+     ]
+    }
+   },
+   {
+    "question": "Napíšte vzorec fosfolipidu, ktorý je substrátom pre LCAT.",
+    "solutionImages": [
+     "bio-w09-lcat-substrate-lecithin.svg"
+    ],
+    "solutionNote": "Odpoveď: Fosfatidylcholín (lecitín); LCAT prenáša acyl z C2 (červený) na cholesterol → lyzofosfatidylcholín + ester cholesterolu.\nPrečo: LCAT (lecitín:cholesterol-acyltransferáza) pracuje na HDL, aktivuje ju apoA-I (aj apoC-I); vychytaný voľný cholesterol esterifikuje a ester sa presúva do jadra HDL (reverzný transport cholesterolu).\nZdroj: Turecký I, s. 195 (tab. 6.4) a 199; Ďurfinová I, s. 65\nPozor: Učebnice uvádzajú len „lecitín“ ako zdroj acylu; že ide o acyl z polohy C2 (sn-2), je všeobecne známy fakt, Turecký ani Ďurfinová ho výslovne neuvádzajú.",
+    "source": {
+     "file": "Kreatívne otázky.pdf",
+     "variants": [
+      "L27"
+     ]
+    }
+   },
+   {
+    "question": "Napíšte vzorec látky, ktorá je substrátom pre HMG-CoA reduktázu.",
+    "solutionImages": [
+     "bio-w09-hmg-coa.svg"
+    ],
+    "solutionNote": "Odpoveď: 3-hydroxy-3-metylglutaryl-CoA (HMG-CoA); reduktáza ho 2 NADPH + H⁺ redukuje na kyselinu mevalonovú (uvoľní sa CoA-SH).\nPrečo: HMG-CoA-reduktáza (endoplazmatické retikulum) je regulačný enzým syntézy cholesterolu (cieľ statínov); aktívna je defosforylovaná forma. Mitochondriový HMG-CoA slúži na tvorbu ketolátok.\nZdroj: Turecký I, s. 178–179 (obr. 6.37)",
+    "source": {
+     "file": "Kreatívne otázky.pdf",
+     "variants": [
+      "E29"
+     ]
+    }
+   }
+  ]
+ }
+]

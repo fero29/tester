@@ -1,0 +1,131 @@
+[
+ {
+  "title": "Biochémia – 05. týždeň – Tvorivé úlohy",
+  "description": "Úlohy na písanie vzorcov a reakcií z kariet „Tvorivé otázky“ (otvorené otázky kontrolných testov). Napíš riešenie na papier a porovnaj ho s prekresleným riešením podľa skrípt (Turecký, Ďurfinová): odpoveď, vzorce, „Prečo“ a strana v učebnici.",
+  "testType": "selfcheck",
+  "year": 2,
+  "category": "Biochémia",
+  "sortOrder": 5.3,
+  "sectionLabel": "Týždeň",
+  "section": "05. týždeň",
+  "questions": [
+   {
+    "question": "Napíšte vzorec nukleotidu, ktorý je špecifickým donorom energie pre syntézu glykogénu.",
+    "solutionImages": [
+     "bio-w05-utp.svg"
+    ],
+    "solutionNote": "Odpoveď: UTP (uridíntrifosfát): uracil (červený) + ribóza + 3 fosfáty; s glukóza-1-fosfátom tvorí UDP-glukózu.\nPrečo: Syntéza glykogénu využíva aktivovanú glukózu vo forme UDP-glukózy, ktorá vzniká z glukóza-1-fosfátu a UTP – nie z ATP. Typická chyba je nakresliť adenín (ATP) namiesto uracilu.\nZdroj: Turecký I, s. 109–110 (obr. 5.43)",
+    "source": {
+     "file": "Kreatívne otázky.pdf",
+     "variants": [
+      "N25"
+     ]
+    }
+   },
+   {
+    "question": "Napíšte vzorec zlúčeniny, ktorá vzniká pôsobením glykogénfosforylázy.",
+    "solutionImages": [
+     "bio-w05-glukoza-1-fosfat.svg"
+    ],
+    "solutionNote": "Odpoveď: Glukóza-1-fosfát (α-D-glukóza-1-fosfát); glykogénfosforyláza (koenzým PLP) fosforolyticky štiepi α-1,4-glykozidovú väzbu: glykogén(n) + Pᵢ → glukóza-1-fosfát + glykogén(n−1).\nPrečo: Štiepenie je fosforolýza anorganickým fosfátom, nie hydrolýza a fosfát nepochádza z ATP – preto vzniká glukóza-1-fosfát (nie voľná glukóza ani glukóza-6-fosfát). Voľná glukóza vzniká len z bodu rozvetvenia (α-1,6-glukozidáza).\nZdroj: Turecký I, s. 112–113 (obr. 5.46)",
+    "source": {
+     "file": "Kreatívne otázky.pdf",
+     "variants": [
+      "U26"
+     ]
+    }
+   },
+   {
+    "question": "Napíšte reakciu, ktorá umožní uvoľňovanie glukózy do krvi po glykogenolýze v pečeni (aj názov enzýmu).",
+    "solutionImages": [
+     "bio-w05-glukoza-6-fosfataza.svg"
+    ],
+    "solutionNote": "Odpoveď: Glukóza-6-fosfatáza: glukóza-6-fosfát + H₂O → glukóza + Pᵢ.\nPrečo: Len voľná glukóza prejde z bunky do krvi (GLUT2). Glukóza-6-fosfatáza je v membráne endoplazmatického retikula hepatocytov (a obličky); sval ju nemá, preto svalový glykogén glykémiu nedopĺňa.\nZdroj: Turecký I, s. 112–113; s. 104 (obr. 5.36)\nPozor: Anomér glukózy (α) je kreslený podľa obr. 5.4; reakcia nezávisí od anoméru.",
+    "source": {
+     "file": "Kreatívne otázky.pdf",
+     "variants": [
+      "D30"
+     ]
+    }
+   },
+   {
+    "question": "Napíšte reakciu tvorby UDP-glukózy (nukleotidy vo vzorcoch).",
+    "solutionImages": [
+     "bio-w05-tvorba-udp-glukozy.svg"
+    ],
+    "solutionNote": "Odpoveď: Glukóza-1-fosfát UTP-transferáza (UDP-glukóza-pyrofosforyláza): glukóza-1-fosfát + UTP → UDP-glukóza + PPᵢ (PPᵢ + H₂O → 2 Pᵢ).\nPrečo: Fosfát na C1 glukózy atakuje α-fosfát UTP; v UDP-glukóze je jeden fosfát z glukóza-1-fosfátu a jeden z UTP. Rovnováhu ťahne doprava okamžitá hydrolýza pyrofosfátu.\nZdroj: Turecký I, s. 109–110 (obr. 5.43)",
+    "source": {
+     "file": "Kreatívne otázky.pdf",
+     "variants": [
+      "E25"
+     ]
+    }
+   },
+   {
+    "question": "Napíšte vzorec zlúčeniny, ktorá je bezprostredný substrát pre glykogénsyntázu.",
+    "solutionImages": [
+     "bio-w05-udp-glukoza.svg"
+    ],
+    "solutionNote": "Odpoveď: UDP-glukóza (uridíndifosfátglukóza) – aktivovaná glukóza; glykogénsyntáza prenáša jej glukózu α-1,4-glykozidovou väzbou na 4′-OH koniec glykogénu a uvoľní UDP.\nPrečo: Glykogénsyntáza nepoužíva glukózu ani glukóza-1-fosfát priamo, ale UDP-glukózu s energeticky bohatou difosfátovou väzbou (červená). Potrebuje aj existujúci reťazec (primer na glykogeníne).\nZdroj: Turecký I, s. 109–110 (obr. 5.43)",
+    "source": {
+     "file": "Kreatívne otázky.pdf",
+     "variants": [
+      "K30"
+     ]
+    }
+   },
+   {
+    "question": "Napíšte spojenie dvoch glukózových jednotiek α-1,4-glykozidovou väzbou v molekule glykogénu.",
+    "solutionImages": [
+     "bio-w05-alfa-1-4-glykozidova-vazba.svg"
+    ],
+    "solutionNote": "Odpoveď: C1 (v polohe α) jednej glukózy je cez kyslík (červený) viazaný na C4 susednej glukózy: Glc-α(1→4)-Glc-…; reťazec pokračuje α-1,4 väzbami ďalej, rozvetvenia sú α-1,6.\nPrečo: Glykogénsyntáza pripája glukózu na 4′-OH (neredukujúci) koniec reťazca. α-1,4 väzby tvoria lineárne úseky, α-1,6 väzby (každých 8–10 jednotiek) rozvetvenia; β-väzby v glykogéne nie sú.\nZdroj: Turecký I, s. 109 (obr. 5.42), s. 110 (obr. 5.43), s. 113 (obr. 5.46)\nPozor: Ľavá jednotka je neredukujúci koniec s voľnou 4-OH; „(glukóza)ₙ“ je zvyšok reťazca ako v obr. 5.46.",
+    "source": {
+     "file": "Kreatívne otázky.pdf",
+     "variants": [
+      "O27"
+     ]
+    }
+   },
+   {
+    "question": "Napíšte vzorec α-D-glukózy.",
+    "solutionImages": [
+     "bio-w05-alfa-d-glukoza.svg"
+    ],
+    "solutionNote": "Odpoveď: α-D-glukopyranóza: šesťčlenný kruh (5 C + O), OH na C1 na opačnej strane kruhu ako CH₂OH (C6) – v Haworthovom vzorci OH na C1 dole (CH₂OH hore).\nPrečo: α/β sa rozlišuje podľa polohy OH na anomérnom C1 vzhľadom na CH₂OH; D podľa C5. Glykogén a škrob obsahujú α-glukózu (α-glykozidové väzby).\nZdroj: Turecký I, s. 79 (obr. 5.4), s. 113 (obr. 5.46)\nPozor: Písmeno karty pre s. 36 je v zozname nečitateľné (variant „?25“). Učebnica štruktúru glukózy samostatne nepreberá, glukózu kreslí v Haworthovom vzorci v obrázkoch metabolizmu.",
+    "source": {
+     "file": "Kreatívne otázky.pdf",
+     "variants": [
+      "?25"
+     ]
+    }
+   },
+   {
+    "question": "Napíšte vzorec galaktózy.",
+    "solutionImages": [
+     "bio-w05-galaktoza.svg"
+    ],
+    "solutionNote": "Odpoveď: D-galaktóza – aldohexóza, C4-epimér glukózy (OH na C4 vľavo vo Fischerovom vzorci, v pyranóze hore).\nPrečo: Galaktóza sa od glukózy líši iba konfiguráciou na C4 (červená) – preto ju UDP-galaktóza-4-epimeráza premieňa na glukózu. Je súčasťou laktózy (s glukózou).\nZdroj: Turecký I, s. 74; s. 122–123 (obr. 5.55)\nPozor: Anomér v kruhovej forme je zvolený α (obe formy existujú); učebnica galaktózu kreslí len ako súčasť UDP-galaktózy (obr. 5.55).",
+    "source": {
+     "file": "Kreatívne otázky.pdf",
+     "variants": [
+      "B27"
+     ]
+    }
+   },
+   {
+    "question": "Napíšte vzorec ketohexózy, ktorá je zložkou sacharózy.",
+    "solutionImages": [
+     "bio-w05-fruktoza.svg"
+    ],
+    "solutionNote": "Odpoveď: D-fruktóza – ketohexóza s C=O na C2; v sacharóze je ako β-D-fruktofuranóza (päťčlenný kruh) viazaná na glukózu.\nPrečo: Sacharóza = glukóza + fruktóza (α1↔β2), laktóza = galaktóza + glukóza. Fruktóza je ketóza (karbonyl na C2, červený), preto cyklizuje na päťčlenný furanózový kruh.\nZdroj: Turecký I, s. 73; s. 120–121 (obr. 5.52, 5.53)",
+    "source": {
+     "file": "Kreatívne otázky.pdf",
+     "variants": [
+      "L26"
+     ]
+    }
+   }
+  ]
+ }
+]

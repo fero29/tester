@@ -1,0 +1,1149 @@
+[
+  {
+    "title": "Biochémia – 12. týždeň – Zápočet",
+    "year": 2,
+    "category": "Biochémia",
+    "sortOrder": 12.2,
+    "sectionLabel": "Týždeň",
+    "section": "12. týždeň",
+    "description": "Vitamíny a koenzýmy. Všetky otázky týždňa okrem skúškových: pôvodný týždenný test (12), 8 možností (6). Pri každej otázke je vysvetlenie so stranou v skriptách.",
+    "questions": [
+      {
+        "question": "Ktorý z týchto vitamínov môže byť zložkou v koenzýmoch oxidoreduktáz:",
+        "answers": [
+          "pyridoxín",
+          "riboflavín",
+          "vitamín D",
+          "tiamín"
+        ],
+        "correct": [
+          1,
+          3
+        ],
+        "source": {
+          "file": "Biochémia 1 otázky.pdf",
+          "sequence": 18,
+          "questionNumber": 18,
+          "page": 3,
+          "endPage": 3,
+          "answerLabels": [
+            "a",
+            "b",
+            "c",
+            "d"
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              1,
+              3
+            ],
+            "refs": [
+              "Ďurfinová I, s. 100–102",
+              "Ďurfinová II, s. 105"
+            ],
+            "confidence": "medium",
+            "reviewNote": "Možnosť d: TDP je koenzýmom E1 podjednotky pyruvátdehydrogenázy (oxidoreduktáza podľa klasifikácie enzýmov – všeobecné znalosti); Ďurfinová ho uvádza ako koenzým „dehydrogenáz 2-oxokyselín“. Ponechané podľa kľúča, overiť."
+          }
+        },
+        "curriculum": {
+          "week": 12,
+          "relatedWeeks": [
+            1
+          ],
+          "candidateWeeks": [],
+          "topicGroup": "w12_vitaminove_formy",
+          "reason": "Otázka je zameraná na vitamínovú zložku alebo koenzýmovú formu vitamínu B-komplexu.",
+          "curriculumFile": "VL_-_Ty__z__denne___programy__ZS__2026-2027.pdf",
+          "curriculumPage": 13,
+          "objectiveRefs": [
+            2
+          ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Riboflavín je súčasťou FMN a FAD, prostetických skupín dehydrogenáz; tiamíndifosfát je koenzýmom oxidačnej dekarboxylácie 2-oxokyselín (pyruvátdehydrogenázový a 2-oxoglutarátdehydrogenázový komplex). Pyridoxalfosfát (B₆) slúži transaminázam a dekarboxylázam AK (Ďurfinová I, s. 100–102; Ďurfinová II, s. 105). Poznámka: Možnosť d: TDP je koenzýmom E1 podjednotky pyruvátdehydrogenázy (oxidoreduktáza podľa klasifikácie enzýmov – všeobecné znalosti); Ďurfinová ho uvádza ako koenzým „dehydrogenáz 2-oxokyselín“. Ponechané podľa kľúča, overiť.",
+            "byAnswer": [
+              "Nie – PLP je koenzýmom transamináz, dekarboxyláz a aldoláz, nie oxidoreduktáz.",
+              "Áno – FMN a FAD sú koenzýmy dehydrogenáz.",
+              "Nie – vitamín D nie je zložkou koenzýmov.",
+              "Áno – TDP je koenzýmom dehydrogenáz 2-oxokyselín (oxidačná dekarboxylácia)."
+            ],
+            "sources": []
+          }
+        }
+      },
+      {
+        "question": "Vitamínovou zložkou NAD+ je:",
+        "answers": [
+          "tiamín",
+          "nikotínamid",
+          "riboflavín",
+          "derivát pyridínu"
+        ],
+        "correct": [
+          1,
+          3
+        ],
+        "source": {
+          "file": "Biochémia 1 otázky.pdf",
+          "sequence": 31,
+          "questionNumber": 29,
+          "page": 5,
+          "endPage": 5,
+          "answerLabels": [
+            "a",
+            "b",
+            "c",
+            "d"
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              1,
+              3
+            ],
+            "refs": [
+              "Ďurfinová I, s. 102"
+            ],
+            "confidence": "high"
+          }
+        },
+        "curriculum": {
+          "week": 12,
+          "relatedWeeks": [
+            1
+          ],
+          "candidateWeeks": [],
+          "topicGroup": "w12_vitaminove_formy",
+          "reason": "Otázka je zameraná na vitamínovú zložku alebo koenzýmovú formu vitamínu B-komplexu.",
+          "curriculumFile": "VL_-_Ty__z__denne___programy__ZS__2026-2027.pdf",
+          "curriculumPage": 13,
+          "objectiveRefs": [
+            2
+          ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Vitamínovou zložkou NAD⁺ je nikotínamid (vitamín B₃), derivát pyridínu (Ďurfinová I, s. 102).",
+            "byAnswer": [
+              "Nie – tiamín je súčasťou TDP.",
+              "Áno – NAD⁺ obsahuje nikotínamid.",
+              "Nie – riboflavín je súčasťou FMN a FAD.",
+              "Áno – kyselina nikotínová a nikotínamid sú deriváty pyridínu."
+            ],
+            "sources": []
+          }
+        }
+      },
+      {
+        "question": "Amid kyseliny nikotínovej obsahuje heterocyklický kruh:",
+        "answers": [
+          "pyrimidínový",
+          "imidazolový",
+          "pyridínový",
+          "purínový"
+        ],
+        "correct": [
+          2
+        ],
+        "source": {
+          "file": "Biochémia 1 otázky.pdf",
+          "sequence": 39,
+          "questionNumber": 37,
+          "page": 6,
+          "endPage": 6,
+          "answerLabels": [
+            "a",
+            "b",
+            "c",
+            "d"
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              2
+            ],
+            "refs": [
+              "Ďurfinová I, s. 102"
+            ],
+            "confidence": "high"
+          }
+        },
+        "curriculum": {
+          "week": 12,
+          "relatedWeeks": [
+            1
+          ],
+          "candidateWeeks": [],
+          "topicGroup": "w12_vitaminove_formy",
+          "reason": "Otázka je zameraná na vitamínovú zložku alebo koenzýmovú formu vitamínu B-komplexu.",
+          "curriculumFile": "VL_-_Ty__z__denne___programy__ZS__2026-2027.pdf",
+          "curriculumPage": 13,
+          "objectiveRefs": [
+            2
+          ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Nikotínamid je derivát pyridínu (Ďurfinová I, s. 102).",
+            "byAnswer": [
+              "Nie – pyrimidínový kruh má napr. tiamín, nie nikotínamid.",
+              "Nie – imidazolový kruh má napr. histidín či biotín.",
+              "Áno – nikotínamid obsahuje pyridínový kruh.",
+              "Nie – purínový kruh má adenín, nie nikotínamid."
+            ],
+            "sources": []
+          }
+        }
+      },
+      {
+        "question": "Zložkou koenzýmov oxidoreduktáz môže byť vitamín:",
+        "answers": [
+          "pyridoxín",
+          "riboflavín",
+          "vitamín D",
+          "niacín"
+        ],
+        "correct": [
+          1,
+          3
+        ],
+        "source": {
+          "file": "Biochémia 1 otázky.pdf",
+          "sequence": 62,
+          "questionNumber": 62,
+          "page": 9,
+          "endPage": 9,
+          "answerLabels": [
+            "a",
+            "b",
+            "c",
+            "d"
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              1,
+              3
+            ],
+            "refs": [
+              "Ďurfinová I, s. 102",
+              "Ďurfinová II, s. 105"
+            ],
+            "confidence": "high"
+          }
+        },
+        "curriculum": {
+          "week": 12,
+          "relatedWeeks": [
+            1
+          ],
+          "candidateWeeks": [],
+          "topicGroup": "w12_vitaminove_formy",
+          "reason": "Otázka je zameraná na vitamínovú zložku alebo koenzýmovú formu vitamínu B-komplexu.",
+          "curriculumFile": "VL_-_Ty__z__denne___programy__ZS__2026-2027.pdf",
+          "curriculumPage": 13,
+          "objectiveRefs": [
+            2
+          ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Koenzýmy oxidoreduktáz obsahujú riboflavín (FMN, FAD) a niacín (NAD⁺, NADP⁺); pyridoxín (PLP) slúži transaminázam a dekarboxylázam AK (Ďurfinová I, s. 102; Ďurfinová II, s. 105).",
+            "byAnswer": [
+              "Nie – PLP je koenzýmom transamináz a dekarboxyláz, nie oxidoreduktáz.",
+              "Áno – je súčasťou FMN a FAD.",
+              "Nie – vitamín D nie je zložkou koenzýmov.",
+              "Áno – je súčasťou NAD⁺ a NADP⁺."
+            ],
+            "sources": []
+          }
+        }
+      },
+      {
+        "question": "Pyridoxalfosfát je koenzýmom:",
+        "answers": [
+          "glutamátdehydrogenázy",
+          "alanínaminotransferázy",
+          "glutamátdekarboxylázy",
+          "glutamínsyntetázy"
+        ],
+        "correct": [
+          1,
+          2
+        ],
+        "source": {
+          "file": "Biochémia 1 otázky.pdf",
+          "sequence": 648,
+          "questionNumber": 648,
+          "page": 84,
+          "endPage": 84,
+          "answerLabels": [
+            "a",
+            "b",
+            "c",
+            "d"
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              1,
+              2
+            ],
+            "refs": [
+              "Ďurfinová II, s. 105",
+              "Turecký I, s. 226–229"
+            ],
+            "confidence": "high"
+          }
+        },
+        "curriculum": {
+          "week": 12,
+          "relatedWeeks": [
+            10
+          ],
+          "candidateWeeks": [],
+          "topicGroup": "w12_plp_648",
+          "reason": "Otázka je postavená na koenzýmovej forme vitamínu B6 a reakciách, ktorých sa zúčastňuje.",
+          "curriculumFile": "VL_-_Ty__z__denne___programy__ZS__2026-2027.pdf",
+          "curriculumPage": 13,
+          "objectiveRefs": [
+            2
+          ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "PLP je koenzýmom transamináz (ALT) a dekarboxyláz AK (glutamátdekarboxyláza); GDH má NAD⁺ a glutamínsyntetáza PLP nepotrebuje (Ďurfinová II, s. 105; Turecký I, s. 226–229).",
+            "byAnswer": [
+              "Nie – GDH má koenzým NAD⁺ (NADP⁺).",
+              "Áno – ALT má koenzým PLP.",
+              "Áno – glutamátdekarboxyláza má koenzým PLP.",
+              "Nie – glutamínsyntetáza potrebuje ATP, nie PLP."
+            ],
+            "sources": []
+          }
+        }
+      },
+      {
+        "question": "Pyridoxalfosfát je koenzýmom, ktorý je potrebný pre:",
+        "answers": [
+          "reakcie katalyzované glutamátdehydrogenázou",
+          "pre tvorbu etanolamínu",
+          "reakcie katalyzované alanínaminotransferázou",
+          "tvorbu neesenciálnych aminokyselín"
+        ],
+        "correct": [
+          1,
+          2,
+          3
+        ],
+        "source": {
+          "file": "Biochémia 1 otázky.pdf",
+          "sequence": 656,
+          "questionNumber": 656,
+          "page": 85,
+          "endPage": 85,
+          "answerLabels": [
+            "a",
+            "b",
+            "c",
+            "d"
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              1,
+              2,
+              3
+            ],
+            "refs": [
+              "Turecký I, s. 226–229, 239"
+            ],
+            "confidence": "high"
+          }
+        },
+        "curriculum": {
+          "week": 12,
+          "relatedWeeks": [
+            10
+          ],
+          "candidateWeeks": [],
+          "topicGroup": "w12_koenzymy_zaver",
+          "reason": "Otázka skúša vitamíny B-komplexu a ich koenzýmové formy pri typických reakciách metabolizmu aminokyselín.",
+          "curriculumFile": "VL_-_Ty__z__denne___programy__ZS__2026-2027.pdf",
+          "curriculumPage": 13,
+          "objectiveRefs": [
+            2
+          ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "PLP je koenzýmom dekarboxylázy serínu (vzniká etanolamín), transamináz (ALT) a tým aj syntézy neesenciálnych AK; GDH má NAD⁺ (Turecký I, s. 226–229, 239).",
+            "byAnswer": [
+              "Nie – GDH má koenzým NAD⁺, nie PLP.",
+              "Áno – etanolamín vzniká dekarboxyláciou serínu s PLP.",
+              "Áno – ALT má koenzým PLP.",
+              "Áno – neesenciálne AK vznikajú transamináciou s PLP."
+            ],
+            "sources": []
+          }
+        }
+      },
+      {
+        "question": "Pre transamináciu aminokyselín je potrebný vitamín:",
+        "answers": [
+          "riboflavín",
+          "vitamín B1",
+          "vitamín B6",
+          "pyridoxín"
+        ],
+        "correct": [
+          2,
+          3
+        ],
+        "source": {
+          "file": "Biochémia 1 otázky.pdf",
+          "sequence": 665,
+          "questionNumber": 665,
+          "page": 87,
+          "endPage": 87,
+          "answerLabels": [
+            "a",
+            "b",
+            "c",
+            "d"
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              2,
+              3
+            ],
+            "refs": [
+              "Turecký I, s. 227",
+              "Ďurfinová II, s. 104–105"
+            ],
+            "confidence": "high"
+          }
+        },
+        "curriculum": {
+          "week": 12,
+          "relatedWeeks": [
+            10
+          ],
+          "candidateWeeks": [],
+          "topicGroup": "w12_koenzymy_zaver",
+          "reason": "Otázka skúša vitamíny B-komplexu a ich koenzýmové formy pri typických reakciách metabolizmu aminokyselín.",
+          "curriculumFile": "VL_-_Ty__z__denne___programy__ZS__2026-2027.pdf",
+          "curriculumPage": 13,
+          "objectiveRefs": [
+            2
+          ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Transaminázy majú koenzým pyridoxal-5′-fosfát, aktívnu formu vitamínu B₆, ktorého vitamínovou formou je aj pyridoxín (Turecký I, s. 227; Ďurfinová II, s. 104–105).",
+            "byAnswer": [
+              "Nie – riboflavín je súčasťou FMN a FAD.",
+              "Nie – vitamín B₁ (TDP) slúži oxidačnej dekarboxylácii 2-oxokyselín.",
+              "Áno – PLP je aktívna forma vitamínu B₆.",
+              "Áno – pyridoxín je jednou z foriem vitamínu B₆."
+            ],
+            "sources": []
+          }
+        }
+      },
+      {
+        "question": "Pyridoxalfosfát je koenzýmom:",
+        "answers": [
+          "aspartátaminotransferázy",
+          "alanínaminotransferázy",
+          "glutamátdekarboxylázy",
+          "glutamínsyntetázy"
+        ],
+        "correct": [
+          0,
+          1,
+          2
+        ],
+        "source": {
+          "file": "Biochémia 1 otázky.pdf",
+          "sequence": 670,
+          "questionNumber": 670,
+          "page": 87,
+          "endPage": 87,
+          "answerLabels": [
+            "a",
+            "b",
+            "c",
+            "d"
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              0,
+              1,
+              2
+            ],
+            "refs": [
+              "Ďurfinová II, s. 105",
+              "Turecký I, s. 227–229"
+            ],
+            "confidence": "high"
+          }
+        },
+        "curriculum": {
+          "week": 12,
+          "relatedWeeks": [
+            10
+          ],
+          "candidateWeeks": [],
+          "topicGroup": "w12_koenzymy_zaver",
+          "reason": "Otázka skúša vitamíny B-komplexu a ich koenzýmové formy pri typických reakciách metabolizmu aminokyselín.",
+          "curriculumFile": "VL_-_Ty__z__denne___programy__ZS__2026-2027.pdf",
+          "curriculumPage": 13,
+          "objectiveRefs": [
+            2
+          ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "PLP je koenzýmom aminotransferáz (AST, ALT) a dekarboxyláz AK (glutamátdekarboxyláza); glutamínsyntetáza ho nepotrebuje (Ďurfinová II, s. 105; Turecký I, s. 227–229).",
+            "byAnswer": [
+              "Áno – AST má koenzým PLP.",
+              "Áno – ALT má koenzým PLP.",
+              "Áno – glutamátdekarboxyláza má koenzým PLP.",
+              "Nie – glutamínsyntetáza potrebuje ATP, nie PLP."
+            ],
+            "sources": []
+          }
+        }
+      },
+      {
+        "question": "Koenzýmom enzýmu, ktorý oxidačne deaminuje kyselinu glutámovú je:",
+        "answers": [
+          "koenzým, ktorý pri redukcii priberá dva elektróny a 1 H+",
+          "mononukleotid s pyrimidínovou bázou",
+          "mononukleotid, ktorého vitamínová zložka je vit. B5",
+          "dinukleotid, ktorého aktívna zložka je derivát kyseliny nikotínovej"
+        ],
+        "correct": [
+          0,
+          3
+        ],
+        "source": {
+          "file": "Biochémia 1 otázky.pdf",
+          "sequence": 701,
+          "questionNumber": 701,
+          "page": 91,
+          "endPage": 91,
+          "answerLabels": [
+            "a",
+            "b",
+            "c",
+            "d"
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              0,
+              3
+            ],
+            "refs": [
+              "Turecký I, s. 226",
+              "Ďurfinová I, s. 102–103"
+            ],
+            "confidence": "high"
+          }
+        },
+        "curriculum": {
+          "week": 12,
+          "relatedWeeks": [
+            10
+          ],
+          "candidateWeeks": [],
+          "topicGroup": "w12_koenzymy_zaver",
+          "reason": "Otázka skúša vitamíny B-komplexu a ich koenzýmové formy pri typických reakciách metabolizmu aminokyselín.",
+          "curriculumFile": "VL_-_Ty__z__denne___programy__ZS__2026-2027.pdf",
+          "curriculumPage": 13,
+          "objectiveRefs": [
+            2
+          ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "GDH používa NAD⁺ (resp. NADP⁺) – dinukleotid s nikotínamidom (derivát kyseliny nikotínovej), ktorý pri redukcii prijme jeden vodík a jeden elektrón navyše, teda hydrid (2 e⁻ + H⁺) (Turecký I, s. 226; Ďurfinová I, s. 102).",
+            "byAnswer": [
+              "Áno – NAD⁺ prijíma hydrid, t. j. 2 elektróny a 1 H⁺.",
+              "Nie – NAD⁺ je dinukleotid, nie mononukleotid s pyrimidínom.",
+              "Nie – vitamín B₅ je súčasťou koenzýmu A.",
+              "Áno – NAD⁺ je dinukleotid s nikotínamidom."
+            ],
+            "sources": []
+          }
+        }
+      },
+      {
+        "question": "Koenzýmom dekarboxyláz aminokyselín je:",
+        "answers": [
+          "tiamindifosfát",
+          "pyridoxín",
+          "aktívna forma vitamínu B5",
+          "aktívna forma vitamínu B6"
+        ],
+        "correct": [
+          3
+        ],
+        "source": {
+          "file": "Biochémia 1 otázky.pdf",
+          "sequence": 702,
+          "questionNumber": 702,
+          "page": 91,
+          "endPage": 91,
+          "answerLabels": [
+            "a",
+            "b",
+            "c",
+            "d"
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              1,
+              3
+            ],
+            "refs": [
+              "Ďurfinová II, s. 104–105",
+              "Turecký I, s. 227–228"
+            ],
+            "confidence": "medium",
+            "reviewNote": "Kľúč zmenený pri možnosti b: pyridoxín nie je koenzým, aktívnou formou je pyridoxal-5′-fosfát (Ďurfinová II, s. 104, obr. 13.4); rovnako je kľúčovaná 8-možnostná verzia. Ak autor myslel „vitamín B₆“ všeobecne, b by platila – overiť."
+          }
+        },
+        "curriculum": {
+          "week": 12,
+          "relatedWeeks": [
+            10
+          ],
+          "candidateWeeks": [],
+          "topicGroup": "w12_koenzymy_zaver",
+          "reason": "Otázka skúša vitamíny B-komplexu a ich koenzýmové formy pri typických reakciách metabolizmu aminokyselín.",
+          "curriculumFile": "VL_-_Ty__z__denne___programy__ZS__2026-2027.pdf",
+          "curriculumPage": 13,
+          "objectiveRefs": [
+            2
+          ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Koenzýmom dekarboxyláz AK je pyridoxal-5′-fosfát, aktívna forma vitamínu B₆; pyridoxín je len vitamínová forma, ktorá sa musí fosforylovať a oxidovať na PLP (Ďurfinová II, s. 104–105; Turecký I, s. 227–228). Poznámka: Kľúč zmenený pri možnosti b: pyridoxín nie je koenzým, aktívnou formou je pyridoxal-5′-fosfát (Ďurfinová II, s. 104, obr. 13.4); rovnako je kľúčovaná 8-možnostná verzia. Ak autor myslel „vitamín B₆“ všeobecne, b by platila – overiť.",
+            "byAnswer": [
+              "Nie – TDP je koenzýmom dekarboxylácie 2-oxokyselín, nie aminokyselín.",
+              "Nie – pyridoxín je vitamínová forma, koenzýmom je až PLP.",
+              "Nie – aktívna forma B₅ je koenzým A.",
+              "Áno – PLP je aktívna forma vitamínu B₆."
+            ],
+            "sources": []
+          }
+        }
+      },
+      {
+        "question": "Koenzýmom dekarboxyláz aminokyselín je:",
+        "answers": [
+          "pyridoxal-5-P, ktorý vzniká v reakcii enzýmom pyridoxalkinázou",
+          "koenzým, ktorý je aj koenzýmom cysteíndesulfhydrázy",
+          "molekula, ktorá obsahuje pyrimidínové jadro",
+          "koenzým, ktorý je spoločný pre AST, ALT, treonínaldolázu a dekarboxylázy aminokyselín"
+        ],
+        "correct": [
+          0,
+          1,
+          3
+        ],
+        "source": {
+          "file": "Biochémia 1 otázky.pdf",
+          "sequence": 718,
+          "questionNumber": 718,
+          "page": 93,
+          "endPage": 94,
+          "answerLabels": [
+            "a",
+            "b",
+            "c",
+            "d"
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              0,
+              1,
+              3
+            ],
+            "refs": [
+              "Ďurfinová II, s. 104–105",
+              "Turecký I, s. 226, 243"
+            ],
+            "confidence": "high"
+          }
+        },
+        "curriculum": {
+          "week": 12,
+          "relatedWeeks": [
+            10
+          ],
+          "candidateWeeks": [],
+          "topicGroup": "w12_koenzymy_zaver",
+          "reason": "Otázka skúša vitamíny B-komplexu a ich koenzýmové formy pri typických reakciách metabolizmu aminokyselín.",
+          "curriculumFile": "VL_-_Ty__z__denne___programy__ZS__2026-2027.pdf",
+          "curriculumPage": 13,
+          "objectiveRefs": [
+            2
+          ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Dekarboxylázy AK majú PLP, ktorý vzniká fosforyláciou pyridoxalu pyridoxalkinázou; ten istý koenzým majú cysteíndesulfhydráza, AST, ALT a treonínaldoláza. PLP obsahuje pyridínový kruh (Ďurfinová II, s. 104–105; Turecký I, s. 226).",
+            "byAnswer": [
+              "Áno – pyridoxalkináza fosforyluje pyridoxal na PLP.",
+              "Áno – cysteíndesulfhydráza má tiež PLP.",
+              "Nie – PLP obsahuje pyridínový, nie pyrimidínový kruh.",
+              "Áno – PLP je koenzýmom AST, ALT, treonínaldolázy aj dekarboxyláz AK."
+            ],
+            "sources": []
+          }
+        }
+      },
+      {
+        "question": "Koenzýmom enzýmu, ktorý oxidačne deaminuje kyselinu glutámovú je:",
+        "answers": [
+          "NAD",
+          "NADPH+H+, ktorý po reoxidácii v dýchacom reťazci poskytuje 3 ATP",
+          "koenzým, ktorého redukovaná forma po reoxidácii v dýchacom reťazci poskytuje 2 ATP",
+          "FAD, FMN"
+        ],
+        "correct": [
+          0
+        ],
+        "source": {
+          "file": "Biochémia 1 otázky.pdf",
+          "sequence": 725,
+          "questionNumber": 725,
+          "page": 94,
+          "endPage": 94,
+          "answerLabels": [
+            "a",
+            "b",
+            "c",
+            "d"
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              0
+            ],
+            "refs": [
+              "Turecký I, s. 144, 226",
+              "Ďurfinová I, s. 102–103"
+            ],
+            "confidence": "high"
+          }
+        },
+        "curriculum": {
+          "week": 12,
+          "relatedWeeks": [
+            10
+          ],
+          "candidateWeeks": [],
+          "topicGroup": "w12_koenzymy_zaver",
+          "reason": "Otázka skúša vitamíny B-komplexu a ich koenzýmové formy pri typických reakciách metabolizmu aminokyselín.",
+          "curriculumFile": "VL_-_Ty__z__denne___programy__ZS__2026-2027.pdf",
+          "curriculumPage": 13,
+          "objectiveRefs": [
+            2
+          ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "GDH používa NAD⁺; NADH + H⁺ dáva podľa skrípt 2,5 ATP (starší prepočet 3 ATP), NADPH sa v dýchacom reťazci nevyužíva a FAD/FMN GDH nemá (Turecký I, s. 144, 226; Ďurfinová I, s. 102–103).",
+            "byAnswer": [
+              "Áno – koenzýmom GDH je NAD⁺.",
+              "Nie – NADPH + H⁺ sa v dýchacom reťazci nereoxiduje; pri deaminácii je koenzým v oxidovanej forme.",
+              "Nie – NADH dáva 2,5 ATP (starší prepočet 3 ATP); 2 ATP nie.",
+              "Nie – FAD a FMN majú oxidázy AK, nie GDH."
+            ],
+            "sources": []
+          }
+        }
+      },
+      {
+        "id": "bio8-321",
+        "question": "Koenzýmom oxidáz D-aminokyselín je:",
+        "answers": [
+          "dinukleotid, ktorý obsahuje pyrimidínovú a purínovú dusíkatú bázu",
+          "mononukleotid, resp. dinukleotid, ktorý obsahuje vit. B₂",
+          "NAD, NADP",
+          "koenzým, ktorého redukovaná forma poskytuje 3 ATP po reoxidácii v dýchacom reťazci",
+          "koenzým, ktorého vitamínová zložka je kyselina nikotínová",
+          "koenzým FAD, FMN",
+          "koenzým, ktorého vitamínová zložka je riboflavín",
+          "koenzým, z ktorého sa vodíky prenášajú priamo na kyslík za vzniku H₂O₂"
+        ],
+        "correct": [
+          1,
+          5,
+          6,
+          7
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Oxidázy D-aminokyselín sú flavoproteíny s FAD (riboflavín, vit. B₂); redukovaný FADH₂ sa reoxiduje priamo kyslíkom za vzniku H₂O₂, takže sa netvorí ATP (Turecký I, s. 225; Ďurfinová I, s. 80, 102). ⚠ Na overenie u vyučujúceho: Podľa Tureckého aj Ďurfinovej je koenzýmom D-oxidáz FAD (FMN majú L-oxidázy). Možnosti b a f uvádzajú „FAD, FMN“ / „mononukleotid, resp. dinukleotid“ spolu – označené ako správne, lebo obsahujú FAD; overiť zámer autora. Možnosť a: izoaloxazín nie je pyrimidínová báza (posúdené všeobecne). Možnosť d (3 ATP) je nesprávna pri oboch prepočtoch ATP (skriptá: NADH = 2,5 ATP).",
+            "byAnswer": [
+              "Nie – FAD obsahuje adenín a izoaloxazín (riboflavín), nie pyrimidínovú bázu.",
+              "Áno – flavínový koenzým (FAD, resp. FMN) obsahuje riboflavín.",
+              "Nie – nikotínamidové koenzýmy oxidázy nepoužívajú.",
+              "Nie – vodíky idú priamo na O₂, nie do dýchacieho reťazca; navyše NADH dáva podľa skrípt 2,5 ATP (3 ATP len podľa staršieho prepočtu).",
+              "Nie – kyselina nikotínová je zložkou NAD⁺/NADP⁺.",
+              "Áno – flavínové koenzýmy (D-oxidázy FAD, L-oxidázy FMN).",
+              "Áno – vitamínovou zložkou FAD je riboflavín.",
+              "Áno – FADH₂ sa reoxiduje kyslíkom za vzniku H₂O₂."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "biochem 8 možnosti.pdf",
+          "questionNumber": 321,
+          "page": 33,
+          "answerLabels": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "textbookRefs": [
+            "Turecký I, s. 225 (8.2.1.1)",
+            "Ďurfinová I, s. 80 (obr. 10.2)",
+            "Ďurfinová I, s. 102 (vit. B₂)"
+          ],
+          "keyConfidence": "low",
+          "reviewNote": "Podľa Tureckého aj Ďurfinovej je koenzýmom D-oxidáz FAD (FMN majú L-oxidázy). Možnosti b a f uvádzajú „FAD, FMN“ / „mononukleotid, resp. dinukleotid“ spolu – označené ako správne, lebo obsahujú FAD; overiť zámer autora. Možnosť a: izoaloxazín nie je pyrimidínová báza (posúdené všeobecne). Možnosť d (3 ATP) je nesprávna pri oboch prepočtoch ATP (skriptá: NADH = 2,5 ATP)."
+        },
+        "curriculum": {
+          "week": 12
+        }
+      },
+      {
+        "id": "bio8-324",
+        "question": "NAD:",
+        "answers": [
+          "je koenzýmom transamináz aminokyselín, napr. AST, ALT",
+          "redukovaná forma môže poskytnúť v dýchacom reťazci 2 molekuly ATP",
+          "je koenzýmom glutamátdehydrogenázy, ktorej redukovaná forma v dýchacom reťazci dáva 3 molekuly ATP",
+          "je koenzýmom enzýmu, ktorý katalyzuje oxidačnú deamináciu glutamátu v cytoplazme",
+          "spolu s NADP je koenzýmom glutamátdehydrogenázy, ktorá katalyzuje nevratnú reakciu oxidačnej deaminácie glutamátu",
+          "je koenzýmom glutamátdehydrogenázy, ktorá katalyzuje vratnú reakciu oxidačnej deaminácie glutamátu",
+          "je koenzýmom oxidoreduktáz najviac zastúpených v oxidačnom metabolizme bunky",
+          "obsahuje vo svojej molekule purínové a pyrimidínové jadro"
+        ],
+        "correct": [
+          5,
+          6
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "NAD⁺ je koenzýmom mnohých dehydrogenáz vrátane mitochondriovej glutamátdehydrogenázy, ktorá katalyzuje vratnú oxidačnú deamináciu glutamátu. Obsahuje adenín (purín) a nikotínamid (pyridín). NADH dáva podľa skrípt 2,5 ATP; podľa staršieho prepočtu (NADH = 3 ATP) by platila aj možnosť c (Turecký I, s. 144, 226, 235; Ďurfinová I, s. 102). ⚠ Na overenie u vyučujúceho: Počet ATP: kľúč je podľa skrípt (Turecký I, s. 144: NADH = 2,5 ATP, FADH₂ = 1,5 ATP). Zadanie zrejme vychádza zo staršieho prepočtu (NADH = 3 ATP, FADH₂ = 2 ATP), podľa ktorého by boli niektoré možnosti správne – overiť s vyučujúcim. Možnosť g je formulovaná všeobecne (podľa Ďurfinovej NAD⁺ je koenzýmom mnohých dehydrogenáz). Možnosť h: pyridín vs. pyrimidín – posúdené ako nepravda. Kľúč autorov zbierky „Cvičné otázky“ sa líši pri možnosti c.",
+            "byAnswer": [
+              "Nie – koenzýmom transamináz je pyridoxal-5′-fosfát.",
+              "Nie – NADH dáva podľa skrípt 2,5 ATP (podľa staršieho prepočtu 3 ATP); 2 ATP nedáva ani v jednom prepočte.",
+              "Nie – NADH + H⁺ dáva podľa skrípt 2,5 ATP; 3 ATP platí len podľa staršieho prepočtu.",
+              "Nie – glutamátdehydrogenáza je mitochondriová.",
+              "Nie – reakcia glutamátdehydrogenázy je vratná.",
+              "Áno – NAD⁺ je koenzýmom vratnej reakcie glutamátdehydrogenázy.",
+              "Áno – NAD⁺ je koenzýmom väčšiny dehydrogenáz oxidačného metabolizmu (glykolýza, Krebsov cyklus, β-oxidácia).",
+              "Nie – obsahuje purín (adenín) a pyridín (nikotínamid), nie pyrimidín."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "biochem 8 možnosti.pdf",
+          "questionNumber": 324,
+          "page": 33,
+          "answerLabels": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "textbookRefs": [
+            "Turecký I, s. 226, 235",
+            "Ďurfinová I, s. 102 (vit. B₃)",
+            "Turecký I, s. 144 (bilancia ATP)"
+          ],
+          "keyConfidence": "low",
+          "reviewNote": "Počet ATP: kľúč je podľa skrípt (Turecký I, s. 144: NADH = 2,5 ATP, FADH₂ = 1,5 ATP). Zadanie zrejme vychádza zo staršieho prepočtu (NADH = 3 ATP, FADH₂ = 2 ATP), podľa ktorého by boli niektoré možnosti správne – overiť s vyučujúcim. Možnosť g je formulovaná všeobecne (podľa Ďurfinovej NAD⁺ je koenzýmom mnohých dehydrogenáz). Možnosť h: pyridín vs. pyrimidín – posúdené ako nepravda.",
+          "crossCheck": "Kľúč autorov zbierky „Cvičné otázky“ sa líši pri možnosti c."
+        },
+        "curriculum": {
+          "week": 12
+        }
+      },
+      {
+        "id": "bio8-329",
+        "question": "Koenzýmom enzýmu, ktorý oxidačne deaminuje kyselinu glutámovú, je:",
+        "answers": [
+          "NAD",
+          "NADPH + H⁺, ktorý po reoxidácii v dýchacom reťazci poskytuje 3 ATP",
+          "koenzým, ktorého redukovaná forma po reoxidácii v dýchacom reťazci poskytuje 2 ATP",
+          "FAD, FMN",
+          "koenzým, ktorý pri redukcii priberá dva elektróny a 1 H⁺",
+          "mononukleotid s pyrimidínovou bázou",
+          "mononukleotid, ktorého vitamínová zložka je vit. B₃",
+          "dinukleotid, ktorého aktívna zložka je derivát kyseliny nikotínovej"
+        ],
+        "correct": [
+          0,
+          4,
+          7
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Glutamátdehydrogenáza používa NAD⁺ (resp. NADP⁺) – dinukleotid s nikotínamidom (vit. B₃), ktorý pri redukcii prijme hydrid (2 e⁻ + H⁺). NADH dáva podľa skrípt 2,5 ATP (podľa staršieho prepočtu 3 ATP), takže výroky o 3 a 2 ATP neplatia (Turecký I, s. 144, 226; Ďurfinová I, s. 102–103). Poznámka: Počet ATP: kľúč je podľa skrípt (Turecký I, s. 144: NADH = 2,5 ATP, FADH₂ = 1,5 ATP). Možnosti b, c používajú starší prepočet (NADH = 3, FADH₂ = 2); kľúč je rovnaký pri oboch prepočtoch.",
+            "byAnswer": [
+              "Áno – koenzýmom glutamátdehydrogenázy je NAD⁺.",
+              "Nie – pri oxidačnej deaminácii je koenzým v oxidovanej forme a NADPH sa v dýchacom reťazci nevyužíva (NADH dáva podľa skrípt 2,5 ATP, podľa staršieho prepočtu 3 ATP).",
+              "Nie – NADH dáva podľa skrípt 2,5 ATP (starší prepočet 3 ATP); 2 ATP zodpovedá FADH₂ len podľa staršieho prepočtu (skriptá 1,5 ATP).",
+              "Nie – flavínové koenzýmy majú oxidázy AK.",
+              "Áno – NAD⁺ prijíma jeden vodík a jeden elektrón (2 e⁻ + 1 H⁺).",
+              "Nie – NAD je dinukleotid s adenínom a nikotínamidom.",
+              "Nie – NAD je dinukleotid, nie mononukleotid.",
+              "Áno – NAD je dinukleotid s nikotínamidom (derivát kyseliny nikotínovej)."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "biochem 8 možnosti.pdf",
+          "questionNumber": 329,
+          "page": 34,
+          "answerLabels": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "textbookRefs": [
+            "Turecký I, s. 226",
+            "Ďurfinová I, s. 102–103 (vit. B₃)"
+          ],
+          "keyConfidence": "medium",
+          "reviewNote": "Počet ATP: kľúč je podľa skrípt (Turecký I, s. 144: NADH = 2,5 ATP, FADH₂ = 1,5 ATP). Možnosti b, c používajú starší prepočet (NADH = 3, FADH₂ = 2); kľúč je rovnaký pri oboch prepočtoch."
+        },
+        "curriculum": {
+          "week": 12
+        }
+      },
+      {
+        "id": "bio8-338",
+        "question": "Koenzýmová forma vitamínu B₆ je potrebná pre:",
+        "answers": [
+          "dekarboxyláciu 2-aminopropiónovej kyseliny (alanínu)",
+          "priamu deamináciu cysteínu a serínu",
+          "transamináciu histidínu",
+          "treonínaldolázu",
+          "vznik primárneho amínu dôležitého pre syntézu fosfolipidov",
+          "syntézu β-alanínu z kyseliny glutámovej",
+          "syntézu inhibičného neuromediátora (GABA)",
+          "serotonínu z OH-tryptofánu"
+        ],
+        "correct": [
+          1,
+          2,
+          3,
+          4,
+          6,
+          7
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Pyridoxal-5′-fosfát je koenzýmom transamináz, dekarboxyláz AK (etanolamín, GABA, serotonín), aldoláz (treonínaldoláza), seríndehydratázy a cysteíndesulfhydrázy (Ďurfinová II, s. 105; Turecký I, s. 226–229, 247). ⚠ Na overenie u vyučujúceho: Možnosť a: PLP je koenzým všetkých dekarboxyláz AK, ale dekarboxylácia alanínu sa v učebniciach neuvádza (pravdepodobne pasca na β-alanín). Označená ako nesprávna, overiť zámer autora. Vypracovaný kľúč študentov (YURO) sa líši pri možnosti c. Nezávislá kontrola (Codex) hodnotí inak možnosť a.",
+            "byAnswer": [
+              "Nie – dekarboxylácia alanínu nie je fyziologická reakcia; β-alanín vzniká z aspartátu.",
+              "Áno – seríndehydratáza aj cysteíndesulfhydráza majú PLP.",
+              "Áno – transaminácia (aj histidínu na imidazolpyruvát) vyžaduje PLP.",
+              "Áno – treonínaldoláza je PLP-dependentná.",
+              "Áno – seríndekarboxyláza (PLP) tvorí etanolamín.",
+              "Nie – β-alanín vzniká dekarboxyláciou kyseliny asparágovej.",
+              "Áno – glutamátdekarboxyláza má PLP.",
+              "Áno – dekarboxylácia 5-hydroxytryptofánu vyžaduje PLP."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "biochem 8 možnosti.pdf",
+          "questionNumber": 338,
+          "page": 34,
+          "answerLabels": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "textbookRefs": [
+            "Ďurfinová II, s. 105 (vit. B₆)",
+            "Turecký I, s. 226–229",
+            "Turecký I, s. 247, 256"
+          ],
+          "keyConfidence": "low",
+          "reviewNote": "Možnosť a: PLP je koenzým všetkých dekarboxyláz AK, ale dekarboxylácia alanínu sa v učebniciach neuvádza (pravdepodobne pasca na β-alanín). Označená ako nesprávna, overiť zámer autora.",
+          "crossCheck": "Vypracovaný kľúč študentov (YURO) sa líši pri možnosti c. Nezávislá kontrola (Codex) hodnotí inak možnosť a."
+        },
+        "curriculum": {
+          "week": 12
+        }
+      },
+      {
+        "id": "bio8-346",
+        "question": "Koenzýmom dekarboxyláz aminokyselín je:",
+        "answers": [
+          "tiamíndifosfát",
+          "pyridoxín",
+          "aktívna forma vitamínu B₅",
+          "aktívna forma vitamínu B₆",
+          "pyridoxal-5-P, ktorý vzniká v reakcii enzýmom pyridoxalkinázou",
+          "koenzým, ktorý je aj koenzýmom cysteíndesulfhydrázy",
+          "molekula, ktorá obsahuje pyrimidínové jadro",
+          "koenzým, ktorý je spoločný pre AST, ALT, treonínaldolázu a dekarboxylázy aminokyselín"
+        ],
+        "correct": [
+          3,
+          4,
+          5,
+          7
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Dekarboxylázy AK majú koenzým pyridoxal-5′-fosfát (aktívna forma B₆), ktorý vzniká fosforyláciou pyridoxalu pyridoxalkinázou; ten istý koenzým majú transaminázy, aldolázy, seríndehydratáza a cysteíndesulfhydráza (Ďurfinová II, s. 104–105; Turecký I, s. 228).",
+            "byAnswer": [
+              "Nie – TDP je koenzým dekarboxylácie 2-oxokyselín, nie aminokyselín.",
+              "Nie – pyridoxín je vitamínová forma, nie koenzým.",
+              "Nie – aktívna forma B₅ je koenzým A.",
+              "Áno – PLP je aktívna forma vitamínu B₆.",
+              "Áno – pyridoxalkináza fosforyluje pyridoxal na PLP.",
+              "Áno – cysteíndesulfhydráza má tiež PLP.",
+              "Nie – PLP obsahuje pyridínový, nie pyrimidínový kruh.",
+              "Áno – PLP je koenzýmom AST, ALT, treonínaldolázy aj dekarboxyláz AK."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "biochem 8 možnosti.pdf",
+          "questionNumber": 346,
+          "page": 35,
+          "answerLabels": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "textbookRefs": [
+            "Ďurfinová II, s. 104–105 (vit. B₆, obr. 13.4)",
+            "Turecký I, s. 227–228"
+          ],
+          "keyConfidence": "high"
+        },
+        "curriculum": {
+          "week": 12
+        }
+      },
+      {
+        "id": "bio8-547",
+        "question": "Z uvedených koenzýmov sa v priebehu degradácie katecholamínov využívajú:",
+        "answers": [
+          "NADPH₂",
+          "S-adenozylmetionín",
+          "PLP",
+          "vitamín C",
+          "tetrahydrobiopterín",
+          "NADH₂",
+          "FADH₂",
+          "TPP"
+        ],
+        "correct": [
+          1,
+          5,
+          6
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Katecholamíny sa degradujú metyláciou (COMT, donor metylu S-adenozylmetionín) a oxidačnou deamináciou (MAO, flavoproteín s FAD). Vzniknutý aldehyd oxiduje aldehyddehydrogenáza s NAD⁺. (všeobecné znalosti; Turecký I, s. 248) ⚠ Na overenie u vyučujúceho: Degradáciu katecholamínov som v Tureckom I ani v Ďurfinovej neoveril (pravdepodobne Turecký II, kap. 7.2.7, s. 280 a ďalej). Kľúč je podľa všeobecných znalostí. Nejasné je, či autor pri dvojiciach koenzýmov (NADH₂, FADH₂) myslí redukovanú formu ako produkt. Týždeň 12 je priradený, lebo ide o koenzýmy; téma patrí skôr k hormónom. Vypracovaný kľúč študentov (YURO) sa líši pri možnosti f, g. Nezávislá kontrola (Codex) hodnotí inak možnosť a, g.",
+            "byAnswer": [
+              "Nie – NADPH sa pri degradácii katecholamínov nevyužíva.",
+              "Áno – COMT prenáša metyl z S-adenozylmetionínu.",
+              "Nie – PLP je koenzýmom dekarboxylácie DOPA pri syntéze, nie pri degradácii.",
+              "Nie – vitamín C potrebuje dopamín-β-hydroxyláza pri syntéze.",
+              "Nie – tetrahydrobiopterín potrebuje tyrozínhydroxyláza pri syntéze.",
+              "Áno – oxidáciu aldehydu (aldehyddehydrogenáza) sprevádza redukcia NAD⁺ na NADH.",
+              "Áno – MAO je flavoproteín; pri deaminácii vzniká FADH₂.",
+              "Nie – TPP sa pri degradácii katecholamínov neuplatňuje."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "biochem 8 možnosti.pdf",
+          "questionNumber": 547,
+          "page": 56,
+          "answerLabels": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "textbookRefs": [
+            "Turecký I, s. 248 (8.4.2) – iba syntéza katecholamínov"
+          ],
+          "keyConfidence": "low",
+          "reviewNote": "Degradáciu katecholamínov som v Tureckom I ani v Ďurfinovej neoveril (pravdepodobne Turecký II, kap. 7.2.7, s. 280 a ďalej). Kľúč je podľa všeobecných znalostí. Nejasné je, či autor pri dvojiciach koenzýmov (NADH₂, FADH₂) myslí redukovanú formu ako produkt. Týždeň 12 je priradený, lebo ide o koenzýmy; téma patrí skôr k hormónom.",
+          "crossCheck": "Vypracovaný kľúč študentov (YURO) sa líši pri možnosti f, g. Nezávislá kontrola (Codex) hodnotí inak možnosť a, g."
+        },
+        "curriculum": {
+          "week": 12
+        }
+      }
+    ]
+  }
+]

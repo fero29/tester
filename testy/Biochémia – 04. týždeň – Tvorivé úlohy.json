@@ -1,0 +1,118 @@
+[
+ {
+  "title": "Biochémia – 04. týždeň – Tvorivé úlohy",
+  "description": "Úlohy na písanie vzorcov a reakcií z kariet „Tvorivé otázky“ (otvorené otázky kontrolných testov). Napíš riešenie na papier a porovnaj ho s prekresleným riešením podľa skrípt (Turecký, Ďurfinová): odpoveď, vzorce, „Prečo“ a strana v učebnici.",
+  "testType": "selfcheck",
+  "year": 2,
+  "category": "Biochémia",
+  "sortOrder": 4.3,
+  "sectionLabel": "Týždeň",
+  "section": "04. týždeň",
+  "questions": [
+   {
+    "question": "Napíšte reakciu katalyzovanú pyruvátkinázou (nukleotidy skratkou).",
+    "solutionImages": [
+     "bio-w04-pyruvatkinaza.svg"
+    ],
+    "solutionNote": "Odpoveď: Pyruvátkináza: fosfoenolpyruvát + ADP → pyruvát + ATP.\nPrečo: Posledný, ireverzibilný a regulačný krok glykolýzy – substrátová fosforylácia (2 ATP na glukózu). Enolfosfátová väzba PEP je najbohatšia na energiu v tele (ΔG ≈ −60 kJ/mol).\nZdroj: Turecký I, s. 82–83 (10. krok glykolýzy, obr. 5.11–5.12)\nPozor: Obr. 5.12 v Tureckom omylom opakuje enolázovú reakciu (obr. 5.11); reakcia je opísaná v texte.",
+    "source": {
+     "file": "Kreatívne otázky.pdf",
+     "variants": [
+      "J30"
+     ]
+    }
+   },
+   {
+    "question": "Napíšte vzorec jedného substrátu reakcie, ktorú katalyzuje pyruvátkináza.",
+    "solutionImages": [
+     "bio-w04-pyruvatkinaza-substrat.svg"
+    ],
+    "solutionNote": "Odpoveď: Fosfoenolpyruvát (PEP) – druhým substrátom je ADP.\nPrečo: PEP vzniká enolázou z 2-fosfoglycerátu; jeho makroergická enolfosfátová väzba (~) poháňa tvorbu ATP z ADP.\nZdroj: Turecký I, s. 82 (obr. 5.11)",
+    "source": {
+     "file": "Kreatívne otázky.pdf",
+     "variants": [
+      "zošit s. 52 č. 2"
+     ]
+    }
+   },
+   {
+    "question": "Napíšte reakciu tvorby laktátu, názov enzýmu a koenzýmu.",
+    "solutionImages": [
+     "bio-w04-laktatdehydrogenaza.svg"
+    ],
+    "solutionNote": "Odpoveď: Laktátdehydrogenáza (LDH), koenzým NADH + H⁺: pyruvát + NADH + H⁺ ⇌ laktát + NAD⁺.\nPrečo: Za anaeróbnych podmienok (erytrocyty, sval pri šprinte) LDH regeneruje NAD⁺ pre glyceraldehyd-3-fosfátdehydrogenázu, aby glykolýza neustala; laktát sa v pečeni mení späť (Coriho cyklus).\nZdroj: Turecký I, s. 92–94 (obr. 5.23); Ďurfinová I, s. 16",
+    "source": {
+     "file": "Kreatívne otázky.pdf",
+     "variants": [
+      "F29"
+     ]
+    }
+   },
+   {
+    "question": "Napíšte reakciu oxidácie kyseliny butándiovej, skratkou vyznačte koenzým a uveďte názov enzýmu.",
+    "solutionImages": [
+     "bio-w04-sukcinatdehydrogenaza.svg"
+    ],
+    "solutionNote": "Odpoveď: Sukcinátdehydrogenáza (koenzým FAD): sukcinát + FAD → fumarát + FADH₂.\nPrečo: Kyselina butándiová = jantárová (sukcinát). Enzým je pevne viazaný na vnútornú mitochondriovú membránu (komplex II); koenzýmom je FAD, nie NAD⁺, preto len 1,5 ATP. Vzniká trans-izomér – fumarát.\nZdroj: Turecký I, s. 70–72 (obr. 4.4, 4.5)",
+    "source": {
+     "file": "Kreatívne otázky.pdf",
+     "variants": [
+      "F30"
+     ]
+    }
+   },
+   {
+    "question": "Napíšte reakciu katalyzovanú malátdehydrogenázou, pomenujte produkt reakcie, uveďte koenzým.",
+    "solutionImages": [
+     "bio-w04-malatdehydrogenaza.svg"
+    ],
+    "solutionNote": "Odpoveď: Malátdehydrogenáza (NAD⁺): malát + NAD⁺ ⇌ oxalacetát + NADH + H⁺; produkt je oxalacetát.\nPrečo: Posledná reakcia citrátového cyklu regeneruje oxalacetát pre citrátsyntázu; NADH dá v dýchacom reťazci 2,5 ATP. Rovnaký enzým pracuje aj v malát-aspartátovom člnku.\nZdroj: Turecký I, s. 70–72 (obr. 4.4, 4.5)",
+    "source": {
+     "file": "Kreatívne otázky.pdf",
+     "variants": [
+      "B28"
+     ]
+    }
+   },
+   {
+    "question": "Napíšte reakciu, ktorú katalyzuje 2-oxoglutarátdehydrogenáza, názvy koenzýmov a inhibítory enzýmu.",
+    "solutionImages": [
+     "bio-w04-oxoglutaratdehydrogenaza.svg"
+    ],
+    "solutionNote": "Odpoveď: 2-oxoglutarát + HS-CoA + NAD⁺ → sukcinyl-CoA + CO₂ + NADH + H⁺; koenzýmy TDP, kyselina lipoová, HS-CoA, FAD, NAD⁺; inhibítory ATP, NADH, sukcinyl-CoA.\nPrečo: Oxidačná dekarboxylácia analogická s pyruvátdehydrogenázou (tri enzýmy, päť koenzýmov); vzniká makroergická tioesterová väzba (~). Je to regulačný enzým Krebsovho cyklu, brzdený produktmi a vysokým energetickým nábojom.\nZdroj: Turecký I, s. 70–72 (obr. 4.4, 4.5)\nPozor: Arzenitan (blokuje kyselinu lipoovú) Turecký medzi inhibítormi neuvádza; uvedené sú len inhibítory z obr. 4.5.",
+    "source": {
+     "file": "Kreatívne otázky.pdf",
+     "variants": [
+      "zošit s. 51 č. 125"
+     ]
+    }
+   },
+   {
+    "question": "Napíšte zloženie pyruvátdehydrogenázového komplexu (koenzýmy a enzýmy).",
+    "solutionImages": [
+     "bio-w04-pdh-zlozenie.svg"
+    ],
+    "solutionNote": "Odpoveď: Enzýmy: pyruvátdehydrogenáza (TDP), dihydrolipoáttransacetyláza (kyselina lipoová, HS-CoA), dihydrolipoátdehydrogenáza (FAD, NAD⁺). Koenzýmov je 5.\nPrečo: Tri katalytické aktivity a päť koenzýmov (vitamíny B₁, kys. lipoová, kys. pantoténová, B₂, niacín). Súčasťou sú aj regulačná kináza (fosforylácia serínu α-podjednotky PD → neaktívny) a fosfatáza.\nZdroj: Turecký I, s. 67–68 (tab. 4.1)",
+    "source": {
+     "file": "Kreatívne otázky.pdf",
+     "variants": [
+      "zošit s. 56 č. 137"
+     ]
+    }
+   },
+   {
+    "question": "Napíšte sumárnu reakciu premeny pyruvátu na acetyl-CoA.",
+    "solutionImages": [
+     "bio-w04-pyruvat-acetyl-coa.svg"
+    ],
+    "solutionNote": "Odpoveď: Pyruvát + NAD⁺ + HS-CoA → acetyl-CoA + CO₂ + NADH + H⁺ (pyruvátdehydrogenázový komplex).\nPrečo: Ireverzibilná oxidačná dekarboxylácia v matrix mitochondrie; spája glykolýzu s citrátovým cyklom. NADH dá v dýchacom reťazci 2,5 ATP. Acetyl-CoA sa už na glukózu premeniť nedá.\nZdroj: Turecký I, s. 66–68 (tab. 4.1, obr. 4.2)\nPozor: Turecký v obr. 4.2 kreslí pyruvát ako anión (COO⁻), v obr. 4.4 kyseliny ako COOH; tu je kyslá forma.",
+    "source": {
+     "file": "Kreatívne otázky.pdf",
+     "variants": [
+      "zošit s. 56 č. –"
+     ]
+    }
+   }
+  ]
+ }
+]

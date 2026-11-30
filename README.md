@@ -171,7 +171,7 @@ archive/                   historické testy sledované Gitom
 ```
 Študent napíše riešenie na papier, odkryje ukážku a sám označí, či úlohu vedel. Výsledok sa ukladá iba za prvý prechod testu; opakovanie nevedených úloh sa nezapočítava. `solutionImages` sú názvy súborov (`.jpg`/`.png`/`.svg`, bez ciest) v priečinku `testy/assets/`, ktoré aplikácia poskytuje na `/api/assets/<názov>`; SVG sa posiela so zákazom skriptov. `solutionNote` je text riešenia, zalomenia riadkov sa zachovajú (napr. „Odpoveď: …“, „Prečo: …“, zdroj). Tieto testy sa nespájajú s inými a editor ich neupravuje.
 
-Ľubovoľný test môže mať voliteľné pole `studyMaterial` s názvom HTML stránky v `testy/assets/` a voliteľnou kotvou (napr. `"anglictina-zapocty.html#z1"`). Zoznam testov potom zobrazí odkaz **📖 Na čítanie**, ktorý stránku otvorí v novej karte. Stránka je statický materiál na učenie, ktorý pripravuje správca mimo aplikácie.
+Položka na čítanie je samostatný záznam v zozname: `{"title": "…", "testType": "reading", "studyMaterial": "stranka.html", "year": 2, "category": "…"}` bez otázok, kde `studyMaterial` je HTML stránka v `testy/assets/` (voliteľne s kotvou `#…`). Ťuknutím sa stránka otvorí na tej istej karte. Testy s otázkami pole `studyMaterial` nemajú. Stránku pripravuje správca mimo aplikácie.
 
 ## Použitie
 
@@ -242,5 +242,5 @@ Predvoľba Učenie zapína pomoc, automatické vysvetlenia a opakovanie, vypína
 - **Štatistiky:** Pri každom teste sa zobrazujú štatistiky (absolvované, posledný výsledok, priemer)
 - **Nahlásiť problém:** Pod otázkou v teste možno nahlásiť zlý kľúč, chybu v texte alebo vo vysvetlení. Hlásenie nevyžaduje prihlásenie; správca ho vidí na stránke **Nahlásené problémy** (`/admin/reports`) spolu so súborom, v ktorom sa otázka nachádza, a označí ho ako vyriešené. Otázky sa automaticky nemenia.
 - **Úlohy na písanie:** Testy typu `selfcheck` zobrazia zadanie (napr. vzorec alebo reakciu), po napísaní na papier ukážku riešenia (obrázok sa po ťuknutí otvorí cez celú obrazovku s priblížením a posunom) a vlastné hodnotenie „Vedel(a) som / Nevedel(a) som“.
-- **Na čítanie:** Test s poľom `studyMaterial` má v zozname odkaz na statickú stránku (prepis zadania s odpoveďami alebo výťah učiva zo skrípt); samotný test potom slúži na overenie.
+- **Na čítanie:** Samostatná položka 📖 v zozname (napr. výťah učiva biochémie pre týždeň alebo vypracované zápočty z angličtiny); testy daného týždňa potom slúžia na overenie.
 - **Prehľad učiva:** Zobrazí celý otázkový test so správnymi odpoveďami bez ukladania výsledku alebo pokroku

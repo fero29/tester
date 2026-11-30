@@ -1,0 +1,27 @@
+[
+ {
+  "title": "Biochémia – 12. týždeň – Tvorivé úlohy",
+  "description": "Úlohy na písanie vzorcov a reakcií z kariet „Tvorivé otázky“ (otvorené otázky kontrolných testov). Napíš riešenie na papier a porovnaj ho s prekresleným riešením podľa skrípt (Turecký, Ďurfinová): odpoveď, vzorce, „Prečo“ a strana v učebnici.",
+  "testType": "selfcheck",
+  "year": 2,
+  "category": "Biochémia",
+  "sortOrder": 12.3,
+  "sectionLabel": "Týždeň",
+  "section": "12. týždeň",
+  "questions": [
+   {
+    "question": "Napíšte vzorec vitamínu, ktorý je zložkou NAD⁺.",
+    "solutionImages": [
+     "bio-w12-niacin-nad.svg"
+    ],
+    "solutionNote": "Odpoveď: Vitamín B₃ – niacín (kyselina nikotínová); v NAD⁺ je viazaný ako nikotínamid.\nPrečo: Niacín je derivát pyridínu (nie pyrimidínu); človek ho čiastočne syntetizuje z tryptofánu (60 mg Trp ≈ 1 mg niacínu). Jeho aktívne formy NAD⁺ a NADP⁺ viažu jeden vodík a jeden elektrón (hydridový ión).\nZdroj: Ďurfinová I, s. 102 (vitamín B₃)",
+    "source": {
+     "file": "Kreatívne otázky.pdf",
+     "variants": [
+      "I26"
+     ]
+    }
+   }
+  ]
+ }
+]

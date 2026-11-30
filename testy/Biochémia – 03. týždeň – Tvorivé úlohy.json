@@ -1,0 +1,212 @@
+[
+ {
+  "title": "Biochémia – 03. týždeň – Tvorivé úlohy",
+  "description": "Úlohy na písanie vzorcov a reakcií z kariet „Tvorivé otázky“ (otvorené otázky kontrolných testov). Napíš riešenie na papier a porovnaj ho s prekresleným riešením podľa skrípt (Turecký, Ďurfinová): odpoveď, vzorce, „Prečo“ a strana v učebnici.",
+  "testType": "selfcheck",
+  "year": 2,
+  "category": "Biochémia",
+  "sortOrder": 3.3,
+  "sectionLabel": "Týždeň",
+  "section": "03. týždeň",
+  "questions": [
+   {
+    "question": "Napíšte vzorec fosfatidylinozitolbisfosfátu (PIP₂).",
+    "solutionImages": [
+     "bio-w03-pip2.svg"
+    ],
+    "solutionNote": "Odpoveď: Fosfatidylinozitol-4,5-bisfosfát: kyselina fosfatidová (glycerol + 2 acyly R₁, R₂ + fosfát na C3) esterovo viazaná na C1 inozitolu, ktorý nesie ďalšie fosfáty na C4 a C5.\nPrečo: PIP₂ je membránový fosfolipid (2–6 % lipidov), z ktorého fosfolipáza C uvoľní dvoch druhých poslov – IP₃ a DAG. Typická chyba: fosfáty na C4 a C5 inozitolu chýbajú alebo je inozitol viazaný na glycerol priamo bez fosfátu.\nZdroj: Turecký I, s. 169–170 (obr. 6.29 fosfatidylinozitol); Ďurfinová I, s. 23 (obr. 2.3)\nPozor: Turecký kreslí fosfodiesterový fosfát ionizovaný (–O⁻); tu sú všetky fosfáty v kyslej forme (–OH). V acyle na C2 je typicky kyselina arachidónová (Turecký I, s. 169).",
+    "source": {
+     "file": "Kreatívne otázky.pdf",
+     "variants": [
+      "T27",
+      "F26"
+     ]
+    }
+   },
+   {
+    "question": "Napíšte vzorec aminokyseliny, ktorá ako súčasť bielkoviny môže byť fosforylovaná po aktivácii receptora pre inzulín.",
+    "solutionImages": [
+     "bio-w03-tyrozin-inzulinovy-receptor.svg"
+    ],
+    "solutionNote": "Odpoveď: Tyrozín (fosforyluje sa jeho fenolová –OH skupina).\nPrečo: Receptor pre inzulín je katalytický receptor s tyrozínkinázovou aktivitou: autofosforyluje sa a fosforyluje tyrozínové zvyšky IRS. Nie serín/treonín – tie fosforyluje PKA/PKC.\nZdroj: Ďurfinová I, s. 20–21 (2.1.2.2 Katalytické receptory)",
+    "source": {
+     "file": "Kreatívne otázky.pdf",
+     "variants": [
+      "J25"
+     ]
+    }
+   },
+   {
+    "question": "Napíšte vzorec látky, ktorá je naviazaná na α-podjednotku G-proteínu v neaktívnom stave.",
+    "solutionImages": [
+     "bio-w03-gdp-g-protein.svg"
+    ],
+    "solutionNote": "Odpoveď: GDP – guanozíndifosfát (guanín + ribóza + 2 fosfáty).\nPrečo: V pokojovom stave viaže α-podjednotka GDP; po aktivácii receptora ho vymení za GTP. Vlastná GTPázová aktivita α-podjednotky GTP hydrolyzuje späť na GDP a signál ukončí.\nZdroj: Ďurfinová I, s. 21–22 (obr. 2.2)",
+    "source": {
+     "file": "Kreatívne otázky.pdf",
+     "variants": [
+      "J26"
+     ]
+    }
+   },
+   {
+    "question": "Napíšte vzorce druhých poslov, ktoré vznikajú štiepením fosfatidylinozitolbisfosfátu (PIP₂) fosfolipázou C.",
+    "solutionImages": [
+     "bio-w03-ip3-dag.svg"
+    ],
+    "solutionNote": "Odpoveď: Inozitol-1,4,5-trisfosfát (IP₃) a 1,2-diacylglycerol (DAG).\nPrečo: IP₃ (hydrofilný) otvorí Ca²⁺ kanály endoplazmatického retikula; DAG zostáva v membráne a spolu s Ca²⁺ aktivuje proteínkinázu C. Fosfát z C1 zostáva na inozitole – preto IP₃ má fosfáty 1, 4, 5.\nZdroj: Ďurfinová I, s. 22–23 (obr. 2.3); Turecký I, s. 169 a 172 (fosfolipáza C)",
+    "source": {
+     "file": "Kreatívne otázky.pdf",
+     "variants": [
+      "I27",
+      "O26"
+     ]
+    }
+   },
+   {
+    "question": "Napíšte reakciu, ktorú katalyzuje guanylátcykláza (substrát skratkou, produkt vzorcom).",
+    "solutionImages": [
+     "bio-w03-guanylatcyklaza.svg"
+    ],
+    "solutionNote": "Odpoveď: Guanylátcykláza: GTP → cGMP (guanozín-3′,5′-cyklický monofosfát) + PPᵢ.\nPrečo: Guanylátcyklázovú aktivitu má napr. receptor pre ANP; cGMP v obličke inhibuje vstup Na⁺ a Na⁺/K⁺-ATPázu (natriuréza). Fosfát tvorí cyklický diester medzi 3′ a 5′ uhlíkom ribózy.\nZdroj: Ďurfinová I, s. 21 (2.1.2.2)\nPozor: Pyrofosfát (PPᵢ) ako druhý produkt učebnice výslovne neuvádzajú (len „cAMP z ATP“); doplnený zo všeobecnej biochémie.",
+    "source": {
+     "file": "Kreatívne otázky.pdf",
+     "variants": [
+      "I28"
+     ]
+    }
+   },
+   {
+    "question": "Napíšte vzorec druhého posla, ktorého tvorba je aktivovaná prostredníctvom glukagónu.",
+    "solutionImages": [
+     "bio-w03-camp-glukagon.svg"
+    ],
+    "solutionNote": "Odpoveď: cAMP – adenozín-3′,5′-cyklický monofosfát (receptor pre glukagón → Gs-proteín → adenylátcykláza).\nPrečo: Glukagón cez cAMP a PKA v hepatocytoch aktivuje degradáciu glykogénu a glukoneogenézu a inhibuje glykolýzu. Červeno je 3′,5′-cyklický fosfodiester.\nZdroj: Ďurfinová I, s. 22 (obr. 2.3); Turecký I, s. 116",
+    "source": {
+     "file": "Kreatívne otázky.pdf",
+     "variants": [
+      "U25",
+      "H27"
+     ]
+    }
+   },
+   {
+    "question": "Napíšte reakciu, ktorú katalyzuje fosfolipáza C, ak jej substrátom je fosfatidylinozitolbisfosfát (PIP₂), substráty a produkty vzorcom.",
+    "solutionImages": [
+     "bio-w03-fosfolipaza-c.svg"
+    ],
+    "solutionNote": "Odpoveď: Fosfolipáza C: PIP₂ + H₂O → 1,2-diacylglycerol (DAG) + inozitol-1,4,5-trisfosfát (IP₃).\nPrečo: Fosfolipáza C (aktivovaná Gq-proteínom) hydrolyzuje fosfoesterovú väzbu medzi C3 glycerolu a fosfátom – fosfát zostáva na inozitole. Fosfolipáza D by naopak štiepila z druhej strany fosfátu.\nZdroj: Ďurfinová I, s. 22–23 (obr. 2.3); Turecký I, s. 169 a 172 (fosfolipáza C)\nPozor: Červeno je kyslík, pri ktorom sa štiepi väzba O–P (zostáva na DAG ako –OH).",
+    "source": {
+     "file": "Kreatívne otázky.pdf",
+     "variants": [
+      "C30"
+     ]
+    }
+   },
+   {
+    "question": "Napíšte reakciu fosforylácie tyrozínu aktivitou tyrozínkinázy (nukleotidy skratkou).",
+    "solutionImages": [
+     "bio-w03-tyrozinkinaza.svg"
+    ],
+    "solutionNote": "Odpoveď: Tyrozínkináza: tyrozínový zvyšok proteínu + ATP → fosfotyrozínový zvyšok (–O–PO₃H₂) + ADP.\nPrečo: Fosfát z ATP sa viaže fosfoesterovou väzbou na fenolovú –OH tyrozínu; tak sa autofosforyluje napr. receptor pre inzulín a fosforyluje IRS. Vzniká ADP, nie AMP.\nZdroj: Ďurfinová I, s. 20–21 (2.1.2.2 Katalytické receptory)\nPozor: Tyrozín je nakreslený ako zvyšok v polypeptidovom reťazci („...“ = pokračovanie proteínu).",
+    "source": {
+     "file": "Kreatívne otázky.pdf",
+     "variants": [
+      "R30"
+     ]
+    }
+   },
+   {
+    "question": "Napíšte vzorec zlúčeniny, ktorá aktivuje proteínkinázu C (PKC).",
+    "solutionImages": [
+     "bio-w03-pkc-aktivator-dag.svg"
+    ],
+    "solutionNote": "Odpoveď: 1,2-Diacylglycerol (DAG) – spolu s Ca²⁺.\nPrečo: DAG vzniká z PIP₂ fosfolipázou C a ostáva v membráne, kam PKC priťahuje; Ca²⁺ uvoľnený účinkom IP₃ aktiváciu dopĺňa. cAMP aktivuje PKA, nie PKC.\nZdroj: Ďurfinová I, s. 23 (obr. 2.3)",
+    "source": {
+     "file": "Kreatívne otázky.pdf",
+     "variants": [
+      "M26"
+     ]
+    }
+   },
+   {
+    "question": "Napíšte reakciu, ktorou vzniká cAMP, a uveďte názov enzýmu (substrát skratkou, produkt vzorcom).",
+    "solutionImages": [
+     "bio-w03-adenylatcyklaza.svg"
+    ],
+    "solutionNote": "Odpoveď: Adenylátcykláza: ATP → cAMP (adenozín-3′,5′-cyklický monofosfát) + PPᵢ.\nPrečo: Adenylátcykláza v plazmatickej membráne je aktivovaná αs-podjednotkou (s naviazaným GTP) a inhibovaná αi. cAMP sa viaže na regulačné podjednotky PKA, uvoľní katalytické podjednotky a tie fosforylujú cieľové proteíny na serínových (treonínových) zvyškoch. Odbúra ho fosfodiesteráza na 5′-AMP.\nZdroj: Ďurfinová I, s. 22 (obr. 2.3); Turecký I, s. 116\nPozor: Pyrofosfát (PPᵢ) ako druhý produkt učebnice výslovne neuvádzajú (len „cAMP z ATP“); doplnený zo všeobecnej biochémie.",
+    "source": {
+     "file": "Kreatívne otázky.pdf",
+     "variants": [
+      "M28"
+     ]
+    }
+   },
+   {
+    "question": "Napíšte vzorec zlúčeniny, ktorá aktivuje proteínkinázu A (PKA).",
+    "solutionImages": [
+     "bio-w03-pka-aktivator-camp.svg"
+    ],
+    "solutionNote": "Odpoveď: cAMP – adenozín-3′,5′-cyklický monofosfát.\nPrečo: cAMP sa viaže na regulačné podjednotky PKA, uvoľní katalytické podjednotky a tie fosforylujú cieľové proteíny na serínových (treonínových) zvyškoch. Odbúra ho fosfodiesteráza na 5′-AMP. Pozor: PKC aktivuje DAG + Ca²⁺, nie cAMP.\nZdroj: Ďurfinová I, s. 22–23 (obr. 2.3); Turecký I, s. 116",
+    "source": {
+     "file": "Kreatívne otázky.pdf",
+     "variants": [
+      "P26"
+     ]
+    }
+   },
+   {
+    "question": "Napíšte vzorce a názvy aspoň dvoch aminokyselín nachádzajúcich sa v proteínoch, na ktoré môže proteínkináza naviazať fosfát z ATP fosfoesterovou väzbou.",
+    "solutionImages": [
+     "bio-w03-fosforylovane-aminokyseliny.svg"
+    ],
+    "solutionNote": "Odpoveď: Serín, treonín, tyrozín – fosfát sa viaže na ich –OH skupinu (červená).\nPrečo: Fosfoesterová väzba vzniká len s hydroxylovou skupinou postranného reťazca. Ser/Thr fosforylujú napr. PKA a PKC, Tyr tyrozínkinázy (receptor pre inzulín).\nZdroj: Turecký I, s. 68 a 116–117 (fosforylácia serínových zvyškov); Ďurfinová I, s. 20–21 (2.1.2.2 Katalytické receptory)\nPozor: Fosforyláciu treonínu učebnice v týchto kapitolách výslovne nespomínajú (uvádzajú serín a tyrozín); treonín je doplnený zo všeobecnej biochémie.",
+    "source": {
+     "file": "Kreatívne otázky.pdf",
+     "variants": [
+      "?26 (PDF s. 36)"
+     ]
+    }
+   },
+   {
+    "question": "Napíšte reakciu, ktorú aktivuje α-podjednotka Gs-proteínu (substrát vzorcom, produkt skratkou).",
+    "solutionImages": [
+     "bio-w03-gs-adenylatcyklaza.svg"
+    ],
+    "solutionNote": "Odpoveď: Adenylátcykláza: ATP → cAMP + PPᵢ.\nPrečo: αs-GTP stimuluje adenylátcyklázu, αi ju inhibuje a αq aktivuje fosfolipázu C. Zadanie je opačné ako zvyčajne – vzorcom sa píše ATP; adenylátcykláza odštiepi β- a γ-fosfát ako PPᵢ a α-fosfát uzavrie cyklus s 3′-OH ribózy.\nZdroj: Ďurfinová I, s. 22–23 (obr. 2.2, 2.3)\nPozor: Pyrofosfát (PPᵢ) ako druhý produkt učebnice výslovne neuvádzajú (len „cAMP z ATP“); doplnený zo všeobecnej biochémie. Vlnovky (~) označujú dve makroergické fosfoanhydridové väzby.",
+    "source": {
+     "file": "Kreatívne otázky.pdf",
+     "variants": [
+      "?30 (PDF s. 36)"
+     ]
+    }
+   },
+   {
+    "question": "Napíšte reakciu tvorby druhého posla, ktorý sprostredkúva aktiváciu HSL.",
+    "solutionImages": [
+     "bio-w03-hsl-camp.svg"
+    ],
+    "solutionNote": "Odpoveď: Adenylátcykláza: ATP → cAMP + PPᵢ; cAMP aktivuje PKA, ktorá fosforyluje HSL (a perilipín).\nPrečo: Hormón-senzitívna lipáza v adipocytoch sa aktivuje fosforyláciou cez cAMP/PKA po naviazaní adrenalínu (glukagónu) na receptor s Gs-proteínom; inzulín cez fosfodiesterázu cAMP znižuje a lipolýzu zastaví.\nZdroj: Turecký I, s. 165–166 (obr. 6.26); Ďurfinová I, s. 22\nPozor: Pyrofosfát (PPᵢ) ako druhý produkt učebnice výslovne neuvádzajú (len „cAMP z ATP“); doplnený zo všeobecnej biochémie.",
+    "source": {
+     "file": "Kreatívne otázky.pdf",
+     "variants": [
+      "zošit s. 42 č. 97"
+     ]
+    }
+   },
+   {
+    "question": "Napíšte vzorec cGMP.",
+    "solutionImages": [
+     "bio-w03-cgmp.svg"
+    ],
+    "solutionNote": "Odpoveď: Guanozín-3′,5′-cyklický monofosfát: guanín + ribóza, fosfát tvorí cyklický diester medzi C3′ a C5′.\nPrečo: cGMP vzniká z GTP guanylátcyklázou (napr. receptor pre ANP). Typická chyba: adenín namiesto guanínu alebo fosfát len na C5′ (to je GMP).\nZdroj: Ďurfinová I, s. 21",
+    "source": {
+     "file": "Kreatívne otázky.pdf",
+     "variants": [
+      "zošit s. 58 č. 14"
+     ]
+    }
+   }
+  ]
+ }
+]

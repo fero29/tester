@@ -1,0 +1,4677 @@
+[
+  {
+    "title": "Biochémia – 11. týždeň – Zápočet",
+    "year": 2,
+    "category": "Biochémia",
+    "sortOrder": 11.2,
+    "sectionLabel": "Týždeň",
+    "section": "11. týždeň",
+    "description": "Detoxikácia amoniaku a močovina. Všetky otázky týždňa okrem skúškových: pôvodný týždenný test (32), 8 možností (39), Moodle (3), ďalšie otázky z „Na zaradenie“ (2). Pri každej otázke je vysvetlenie so stranou v skriptách.",
+    "questions": [
+      {
+        "question": "Pomer koncentrácie močoviny v sére ku koncentrácii kreatinínu v sére nás informuje o:",
+        "answers": [
+          "degradácii purínových nukleotidov",
+          "príčinách oligúrie",
+          "katabolizme bielkovín",
+          "všetkom uvedenom"
+        ],
+        "correct": [
+          2
+        ],
+        "source": {
+          "file": "Biochémia 1 otázky.pdf",
+          "sequence": 557,
+          "questionNumber": 557,
+          "page": 73,
+          "endPage": 73,
+          "answerLabels": [
+            "a",
+            "b",
+            "c",
+            "d"
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              2
+            ],
+            "refs": [
+              "Turecký I, s. 241–242",
+              "Ďurfinová I, s. 88"
+            ],
+            "confidence": "low",
+            "reviewNote": "Možnosť b: Turecký (s. 242) medzi stavy s preferenčným vzostupom močoviny uvádza aj nedostatočný prívod krvi do obličiek (prerenálna príčina), takže pomer môže súvisieť aj s príčinou oligúrie. Ďurfinová (s. 88) priraďuje oligúriu pomeru močoviny v moči a v sére. Ponechaný kľúč c, overiť."
+          }
+        },
+        "curriculum": {
+          "week": 11,
+          "relatedWeeks": [],
+          "candidateWeeks": [],
+          "topicGroup": "w11_mocovina_vysetrenie",
+          "reason": "Otázka je zameraná na močovinu v sére/moči alebo diagnostický význam jej pomeru ku kreatinínu.",
+          "curriculumFile": "VL_-_Ty__z__denne___programy__ZS__2026-2027.pdf",
+          "curriculumPage": 12,
+          "objectiveRefs": [
+            4
+          ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Močovina stúpa preferenčne pri zvýšenom prívode a katabolizme bielkovín, kým poškodenie obličiek citlivejšie odráža kreatinín; pomer močovina/kreatinín v sére preto informuje najmä o katabolizme bielkovín (Turecký I, s. 241–242). ⚠ Na overenie u vyučujúceho: Možnosť b: Turecký (s. 242) medzi stavy s preferenčným vzostupom močoviny uvádza aj nedostatočný prívod krvi do obličiek (prerenálna príčina), takže pomer môže súvisieť aj s príčinou oligúrie. Ďurfinová (s. 88) priraďuje oligúriu pomeru močoviny v moči a v sére. Ponechaný kľúč c, overiť.",
+            "byAnswer": [
+              "Nie – produktom degradácie purínov je kyselina močová.",
+              "Nie – na príčiny oligúrie sa podľa skrípt používa pomer močoviny v moči a v sére.",
+              "Áno – pomer odráža najmä katabolizmus (prívod) bielkovín.",
+              "Nie – správna je len možnosť c."
+            ],
+            "sources": []
+          }
+        }
+      },
+      {
+        "question": "Fyziologická hladina močoviny v moči je:",
+        "answers": [
+          "2,5-8,4 mmol/l",
+          "2,5-8,4 mmol/24h",
+          "120-386 mmol/24 hodín",
+          "320-568 mmol/24 hodín"
+        ],
+        "correct": [
+          3
+        ],
+        "source": {
+          "file": "Biochémia 1 otázky.pdf",
+          "sequence": 559,
+          "questionNumber": 559,
+          "page": 73,
+          "endPage": 73,
+          "answerLabels": [
+            "a",
+            "b",
+            "c",
+            "d"
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              3
+            ],
+            "refs": [
+              "Ďurfinová I, s. 87",
+              "Turecký I, s. 235"
+            ],
+            "confidence": "high"
+          }
+        },
+        "curriculum": {
+          "week": 11,
+          "relatedWeeks": [],
+          "candidateWeeks": [],
+          "topicGroup": "w11_mocovina_vysetrenie",
+          "reason": "Otázka je zameraná na močovinu v sére/moči alebo diagnostický význam jej pomeru ku kreatinínu.",
+          "curriculumFile": "VL_-_Ty__z__denne___programy__ZS__2026-2027.pdf",
+          "curriculumPage": 12,
+          "objectiveRefs": [
+            4
+          ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Fyziologický odpad močoviny močom je 320–568 mmol/24 h (19–34 g/24 h); 2,5–8,4 mmol/l je koncentrácia v sére (Ďurfinová I, s. 87; Turecký I, s. 235).",
+            "byAnswer": [
+              "Nie – 2,5–8,4 mmol/l je koncentrácia v sére.",
+              "Nie – jednotka /24 h k tomuto rozmedziu nepatrí.",
+              "Nie – fyziologický odpad je vyšší, 320–568 mmol/24 h.",
+              "Áno – močom sa vylúči 320–568 mmol/24 h."
+            ],
+            "sources": []
+          }
+        }
+      },
+      {
+        "question": "Fyziologická koncentrácia močoviny v sére je:",
+        "answers": [
+          "2,5-8,4 mmol/l",
+          "2,5-8,4 µmol/l",
+          "závislá od aktivity urátoxidázy",
+          "závisí od intenzity degradácie aminokyselín"
+        ],
+        "correct": [
+          0,
+          3
+        ],
+        "source": {
+          "file": "Biochémia 1 otázky.pdf",
+          "sequence": 583,
+          "questionNumber": 583,
+          "page": 76,
+          "endPage": 76,
+          "answerLabels": [
+            "a",
+            "b",
+            "c",
+            "d"
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              0,
+              3
+            ],
+            "refs": [
+              "Ďurfinová I, s. 85, 87",
+              "Turecký I, s. 242"
+            ],
+            "confidence": "high"
+          }
+        },
+        "curriculum": {
+          "week": 11,
+          "relatedWeeks": [],
+          "candidateWeeks": [],
+          "topicGroup": "w11_mocovina_dalsie",
+          "reason": "Otázka skúša detoxikačnú kapacitu pečene alebo močovinu ako klinický parameter.",
+          "curriculumFile": "VL_-_Ty__z__denne___programy__ZS__2026-2027.pdf",
+          "curriculumPage": 12,
+          "objectiveRefs": [
+            3,
+            4
+          ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Fyziologická koncentrácia močoviny v sére je 2,5–8,4 mmol/l; závisí od tvorby amoniaku (degradácie AK), syntézy močoviny a vylučovania obličkami. Urátoxidázu človek nemá (Ďurfinová I, s. 85, 87; Turecký I, s. 242).",
+            "byAnswer": [
+              "Áno – fyziologické rozmedzie je 2,5–8,4 mmol/l.",
+              "Nie – jednotkou sú mmol/l, nie µmol/l.",
+              "Nie – urátoxidáza štiepi kyselinu močovú a človek ju nemá.",
+              "Áno – závisí od tvorby amoniaku z degradácie AK."
+            ],
+            "sources": []
+          }
+        }
+      },
+      {
+        "question": "Pri posudzovaní príčin oligúrie možno využiť:",
+        "answers": [
+          "pomer kyseliny močovej v sére ku kyseline močovej v moči",
+          "pomer močoviny v sére k močovine v moči",
+          "pomer močoviny v moči k močovine v sére",
+          "nič z uvedeného"
+        ],
+        "correct": [
+          2
+        ],
+        "source": {
+          "file": "Biochémia 1 otázky.pdf",
+          "sequence": 597,
+          "questionNumber": 597,
+          "page": 78,
+          "endPage": 78,
+          "answerLabels": [
+            "a",
+            "b",
+            "c",
+            "d"
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              2
+            ],
+            "refs": [
+              "Ďurfinová I, s. 88"
+            ],
+            "confidence": "high"
+          }
+        },
+        "curriculum": {
+          "week": 11,
+          "relatedWeeks": [],
+          "candidateWeeks": [],
+          "topicGroup": "w11_mocovina_dalsie",
+          "reason": "Otázka skúša detoxikačnú kapacitu pečene alebo močovinu ako klinický parameter.",
+          "curriculumFile": "VL_-_Ty__z__denne___programy__ZS__2026-2027.pdf",
+          "curriculumPage": 12,
+          "objectiveRefs": [
+            3,
+            4
+          ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Pomer močovina v moči / močovina v sére nad 10 svedčí o extrarenálnej, pod 10 o renálnej príčine oligúrie (Ďurfinová I, s. 88).",
+            "byAnswer": [
+              "Nie – pomer kyseliny močovej sa na to nepoužíva.",
+              "Nie – používa sa opačný pomer (moč/sérum).",
+              "Áno – pomer močovina v moči / v sére rozlišuje príčiny oligúrie.",
+              "Nie – správna je možnosť c."
+            ],
+            "sources": []
+          }
+        }
+      },
+      {
+        "question": "Detoxikácia amoniaku na močovinu je zachovaná ešte pri:",
+        "answers": [
+          "25% funkčnej kapacity pečene",
+          "75% funkčnej kapacity pečene",
+          "50% funkčnej kapacity pečene",
+          "100% funkčnej kapacity pečene"
+        ],
+        "correct": [
+          0
+        ],
+        "source": {
+          "file": "Biochémia 1 otázky.pdf",
+          "sequence": 613,
+          "questionNumber": 613,
+          "page": 80,
+          "endPage": 80,
+          "answerLabels": [
+            "a",
+            "b",
+            "c",
+            "d"
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              0
+            ],
+            "refs": [
+              "Turecký I, s. 240"
+            ],
+            "confidence": "high"
+          }
+        },
+        "curriculum": {
+          "week": 11,
+          "relatedWeeks": [],
+          "candidateWeeks": [],
+          "topicGroup": "w11_mocovina_dalsie",
+          "reason": "Otázka skúša detoxikačnú kapacitu pečene alebo močovinu ako klinický parameter.",
+          "curriculumFile": "VL_-_Ty__z__denne___programy__ZS__2026-2027.pdf",
+          "curriculumPage": 12,
+          "objectiveRefs": [
+            3,
+            4
+          ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Pečeň má veľkú funkčnú rezervu: už 25 % funkčného parenchýmu dokáže detoxikovať amoniak tvorbou močoviny (Turecký I, s. 240).",
+            "byAnswer": [
+              "Áno – postačuje 25 % funkčnej kapacity pečene.",
+              "Nie – detoxikácia je zachovaná už pri 25 %.",
+              "Nie – detoxikácia je zachovaná už pri 25 %.",
+              "Nie – nie je potrebná plná kapacita."
+            ],
+            "sources": []
+          }
+        }
+      },
+      {
+        "question": "Hlavné miesto tvorby močoviny:",
+        "answers": [
+          "je oblička",
+          "je pečeň",
+          "tvorí sa v každej bunke",
+          "je pečeň so subcelulárnou lokalizáciou výlučne v cytoplazme"
+        ],
+        "correct": [
+          1
+        ],
+        "source": {
+          "file": "Biochémia 1 otázky.pdf",
+          "sequence": 679,
+          "questionNumber": 679,
+          "page": 88,
+          "endPage": 88,
+          "answerLabels": [
+            "a",
+            "b",
+            "c",
+            "d"
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              1
+            ],
+            "refs": [
+              "Turecký I, s. 231–232"
+            ],
+            "confidence": "high"
+          }
+        },
+        "curriculum": {
+          "week": 11,
+          "relatedWeeks": [],
+          "candidateWeeks": [],
+          "topicGroup": "w11_mocovinovy_cyklus",
+          "reason": "Otázka skúša reakcie, substráty, lokalizáciu alebo poruchy tvorby močoviny a toxicitu amoniaku.",
+          "curriculumFile": "VL_-_Ty__z__denne___programy__ZS__2026-2027.pdf",
+          "curriculumPage": 12,
+          "objectiveRefs": [
+            1,
+            2,
+            3
+          ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Močovina sa tvorí v pečeni; prvé dve reakcie cyklu prebiehajú v mitochondriách, ostatné v cytosóle (Turecký I, s. 231–232).",
+            "byAnswer": [
+              "Nie – oblička má neúplnú výbavu enzýmov cyklu.",
+              "Áno – hlavným miestom tvorby je pečeň.",
+              "Nie – kompletný cyklus je len v hepatocytoch.",
+              "Nie – prvé dve reakcie prebiehajú v mitochondriách."
+            ],
+            "sources": []
+          }
+        }
+      },
+      {
+        "question": "Argininosukcinátsyntáza:",
+        "answers": [
+          "patrí medzi enzýmy Krebsovho cyklu",
+          "je lokalizovaná v cytoplazme každej živočíšnej bunky",
+          "lokalizovaná je v cytoplazme periportálneho hepatocytu",
+          "katalyzuje reakciu, ktorá vyžaduje energiu vo forme GTP"
+        ],
+        "correct": [
+          2
+        ],
+        "source": {
+          "file": "Biochémia 1 otázky.pdf",
+          "sequence": 680,
+          "questionNumber": 680,
+          "page": 88,
+          "endPage": 89,
+          "answerLabels": [
+            "a",
+            "b",
+            "c",
+            "d"
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              2
+            ],
+            "refs": [
+              "Turecký I, s. 232, 234"
+            ],
+            "confidence": "high"
+          }
+        },
+        "curriculum": {
+          "week": 11,
+          "relatedWeeks": [],
+          "candidateWeeks": [],
+          "topicGroup": "w11_mocovinovy_cyklus",
+          "reason": "Otázka skúša reakcie, substráty, lokalizáciu alebo poruchy tvorby močoviny a toxicitu amoniaku.",
+          "curriculumFile": "VL_-_Ty__z__denne___programy__ZS__2026-2027.pdf",
+          "curriculumPage": 12,
+          "objectiveRefs": [
+            1,
+            2,
+            3
+          ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Argininosukcinátsyntetáza je cytosólový enzým cyklu tvorby močoviny v periportálnych hepatocytoch; spotrebuje ATP (ATP → AMP + PPᵢ) (Turecký I, s. 232, 234).",
+            "byAnswer": [
+              "Nie – je enzýmom cyklu tvorby močoviny.",
+              "Nie – kompletný cyklus je len v hepatocytoch.",
+              "Áno – je v cytoplazme periportálnych hepatocytov.",
+              "Nie – spotrebúva ATP, nie GTP."
+            ],
+            "sources": []
+          }
+        }
+      },
+      {
+        "question": "Močovina:",
+        "answers": [
+          "môže byťštiepená urátoxidázou v hrubom čreve",
+          "môže byťštiepená ureázou, ktorú produkujú mikroorganizmy črevnej flóry",
+          "do zažívacieho traktu sa môže dostať aj potravou",
+          "nemá náboj, ľahko difunduje cez membrány preto sa dobre vylučuje obličkou"
+        ],
+        "correct": [
+          1,
+          2,
+          3
+        ],
+        "source": {
+          "file": "Biochémia 1 otázky.pdf",
+          "sequence": 681,
+          "questionNumber": 681,
+          "page": 89,
+          "endPage": 89,
+          "answerLabels": [
+            "a",
+            "b",
+            "c",
+            "d"
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              1,
+              2,
+              3
+            ],
+            "refs": [
+              "Turecký I, s. 232, 235",
+              "Ďurfinová I, s. 84–85"
+            ],
+            "confidence": "high"
+          }
+        },
+        "curriculum": {
+          "week": 11,
+          "relatedWeeks": [],
+          "candidateWeeks": [],
+          "topicGroup": "w11_mocovina_klinika_zaver",
+          "reason": "Otázka skúša vlastnosti močoviny, jej koncentráciu, vylučovanie alebo diagnostický význam.",
+          "curriculumFile": "VL_-_Ty__z__denne___programy__ZS__2026-2027.pdf",
+          "curriculumPage": 12,
+          "objectiveRefs": [
+            4,
+            5
+          ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Močovinu v čreve štiepi ureáza mikroorganizmov; do tráviaceho traktu sa dostáva z krvi aj potravou. Je bez náboja, ľahko difunduje a dobre sa vylučuje obličkami (Turecký I, s. 232, 235; Ďurfinová I, s. 84–85).",
+            "byAnswer": [
+              "Nie – urátoxidáza štiepi kyselinu močovú, nie močovinu.",
+              "Áno – štiepi ju ureáza črevných mikroorganizmov.",
+              "Áno – môže pochádzať aj z potravy.",
+              "Áno – bez náboja, ľahko difunduje, dobre sa vylučuje obličkou."
+            ],
+            "sources": []
+          }
+        }
+      },
+      {
+        "question": "Koncentrácia močoviny v sére:",
+        "answers": [
+          "je 1,5 až 5 mmol/l",
+          "je 2,5 až 8,4 mmol/l",
+          "stúpa pri anabolických procesoch po vyplavení kortizolu",
+          "klesá po vyplavení inzulínu"
+        ],
+        "correct": [
+          1,
+          3
+        ],
+        "source": {
+          "file": "Biochémia 1 otázky.pdf",
+          "sequence": 682,
+          "questionNumber": 682,
+          "page": 89,
+          "endPage": 89,
+          "answerLabels": [
+            "a",
+            "b",
+            "c",
+            "d"
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              1
+            ],
+            "refs": [
+              "Ďurfinová I, s. 87",
+              "Turecký I, s. 234–235"
+            ],
+            "confidence": "medium",
+            "reviewNote": "Kľúč zmenený pri možnosti d: Turecký I, s. 235 – aktivácia tvorby bielkovín (rastový hormón, inzulín) vedie k poklesu syntézy močoviny; rovnako je kľúčovaná 8-možnostná otázka. Učebnica hovorí o syntéze, nie priamo o sérovej koncentrácii."
+          }
+        },
+        "curriculum": {
+          "week": 11,
+          "relatedWeeks": [],
+          "candidateWeeks": [],
+          "topicGroup": "w11_mocovina_klinika_zaver",
+          "reason": "Otázka skúša vlastnosti močoviny, jej koncentráciu, vylučovanie alebo diagnostický význam.",
+          "curriculumFile": "VL_-_Ty__z__denne___programy__ZS__2026-2027.pdf",
+          "curriculumPage": 12,
+          "objectiveRefs": [
+            4,
+            5
+          ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Fyziologická koncentrácia močoviny v sére je 2,5–8,4 mmol/l. Kortizol pôsobí katabolicky a syntézu močoviny zvyšuje; inzulín aktivuje tvorbu bielkovín, čo vedie k poklesu syntézy močoviny (Ďurfinová I, s. 87; Turecký I, s. 234–235). Poznámka: Kľúč zmenený pri možnosti d: Turecký I, s. 235 – aktivácia tvorby bielkovín (rastový hormón, inzulín) vedie k poklesu syntézy močoviny; rovnako je kľúčovaná 8-možnostná otázka. Učebnica hovorí o syntéze, nie priamo o sérovej koncentrácii.",
+            "byAnswer": [
+              "Nie – fyziologické rozmedzie je 2,5–8,4 mmol/l.",
+              "Áno – fyziologická koncentrácia je 2,5–8,4 mmol/l.",
+              "Nie – kortizol pôsobí katabolicky; pri anabolických procesoch močovina nestúpa.",
+              "Áno – inzulín aktivuje tvorbu bielkovín a syntéza močoviny klesá."
+            ],
+            "sources": []
+          }
+        }
+      },
+      {
+        "question": "Hlavné miesto tvorby močoviny:",
+        "answers": [
+          "je pečeň so subcelulárnou lokalizáciou syntézy karbamoylfosfátu v cytoplazme",
+          "je pečeň so subcelulárnou lokalizáciou syntézy karbamoylfosfátu v mitochondrii",
+          "sú periportálne hepatocyty",
+          "sú perivenózne hepatocyty"
+        ],
+        "correct": [
+          1,
+          2
+        ],
+        "source": {
+          "file": "Biochémia 1 otázky.pdf",
+          "sequence": 687,
+          "questionNumber": 687,
+          "page": 89,
+          "endPage": 89,
+          "answerLabels": [
+            "a",
+            "b",
+            "c",
+            "d"
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              1,
+              2
+            ],
+            "refs": [
+              "Turecký I, s. 232–233",
+              "Ďurfinová I, s. 87"
+            ],
+            "confidence": "high"
+          }
+        },
+        "curriculum": {
+          "week": 11,
+          "relatedWeeks": [],
+          "candidateWeeks": [],
+          "topicGroup": "w11_mocovinovy_cyklus",
+          "reason": "Otázka skúša reakcie, substráty, lokalizáciu alebo poruchy tvorby močoviny a toxicitu amoniaku.",
+          "curriculumFile": "VL_-_Ty__z__denne___programy__ZS__2026-2027.pdf",
+          "curriculumPage": 12,
+          "objectiveRefs": [
+            1,
+            2,
+            3
+          ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Močovina sa tvorí v periportálnych hepatocytoch; karbamoylfosfát (CPS I) a citrulín vznikajú v matrix mitochondrií, ostatné reakcie v cytosóle (Turecký I, s. 232–233).",
+            "byAnswer": [
+              "Nie – karbamoylfosfát pre močovinu vzniká v mitochondriách (v cytosóle tvorí CPS II karbamoylfosfát pre pyrimidíny).",
+              "Áno – CPS I je v mitochondriách hepatocytov.",
+              "Áno – enzýmy cyklu sú v periportálnych hepatocytoch.",
+              "Nie – v perivenóznych hepatocytoch sa NH₃ viaže na glutamín."
+            ],
+            "sources": []
+          }
+        }
+      },
+      {
+        "question": "Argininosukcinátlyáza:",
+        "answers": [
+          "je enzým lokalizovaný v cytoplazme hepatocytu",
+          "je lyáza, ktorá katalyzuje reakciu tvorby fumarátu a citrulínu",
+          "katalyzuje tvorbu fumarátu a močoviny",
+          "katalyzuje reakciu tvorby arginínu a fumarátu"
+        ],
+        "correct": [
+          0,
+          3
+        ],
+        "source": {
+          "file": "Biochémia 1 otázky.pdf",
+          "sequence": 688,
+          "questionNumber": 688,
+          "page": 89,
+          "endPage": 90,
+          "answerLabels": [
+            "a",
+            "b",
+            "c",
+            "d"
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              0,
+              3
+            ],
+            "refs": [
+              "Turecký I, s. 234"
+            ],
+            "confidence": "high"
+          }
+        },
+        "curriculum": {
+          "week": 11,
+          "relatedWeeks": [],
+          "candidateWeeks": [],
+          "topicGroup": "w11_mocovinovy_cyklus",
+          "reason": "Otázka skúša reakcie, substráty, lokalizáciu alebo poruchy tvorby močoviny a toxicitu amoniaku.",
+          "curriculumFile": "VL_-_Ty__z__denne___programy__ZS__2026-2027.pdf",
+          "curriculumPage": 12,
+          "objectiveRefs": [
+            1,
+            2,
+            3
+          ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Argininosukcinátlyáza v cytosóle hepatocytu štiepi argininosukcinát na arginín a fumarát; močovinu uvoľňuje až argináza (Turecký I, s. 234).",
+            "byAnswer": [
+              "Áno – je cytosólovým enzýmom hepatocytu.",
+              "Nie – produktmi sú arginín a fumarát, nie citrulín.",
+              "Nie – močovinu uvoľňuje argináza z arginínu.",
+              "Áno – tvorí arginín a fumarát."
+            ],
+            "sources": []
+          }
+        }
+      },
+      {
+        "question": "Genetické poruchy enzýmov cyklu tvorby močoviny:",
+        "answers": [
+          "môžu viesť ku vzostupu koncentrácie amoniaku až na 10-6 mol/l, ktorá je pre organizmus toxická",
+          "môžu viesť ku vzostupu amoniaku rádove až nad 10-3 mol/l",
+          "prejavujú sa až v staršom veku najmä v dôsledku acidózy",
+          "prejavujú sa už u novorodencov a detí"
+        ],
+        "correct": [
+          1,
+          3
+        ],
+        "source": {
+          "file": "Biochémia 1 otázky.pdf",
+          "sequence": 689,
+          "questionNumber": 689,
+          "page": 90,
+          "endPage": 90,
+          "answerLabels": [
+            "a",
+            "b",
+            "c",
+            "d"
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              1,
+              3
+            ],
+            "refs": [
+              "Turecký I, s. 240–241"
+            ],
+            "confidence": "high"
+          }
+        },
+        "curriculum": {
+          "week": 11,
+          "relatedWeeks": [],
+          "candidateWeeks": [],
+          "topicGroup": "w11_mocovinovy_cyklus",
+          "reason": "Otázka skúša reakcie, substráty, lokalizáciu alebo poruchy tvorby močoviny a toxicitu amoniaku.",
+          "curriculumFile": "VL_-_Ty__z__denne___programy__ZS__2026-2027.pdf",
+          "curriculumPage": 12,
+          "objectiveRefs": [
+            1,
+            2,
+            3
+          ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Pri poruchách enzýmov cyklu vzniká hyperamonémia; amoniak je toxický v milimolárnych koncentráciách (fyziologicky do 55 µmol/l). Poruchy sa prejavujú už u novorodencov a sprevádza ich alkalóza (Turecký I, s. 240–241).",
+            "byAnswer": [
+              "Nie – 10⁻⁶ mol/l (1 µmol/l) je pod fyziologickou hladinou.",
+              "Áno – koncentrácia môže stúpnuť nad 10⁻³ mol/l (mmol/l).",
+              "Nie – prejavujú sa už u novorodencov a sprevádza ich alkalóza.",
+              "Áno – prejavujú sa už u novorodencov a detí."
+            ],
+            "sources": []
+          }
+        }
+      },
+      {
+        "question": "Koncentrácia močoviny v sére:",
+        "answers": [
+          "závisí hlavne od potreby detoxikovať amoniak",
+          "závisí od množstva uvoľneného amoniaku",
+          "zvyšuje sa pri anabolických procesoch",
+          "závisí od funkčnej spôsobilosti obličky"
+        ],
+        "correct": [
+          0,
+          1,
+          3
+        ],
+        "source": {
+          "file": "Biochémia 1 otázky.pdf",
+          "sequence": 690,
+          "questionNumber": 690,
+          "page": 90,
+          "endPage": 90,
+          "answerLabels": [
+            "a",
+            "b",
+            "c",
+            "d"
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              0,
+              1,
+              3
+            ],
+            "refs": [
+              "Turecký I, s. 235, 242"
+            ],
+            "confidence": "low",
+            "reviewNote": "Možnosť a: Turecký uvádza tri rovnocenné procesy, detoxikácia amoniaku je jedným z nich; slovo „hlavne“ je sporné. V 8-možnostnej verzii tej istej otázky je táto možnosť kľúčovaná ako nesprávna. Ponechané podľa kľúča a Moodle, overiť."
+          }
+        },
+        "curriculum": {
+          "week": 11,
+          "relatedWeeks": [],
+          "candidateWeeks": [],
+          "topicGroup": "w11_mocovina_klinika_zaver",
+          "reason": "Otázka skúša vlastnosti močoviny, jej koncentráciu, vylučovanie alebo diagnostický význam.",
+          "curriculumFile": "VL_-_Ty__z__denne___programy__ZS__2026-2027.pdf",
+          "curriculumPage": 12,
+          "objectiveRefs": [
+            4,
+            5
+          ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Koncentrácia močoviny v plazme závisí hlavne od tvorby voľného amoniaku a miery jeho detoxikácie, intenzity syntézy močoviny a jej vylučovania obličkami; anabolické procesy ju znižujú (Turecký I, s. 235, 242). ⚠ Na overenie u vyučujúceho: Možnosť a: Turecký uvádza tri rovnocenné procesy, detoxikácia amoniaku je jedným z nich; slovo „hlavne“ je sporné. V 8-možnostnej verzii tej istej otázky je táto možnosť kľúčovaná ako nesprávna. Ponechané podľa kľúča a Moodle, overiť.",
+            "byAnswer": [
+              "Áno – závisí od miery detoxikácie amoniaku.",
+              "Áno – závisí od tvorby voľného amoniaku.",
+              "Nie – anabolické procesy syntézu močoviny znižujú.",
+              "Áno – závisí od vylučovania obličkami."
+            ],
+            "sources": []
+          }
+        }
+      },
+      {
+        "question": "V procese tvorby močoviny:",
+        "answers": [
+          "využíva sa približne 95 % aminodusíka uvoľneného pri degradácii pyrimidínových báz",
+          "využíva sa približne 50 % aminodusíka uvoľneného pri deaminačných reakciách",
+          "využíva sa približne 95 % aminodusíka uvoľneného pri deaminačných reakciách",
+          "zúčastňuje sa 6 aminokyselín"
+        ],
+        "correct": [
+          2,
+          3
+        ],
+        "source": {
+          "file": "Biochémia 1 otázky.pdf",
+          "sequence": 694,
+          "questionNumber": 694,
+          "page": 90,
+          "endPage": 90,
+          "answerLabels": [
+            "a",
+            "b",
+            "c",
+            "d"
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              2,
+              3
+            ],
+            "refs": [
+              "Turecký I, s. 231",
+              "Ďurfinová I, s. 86"
+            ],
+            "confidence": "high",
+            "crossCheck": "Kľúč zo zozbieraných Moodle testov sa líši pri možnosti a."
+          }
+        },
+        "curriculum": {
+          "week": 11,
+          "relatedWeeks": [],
+          "candidateWeeks": [],
+          "topicGroup": "w11_mocovinovy_cyklus",
+          "reason": "Otázka skúša reakcie, substráty, lokalizáciu alebo poruchy tvorby močoviny a toxicitu amoniaku.",
+          "curriculumFile": "VL_-_Ty__z__denne___programy__ZS__2026-2027.pdf",
+          "curriculumPage": 12,
+          "objectiveRefs": [
+            1,
+            2,
+            3
+          ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Do močoviny sa pretransformuje približne 95 % aminodusíka uvoľneného deaminačnými reakciami; na procese sa zúčastňuje 6 aminokyselín (Turecký I, s. 231; Ďurfinová I, s. 86). Kľúč zo zozbieraných Moodle testov sa líši pri možnosti a.",
+            "byAnswer": [
+              "Nie – ide o aminodusík z deaminačných reakcií, nie z pyrimidínových báz.",
+              "Nie – využíva sa približne 95 %, nie 50 %.",
+              "Áno – asi 95 % aminodusíka z deaminácií prechádza do močoviny.",
+              "Áno – zúčastňuje sa 6 aminokyselín (ornitín, citrulín, aspartát, argininosukcinát, arginín, N-acetylglutamát)."
+            ],
+            "sources": []
+          }
+        }
+      },
+      {
+        "question": "Ornitíntranskarbamyláza:",
+        "answers": [
+          "je enzým lokalizovaný v mitochondrii periportálneho hepatocytu",
+          "katalyzuje tvorbu arginínu z ornitínu a karbamoylfosfátu",
+          "katalyzuje vznik jedného substrátu pre reakciu, ktorú katalyzuje argininosukcinátsyntáza",
+          "katalyzuje tvorbu citrulínu z ornitínu a karbamoylfosfátu v mitochondriách hepatocytov"
+        ],
+        "correct": [
+          0,
+          2,
+          3
+        ],
+        "source": {
+          "file": "Biochémia 1 otázky.pdf",
+          "sequence": 695,
+          "questionNumber": 695,
+          "page": 90,
+          "endPage": 90,
+          "answerLabels": [
+            "a",
+            "b",
+            "c",
+            "d"
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              0,
+              2,
+              3
+            ],
+            "refs": [
+              "Turecký I, s. 232–234"
+            ],
+            "confidence": "high"
+          }
+        },
+        "curriculum": {
+          "week": 11,
+          "relatedWeeks": [],
+          "candidateWeeks": [],
+          "topicGroup": "w11_mocovinovy_cyklus",
+          "reason": "Otázka skúša reakcie, substráty, lokalizáciu alebo poruchy tvorby močoviny a toxicitu amoniaku.",
+          "curriculumFile": "VL_-_Ty__z__denne___programy__ZS__2026-2027.pdf",
+          "curriculumPage": 12,
+          "objectiveRefs": [
+            1,
+            2,
+            3
+          ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Ornitíntranskarbamyláza v mitochondriách periportálnych hepatocytov prenáša karbamoyl z karbamoylfosfátu na ornitín za vzniku citrulínu – substrátu argininosukcinátsyntetázy (Turecký I, s. 232–234).",
+            "byAnswer": [
+              "Áno – je v mitochondriách periportálnych hepatocytov.",
+              "Nie – produktom je citrulín, nie arginín.",
+              "Áno – citrulín je substrátom argininosukcinátsyntetázy.",
+              "Áno – tvorí citrulín z ornitínu a karbamoylfosfátu v mitochondriách."
+            ],
+            "sources": []
+          }
+        }
+      },
+      {
+        "question": "O aktivite enzýmov cyklu tvorby močoviny môžeme povedať:",
+        "answers": [
+          "najnižšia je v pečeni",
+          "v pečeni je najvyššia",
+          "v obličke je nízka aktivita najmä argininosukcinátsyntázy",
+          "v mozgu je nízka aktivita najmä ornitíntranskarbamoylázy"
+        ],
+        "correct": [
+          1
+        ],
+        "source": {
+          "file": "Biochémia 1 otázky.pdf",
+          "sequence": 696,
+          "questionNumber": 696,
+          "page": 90,
+          "endPage": 91,
+          "answerLabels": [
+            "a",
+            "b",
+            "c",
+            "d"
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              1
+            ],
+            "refs": [
+              "Turecký I, s. 232"
+            ],
+            "confidence": "high"
+          }
+        },
+        "curriculum": {
+          "week": 11,
+          "relatedWeeks": [],
+          "candidateWeeks": [],
+          "topicGroup": "w11_mocovinovy_cyklus",
+          "reason": "Otázka skúša reakcie, substráty, lokalizáciu alebo poruchy tvorby močoviny a toxicitu amoniaku.",
+          "curriculumFile": "VL_-_Ty__z__denne___programy__ZS__2026-2027.pdf",
+          "curriculumPage": 12,
+          "objectiveRefs": [
+            1,
+            2,
+            3
+          ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Aktivita enzýmov cyklu je najvyššia v pečeni; v obličke, mozgu a sliznici tenkého čreva je výbava neúplná s minimálnou aktivitou arginázy (Turecký I, s. 232).",
+            "byAnswer": [
+              "Nie – v pečeni je najvyššia.",
+              "Áno – v pečeni je aktivita najvyššia.",
+              "Nie – v extrahepatálnych tkanivách je minimálna najmä aktivita arginázy.",
+              "Nie – učebnica uvádza minimálnu aktivitu arginázy, nie OTC."
+            ],
+            "sources": []
+          }
+        }
+      },
+      {
+        "question": "Močovina sa v krvi zvyšuje:",
+        "answers": [
+          "v období rastu",
+          "pri krvácaní do zažívacieho traktu",
+          "pri vysokých dávkach rastového hormónu",
+          "pri dlhodobom hladovaní"
+        ],
+        "correct": [
+          1,
+          3
+        ],
+        "source": {
+          "file": "Biochémia 1 otázky.pdf",
+          "sequence": 697,
+          "questionNumber": 697,
+          "page": 91,
+          "endPage": 91,
+          "answerLabels": [
+            "a",
+            "b",
+            "c",
+            "d"
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              1,
+              3
+            ],
+            "refs": [
+              "Turecký I, s. 235, 242",
+              "Ďurfinová I, s. 87"
+            ],
+            "confidence": "high"
+          }
+        },
+        "curriculum": {
+          "week": 11,
+          "relatedWeeks": [],
+          "candidateWeeks": [],
+          "topicGroup": "w11_mocovina_klinika_zaver",
+          "reason": "Otázka skúša vlastnosti močoviny, jej koncentráciu, vylučovanie alebo diagnostický význam.",
+          "curriculumFile": "VL_-_Ty__z__denne___programy__ZS__2026-2027.pdf",
+          "curriculumPage": 12,
+          "objectiveRefs": [
+            4,
+            5
+          ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Močovina v krvi stúpa pri zvýšenom prívode bielkovín (aj krvácaní do tráviaceho traktu) a pri zvýšenom katabolizme (dlhodobé hladovanie); rast a rastový hormón pôsobia anabolicky a jej syntézu znižujú (Turecký I, s. 235, 242; Ďurfinová I, s. 87).",
+            "byAnswer": [
+              "Nie – v období rastu prevažuje anabolizmus.",
+              "Áno – krvácanie do tráviaceho traktu zvyšuje močovinu.",
+              "Nie – rastový hormón syntézu močoviny znižuje.",
+              "Áno – dlhodobé hladovanie zvyšuje katabolizmus bielkovín."
+            ],
+            "sources": []
+          }
+        }
+      },
+      {
+        "question": "Aminokyselina, ktorá je donorom jednej aminoskupiny v močovine:",
+        "answers": [
+          "po transaminácii za prítomnosti alanínaminotransferázy slúži ako substrát pre glukoneogenézu",
+          "po transaminácii s 2-oxoglutarátom, môže sa zapojiť do Krebsovho cyklu",
+          "je aminokyselina, ktorá tvorí väčšiu časť uhlíkovej kostry pyrimidínového jadra",
+          "je kyselina aminojantárová"
+        ],
+        "correct": [
+          1,
+          2,
+          3
+        ],
+        "source": {
+          "file": "Biochémia 1 otázky.pdf",
+          "sequence": 703,
+          "questionNumber": 703,
+          "page": 91,
+          "endPage": 91,
+          "answerLabels": [
+            "a",
+            "b",
+            "c",
+            "d"
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              1,
+              2,
+              3
+            ],
+            "refs": [
+              "Turecký I, s. 232, 251"
+            ],
+            "confidence": "medium",
+            "reviewNote": "Možnosť c: Turecký uvádza vznik karbamoylaspartátu z aspartátu; že ide o väčšiu časť uhlíkovej kostry pyrimidínu (3 zo 4 C), je zo všeobecných znalostí."
+          }
+        },
+        "curriculum": {
+          "week": 11,
+          "relatedWeeks": [],
+          "candidateWeeks": [],
+          "topicGroup": "w11_mocovinovy_cyklus",
+          "reason": "Otázka skúša reakcie, substráty, lokalizáciu alebo poruchy tvorby močoviny a toxicitu amoniaku.",
+          "curriculumFile": "VL_-_Ty__z__denne___programy__ZS__2026-2027.pdf",
+          "curriculumPage": 12,
+          "objectiveRefs": [
+            1,
+            2,
+            3
+          ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Druhý dusík močoviny dodáva aspartát (kyselina aminojantárová); transamináciou s 2-oxoglutarátom (AST) dáva oxalacetát pre Krebsov cyklus a pri syntéze pyrimidínov tvorí s karbamoylfosfátom karbamoylaspartát (Turecký I, s. 232, 251). Poznámka: Možnosť c: Turecký uvádza vznik karbamoylaspartátu z aspartátu; že ide o väčšiu časť uhlíkovej kostry pyrimidínu (3 zo 4 C), je zo všeobecných znalostí.",
+            "byAnswer": [
+              "Nie – aspartát sa transaminuje AST, nie ALT.",
+              "Áno – transamináciou vzniká oxalacetát, medziprodukt Krebsovho cyklu.",
+              "Áno – aspartát dodáva väčšinu uhlíkov pyrimidínového kruhu.",
+              "Áno – donorom je kyselina asparágová (aminojantárová)."
+            ],
+            "sources": []
+          }
+        }
+      },
+      {
+        "question": "Amoniak je toxický:",
+        "answers": [
+          "tým, že môže vyväzovať protóny, zvyšuje pH prostredia",
+          "lebo pri vysokých koncentráciách sa viaže na oxalacetát, ktorý je dôležitý medziprodukt Krebsovho cyklu",
+          "lebo sa viaže na 2-oxoglutarát redukčnou amináciou a tým odčerpáva dôležitý energetický substrát pre Krebsov cyklus",
+          "pri koncentrácii rádovo 10-3 mmol/l"
+        ],
+        "correct": [
+          0,
+          2
+        ],
+        "source": {
+          "file": "Biochémia 1 otázky.pdf",
+          "sequence": 705,
+          "questionNumber": 705,
+          "page": 92,
+          "endPage": 92,
+          "answerLabels": [
+            "a",
+            "b",
+            "c",
+            "d"
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              0,
+              2,
+              3
+            ],
+            "refs": [
+              "Turecký I, s. 240"
+            ],
+            "confidence": "high",
+            "reviewNote": "Kľúč zmenený pri možnosti d: 10⁻³ mmol/l = 1 µmol/l, čo je pod fyziologickou koncentráciou (do 55 µmol/l, Turecký I, s. 240). Pravdepodobne preklep za 10⁻³ mol/l (ako v ot. 22 a 29) – overiť u vyučujúceho."
+          }
+        },
+        "curriculum": {
+          "week": 11,
+          "relatedWeeks": [],
+          "candidateWeeks": [],
+          "topicGroup": "w11_mocovinovy_cyklus",
+          "reason": "Otázka skúša reakcie, substráty, lokalizáciu alebo poruchy tvorby močoviny a toxicitu amoniaku.",
+          "curriculumFile": "VL_-_Ty__z__denne___programy__ZS__2026-2027.pdf",
+          "curriculumPage": 12,
+          "objectiveRefs": [
+            1,
+            2,
+            3
+          ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Amoniak je toxický v milimolárnych koncentráciách (fyziologicky do 55 µmol/l); viaže protóny a zvyšuje pH a väzbou na 2-oxoglutarát (GDH) odčerpáva intermediát Krebsovho cyklu (Turecký I, s. 240).",
+            "byAnswer": [
+              "Áno – väzbou protónov zvyšuje pH.",
+              "Nie – viaže sa na 2-oxoglutarát, nie na oxalacetát.",
+              "Áno – redukčnou amináciou 2-oxoglutarátu znižuje intermediát Krebsovho cyklu.",
+              "Nie – 10⁻³ mmol/l je 1 µmol/l, pod fyziologickou hladinou; toxický je v mmol/l."
+            ],
+            "sources": []
+          }
+        }
+      },
+      {
+        "question": "Močovina (NH2)2CO:",
+        "answers": [
+          "v krvnom riečisku je dobre transportovateľná",
+          "je dobre rozpustná vo vode a ľahko prechádza membránami",
+          "je zlúčenina, ktorá obsahuje 40% dusíka",
+          "syntetizuje sa v pečeni a obličke"
+        ],
+        "correct": [
+          0,
+          1
+        ],
+        "source": {
+          "file": "Biochémia 1 otázky.pdf",
+          "sequence": 710,
+          "questionNumber": 710,
+          "page": 92,
+          "endPage": 92,
+          "answerLabels": [
+            "a",
+            "b",
+            "c",
+            "d"
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              0,
+              1,
+              2
+            ],
+            "refs": [
+              "Ďurfinová I, s. 85",
+              "Turecký I, s. 232, 235"
+            ],
+            "confidence": "high",
+            "reviewNote": "Kľúč zmenený pri možnosti c: Ďurfinová I, s. 85 uvádza 46,6 % dusíka (výpočet 28/60 = 46,7 %)."
+          }
+        },
+        "curriculum": {
+          "week": 11,
+          "relatedWeeks": [],
+          "candidateWeeks": [],
+          "topicGroup": "w11_mocovina_klinika_zaver",
+          "reason": "Otázka skúša vlastnosti močoviny, jej koncentráciu, vylučovanie alebo diagnostický význam.",
+          "curriculumFile": "VL_-_Ty__z__denne___programy__ZS__2026-2027.pdf",
+          "curriculumPage": 12,
+          "objectiveRefs": [
+            4,
+            5
+          ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Močovina je malá, bez náboja, dobre rozpustná, ľahko difunduje a krvou sa transportuje do obličky; obsahuje 46,6 % dusíka a kompletne sa syntetizuje len v pečeni (Ďurfinová I, s. 85; Turecký I, s. 232, 235).",
+            "byAnswer": [
+              "Áno – krvou sa dobre transportuje do obličky.",
+              "Áno – je dobre rozpustná a ľahko difunduje cez membrány.",
+              "Nie – močovina obsahuje 46,6 % dusíka, nie 40 %.",
+              "Nie – kompletný cyklus je len v pečeni; oblička má neúplnú výbavu."
+            ],
+            "sources": []
+          }
+        }
+      },
+      {
+        "question": "Pre syntézu močoviny sú potrebné substráty:",
+        "answers": [
+          "NH4+ , HCO3-",
+          "kyselina asparágová, NH3+, HCO3-",
+          "NH4+ , HCO3- , kyselina jantárová, H2O, 3 ATP",
+          "NH4+ , HCO3- , kyselina asparágová, H2O, 3 ATP"
+        ],
+        "correct": [
+          0,
+          1,
+          3
+        ],
+        "source": {
+          "file": "Biochémia 1 otázky.pdf",
+          "sequence": 711,
+          "questionNumber": 711,
+          "page": 92,
+          "endPage": 93,
+          "answerLabels": [
+            "a",
+            "b",
+            "c",
+            "d"
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              0,
+              3
+            ],
+            "refs": [
+              "Turecký I, s. 232–234"
+            ],
+            "confidence": "medium",
+            "reviewNote": "Kľúč zmenený pri možnosti b: ak platí neúplný zoznam a), musí platiť aj b) (aspartát je potrebný substrát, Turecký I, s. 232). V zdroji je „NH₃⁺“ – zrejme preklep za NH₄⁺/NH₃. Rovnako je kľúčovaná 8-možnostná verzia; overiť."
+          }
+        },
+        "curriculum": {
+          "week": 11,
+          "relatedWeeks": [],
+          "candidateWeeks": [],
+          "topicGroup": "w11_mocovinovy_cyklus",
+          "reason": "Otázka skúša reakcie, substráty, lokalizáciu alebo poruchy tvorby močoviny a toxicitu amoniaku.",
+          "curriculumFile": "VL_-_Ty__z__denne___programy__ZS__2026-2027.pdf",
+          "curriculumPage": 12,
+          "objectiveRefs": [
+            1,
+            2,
+            3
+          ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Jeden dusík močoviny pochádza z voľného NH₄⁺, druhý z aspartátu, uhlík z HCO₃⁻; CPS I spotrebuje 2 ATP a H₂O, argininosukcinátsyntetáza ďalší ATP – spolu 3 ATP (Turecký I, s. 232–234). Poznámka: Kľúč zmenený pri možnosti b: ak platí neúplný zoznam a), musí platiť aj b) (aspartát je potrebný substrát, Turecký I, s. 232). V zdroji je „NH₃⁺“ – zrejme preklep za NH₄⁺/NH₃. Rovnako je kľúčovaná 8-možnostná verzia; overiť.",
+            "byAnswer": [
+              "Áno – NH₄⁺ a HCO₃⁻ sú potrebné substráty (na karbamoylfosfát).",
+              "Áno – aspartát, amoniak a HCO₃⁻ dodávajú všetky atómy N a C močoviny.",
+              "Nie – donorom druhého dusíka je aspartát, nie kyselina jantárová.",
+              "Áno – NH₄⁺, HCO₃⁻, aspartát, H₂O a 3 ATP je úplná bilancia."
+            ],
+            "sources": []
+          }
+        }
+      },
+      {
+        "question": "Argináza:",
+        "answers": [
+          "hydrolyticky štiepi argininosukcinát na arginín a močovinu",
+          "patrí do kompletnej výbavy enzýmov cyklu tvorby močoviny v obličke",
+          "lokalizovaná je v cytoplazme hepatocytu",
+          "hydrolyticky štiepi arginín na ornitín a močovinu v cytoplazme hepatocytu"
+        ],
+        "correct": [
+          2,
+          3
+        ],
+        "source": {
+          "file": "Biochémia 1 otázky.pdf",
+          "sequence": 712,
+          "questionNumber": 712,
+          "page": 93,
+          "endPage": 93,
+          "answerLabels": [
+            "a",
+            "b",
+            "c",
+            "d"
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              2,
+              3
+            ],
+            "refs": [
+              "Turecký I, s. 232, 234"
+            ],
+            "confidence": "high"
+          }
+        },
+        "curriculum": {
+          "week": 11,
+          "relatedWeeks": [],
+          "candidateWeeks": [],
+          "topicGroup": "w11_mocovinovy_cyklus",
+          "reason": "Otázka skúša reakcie, substráty, lokalizáciu alebo poruchy tvorby močoviny a toxicitu amoniaku.",
+          "curriculumFile": "VL_-_Ty__z__denne___programy__ZS__2026-2027.pdf",
+          "curriculumPage": 12,
+          "objectiveRefs": [
+            1,
+            2,
+            3
+          ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Argináza je cytosólová hydroláza hepatocytu, ktorá štiepi arginín na ornitín a močovinu; v obličke je jej aktivita minimálna (Turecký I, s. 232, 234).",
+            "byAnswer": [
+              "Nie – substrátom je arginín, nie argininosukcinát.",
+              "Nie – v obličke je aktivita arginázy minimálna.",
+              "Áno – je v cytoplazme hepatocytu.",
+              "Áno – štiepi arginín na ornitín a močovinu v cytosóle."
+            ],
+            "sources": []
+          }
+        }
+      },
+      {
+        "question": "Amoniak:",
+        "answers": [
+          "využíva sa čiastočne na syntézu neesenciálnych aminokyselín prostredníctvom glutamátu",
+          "väčšia časť sa vylučuje z organizmu prostredníctvom kyseliny močovej",
+          "pre organizmus je toxický v koncentrácii rádove 10-3 mol/l",
+          "u ureotelných organizmov fixuje sa do močoviny, prostredníctvom ktorej sa vylúči u človeka 25 až 35 g"
+        ],
+        "correct": [
+          0,
+          2,
+          3
+        ],
+        "source": {
+          "file": "Biochémia 1 otázky.pdf",
+          "sequence": 713,
+          "questionNumber": 713,
+          "page": 93,
+          "endPage": 93,
+          "answerLabels": [
+            "a",
+            "b",
+            "c",
+            "d"
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              0,
+              2,
+              3
+            ],
+            "refs": [
+              "Turecký I, s. 235, 239–240, 242"
+            ],
+            "confidence": "high"
+          }
+        },
+        "curriculum": {
+          "week": 11,
+          "relatedWeeks": [],
+          "candidateWeeks": [],
+          "topicGroup": "w11_mocovinovy_cyklus",
+          "reason": "Otázka skúša reakcie, substráty, lokalizáciu alebo poruchy tvorby močoviny a toxicitu amoniaku.",
+          "curriculumFile": "VL_-_Ty__z__denne___programy__ZS__2026-2027.pdf",
+          "curriculumPage": 12,
+          "objectiveRefs": [
+            1,
+            2,
+            3
+          ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Amoniak sa čiastočne využíva na syntézu neesenciálnych AK cez glutamát, toxický je v milimolárnych koncentráciách a u človeka sa vylučuje ako močovina, asi 30 g za deň (Turecký I, s. 235, 239–240).",
+            "byAnswer": [
+              "Áno – cez glutamát sa využíva na syntézu neesenciálnych AK.",
+              "Nie – väčšina sa vylučuje ako močovina; kyselina močová tvorí asi 1,7 % dusíka.",
+              "Áno – toxický je v milimolárnych koncentráciách (10⁻³ mol/l).",
+              "Áno – u človeka sa vylúči asi 30 g močoviny denne."
+            ],
+            "sources": []
+          }
+        }
+      },
+      {
+        "question": "Stanovenie koncentrácie močoviny v sére a v moči:",
+        "answers": [
+          "môže nás informovať len o funkcii obličky",
+          "môže nás informovať len o miere katabolizmu bielkovín",
+          "je dvakrát citlivejšie pre posúdenie poškodenia obličky ako stanovenie kreatinínu",
+          "informuje nás o príčinách oligúrie"
+        ],
+        "correct": [
+          3
+        ],
+        "source": {
+          "file": "Biochémia 1 otázky.pdf",
+          "sequence": 714,
+          "questionNumber": 714,
+          "page": 93,
+          "endPage": 93,
+          "answerLabels": [
+            "a",
+            "b",
+            "c",
+            "d"
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              3
+            ],
+            "refs": [
+              "Ďurfinová I, s. 87–88"
+            ],
+            "confidence": "high"
+          }
+        },
+        "curriculum": {
+          "week": 11,
+          "relatedWeeks": [],
+          "candidateWeeks": [],
+          "topicGroup": "w11_mocovina_klinika_zaver",
+          "reason": "Otázka skúša vlastnosti močoviny, jej koncentráciu, vylučovanie alebo diagnostický význam.",
+          "curriculumFile": "VL_-_Ty__z__denne___programy__ZS__2026-2027.pdf",
+          "curriculumPage": 12,
+          "objectiveRefs": [
+            4,
+            5
+          ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Stanovenie močoviny v sére a moči informuje o katabolizme bielkovín aj funkcii obličiek a pomer moč/sérum o príčine oligúrie; kreatinín je na poškodenie obličiek dvakrát citlivejší (Ďurfinová I, s. 87–88).",
+            "byAnswer": [
+              "Nie – informuje aj o katabolizme bielkovín.",
+              "Nie – informuje aj o funkcii obličiek.",
+              "Nie – naopak, kreatinín je dvakrát citlivejší.",
+              "Áno – pomer močovina v moči / v sére informuje o príčine oligúrie."
+            ],
+            "sources": []
+          }
+        }
+      },
+      {
+        "question": "Pre syntézu močoviny sú potrebné substráty:",
+        "answers": [
+          "NH4+ uvoľnený len glutamátdehydrogenázou",
+          "NH4+ uvoľnený len glutaminázou",
+          "voľný amoniak a aminodusík z kyseliny asparágovej",
+          "NH4 , HCO3- , kyselina asparágová, H2O, 2 ATP, 1 GTP"
+        ],
+        "correct": [
+          2
+        ],
+        "source": {
+          "file": "Biochémia 1 otázky.pdf",
+          "sequence": 719,
+          "questionNumber": 719,
+          "page": 94,
+          "endPage": 94,
+          "answerLabels": [
+            "a",
+            "b",
+            "c",
+            "d"
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              2
+            ],
+            "refs": [
+              "Turecký I, s. 232, 234"
+            ],
+            "confidence": "high"
+          }
+        },
+        "curriculum": {
+          "week": 11,
+          "relatedWeeks": [],
+          "candidateWeeks": [],
+          "topicGroup": "w11_mocovinovy_cyklus",
+          "reason": "Otázka skúša reakcie, substráty, lokalizáciu alebo poruchy tvorby močoviny a toxicitu amoniaku.",
+          "curriculumFile": "VL_-_Ty__z__denne___programy__ZS__2026-2027.pdf",
+          "curriculumPage": 12,
+          "objectiveRefs": [
+            1,
+            2,
+            3
+          ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Do cyklu vstupuje dusík ako voľný amoniak (z glutaminázy, GDH, deaminácie nukleotidov, čreva) a ako aminoskupina aspartátu; spotrebujú sa 3 ATP, GTP nie (Turecký I, s. 232, 234).",
+            "byAnswer": [
+              "Nie – amoniak pochádza aj z glutaminázy, nukleotidov a čreva.",
+              "Nie – amoniak pochádza aj z GDH, nukleotidov a čreva.",
+              "Áno – voľný amoniak a aminodusík aspartátu.",
+              "Nie – spotrebujú sa 3 ATP, nie 2 ATP a 1 GTP."
+            ],
+            "sources": []
+          }
+        }
+      },
+      {
+        "question": "Močovina:",
+        "answers": [
+          "na jej tvorbu postačuje približne 25% funkčnej kapacity pečene",
+          "za deň sa jej vylúči približne 30g, čo zodpovedá 14 gramom dusíka",
+          "vylučuje sa len glomerulárnou filtráciou",
+          "na jej tvorbu postačuje približne 25% funkčnej kapacity obličky"
+        ],
+        "correct": [
+          0,
+          1
+        ],
+        "source": {
+          "file": "Biochémia 1 otázky.pdf",
+          "sequence": 721,
+          "questionNumber": 721,
+          "page": 94,
+          "endPage": 94,
+          "answerLabels": [
+            "a",
+            "b",
+            "c",
+            "d"
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              0,
+              1
+            ],
+            "refs": [
+              "Turecký I, s. 235, 240"
+            ],
+            "confidence": "high",
+            "reviewNote": "Možnosť c: Turecký uvádza spätnú resorpciu v tubuloch; „len glomerulárnou filtráciou“ používa Ďurfinová pre inulín – hodnotené ako nesprávne."
+          }
+        },
+        "curriculum": {
+          "week": 11,
+          "relatedWeeks": [],
+          "candidateWeeks": [],
+          "topicGroup": "w11_mocovina_klinika_zaver",
+          "reason": "Otázka skúša vlastnosti močoviny, jej koncentráciu, vylučovanie alebo diagnostický význam.",
+          "curriculumFile": "VL_-_Ty__z__denne___programy__ZS__2026-2027.pdf",
+          "curriculumPage": 12,
+          "objectiveRefs": [
+            4,
+            5
+          ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Na tvorbu močoviny postačuje 25 % funkčného parenchýmu pečene; denne sa vylúči asi 30 g močoviny (14 g dusíka). Po glomerulárnej filtrácii sa v tubuloch čiastočne spätne resorbuje (Turecký I, s. 235, 240).",
+            "byAnswer": [
+              "Áno – postačuje 25 % funkčnej kapacity pečene.",
+              "Áno – asi 30 g močoviny za deň zodpovedá 14 g dusíka.",
+              "Nie – po filtrácii sa v tubuloch čiastočne spätne resorbuje.",
+              "Nie – močovina sa tvorí v pečeni, nie v obličke."
+            ],
+            "sources": []
+          }
+        }
+      },
+      {
+        "question": "Stanovenie koncentrácie močoviny v sére a v moči:",
+        "answers": [
+          "informuje nás o miere katabolizmu bielkovín a funkcií obličky",
+          "zvýšené vylučovanie močom je spojené so zvýšeným katabolizmom bielkovín",
+          "zvýšená hladina v sére, znížené vylučovanie svedčí o poškodení obličiek",
+          "slúži ako najvýznamnejší parameter pre posúdenie glomerulárnej filtrácie a spätnej tubulárnej sekrécie"
+        ],
+        "correct": [
+          0,
+          1,
+          2
+        ],
+        "source": {
+          "file": "Biochémia 1 otázky.pdf",
+          "sequence": 722,
+          "questionNumber": 722,
+          "page": 94,
+          "endPage": 94,
+          "answerLabels": [
+            "a",
+            "b",
+            "c",
+            "d"
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              0,
+              1,
+              2
+            ],
+            "refs": [
+              "Ďurfinová I, s. 87–88"
+            ],
+            "confidence": "high"
+          }
+        },
+        "curriculum": {
+          "week": 11,
+          "relatedWeeks": [],
+          "candidateWeeks": [],
+          "topicGroup": "w11_mocovina_klinika_zaver",
+          "reason": "Otázka skúša vlastnosti močoviny, jej koncentráciu, vylučovanie alebo diagnostický význam.",
+          "curriculumFile": "VL_-_Ty__z__denne___programy__ZS__2026-2027.pdf",
+          "curriculumPage": 12,
+          "objectiveRefs": [
+            4,
+            5
+          ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Stanovenie močoviny v sére a moči odráža katabolizmus bielkovín (dusíková bilancia) aj funkciu obličiek; na posúdenie glomerulárnej filtrácie je citlivejší kreatinín (Ďurfinová I, s. 87–88).",
+            "byAnswer": [
+              "Áno – informuje o katabolizme bielkovín aj funkcii obličiek.",
+              "Áno – pri zvýšenom katabolizme stúpa vylučovanie močoviny.",
+              "Áno – vzostup v sére so zníženým vylučovaním svedčí o poškodení obličiek.",
+              "Nie – na posúdenie glomerulárnej filtrácie slúži kreatinín."
+            ],
+            "sources": []
+          }
+        }
+      },
+      {
+        "question": "Močovina (NH2)2CO:",
+        "answers": [
+          "je u človeka koncový produkt degradácie purínových nukleotidov",
+          "u ureotelných organizmov je koncový produkt degradácie amoniaku",
+          "vylučuje sa len glomerulárnou filtráciou",
+          "je výborným klinickým parametrom pre sledovanie funkčnej spôsobilosti obličky"
+        ],
+        "correct": [
+          1
+        ],
+        "source": {
+          "file": "Biochémia 1 otázky.pdf",
+          "sequence": 726,
+          "questionNumber": 726,
+          "page": 94,
+          "endPage": 95,
+          "answerLabels": [
+            "a",
+            "b",
+            "c",
+            "d"
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              1
+            ],
+            "refs": [
+              "Turecký I, s. 231, 235, 242"
+            ],
+            "confidence": "high"
+          }
+        },
+        "curriculum": {
+          "week": 11,
+          "relatedWeeks": [],
+          "candidateWeeks": [],
+          "topicGroup": "w11_mocovina_klinika_zaver",
+          "reason": "Otázka skúša vlastnosti močoviny, jej koncentráciu, vylučovanie alebo diagnostický význam.",
+          "curriculumFile": "VL_-_Ty__z__denne___programy__ZS__2026-2027.pdf",
+          "curriculumPage": 12,
+          "objectiveRefs": [
+            4,
+            5
+          ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Močovina je u ureotelných organizmov konečnou formou detoxikácie amoniaku; koncovým produktom purínov je kyselina močová. Po filtrácii sa čiastočne resorbuje a obličky citlivejšie odráža kreatinín (Turecký I, s. 231, 235, 242).",
+            "byAnswer": [
+              "Nie – koncovým produktom purínov je u človeka kyselina močová.",
+              "Áno – ureotelné organizmy detoxikujú amoniak na močovinu.",
+              "Nie – po filtrácii sa v tubuloch čiastočne spätne resorbuje.",
+              "Nie – na funkciu obličiek je citlivejší kreatinín."
+            ],
+            "sources": []
+          }
+        }
+      },
+      {
+        "question": "Aminokyselina, ktorá je donorom jednej aminoskupiny v močovine:",
+        "answers": [
+          "vzniká redukčnou amináciou kyseliny oxaloctovej",
+          "vzniká transamináciou kyseliny pyrohroznovej",
+          "vzniká transamináciou kyseliny oxaloctovej, kde donorom aminoskupiny je kyselina glutámová",
+          "patrí medzi neutrálne aminokyseliny"
+        ],
+        "correct": [
+          2
+        ],
+        "source": {
+          "file": "Biochémia 1 otázky.pdf",
+          "sequence": 727,
+          "questionNumber": 727,
+          "page": 95,
+          "endPage": 95,
+          "answerLabels": [
+            "a",
+            "b",
+            "c",
+            "d"
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              2
+            ],
+            "refs": [
+              "Turecký I, s. 232"
+            ],
+            "confidence": "high"
+          }
+        },
+        "curriculum": {
+          "week": 11,
+          "relatedWeeks": [],
+          "candidateWeeks": [],
+          "topicGroup": "w11_mocovinovy_cyklus",
+          "reason": "Otázka skúša reakcie, substráty, lokalizáciu alebo poruchy tvorby močoviny a toxicitu amoniaku.",
+          "curriculumFile": "VL_-_Ty__z__denne___programy__ZS__2026-2027.pdf",
+          "curriculumPage": 12,
+          "objectiveRefs": [
+            1,
+            2,
+            3
+          ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Aspartát (donor druhého dusíka močoviny) vzniká transamináciou oxalacetátu s glutamátom aktivitou AST; je to kyslá aminokyselina (Turecký I, s. 232).",
+            "byAnswer": [
+              "Nie – aspartát vzniká transamináciou, nie redukčnou amináciou.",
+              "Nie – transamináciou pyruvátu vzniká alanín.",
+              "Áno – AST prenáša aminoskupinu z glutamátu na oxalacetát.",
+              "Nie – aspartát je kyslá (dikarboxylová) aminokyselina."
+            ],
+            "sources": []
+          }
+        }
+      },
+      {
+        "question": "Amoniak:",
+        "answers": [
+          "transportovaný je prostredníctvom glutamínu do pečene cca 5 % a do obličky 95 %",
+          "toxický je v koncentrácii 10-3 mol/l",
+          "v obličke uvoľnený glutaminázou slúži na reguláciu acidobázickej rovnováhy",
+          "u ureotelných živočíchov sa vylučuje prostredníctvom močoviny"
+        ],
+        "correct": [
+          1,
+          2,
+          3
+        ],
+        "source": {
+          "file": "Biochémia 1 otázky.pdf",
+          "sequence": 728,
+          "questionNumber": 728,
+          "page": 95,
+          "endPage": 95,
+          "answerLabels": [
+            "a",
+            "b",
+            "c",
+            "d"
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              1,
+              2,
+              3
+            ],
+            "refs": [
+              "Turecký I, s. 229, 231, 240"
+            ],
+            "confidence": "high"
+          }
+        },
+        "curriculum": {
+          "week": 11,
+          "relatedWeeks": [],
+          "candidateWeeks": [],
+          "topicGroup": "w11_mocovinovy_cyklus",
+          "reason": "Otázka skúša reakcie, substráty, lokalizáciu alebo poruchy tvorby močoviny a toxicitu amoniaku.",
+          "curriculumFile": "VL_-_Ty__z__denne___programy__ZS__2026-2027.pdf",
+          "curriculumPage": 12,
+          "objectiveRefs": [
+            1,
+            2,
+            3
+          ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Glutamín z tkanív vychytáva asi z 95 % pečeň a z 5 % oblička, kde glutamináza uvoľní NH₃ na reguláciu acidobázickej rovnováhy. Toxický je v mmol/l; ureotelné organizmy ho vylučujú ako močovinu (Turecký I, s. 229, 231, 240).",
+            "byAnswer": [
+              "Nie – je to naopak: do pečene asi 95 %, do obličky 5 %.",
+              "Áno – toxický je v milimolárnych koncentráciách.",
+              "Áno – v obličke slúži na reguláciu acidobázickej rovnováhy.",
+              "Áno – ureotelné organizmy ho vylučujú ako močovinu."
+            ],
+            "sources": []
+          }
+        }
+      },
+      {
+        "question": "Genetické poruchy enzýmov cyklu tvorby močoviny:",
+        "answers": [
+          "súvisia s poklesom amoniaku",
+          "vedú ku vzostupom amoniaku v krvi",
+          "úplna strata ich aktivity nie je zlučiteľná so životom",
+          "ich čiastočná strata aktivity sa prejavuje vracaním, poruchami rastu, kŕčami, zastavením duševného vývoja"
+        ],
+        "correct": [
+          1,
+          2,
+          3
+        ],
+        "source": {
+          "file": "Biochémia 1 otázky.pdf",
+          "sequence": 729,
+          "questionNumber": 729,
+          "page": 95,
+          "endPage": 95,
+          "answerLabels": [
+            "a",
+            "b",
+            "c",
+            "d"
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              1,
+              2,
+              3
+            ],
+            "refs": [
+              "Turecký I, s. 240–241"
+            ],
+            "confidence": "high"
+          }
+        },
+        "curriculum": {
+          "week": 11,
+          "relatedWeeks": [],
+          "candidateWeeks": [],
+          "topicGroup": "w11_mocovinovy_cyklus",
+          "reason": "Otázka skúša reakcie, substráty, lokalizáciu alebo poruchy tvorby močoviny a toxicitu amoniaku.",
+          "curriculumFile": "VL_-_Ty__z__denne___programy__ZS__2026-2027.pdf",
+          "curriculumPage": 12,
+          "objectiveRefs": [
+            1,
+            2,
+            3
+          ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Poruchy enzýmov cyklu vedú k hyperamonémii; úplná strata aktivity nie je zlučiteľná so životom, čiastočná sa prejavuje vracaním, poruchami rastu, kŕčmi a zastavením duševného vývoja (Turecký I, s. 240–241).",
+            "byAnswer": [
+              "Nie – vedú k vzostupu amoniaku.",
+              "Áno – charakteristická je hyperamonémia.",
+              "Áno – úplná strata aktivity nie je zlučiteľná so životom.",
+              "Áno – patria sem vracanie, poruchy rastu, kŕče, zastavenie duševného vývoja."
+            ],
+            "sources": []
+          }
+        }
+      },
+      {
+        "question": "Močovina:",
+        "answers": [
+          "vzniká v cyklickom metabolickom procese, ktorý vedie k tvorbe energie",
+          "enzýmy, ktoré sa zúčastňujú jej syntézy sú konštitučné",
+          "jej syntéza si vyžaduje 2 ATP a 1 GTP",
+          "pri poškodení obličky, vylučuje sa vo zvýšenej miere močom"
+        ],
+        "source": {
+          "file": "Biochémia 1 otázky.pdf",
+          "sequence": 704,
+          "questionNumber": 704,
+          "page": 92,
+          "endPage": 92,
+          "answerLabels": [
+            "a",
+            "b",
+            "c",
+            "d"
+          ],
+          "keyCheck": {
+            "previousCorrect": [],
+            "refs": [
+              "Turecký I, s. 231–235, 240"
+            ],
+            "confidence": "high"
+          }
+        },
+        "detectedCorrect": [],
+        "correct": [],
+        "reviewReasons": [
+          "V PDF nie je jednoznačne označená správna odpoveď."
+        ],
+        "curriculum": {
+          "week": 11,
+          "relatedWeeks": [],
+          "candidateWeeks": [],
+          "topicGroup": "w11_mocovinovy_cyklus",
+          "reason": "Otázka skúša reakcie, substráty, lokalizáciu alebo poruchy tvorby močoviny a toxicitu amoniaku.",
+          "curriculumFile": "VL_-_Ty__z__denne___programy__ZS__2026-2027.pdf",
+          "curriculumPage": 12,
+          "objectiveRefs": [
+            1,
+            2,
+            3
+          ]
+        },
+        "answerReview": {
+          "status": "accepted",
+          "date": "2026-10-04",
+          "acceptanceFile": "tools/imports/biochemia1_accepted_review.json",
+          "confidence": "high",
+          "atpModel": "2.5 ATP/NADH; 1.5 ATP/FADH2",
+          "reason": "Močovinový cyklus energiu spotrebúva: 3 ATP, spolu 4 makroergické fosfátové väzby. Expresia jeho enzýmov sa môže zvýšiť pri vyššom príjme bielkovín. Poškodenie obličiek samo osebe nie je dôvodom zvýšeného vylučovania močoviny.",
+          "sources": [
+            {
+              "title": "NCBI Bookshelf: Physiology, Urea Cycle",
+              "url": "https://www.ncbi.nlm.nih.gov/books/NBK513323/"
+            },
+            {
+              "title": "Regulácia expresie enzýmov močovinového cyklu príjmom bielkovín",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/31177541/"
+            }
+          ],
+          "note": "Pôvodné detectedCorrect a reviewReasons sú história extrakcie. Platný kľúč je correct."
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Syntéza močoviny energiu spotrebúva (3 ATP, 4 makroergické väzby), jej enzýmy sú indukovateľné a pri poškodení obličiek sa jej vylučovanie znižuje (Turecký I, s. 231–235, 240).",
+            "byAnswer": [
+              "Nie – tvorba močoviny energiu spotrebúva, netvorí.",
+              "Nie – enzýmy cyklu sú indukovateľné.",
+              "Nie – spotrebujú sa 3 ATP, GTP sa nevyužíva.",
+              "Nie – pri poškodení obličiek sa vylučovanie močoviny znižuje."
+            ],
+            "sources": []
+          }
+        }
+      },
+      {
+        "id": "bio8-332",
+        "question": "Amoniak je transportovaný z tkanív do pečene prostredníctvom:",
+        "answers": [
+          "močoviny",
+          "kyseliny močovej",
+          "látky, ktorá má v molekule amidovú väzbu a je transportnou netoxickou formou amoniaku",
+          "glutamínu",
+          "amidu kyseliny glutámovej",
+          "látky vznikajúcej enzýmom glutamínsyntetázou vyžadujúcou ATP",
+          "látky, ktorá je potrebná na neutralizáciu moču",
+          "látky, pre syntézu ktorej je potrebná energia vo forme GTP"
+        ],
+        "correct": [
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Hlavnou transportnou formou amoniaku z tkanív do pečene je glutamín (amid kyseliny glutámovej), ktorý vzniká glutamínsyntetázou za spotreby ATP; ďalšou formou je alanín. Časť glutamínu sa v obličke štiepi a NH₃ sa využíva na vylučovanie H⁺ močom (Turecký I, s. 229, 253; Ďurfinová I, s. 81–82). ⚠ Na overenie u vyučujúceho: Možnosť g („potrebná na neutralizáciu moču“) – učebnica uvádza, že NH₃ z glutamínu v obličke slúži na udržiavanie pH moču / vylučovanie H⁺; formulácia „neutralizácia“ je nepresná. Označené ako správne, overiť.",
+            "byAnswer": [
+              "Nie – močovina je konečný produkt detoxikácie, vzniká v pečeni.",
+              "Nie – kyselina močová je produkt degradácie purínov.",
+              "Áno – glutamín (amidová skupina) je netoxická transportná forma.",
+              "Áno – glutamín je hlavná transportná forma amoniaku.",
+              "Áno – glutamín je amid kyseliny glutámovej.",
+              "Áno – glutamínsyntetáza viaže NH₃ na glutamát za spotreby ATP.",
+              "Áno – NH₃ z glutamínu v obličke slúži na vylučovanie H⁺ (udržiavanie pH moču).",
+              "Nie – syntéza glutamínu spotrebúva ATP, nie GTP."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "biochem 8 možnosti.pdf",
+          "questionNumber": 332,
+          "page": 34,
+          "answerLabels": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "textbookRefs": [
+            "Turecký I, s. 229 (8.2.1.2)",
+            "Turecký I, s. 253",
+            "Ďurfinová I, s. 81–82"
+          ],
+          "keyConfidence": "low",
+          "reviewNote": "Možnosť g („potrebná na neutralizáciu moču“) – učebnica uvádza, že NH₃ z glutamínu v obličke slúži na udržiavanie pH moču / vylučovanie H⁺; formulácia „neutralizácia“ je nepresná. Označené ako správne, overiť."
+        },
+        "curriculum": {
+          "week": 11
+        }
+      },
+      {
+        "id": "bio8-358",
+        "question": "Močovina (NH₂)₂CO:",
+        "answers": [
+          "je u človeka koncový produkt degradácie purínových nukleotidov",
+          "u ureotelných organizmov je koncový produkt degradácie amoniaku",
+          "vylučuje sa len glomerulárnou filtráciou",
+          "je výborným klinickým parametrom pre sledovanie funkčnej spôsobilosti obličky",
+          "v krvnom riečisku je dobre transportovateľná",
+          "je dobre rozpustná vo vode a ľahko prechádza membránami",
+          "je zlúčenina, ktorá obsahuje 40 % dusíka",
+          "syntetizuje sa v pečeni a obličke"
+        ],
+        "correct": [
+          1,
+          4,
+          5
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Močovina je u ureotelných organizmov (cicavcov) konečná netoxická forma, do ktorej sa detoxikuje amoniak; je malá, bez náboja, dobre rozpustná, ľahko difunduje cez membrány a krvou sa prenáša do obličky. Obsahuje 46,6 % dusíka a kompletne sa syntetizuje len v pečeni (Turecký I, s. 231–235; Ďurfinová I, s. 85). Poznámka: b) formulácia „koncový produkt degradácie amoniaku“ je nepresná (správne: detoxikácie), hodnotené ako správne podľa zmyslu. c) Turecký uvádza filtráciu a spätnú resorpciu v tubuloch; „len glomerulárnou filtráciou“ používa Ďurfinová (s. 94) pre inulín – overiť zámer učiteľa. Kľúč autorov zbierky „Cvičné otázky“ sa líši pri možnosti g. Nezávislá kontrola (Codex) hodnotí inak možnosť d.",
+            "byAnswer": [
+              "Nie – koncovým produktom degradácie purínov je u človeka kyselina močová.",
+              "Áno – ureotelné organizmy detoxikujú amoniak jeho premenou na močovinu.",
+              "Nie – močovina sa síce filtruje v glomeruloch, ale v tubuloch sa čiastočne spätne resorbuje; „len glomerulárnou filtráciou“ sa vylučuje napr. inulín.",
+              "Nie – na posúdenie funkcie obličiek je citlivejší kreatinín; močovina závisí aj od príjmu a katabolizmu bielkovín.",
+              "Áno – je dobre rozpustná a krvou sa transportuje do obličky.",
+              "Áno – je dobre rozpustná vo vode a ľahko difunduje cez membrány.",
+              "Nie – močovina obsahuje 46,6 % dusíka.",
+              "Nie – kompletný cyklus tvorby močoviny je u človeka len v pečeni; oblička má neúplnú výbavu enzýmov."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "biochem 8 možnosti.pdf",
+          "questionNumber": 358,
+          "page": 36,
+          "answerLabels": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "textbookRefs": [
+            "Turecký I, s. 231–232 (8.2.1.3)",
+            "Turecký I, s. 235 (8.2.1.4)",
+            "Ďurfinová I, s. 85, 88, 94"
+          ],
+          "keyConfidence": "medium",
+          "reviewNote": "b) formulácia „koncový produkt degradácie amoniaku“ je nepresná (správne: detoxikácie), hodnotené ako správne podľa zmyslu. c) Turecký uvádza filtráciu a spätnú resorpciu v tubuloch; „len glomerulárnou filtráciou“ používa Ďurfinová (s. 94) pre inulín – overiť zámer učiteľa.",
+          "crossCheck": "Kľúč autorov zbierky „Cvičné otázky“ sa líši pri možnosti g. Nezávislá kontrola (Codex) hodnotí inak možnosť d."
+        },
+        "curriculum": {
+          "week": 11
+        }
+      },
+      {
+        "id": "bio8-359",
+        "question": "V procese tvorby močoviny:",
+        "answers": [
+          "využíva sa približne 95 % aminodusíka uvoľneného pri degradácii pyrimidínových báz",
+          "využíva sa približne 50 % aminodusíka uvoľneného pri deaminačných reakciách",
+          "využíva sa približne 95 % aminodusíka uvoľneného pri deaminačných reakciách",
+          "zúčastňuje sa 6 aminokyselín",
+          "ornitín slúži ako aktivátor",
+          "N-acetylglutámová kyselina slúži ako inhibítor",
+          "zúčastňuje sa 5 aminokyselín, jedna z nich je aktivátor",
+          "zúčastnené enzýmy sú indukovateľné"
+        ],
+        "correct": [
+          2,
+          3,
+          7
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Do močoviny sa pretransformuje asi 95 % aminodusíka z deaminačných reakcií. Zúčastňuje sa 6 aminokyselín – 5 priamo (ornitín, citrulín, aspartát, argininosukcinát, arginín) a N-acetylglutamát ako aktivátor; enzýmy cyklu sú indukovateľné (Turecký I, s. 231, 235).",
+            "byAnswer": [
+              "Nie – ide o aminodusík z deaminačných reakcií, nie z pyrimidínových báz.",
+              "Nie – využíva sa približne 95 %, nie 50 %.",
+              "Áno – približne 95 % aminodusíka z deaminácií prechádza do močoviny.",
+              "Áno – zúčastňuje sa 6 aminokyselín (5 priamo + N-acetylglutamát).",
+              "Nie – ornitín je substrát cyklu, aktivátorom je N-acetylglutamát.",
+              "Nie – N-acetylglutamát je aktivátor karbamoylfosfátsyntetázy I.",
+              "Nie – aminokyselín je 6, z toho 5 sa zúčastňuje priamo a šiesta (N-acetylglutamát) je aktivátor.",
+              "Áno – enzýmy cyklu tvorby močoviny patria k indukovateľným enzýmom."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "biochem 8 možnosti.pdf",
+          "questionNumber": 359,
+          "page": 37,
+          "answerLabels": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "textbookRefs": [
+            "Turecký I, s. 231 (8.2.1.3)",
+            "Turecký I, s. 235"
+          ],
+          "keyConfidence": "high"
+        },
+        "curriculum": {
+          "week": 11
+        }
+      },
+      {
+        "id": "bio8-360",
+        "question": "Hlavné miesto tvorby močoviny:",
+        "answers": [
+          "je oblička",
+          "je pečeň",
+          "tvorí sa v každej bunke",
+          "je pečeň so subcelulárnou lokalizáciou výlučne v cytoplazme",
+          "je pečeň so subcelulárnou lokalizáciou syntézy karbamoylfosfátu v cytoplazme",
+          "je pečeň so subcelulárnou lokalizáciou syntézy karbamoylfosfátu v mitochondrii",
+          "sú periportálne hepatocyty",
+          "sú perivenózne hepatocyty"
+        ],
+        "correct": [
+          1,
+          5,
+          6
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Močovina sa u človeka tvorí v pečeni, a to v periportálnych hepatocytoch; prvé dve reakcie (syntéza karbamoylfosfátu a citrulínu) prebiehajú v matrix mitochondrií, ostatné v cytosóle (Turecký I, s. 231–232; Ďurfinová I, s. 87).",
+            "byAnswer": [
+              "Nie – oblička má len neúplnú výbavu enzýmov cyklu.",
+              "Áno – miestom tvorby močoviny je u človeka pečeň.",
+              "Nie – kompletný cyklus je len v hepatocytoch.",
+              "Nie – prvé dve reakcie prebiehajú v mitochondriách.",
+              "Nie – karbamoylfosfát pre močovinu vzniká v mitochondriách (v cytosóle vzniká CPS II pre pyrimidíny).",
+              "Áno – karbamoylfosfátsyntetáza I je v matrix mitochondrií.",
+              "Áno – enzýmy cyklu sú v periportálnych hepatocytoch.",
+              "Nie – v perivenóznych hepatocytoch sa amoniak viaže glutamínsyntetázou na glutamín."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "biochem 8 možnosti.pdf",
+          "questionNumber": 360,
+          "page": 37,
+          "answerLabels": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "textbookRefs": [
+            "Turecký I, s. 231–232",
+            "Ďurfinová I, s. 87"
+          ],
+          "keyConfidence": "high"
+        },
+        "curriculum": {
+          "week": 11
+        }
+      },
+      {
+        "id": "bio8-361",
+        "question": "Pre syntézu močoviny sú potrebné substráty:",
+        "answers": [
+          "NH₄⁺, HCO₃⁻",
+          "kyselina asparágová, NH₄⁺, HCO₃⁻",
+          "NH₄⁺, HCO₃⁻, kyselina jantárová, H₂O, 3 ATP",
+          "NH₄⁺, HCO₃⁻, kyselina asparágová, H₂O, 3 ATP",
+          "NH₄⁺ uvoľnený len glutamátdehydrogenázou",
+          "NH₄⁺ uvoľnený len glutaminázou",
+          "voľný amoniak a aminodusík z kyseliny asparágovej",
+          "NH₄⁺, HCO₃⁻, kyselina asparágová, H₂O, 2 ATP, 1 GTP"
+        ],
+        "correct": [
+          0,
+          1,
+          3,
+          6
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Jeden dusík močoviny pochádza z voľného amoniaku (NH₄⁺), druhý z aspartátu; uhlík z HCO₃⁻. Karbamoylfosfátsyntetáza I spotrebuje 2 ATP a H₂O, argininosukcinátsyntetáza ďalší ATP – spolu 3 ATP (Turecký I, s. 232–234). ⚠ Na overenie u vyučujúceho: a), b) sú neúplné zoznamy substrátov – ak učiteľ chápe otázku ako „ktoré látky sú potrebné“ (nie úplný zoznam), mohli by byť správne aj a) a najmä b) (všetky zdroje atómov močoviny). V b) je v origináli „NH₃⁺“, prepísané ako NH₄⁺. Ponechaný kľúč d, g – overiť. a, b) Kľúč zmenený na správne podľa kľúča autorov a Codexu: ide o potrebné substráty, nie o úplný zoznam.",
+            "byAnswer": [
+              "Áno – NH₄⁺ a HCO₃⁻ sú potrebné substráty (na karbamoylfosfát); možnosť netvrdí, že sú jediné (Turecký I, s. 233).",
+              "Áno – aspartát, NH₄⁺ a HCO₃⁻ dodávajú oba dusíky a uhlík močoviny; zoznam nemusí byť úplný (Turecký I, s. 232–234).",
+              "Nie – donorom druhého dusíka je kyselina asparágová, nie jantárová.",
+              "Áno – NH₄⁺, HCO₃⁻, aspartát, H₂O a 3 ATP je úplná bilancia syntézy.",
+              "Nie – amoniak pochádza aj z glutamínu (glutamináza), deaminácie nukleotidov či z čreva, nie len z GDH.",
+              "Nie – amoniak pochádza aj z GDH, nukleotidov a z čreva, nie len z glutaminázy.",
+              "Áno – do cyklu vstupuje dusík ako voľný amoniak a ako aminoskupina aspartátu.",
+              "Nie – spotrebujú sa 3 ATP, GTP sa nevyužíva."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "biochem 8 možnosti.pdf",
+          "questionNumber": 361,
+          "page": 37,
+          "answerLabels": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "textbookRefs": [
+            "Turecký I, s. 232–234 (obr. 8.10)"
+          ],
+          "keyConfidence": "low",
+          "reviewNote": "a), b) sú neúplné zoznamy substrátov – ak učiteľ chápe otázku ako „ktoré látky sú potrebné“ (nie úplný zoznam), mohli by byť správne aj a) a najmä b) (všetky zdroje atómov močoviny). V b) je v origináli „NH₃⁺“, prepísané ako NH₄⁺. Ponechaný kľúč d, g – overiť. a, b) Kľúč zmenený na správne podľa kľúča autorov a Codexu: ide o potrebné substráty, nie o úplný zoznam."
+        },
+        "curriculum": {
+          "week": 11
+        }
+      },
+      {
+        "id": "bio8-362",
+        "question": "V procese tvorby močoviny v matrix mitochondrií hepatocytu prebieha:",
+        "answers": [
+          "syntéza ornitínu",
+          "syntéza citrulínu",
+          "syntéza karbamoylfosfátu, kde donorom aminodusíka je kyselina asparágová",
+          "syntéza karbamoylfosfátu, kde donorom aminodusíka je voľný amoniak",
+          "syntéza látky, ktorá po hydrolýze poskytuje močovinu a ornitín",
+          "syntéza citrulínu z ornitínu a karbamoylfosfátu",
+          "syntéza karbamoylfosfátu, ktorú katalyzuje karbamoylfosfátsyntáza I",
+          "syntéza karbamoylfosfátu využívaného pre syntézu močoviny aj pyrimidínových nukleotidov"
+        ],
+        "correct": [
+          1,
+          3,
+          5,
+          6
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "V matrix mitochondrií prebiehajú prvé dve reakcie cyklu: karbamoylfosfátsyntetáza I tvorí z voľného amoniaku a HCO₃⁻ karbamoylfosfát a ornitíntranskarbamyláza z neho a ornitínu citrulín. Karbamoylfosfát pre pyrimidíny vzniká v cytosóle (CPS II) (Turecký I, s. 232–234).",
+            "byAnswer": [
+              "Nie – ornitín sa v cykle regeneruje arginázou v cytosóle.",
+              "Áno – citrulín vzniká v mitochondriách.",
+              "Nie – aspartát vstupuje až v cytosóle do argininosukcinátu.",
+              "Áno – CPS I využíva voľný amoniak.",
+              "Nie – arginín (ktorý sa hydrolyzuje na močovinu a ornitín) vzniká v cytosóle.",
+              "Áno – ornitíntranskarbamyláza tvorí citrulín v mitochondriách.",
+              "Áno – karbamoylfosfát pre močovinu tvorí mitochondriová CPS I.",
+              "Nie – karbamoylfosfát pre pyrimidíny tvorí cytosólová CPS II."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "biochem 8 možnosti.pdf",
+          "questionNumber": 362,
+          "page": 37,
+          "answerLabels": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "textbookRefs": [
+            "Turecký I, s. 232–234"
+          ],
+          "keyConfidence": "high"
+        },
+        "curriculum": {
+          "week": 11
+        }
+      },
+      {
+        "id": "bio8-363",
+        "question": "V cytoplazme hepatocytov v procese tvorby močoviny prebieha:",
+        "answers": [
+          "tvorba citrulínu",
+          "reakcia, ktorú katalyzuje enzým argininosukcinátsyntáza",
+          "reakcia, pri ktorej sa štiepi arginín lyázou na ornitín a močovinu",
+          "syntéza argininosukcinátu z citrulínu a kyseliny α-aminojantárovej",
+          "tvorba (NH₂)₂CO a ornitínu",
+          "štiepenie arginínu arginázou za prítomnosti vody",
+          "lyázová reakcia, pri ktorej vzniká jeden z produktov dôležitých pre Krebsov cyklus",
+          "tvorba sukcinátu"
+        ],
+        "correct": [
+          1,
+          3,
+          4,
+          5,
+          6
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "V cytosóle argininosukcinátsyntetáza spája citrulín s aspartátom (kyselina α-aminojantárová) na argininosukcinát, argininosukcinátlyáza ho štiepi na arginín a fumarát a arginín sa hydrolyzuje arginázou na močovinu a ornitín (Turecký I, s. 232–234).",
+            "byAnswer": [
+              "Nie – citrulín vzniká v mitochondriách.",
+              "Áno – argininosukcinátsyntetáza je cytosólový enzým.",
+              "Nie – arginín štiepi arginázou hydrolyticky, nie lyáza.",
+              "Áno – aspartát (kyselina α-aminojantárová) + citrulín → argininosukcinát.",
+              "Áno – arginázová reakcia poskytuje močovinu a ornitín.",
+              "Áno – arginín sa štiepi arginázou hydrolyticky.",
+              "Áno – argininosukcinátlyáza uvoľňuje fumarát, ktorý sa vracia do Krebsovho cyklu.",
+              "Nie – v cykle vzniká fumarát, nie sukcinát."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "biochem 8 možnosti.pdf",
+          "questionNumber": 363,
+          "page": 37,
+          "answerLabels": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "textbookRefs": [
+            "Turecký I, s. 232–234 (obr. 8.10)"
+          ],
+          "keyConfidence": "high"
+        },
+        "curriculum": {
+          "week": 11
+        }
+      },
+      {
+        "id": "bio8-364",
+        "question": "Enzýmy cyklu tvorby močoviny:",
+        "answers": [
+          "sú induktívne, ich množstvo sa znižuje pri zvýšenom katabolizme bielkovín",
+          "sú konštitutívne, ich množstvo sa zvyšuje hlavne pri hladovaní",
+          "ich tvorbu stimulujú glukokortikoidy",
+          "ich tvorbu inhibujú rastové hormóny ako aj inzulín",
+          "citrulín arginázu inhibuje",
+          "ornitín inhibuje hydrolázu, ktorá štiepi arginín na močovinu a ornitín",
+          "N-acetylglutamát aktivuje karbamoylfosfátsyntázu I",
+          "sú prítomné kompletne len v pečeni"
+        ],
+        "correct": [
+          2,
+          3,
+          5,
+          6,
+          7
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Enzýmy cyklu sú indukovateľné – ich množstvo stúpa pri zvýšenom príjme alebo katabolizme bielkovín, pri hladovaní a po glukokortikoidoch; anabolické pôsobenie rastového hormónu a inzulínu syntézu močoviny znižuje. Arginázu inhibuje ornitín, CPS I aktivuje N-acetylglutamát; kompletná výbava je len v pečeni (Turecký I, s. 232, 234–235). Poznámka: d) Turecký uvádza, že rastový hormón a inzulín vedú k „poklesu syntézy močoviny“ v odseku o indukcii enzýmov; priamo „inhibujú tvorbu enzýmov“ nepíše – hodnotené ako správne podľa zmyslu. a) „induktívne“ je zrejme preklep (indukovateľné). Nezávislá kontrola (Codex) hodnotí inak možnosť e.",
+            "byAnswer": [
+              "Nie – sú indukovateľné, ale pri zvýšenom katabolizme bielkovín sa ich množstvo zvyšuje.",
+              "Nie – nie sú konštitutívne, ale indukovateľné.",
+              "Áno – glukokortikoidy indukujú enzýmy cyklu.",
+              "Áno – rastový hormón a inzulín (aktivácia tvorby bielkovín) vedú k poklesu syntézy močoviny.",
+              "Nie – arginázu inhibuje ornitín, nie citrulín.",
+              "Áno – aktivita arginázy je inhibovaná ornitínom.",
+              "Áno – N-acetylglutamát aktivuje CPS I.",
+              "Áno – kompletný cyklus je u človeka len v pečeni."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "biochem 8 možnosti.pdf",
+          "questionNumber": 364,
+          "page": 37,
+          "answerLabels": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "textbookRefs": [
+            "Turecký I, s. 232",
+            "Turecký I, s. 234–235"
+          ],
+          "keyConfidence": "medium",
+          "reviewNote": "d) Turecký uvádza, že rastový hormón a inzulín vedú k „poklesu syntézy močoviny“ v odseku o indukcii enzýmov; priamo „inhibujú tvorbu enzýmov“ nepíše – hodnotené ako správne podľa zmyslu. a) „induktívne“ je zrejme preklep (indukovateľné).",
+          "crossCheck": "Nezávislá kontrola (Codex) hodnotí inak možnosť e."
+        },
+        "curriculum": {
+          "week": 11
+        }
+      },
+      {
+        "id": "bio8-365",
+        "question": "Aminokyselina, ktorá je donorom jednej aminoskupiny v močovine:",
+        "answers": [
+          "vzniká redukčnou amináciou kyseliny oxaloctovej",
+          "vzniká transamináciou kyseliny pyrohroznovej",
+          "vzniká transamináciou kyseliny oxaloctovej, kde donorom aminoskupiny je kyselina glutámová",
+          "patrí medzi neutrálne aminokyseliny",
+          "po transaminácii za prítomnosti alanínaminotransferázy slúži ako substrát pre glukoneogenézu",
+          "po transaminácii s 2-oxoglutarátom môže sa zapojiť do Krebsovho cyklu",
+          "je aminokyselina, ktorá tvorí väčšiu časť uhlíkovej kostry pyrimidínového jadra",
+          "je kyselina aminojantárová"
+        ],
+        "correct": [
+          2,
+          5,
+          6,
+          7
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Druhý dusík močoviny dodáva aspartát (kyselina aminojantárová), kyslá aminokyselina, ktorá vzniká transamináciou oxalacetátu s glutamátom aktivitou AST; spätnou transamináciou poskytuje oxalacetát pre Krebsov cyklus či glukoneogenézu a pri syntéze pyrimidínov tvorí s karbamoylfosfátom karbamoylaspartát (Turecký I, s. 232, 251–252). Poznámka: g) Turecký uvádza vznik karbamoylaspartátu a kyseliny dihydroorotovej z aspartátu; počet uhlíkov (3 zo 4) je doplnený zo všeobecných znalostí.",
+            "byAnswer": [
+              "Nie – aspartát vzniká transamináciou, redukčnou amináciou vzniká glutamát z 2-oxoglutarátu.",
+              "Nie – transamináciou pyruvátu vzniká alanín.",
+              "Áno – AST prenáša aminoskupinu z glutamátu na oxalacetát.",
+              "Nie – aspartát je kyslá (dikarboxylová) aminokyselina.",
+              "Nie – aspartát sa transaminuje aspartátaminotransferázou (AST), nie ALT.",
+              "Áno – transamináciou s 2-oxoglutarátom vzniká oxalacetát, medziprodukt Krebsovho cyklu.",
+              "Áno – z aspartátu pochádzajú 3 zo 4 uhlíkov pyrimidínového kruhu (C4–C6), štvrtý z karbamoylfosfátu.",
+              "Áno – donorom je kyselina asparágová (aminojantárová)."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "biochem 8 možnosti.pdf",
+          "questionNumber": 365,
+          "page": 37,
+          "answerLabels": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "textbookRefs": [
+            "Turecký I, s. 232",
+            "Turecký I, s. 251–252 (8.4.4)"
+          ],
+          "keyConfidence": "medium",
+          "reviewNote": "g) Turecký uvádza vznik karbamoylaspartátu a kyseliny dihydroorotovej z aspartátu; počet uhlíkov (3 zo 4) je doplnený zo všeobecných znalostí."
+        },
+        "curriculum": {
+          "week": 11
+        }
+      },
+      {
+        "id": "bio8-366",
+        "question": "Ornitíntranskarbamyláza:",
+        "answers": [
+          "je enzým cyklu tvorby močoviny",
+          "je enzým lokalizovaný v cytozole hepatocytu",
+          "je enzým lokalizovaný v mitochondrii periportálneho hepatocytu",
+          "katalyzuje tvorbu arginínu z ornitínu a karbamoylfosfátu",
+          "katalyzuje vznik jedného substrátu pre reakciu, ktorú katalyzuje argininosukcinátsyntáza",
+          "hyperamonémia typ II je zapríčinená zníženou aktivitou tohto enzýmu",
+          "katalyzuje tvorbu citrulínu z ornitínu a karbamoylfosfátu v mitochondriách hepatocytov",
+          "pre reakciu, ktorú katalyzuje, je potrebná energia vo forme GTP"
+        ],
+        "correct": [
+          0,
+          2,
+          4,
+          5,
+          6
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Ornitíntranskarbamyláza je mitochondriový enzým cyklu tvorby močoviny v periportálnych hepatocytoch; prenáša karbamoyl z karbamoylfosfátu na ornitín za vzniku citrulínu, substrátu argininosukcinátsyntetázy, bez spotreby nukleozidtrifosfátu. Jej znížená aktivita spôsobuje hyperamonémiu typu II (Turecký I, s. 232–234, 241).",
+            "byAnswer": [
+              "Áno – je druhým enzýmom cyklu tvorby močoviny.",
+              "Nie – je lokalizovaná v mitochondriách.",
+              "Áno – mitochondrie periportálnych hepatocytov.",
+              "Nie – produktom je citrulín, nie arginín.",
+              "Áno – vytvorený citrulín je substrátom argininosukcinátsyntetázy.",
+              "Áno – hyperamonémia typu II je deficit ornitíntranskarbamylázy.",
+              "Áno – citrulín vzniká z ornitínu a karbamoylfosfátu v mitochondriách.",
+              "Nie – energia je uložená v karbamoylfosfáte, GTP sa nespotrebúva."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "biochem 8 možnosti.pdf",
+          "questionNumber": 366,
+          "page": 37,
+          "answerLabels": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "textbookRefs": [
+            "Turecký I, s. 232–234",
+            "Turecký I, s. 241 (8.3.1)"
+          ],
+          "keyConfidence": "high"
+        },
+        "curriculum": {
+          "week": 11
+        }
+      },
+      {
+        "id": "bio8-367",
+        "question": "Karbamoylfosfátsyntáza I:",
+        "answers": [
+          "je lokalizovaná v mitochondriách hepatocytov, kde katalyzuje tvorbu substrátu pre močovinový cyklus",
+          "je lokalizovaná v cytoplazme všetkých živočíšnych buniek",
+          "líši sa od karbamoylfosfátsyntázy II subcelulárnou lokalizáciou a citlivosťou ku N-acetylglutamátu",
+          "je aktivovaná Mg²⁺ iónmi",
+          "inhibovaná je N-acetylglutamátom",
+          "katalyzuje tvorbu karbamoylfosfátu pre syntézu močoviny",
+          "ako zdroj dusíka využíva voľný amoniak",
+          "glutamín poskytuje amoniak pre reakciu, ktorú katalyzuje"
+        ],
+        "correct": [
+          0,
+          2,
+          3,
+          5,
+          6
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "CPS I je mitochondriový enzým hepatocytov, ktorý z voľného amoniaku, HCO₃⁻ a 2 ATP tvorí karbamoylfosfát pre syntézu močoviny; aktivujú ho Mg²⁺ a N-acetylglutamát. Cytosólová CPS II (pre pyrimidíny) nie je aktivovaná N-acetylglutamátom a ako zdroj dusíka využíva glutamín (Turecký I, s. 233). ⚠ Na overenie u vyučujúceho: h) Nepriamo je glutamín zdrojom amoniaku pre CPS I (glutamináza v hepatocyte, Turecký I, s. 232; Ďurfinová I, obr. 11.1). Kľúč predpokladá zámer odlíšiť CPS I (voľný NH₃) od CPS II (glutamín) – overiť. Nezávislá kontrola (Codex) hodnotí inak možnosť h.",
+            "byAnswer": [
+              "Áno – v mitochondriách hepatocytov tvorí karbamoylfosfát pre cyklus.",
+              "Nie – v cytoplazme je CPS II; CPS I je mitochondriová.",
+              "Áno – CPS I je mitochondriová a aktivovaná N-acetylglutamátom, CPS II cytosólová a necitlivá naň.",
+              "Áno – CPS I je aktivovaná Mg²⁺ iónmi.",
+              "Nie – N-acetylglutamát CPS I aktivuje.",
+              "Áno – tvorí karbamoylfosfát pre syntézu močoviny.",
+              "Áno – ako zdroj dusíka využíva voľný amoniak.",
+              "Nie – glutamín ako priamy donor dusíka využíva CPS II; CPS I využíva voľný amoniak."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "biochem 8 možnosti.pdf",
+          "questionNumber": 367,
+          "page": 37,
+          "answerLabels": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "textbookRefs": [
+            "Turecký I, s. 233"
+          ],
+          "keyConfidence": "low",
+          "reviewNote": "h) Nepriamo je glutamín zdrojom amoniaku pre CPS I (glutamináza v hepatocyte, Turecký I, s. 232; Ďurfinová I, obr. 11.1). Kľúč predpokladá zámer odlíšiť CPS I (voľný NH₃) od CPS II (glutamín) – overiť.",
+          "crossCheck": "Nezávislá kontrola (Codex) hodnotí inak možnosť h."
+        },
+        "curriculum": {
+          "week": 11
+        }
+      },
+      {
+        "id": "bio8-368",
+        "question": "Argininosukcinátsyntáza:",
+        "answers": [
+          "patrí medzi enzýmy Krebsovho cyklu",
+          "je enzým cyklu tvorby močoviny, ktorý katalyzuje endergonickú reakciu",
+          "je lokalizovaná v cytoplazme každej živočíšnej bunky",
+          "lokalizovaná je v cytoplazme periportálneho hepatocytu",
+          "katalyzuje reakciu, ktorá vyžaduje energiu vo forme GTP",
+          "katalyzuje reakciu, ktorej substráty sú citrulín a dikarboxylová aminokyselina s piatimi uhlíkmi v molekule",
+          "po rozštiepení produktu reakcie, ktorú katalyzuje, vznikajú produkty, z ktorých jeden je dôležitý substrát pre Krebsov cyklus",
+          "deficit tohto enzýmu vyvoláva citrulinémiu"
+        ],
+        "correct": [
+          1,
+          3,
+          6,
+          7
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Argininosukcinátsyntetáza je cytosólový enzým cyklu tvorby močoviny v periportálnych hepatocytoch; za spotreby ATP (ATP → AMP + PPᵢ) spája citrulín s aspartátom (4 uhlíky). Argininosukcinát sa štiepi na arginín a fumarát; deficit enzýmu spôsobuje citrulinémiu (Turecký I, s. 232–234, 241).",
+            "byAnswer": [
+              "Nie – je enzýmom cyklu tvorby močoviny, nie Krebsovho cyklu.",
+              "Áno – reakcia vyžaduje ATP, je endergonická.",
+              "Nie – kompletný cyklus je len v hepatocytoch.",
+              "Áno – cytoplazma periportálnych hepatocytov.",
+              "Nie – využíva ATP, nie GTP.",
+              "Nie – aspartát má 4 uhlíky; 5 uhlíkov má glutamát.",
+              "Áno – z argininosukcinátu vzniká fumarát, ktorý sa zapája do Krebsovho cyklu.",
+              "Áno – citrulinémia je deficit argininosukcinátsyntetázy."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "biochem 8 možnosti.pdf",
+          "questionNumber": 368,
+          "page": 37,
+          "answerLabels": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "textbookRefs": [
+            "Turecký I, s. 232–234",
+            "Turecký I, s. 241"
+          ],
+          "keyConfidence": "high"
+        },
+        "curriculum": {
+          "week": 11
+        }
+      },
+      {
+        "id": "bio8-369",
+        "question": "Argininosukcinátlyáza:",
+        "answers": [
+          "hydrolyticky štiepi argininosukcinát na arginín a fumarát",
+          "je enzým lokalizovaný v cytoplazme hepatocytu",
+          "je lyáza, ktorá katalyzuje reakciu tvorby fumarátu a citrulínu",
+          "katalyzuje tvorbu fumarátu a močoviny",
+          "katalyzuje reakciu tvorby arginínu a fumarátu",
+          "jeden z produktov reakcie, ktorú katalyzuje, je bezprostredný substrát pre syntézu močoviny",
+          "znížená alebo chýbajúca aktivita tohto enzýmu vedie ku argininsukcinúrii, ktorá je spojená s poruchami rastu a štruktúry vlasov",
+          "pri znížení aktivity sa arginín vylučuje močom"
+        ],
+        "correct": [
+          1,
+          4,
+          5,
+          6
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Argininosukcinátlyáza v cytosóle hepatocytu nehydrolyticky štiepi argininosukcinát na arginín (bezprostredný substrát arginázy pre močovinu) a fumarát. Jej deficit spôsobuje argininosukcinátúriu s poruchami rastu a štruktúry vlasov; močom sa vylučuje argininosukcinát (Turecký I, s. 234, 241).",
+            "byAnswer": [
+              "Nie – ide o lyázovú (nehydrolytickú) reakciu.",
+              "Áno – je cytosólovým enzýmom hepatocytu.",
+              "Nie – produktmi sú arginín a fumarát, nie citrulín.",
+              "Nie – močovinu uvoľňuje arginázou z arginínu.",
+              "Áno – produktmi sú arginín a fumarát.",
+              "Áno – arginín sa arginázou bezprostredne štiepi na močovinu.",
+              "Áno – argininosukcinátúria je spojená s poruchami rastu a vlasov (trichorrhexis nodosa).",
+              "Nie – pri poruche sa močom vylučuje argininosukcinát; arginín pri deficite arginázy."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "biochem 8 možnosti.pdf",
+          "questionNumber": 369,
+          "page": 38,
+          "answerLabels": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "textbookRefs": [
+            "Turecký I, s. 234",
+            "Turecký I, s. 241"
+          ],
+          "keyConfidence": "high"
+        },
+        "curriculum": {
+          "week": 11
+        }
+      },
+      {
+        "id": "bio8-370",
+        "question": "Argináza:",
+        "answers": [
+          "je hydroláza a patrí medzi enzýmy Krebsovho cyklu",
+          "hydrolyticky štiepi argininosukcinát na arginín a močovinu",
+          "patrí do kompletnej výbavy enzýmov cyklu tvorby močoviny v obličke",
+          "lokalizovaná je v cytoplazme hepatocytu",
+          "jej substrátom je aminokyselina s guanidínovou skupinou, ktorá je esenciálna v období rastu",
+          "jej substrát je potrebný pre syntézu kreatínu",
+          "hydrolyticky štiepi arginín na ornitín a močovinu v cytoplazme hepatocytu",
+          "znížená aktivita tohto enzýmu vedie ku argininúrii spojenej so zvýšeným vylučovaním lyzínu, ornitínu a cystínu močom"
+        ],
+        "correct": [
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Argináza je cytosólová hydroláza hepatocytu, ktorá štiepi arginín (v období rastu esenciálny, donor guanidínovej skupiny pre guanidínacetát a kreatín) na ornitín a močovinu. V obličke je jej aktivita minimálna; deficit spôsobuje argininúriu so zvýšeným vylučovaním lyzínu, ornitínu a cystínu (Turecký I, s. 232, 234, 239, 241, 243).",
+            "byAnswer": [
+              "Nie – je hydroláza, ale enzýmom cyklu tvorby močoviny, nie Krebsovho cyklu.",
+              "Nie – substrátom je arginín, nie argininosukcinát.",
+              "Nie – v obličke je aktivita arginázy minimálna a výbava cyklu neúplná.",
+              "Áno – argináza je v cytosóle hepatocytu.",
+              "Áno – arginín má guanidínovú skupinu a v období rastu je esenciálny.",
+              "Áno – arginín je donorom guanidínovej skupiny pre guanidínacetát, prekurzor kreatínu.",
+              "Áno – štiepi arginín na ornitín a močovinu v cytosóle hepatocytu.",
+              "Áno – argininúria je spojená s vylučovaním arginínu, lyzínu, ornitínu a cystínu."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "biochem 8 možnosti.pdf",
+          "questionNumber": 370,
+          "page": 38,
+          "answerLabels": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "textbookRefs": [
+            "Turecký I, s. 232, 234",
+            "Turecký I, s. 239 (esenciálnosť Arg)",
+            "Turecký I, s. 241",
+            "Turecký I, s. 243 (guanidínacetát)"
+          ],
+          "keyConfidence": "high"
+        },
+        "curriculum": {
+          "week": 11
+        }
+      },
+      {
+        "id": "bio8-371",
+        "question": "Amoniak:",
+        "answers": [
+          "tvorí sa deamináciou aminokyselín, deamináciou nukleotidov a nukleozidov",
+          "detoxikovaný je väzbou na alanín za vzniku amidu",
+          "s 2-oxoglutarátom tvorí amid kyseliny glutámovej enzýmom glutaminázou",
+          "viazaný môže byť na kyselinu glutámovú za vzniku glutamínu v reakcii vyžadujúcej ATP",
+          "transportovaný je prostredníctvom glutamínu do pečene cca 5 % a do obličky 95 %",
+          "toxický je v koncentrácii 10⁻³ mol/l",
+          "v obličke uvoľnený glutaminázou slúži na reguláciu acidobázickej rovnováhy",
+          "u ureotelných živočíchov sa vylučuje prostredníctvom močoviny"
+        ],
+        "correct": [
+          0,
+          3,
+          5,
+          6,
+          7
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Amoniak vzniká deamináciou aminokyselín, nukleotidov a nukleozidov; v tkanivách sa za spotreby ATP viaže glutamínsyntetázou na glutamát (glutamín), ktorý z 95 % vychytáva pečeň a z 5 % oblička, kde glutamináza uvoľnený amoniak využíva na reguláciu ABR. Toxický je v milimolárnych koncentráciách; ureotelné organizmy ho vylučujú ako močovinu (Turecký I, s. 229, 231, 240).",
+            "byAnswer": [
+              "Áno – vzniká deamináciou AK aj nukleotidov a nukleozidov.",
+              "Nie – amid (glutamín) vzniká väzbou na glutamát; alanín nie je amid.",
+              "Nie – amid glutamín vzniká z glutamátu glutamínsyntetázou; glutamináza ho naopak štiepi.",
+              "Áno – glutamínsyntetáza viaže amoniak na glutamát za spotreby ATP.",
+              "Nie – je to naopak: do pečene asi 95 %, do obličky asi 5 %.",
+              "Áno – amoniak je toxický v milimolárnych koncentráciách (10⁻³ mol/l).",
+              "Áno – v obličke uvoľnený amoniak slúži na reguláciu acidobázickej rovnováhy.",
+              "Áno – ureotelné organizmy detoxikujú a vylučujú amoniak ako močovinu."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "biochem 8 možnosti.pdf",
+          "questionNumber": 371,
+          "page": 38,
+          "answerLabels": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "textbookRefs": [
+            "Turecký I, s. 229 (8.2.1.2)",
+            "Turecký I, s. 231",
+            "Turecký I, s. 240 (8.3)"
+          ],
+          "keyConfidence": "high"
+        },
+        "curriculum": {
+          "week": 11
+        }
+      },
+      {
+        "id": "bio8-372",
+        "question": "Močovina:",
+        "answers": [
+          "vzniká v cyklickom metabolickom procese, ktorý vedie k tvorbe energie",
+          "jej tvorba vyžaduje prívod energie",
+          "enzýmy, ktoré sa zúčastňujú jej syntézy, sú konštitučné",
+          "jej syntéza si vyžaduje 2 ATP a 1 GTP",
+          "pre jej syntézu 2 ATP sa využívajú v mitochondrii pre syntézu karbamoylfosfátu a 1 ATP v cytoplazme pre syntézu argininosukcinátu v periportálnych hepatocytoch",
+          "energia, ktorá sa využíva na jej syntézu, vzniká hydrolýzou štyroch makroergických väzieb",
+          "je dobre rozpustná, nemá náboj, dobre sa vylučuje obličkou",
+          "pri poškodení obličky vylučuje sa vo zvýšenej miere močom"
+        ],
+        "correct": [
+          1,
+          4,
+          5,
+          6
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Syntéza jednej molekuly močoviny spotrebuje 3 ATP (2 v mitochondriách pri tvorbe karbamoylfosfátu, 1 v cytosóle pri tvorbe argininosukcinátu, kde vzniká AMP + PPᵢ), teda 4 makroergické väzby. Enzýmy sú indukovateľné; močovina je dobre rozpustná, bez náboja a vylučuje sa obličkami – pri ich poškodení jej vylučovanie klesá (Turecký I, s. 231–235).",
+            "byAnswer": [
+              "Nie – tvorba močoviny energiu spotrebúva, netvorí.",
+              "Áno – vyžaduje 3 ATP.",
+              "Nie – enzýmy cyklu sú indukovateľné.",
+              "Nie – spotrebujú sa 3 ATP, nie GTP.",
+              "Áno – 2 ATP pre CPS I v mitochondriách a 1 ATP pre argininosukcinátsyntetázu v cytosóle periportálnych hepatocytov.",
+              "Áno – hydrolyzujú sa 4 makroergické väzby (ATP → AMP + PPᵢ pri argininosukcináte).",
+              "Áno – malá molekula bez náboja, dobre rozpustná, ľahko vylučovaná obličkami.",
+              "Nie – pri poškodení obličiek sa vylučovanie močoviny znižuje a jej koncentrácia v krvi stúpa."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "biochem 8 možnosti.pdf",
+          "questionNumber": 372,
+          "page": 38,
+          "answerLabels": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "textbookRefs": [
+            "Turecký I, s. 231–235",
+            "Turecký I, s. 240"
+          ],
+          "keyConfidence": "high"
+        },
+        "curriculum": {
+          "week": 11
+        }
+      },
+      {
+        "id": "bio8-373",
+        "question": "O aktivite enzýmov cyklu tvorby močoviny môžeme povedať:",
+        "answers": [
+          "najnižšia je v pečeni",
+          "v pečeni je najvyššia",
+          "nízke aktivity niektorých enzýmov sa nachádzajú v obličke, mozgu, sliznici tenkého čreva",
+          "v obličke je nízka aktivita najmä argininosukcinátsyntázy",
+          "v mozgu je nízka aktivita najmä ornitíntranskarbamoylázy",
+          "v obličke je nízka aktivita arginázy, čo zabezpečuje dostatok arginínu pre syntézu guanidínacetátu z arginínu a alanínu",
+          "v obličke je vysoká aktivita arginázy, ktorá je podmienkou pre syntézu guanidínacetátu z arginínu a glycínu",
+          "v obličke je nízka aktivita hydrolázy, ktorá štiepi arginín, čím sa zabezpečí dostatočné množstvo arginínu pre syntézu prekurzora kreatínu"
+        ],
+        "correct": [
+          1,
+          2,
+          7
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Aktivita enzýmov cyklu je najvyššia v pečeni; v obličke, mozgu a sliznici tenkého čreva je neúplná výbava s minimálnou aktivitou arginázy, takže arginín zostáva k dispozícii – v obličke ako donor guanidínovej skupiny pre guanidínacetát (z arginínu a glycínu), prekurzor kreatínu (Turecký I, s. 232, 243; Ďurfinová I, s. 93). Poznámka: d), e) Učebnica uvádza len minimálnu aktivitu arginázy v extrahepatálnych tkanivách; že argininosukcinátsyntetáza v obličke (resp. OTC v mozgu) nie je „najmä“ znížená, je odvodené. Nezávislá kontrola (Codex) hodnotí inak možnosť e.",
+            "byAnswer": [
+              "Nie – najvyššia je v pečeni.",
+              "Áno – aktivita je najvyššia v pečeni.",
+              "Áno – v obličke, mozgu a sliznici tenkého čreva sú oveľa nižšie aktivity (neúplná výbava).",
+              "Nie – učebnica zdôrazňuje minimálnu aktivitu arginázy, nie argininosukcinátsyntetázy.",
+              "Nie – v extrahepatálnych tkanivách je typicky minimálna aktivita arginázy.",
+              "Nie – guanidínacetát vzniká z arginínu a glycínu, nie alanínu.",
+              "Nie – v obličke je aktivita arginázy minimálna.",
+              "Áno – minimálna aktivita arginázy šetrí arginín pre syntézu guanidínacetátu, prekurzora kreatínu."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "biochem 8 možnosti.pdf",
+          "questionNumber": 373,
+          "page": 38,
+          "answerLabels": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "textbookRefs": [
+            "Turecký I, s. 232",
+            "Turecký I, s. 243",
+            "Ďurfinová I, s. 93 (obr. 12.2)"
+          ],
+          "keyConfidence": "medium",
+          "reviewNote": "d), e) Učebnica uvádza len minimálnu aktivitu arginázy v extrahepatálnych tkanivách; že argininosukcinátsyntetáza v obličke (resp. OTC v mozgu) nie je „najmä“ znížená, je odvodené.",
+          "crossCheck": "Nezávislá kontrola (Codex) hodnotí inak možnosť e."
+        },
+        "curriculum": {
+          "week": 11
+        }
+      },
+      {
+        "id": "bio8-374",
+        "question": "Citrulín:",
+        "answers": [
+          "je medziprodukt Krebsovho cyklu",
+          "syntetizovaný je v cytoplazme hepatocytu, kde ako substráty slúžia ornitín a karbamoylfosfát",
+          "syntetizovaný je len v mitochondriách tubulárnych buniek obličky",
+          "jeho tvorbu katalyzuje karbamoylfosfátsyntáza I z ornitínu a karbamoylfosfátu",
+          "z mitochondrie hepatocytu do cytoplazmy je transportovaný prenášačom závislým na energii",
+          "z mitochondrie hepatocytu do cytoplazmy je transportovaný prenášačom nezávislým na energii",
+          "patrí medzi aminokyseliny, ktoré sú bežne zastúpené v bielkovinách",
+          "v cykle tvorby močoviny je bezprostredným substrátom pre syntézu argininosukcinátu"
+        ],
+        "correct": [
+          5,
+          7
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Citrulín vzniká v mitochondriách hepatocytov z ornitínu a karbamoylfosfátu účinkom ornitíntranskarbamylázy, z mitochondrie sa transportuje prenášačom nezávislým od energie a v cytosóle s aspartátom tvorí argininosukcinát. V bielkovinách sa nevyskytuje (Turecký I, s. 231–234).",
+            "byAnswer": [
+              "Nie – je medziproduktom cyklu tvorby močoviny.",
+              "Nie – citrulín vzniká v mitochondriách.",
+              "Nie – hlavne v mitochondriách hepatocytov, nie len v obličke.",
+              "Nie – katalyzuje ornitíntranskarbamyláza; CPS I tvorí karbamoylfosfát.",
+              "Nie – energiu vyžaduje transport ornitínu do mitochondrie, citrulín sa transportuje bez nej.",
+              "Áno – citrulín je transportovaný prenášačom nezávislým od energie.",
+              "Nie – ornitín, citrulín a argininosukcinát sa v bielkovinách nevyskytujú.",
+              "Áno – citrulín + aspartát → argininosukcinát."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "biochem 8 možnosti.pdf",
+          "questionNumber": 374,
+          "page": 38,
+          "answerLabels": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "textbookRefs": [
+            "Turecký I, s. 231",
+            "Turecký I, s. 233–234"
+          ],
+          "keyConfidence": "high"
+        },
+        "curriculum": {
+          "week": 11
+        }
+      },
+      {
+        "id": "bio8-375",
+        "question": "Rýchlosť tvorby močoviny limituje:",
+        "answers": [
+          "argininosukcinátsyntáza, lebo reakcia, ktorú katalyzuje, je exergonická",
+          "argininosukcinátsyntáza, lebo reakcia, ktorú katalyzuje, vyžaduje energiu vo forme GTP",
+          "argininosukcinátsyntáza, lebo katalyzuje endergonickú reakciu, ktorá vyžaduje 1 ATP",
+          "argininosukcinátlyáza, lebo je 3 až 4 krát aktívnejšia ako argininosukcinátsyntáza",
+          "ornitíntranskarbamoyláza, lebo má 30 až 40 krát vyššiu aktivitu ako argininosukcinátsyntáza",
+          "argináza, lebo sa nachádza v každej živočíšnej bunke",
+          "argininosukcinátsyntáza, lebo má najnižšiu aktivitu enzýmov cyklu tvorby močoviny",
+          "karbamoylfosfátsyntáza II, lebo katalyzuje tvorbu substrátu pre syntézu pyrimidínov"
+        ],
+        "correct": [
+          2,
+          6
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Rýchlosť tvorby močoviny limituje enzým s najnižšou aktivitou – argininosukcinátsyntetáza; ostatné enzýmy cyklu majú 3- až 30-krát vyššiu aktivitu (Turecký I, s. 234). ⚠ Na overenie u vyučujúceho: c) Fakty v možnosti (endergonická reakcia, 1 ATP) sú pravdivé, ale zdôvodnenie limitácie nie je to, ktoré uvádza učebnica (najnižšia aktivita) – hodnotené ako nesprávne. c) Kľúč zmenený na správnu podľa kľúča autorov a Codexu; skriptá ako dôvod uvádzajú najnižšiu aktivitu enzýmu.",
+            "byAnswer": [
+              "Nie – reakcia je endergonická a dôvodom limitácie je najnižšia aktivita enzýmu.",
+              "Nie – reakcia využíva ATP, nie GTP.",
+              "Áno – argininosukcinátsyntetáza je enzým s najnižšou aktivitou a jej reakcia je endergonická, spotrebuje ATP (→ AMP + PPᵢ) (Turecký I, s. 234). Kľúč autorov aj Codex ju uznávajú.",
+              "Nie – vyššia aktivita enzýmu ho nerobí limitujúcim.",
+              "Nie – enzým s vyššou aktivitou rýchlosť nelimituje.",
+              "Nie – argináza nelimituje rýchlosť a kompletne je len v pečeni.",
+              "Áno – argininosukcinátsyntetáza má najnižšiu aktivitu zo všetkých enzýmov cyklu.",
+              "Nie – CPS II je cytosólový enzým syntézy pyrimidínov, nie cyklu tvorby močoviny."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "biochem 8 možnosti.pdf",
+          "questionNumber": 375,
+          "page": 38,
+          "answerLabels": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "textbookRefs": [
+            "Turecký I, s. 234"
+          ],
+          "keyConfidence": "low",
+          "reviewNote": "c) Fakty v možnosti (endergonická reakcia, 1 ATP) sú pravdivé, ale zdôvodnenie limitácie nie je to, ktoré uvádza učebnica (najnižšia aktivita) – hodnotené ako nesprávne. c) Kľúč zmenený na správnu podľa kľúča autorov a Codexu; skriptá ako dôvod uvádzajú najnižšiu aktivitu enzýmu."
+        },
+        "curriculum": {
+          "week": 11
+        }
+      },
+      {
+        "id": "bio8-376",
+        "question": "Reguláciu tvorby karbamoylfosfátu v cykle tvorby močoviny ovplyvňuje:",
+        "answers": [
+          "karbamoylfosfátsyntáza II, ktorá má v mitochondriách hepatocytu oveľa vyššiu aktivitu ako karbamoylfosfátsyntáza I",
+          "karbamoylfosfátsyntáza I, ktorá sa nachádza v cytoplazme hepatocytu a je inhibovaná N-acetylglutamátom",
+          "karbamoylfosfátsyntáza I, lokalizovaná v mitochondriách hepatocytov, a je aktivovaná Mg²⁺ iónmi a N-acetylglutamátom",
+          "karbamoylfosfátsyntáza II, lokalizovaná v cytoplazme perivenóznych hepatocytov",
+          "tvorba N-acetylglutamátu z glutamátu a acetyl-CoA, ktorá je inhibovaná arginínom",
+          "tvorba N-acetylglutamátu, ktorý inhibuje karbamoylfosfátsyntázu I",
+          "tvorba látky, ktorá vzniká z glutamátu a acetyl-CoA",
+          "tvorba N-acetylglutamátu, ktorého syntézu špecificky aktivuje arginín"
+        ],
+        "correct": [
+          2,
+          6,
+          7
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Dôležitým regulačným miestom cyklu je mitochondriová CPS I, aktivovaná Mg²⁺ a N-acetylglutamátom. N-acetylglutamát vzniká z glutamátu a acetyl-CoA N-acetylglutamátsyntázou, ktorú špecificky aktivuje arginín (Turecký I, s. 233–234).",
+            "byAnswer": [
+              "Nie – CPS II je cytosólová a karbamoylfosfát pre močovinu netvorí.",
+              "Nie – CPS I je mitochondriová a N-acetylglutamát ju aktivuje.",
+              "Áno – CPS I v mitochondriách aktivujú Mg²⁺ a N-acetylglutamát.",
+              "Nie – CPS II tvorí karbamoylfosfát pre pyrimidíny, nie pre cyklus tvorby močoviny.",
+              "Nie – arginín tvorbu N-acetylglutamátu aktivuje.",
+              "Nie – N-acetylglutamát CPS I aktivuje.",
+              "Áno – N-acetylglutamát vzniká z glutamátu a acetyl-CoA.",
+              "Áno – syntézu N-acetylglutamátu špecificky aktivuje arginín."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "biochem 8 možnosti.pdf",
+          "questionNumber": 376,
+          "page": 38,
+          "answerLabels": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "textbookRefs": [
+            "Turecký I, s. 233–234"
+          ],
+          "keyConfidence": "high"
+        },
+        "curriculum": {
+          "week": 11
+        }
+      },
+      {
+        "id": "bio8-377",
+        "question": "Aktivita glutamátdehydrogenázy:",
+        "answers": [
+          "je dôležitý regulačný mechanizmus, ktorý spája metabolizmus bielkovín a lipidov",
+          "je dôležitý regulačný mechanizmus, ktorý spája Krebsov cyklus s tvorbou amoniaku a metabolizmus aminokyselín",
+          "je dôležitý regulačný mechanizmus, ktorý spája močovinový cyklus s tvorbou amoniaku a metabolizmom aminokyselín",
+          "nachádza sa v cytoplazme a mitochondriách všetkých živočíšnych buniek",
+          "katalyzuje uvoľnenie amoniaku z glutamátu a jeho následné využitie pre syntézu karbamoylfosfátu v cykle tvorby močoviny",
+          "uvoľnením amoniaku z glutamátu usmerňuje tok amoniaku do močoviny v periportálnych hepatocytoch",
+          "po oxidačnej deaminácii glutamátu vzniká oxalacetát využívaný v Krebsovom cykle",
+          "je inhibovaná ATP, GTP, NADH + H⁺, NADPH + H⁺"
+        ],
+        "correct": [
+          2,
+          4,
+          5
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Aktivita mitochondriovej glutamátdehydrogenázy je regulačný mechanizmus, ktorý spája cyklus tvorby močoviny s tvorbou amoniaku a metabolizmom aminokyselín: amoniak uvoľnený z glutamátu sa využije na tvorbu karbamoylfosfátu a 2-oxoglutarát v Krebsovom cykle. GDH aktivujú ADP a GDP a inhibujú ATP a GTP (Turecký I, s. 232, 235). ⚠ Na overenie u vyučujúceho: h) Turecký uvádza inhibíciu len ATP a GTP; NADH/NADPH ako inhibítory neuvádza (v literatúre sa vysoký NADH niekedy uvádza) – možnosť hodnotená ako nesprávna, overiť. b) zámerne odlíšená od c) podľa formulácie učebnice; GDH reálne súvisí aj s Krebsovým cyklom cez 2-oxoglutarát. d) „v cytoplazme aj mitochondriách“ – Turecký: mitochondriový enzým. Kľúč autorov zbierky „Cvičné otázky“ sa líši pri možnosti h. Nezávislá kontrola (Codex) hodnotí inak možnosť b.",
+            "byAnswer": [
+              "Nie – GDH spája cyklus tvorby močoviny s tvorbou amoniaku a metabolizmom AK, nie metabolizmus lipidov.",
+              "Nie – učebnica uvádza spojenie s cyklom tvorby močoviny, nie s Krebsovým cyklom (2-oxoglutarát je len vedľajší produkt).",
+              "Áno – presne takto ju charakterizuje učebnica.",
+              "Nie – GDH je mitochondriový enzým.",
+              "Áno – uvoľnený amoniak sa využíva na tvorbu karbamoylfosfátu pre syntézu močoviny.",
+              "Áno – GDH usmerňuje využitie amoniaku z glutamátu do syntézy močoviny, ktorá prebieha v periportálnych hepatocytoch.",
+              "Nie – oxidačnou deamináciou glutamátu vzniká 2-oxoglutarát.",
+              "Nie – podľa učebnice GDH inhibujú ATP a GTP; inhibícia NADH a NADPH sa neuvádza."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "biochem 8 možnosti.pdf",
+          "questionNumber": 377,
+          "page": 38,
+          "answerLabels": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "textbookRefs": [
+            "Turecký I, s. 232",
+            "Turecký I, s. 235"
+          ],
+          "keyConfidence": "low",
+          "reviewNote": "h) Turecký uvádza inhibíciu len ATP a GTP; NADH/NADPH ako inhibítory neuvádza (v literatúre sa vysoký NADH niekedy uvádza) – možnosť hodnotená ako nesprávna, overiť. b) zámerne odlíšená od c) podľa formulácie učebnice; GDH reálne súvisí aj s Krebsovým cyklom cez 2-oxoglutarát. d) „v cytoplazme aj mitochondriách“ – Turecký: mitochondriový enzým.",
+          "crossCheck": "Kľúč autorov zbierky „Cvičné otázky“ sa líši pri možnosti h. Nezávislá kontrola (Codex) hodnotí inak možnosť b."
+        },
+        "curriculum": {
+          "week": 11
+        }
+      },
+      {
+        "id": "bio8-378",
+        "question": "Dôležitým regulačným mechanizmom, ktorý spája močovinový cyklus s tvorbou amoniaku a metabolizmom aminokyselín, je:",
+        "answers": [
+          "aktivita 2-oxoglutarátdehydrogenázy",
+          "aktivita pyruvátdehydrogenázy",
+          "aktivita enzýmu, ktorý oxidačne deaminuje kyselinu glutámovú a ktorého koenzýmom je FAD resp. FMN",
+          "aktivita glutamátdehydrogenázy, ktorej koenzýmom je NAD resp. NADP",
+          "aktivita glutamátdehydrogenázy, ktorá katalyzuje vratnú reakciu",
+          "aktivita glutamátdehydrogenázy, ktorej rovnováha môže byť ovplyvnená koncentráciou substrátov a produktov reakcie",
+          "aktivita dehydrogenázy, ktorá katalyzuje reakciu vzniku produktov, z ktorých jeden sa využíva pre syntézu močoviny, druhý sa zapája do Krebsovho cyklu a redukovaný koenzým tejto reakcie do terminálnej oxidácie",
+          "aktivita glutamátdehydrogenázy, ktorú alostericky inhibujú ATP a GTP a aktivujú ADP a GDP"
+        ],
+        "correct": [
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Týmto mechanizmom je aktivita glutamátdehydrogenázy – vratnej NAD(P)-dependentnej reakcie, ktorej rovnováha sa posúva odčerpávaním produktov (NH₃ do karbamoylfosfátu, 2-oxoglutarát do Krebsovho cyklu, NADH do terminálnej oxidácie); aktivujú ju ADP a GDP, inhibujú ATP a GTP (Turecký I, s. 226, 235, 239).",
+            "byAnswer": [
+              "Nie – 2-oxoglutarátdehydrogenáza je enzým Krebsovho cyklu.",
+              "Nie – pyruvátdehydrogenáza spája glykolýzu s Krebsovým cyklom.",
+              "Nie – GDH využíva NAD⁺/NADP⁺; FAD či FMN sú koenzýmy oxidáz aminokyselín.",
+              "Áno – koenzýmom GDH je NAD⁺ resp. NADP⁺.",
+              "Áno – reakcia GDH je vratná.",
+              "Áno – odčerpaním produktov sa rovnováha posúva v smere uvoľňovania amoniaku.",
+              "Áno – NH₃ ide do syntézy močoviny, 2-oxoglutarát do Krebsovho cyklu a NADH + H⁺ do dýchacieho reťazca.",
+              "Áno – GDH aktivujú ADP a GDP, inhibujú ATP a GTP."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "biochem 8 možnosti.pdf",
+          "questionNumber": 378,
+          "page": 39,
+          "answerLabels": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "textbookRefs": [
+            "Turecký I, s. 226",
+            "Turecký I, s. 235",
+            "Turecký I, s. 239"
+          ],
+          "keyConfidence": "high"
+        },
+        "curriculum": {
+          "week": 11
+        }
+      },
+      {
+        "id": "bio8-379",
+        "question": "Genetické poruchy enzýmov cyklu tvorby močoviny:",
+        "answers": [
+          "súvisia s poklesom amoniaku",
+          "vedú ku vzostupom amoniaku v krvi",
+          "úplná strata ich aktivity nie je zlučiteľná so životom",
+          "ich čiastočná strata aktivity sa prejavuje vracaním, poruchami rastu, kŕčami, zastavením duševného vývoja",
+          "môžu viesť ku vzostupu koncentrácie amoniaku až na 10⁻⁶ mol/l, ktorá je pre organizmus toxická",
+          "môžu viesť ku vzostupu amoniaku rádove až nad 10⁻³ mol/l",
+          "prejavujú sa až v staršom veku najmä v dôsledku acidózy",
+          "prejavujú sa už u novorodencov a detí"
+        ],
+        "correct": [
+          1,
+          2,
+          3,
+          5,
+          7
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Pri poruchách enzýmov cyklu prežívajú len pacienti s čiastočnou stratou aktivity; vzniká hyperamonémia (toxická v milimolárnych koncentráciách, fyziologicky do ~55 µmol/l), encefalopatia a alkalóza s príznakmi ako vracanie, poruchy rastu, kŕče a zastavenie duševného vývoja už u novorodencov (Turecký I, s. 240–241).",
+            "byAnswer": [
+              "Nie – vedú k vzostupu amoniaku.",
+              "Áno – charakteristická je hyperamonémia.",
+              "Áno – úplná strata aktivity nie je zlučiteľná so životom.",
+              "Áno – patria sem vracanie, poruchy rastu, kŕče a zastavenie duševného vývoja.",
+              "Nie – 10⁻⁶ mol/l (1 µmol/l) je pod fyziologickou hladinou; toxické sú milimolárne koncentrácie.",
+              "Áno – amoniak je toxický v milimolárnych koncentráciách (10⁻³ mol/l).",
+              "Nie – prejavujú sa už u novorodencov a sprevádza ich alkalóza, nie acidóza.",
+              "Áno – prejavujú sa už u novorodencov a detí."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "biochem 8 možnosti.pdf",
+          "questionNumber": 379,
+          "page": 39,
+          "answerLabels": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "textbookRefs": [
+            "Turecký I, s. 240 (8.3)",
+            "Turecký I, s. 241 (8.3.1)"
+          ],
+          "keyConfidence": "high"
+        },
+        "curriculum": {
+          "week": 11
+        }
+      },
+      {
+        "id": "bio8-381",
+        "question": "Amoniak:",
+        "answers": [
+          "využíva sa čiastočne na syntézu neesenciálnych aminokyselín prostredníctvom glutamátu",
+          "väčšia časť sa vylučuje z organizmu prostredníctvom kyseliny močovej",
+          "pre organizmus je toxický v koncentrácii rádove 10⁻³ mol/l",
+          "u ureotelných organizmov fixuje sa do močoviny, prostredníctvom ktorej sa vylúči u človeka 25 až 35 g",
+          "v krvi je transportovaný prostredníctvom glutamínu resp. alanínu",
+          "zažívací trakt je jeho dôležitým zdrojom",
+          "v hrubom čreve vzniká z močoviny ureázou",
+          "v zažívacom trakte sa ho vytvorí približne 23 molov za deň"
+        ],
+        "correct": [
+          0,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Amoniak sa čiastočne využíva na syntézu neesenciálnych AK cez glutamát, v krvi sa prenáša ako glutamín a alanín a u človeka sa vylučuje ako močovina (asi 30 g/deň). Dôležitým zdrojom je zažívací trakt (ureáza črevných baktérií, asi 0,23 mol/deň); toxický je v milimolárnych koncentráciách (Turecký I, s. 229–232, 235, 239–240).",
+            "byAnswer": [
+              "Áno – redukčnou amináciou 2-oxoglutarátu a transamináciou sa využíva na syntézu neesenciálnych AK.",
+              "Nie – u človeka sa väčšina dusíka vylučuje ako močovina.",
+              "Áno – toxický je v milimolárnych koncentráciách.",
+              "Áno – denne sa vylúči okolo 30 g močoviny (Ďurfinová: 19–34 g/24 h).",
+              "Áno – transportnými formami sú glutamín a alanín.",
+              "Áno – zažívací trakt, hlavne hrubé črevo, je dôležitým zdrojom amoniaku.",
+              "Áno – mikroorganizmy črevnej flóry štiepia močovinu ureázou.",
+              "Nie – vytvorí sa asi 0,23 molu (4 g) za deň."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "biochem 8 možnosti.pdf",
+          "questionNumber": 381,
+          "page": 39,
+          "answerLabels": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "textbookRefs": [
+            "Turecký I, s. 229–232",
+            "Turecký I, s. 235",
+            "Turecký I, s. 239–240",
+            "Ďurfinová I, s. 84, 87"
+          ],
+          "keyConfidence": "high"
+        },
+        "curriculum": {
+          "week": 11
+        }
+      },
+      {
+        "id": "bio8-382",
+        "question": "Močovina:",
+        "answers": [
+          "môže byť štiepená urátoxidázou v hrubom čreve",
+          "môže byť štiepená ureázou, ktorú produkujú mikroorganizmy črevnej flóry",
+          "do zažívacieho traktu sa môže dostať aj potravou",
+          "nemá náboj, ľahko difunduje cez membrány, preto sa dobre vylučuje obličkou",
+          "na jej tvorbu postačuje približne 25 % funkčnej kapacity pečene",
+          "za deň sa jej vylúči približne 30 g, čo zodpovedá 14 gramom dusíka",
+          "vylučuje sa len glomerulárnou filtráciou",
+          "na jej tvorbu postačuje približne 25 % funkčnej kapacity obličky"
+        ],
+        "correct": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Močovina sa v čreve štiepi ureázou mikroorganizmov, do tráviaceho traktu sa dostáva z krvi aj potravou. Je bez náboja, ľahko difunduje a vylučuje sa obličkami (filtrácia s čiastočnou spätnou resorpciou), denne asi 30 g (14 g N). Na jej tvorbu postačuje 25 % funkčného parenchýmu pečene (Turecký I, s. 232, 235, 240; Ďurfinová I, s. 84). Poznámka: g) rovnaký problém ako 358c – „len glomerulárnou filtráciou“ (Ďurfinová s. 94 tak opisuje inulín); močovina sa podľa Tureckého spätne resorbuje – overiť zámer.",
+            "byAnswer": [
+              "Nie – urátoxidáza štiepi kyselinu močovú, nie močovinu.",
+              "Áno – ureáza črevných mikroorganizmov štiepi močovinu na amoniak.",
+              "Áno – močovina môže v tráviacom trakte pochádzať aj z potravy.",
+              "Áno – vďaka týmto vlastnostiam sa dobre vylučuje obličkami.",
+              "Áno – 25 % funkčného parenchýmu pečene dokáže detoxikovať amoniak tvorbou močoviny.",
+              "Áno – asi 30 g močoviny za 24 h zodpovedá 14 g dusíka.",
+              "Nie – po glomerulárnej filtrácii sa močovina v tubuloch čiastočne spätne resorbuje.",
+              "Nie – močovina sa tvorí v pečeni, nie v obličke."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "biochem 8 možnosti.pdf",
+          "questionNumber": 382,
+          "page": 39,
+          "answerLabels": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "textbookRefs": [
+            "Turecký I, s. 232",
+            "Turecký I, s. 235 (8.2.1.4)",
+            "Turecký I, s. 240",
+            "Ďurfinová I, s. 84, 94"
+          ],
+          "keyConfidence": "medium",
+          "reviewNote": "g) rovnaký problém ako 358c – „len glomerulárnou filtráciou“ (Ďurfinová s. 94 tak opisuje inulín); močovina sa podľa Tureckého spätne resorbuje – overiť zámer."
+        },
+        "curriculum": {
+          "week": 11
+        }
+      },
+      {
+        "id": "bio8-383",
+        "question": "Močovina sa v krvi zvyšuje:",
+        "answers": [
+          "v období rastu",
+          "pri krvácaní do zažívacieho traktu",
+          "pri vysokých dávkach rastového hormónu",
+          "pri dlhodobom hladovaní",
+          "pri infúziách glukózy",
+          "pri zvýšenom prívode krvi do obličky",
+          "pri poškodení obličiek",
+          "pri nízkej hladine glukokortikoidov"
+        ],
+        "correct": [
+          1,
+          3,
+          6
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Koncentrácia močoviny v plazme stúpa pri zvýšenom prívode bielkovín (aj krvácaní do tráviaceho traktu), pri zvýšenom katabolizme bielkovín (dlhodobé hladovanie, vysoké dávky glukokortikoidov), pri nedostatočnom prívode krvi do obličiek a pri poškodení obličiek; anabolické stavy (rast, rastový hormón, inzulín) ju znižujú (Turecký I, s. 235, 242; Ďurfinová I, s. 87). Poznámka: a), e), h) – učebnica tieto stavy priamo neuvádza; odvodené z opisu anabolických a katabolických vplyvov.",
+            "byAnswer": [
+              "Nie – v období rastu prevažuje anabolizmus (pozitívna dusíková bilancia).",
+              "Áno – masívne krvácanie do tráviaceho traktu zvyšuje močovinu.",
+              "Nie – rastový hormón aktivuje tvorbu bielkovín a znižuje syntézu močoviny.",
+              "Áno – dlhodobé hladovanie zvyšuje katabolizmus bielkovín.",
+              "Nie – infúzie aminokyselín ju zvyšujú, infúzie glukózy nie.",
+              "Nie – zvyšuje ju naopak nedostatočný prívod krvi do obličiek.",
+              "Áno – pri poškodení obličiek sa znižuje jej vylučovanie.",
+              "Nie – zvyšujú ju vysoké dávky glukokortikoidov, nie ich nízka hladina."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "biochem 8 možnosti.pdf",
+          "questionNumber": 383,
+          "page": 39,
+          "answerLabels": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "textbookRefs": [
+            "Turecký I, s. 235",
+            "Turecký I, s. 242 (8.3.2)",
+            "Ďurfinová I, s. 87–88"
+          ],
+          "keyConfidence": "medium",
+          "reviewNote": "a), e), h) – učebnica tieto stavy priamo neuvádza; odvodené z opisu anabolických a katabolických vplyvov."
+        },
+        "curriculum": {
+          "week": 11
+        }
+      },
+      {
+        "id": "bio8-384",
+        "question": "Koncentrácia močoviny v sére:",
+        "answers": [
+          "je 1,5 až 5 mmol/l",
+          "je 2,5 až 8,4 mmol/l",
+          "stúpa pri anabolických procesoch po vyplavení kortizolu",
+          "klesá po vyplavení inzulínu",
+          "závisí hlavne od potreby detoxikovať amoniak",
+          "závisí od množstva uvoľneného amoniaku",
+          "zvyšuje sa pri anabolických procesoch",
+          "závisí od funkčnej spôsobilosti obličky"
+        ],
+        "correct": [
+          1,
+          3,
+          5,
+          7
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Fyziologická koncentrácia močoviny v sére je 2,5–8,4 mmol/l. Závisí od tvorby voľného amoniaku a miery jeho detoxikácie, intenzity syntézy močoviny a vylučovania obličkami; katabolické stavy (kortizol) ju zvyšujú, anabolické (inzulín) znižujú (Ďurfinová I, s. 87; Turecký I, s. 235, 242). ⚠ Na overenie u vyučujúceho: c) vnútorne rozporná formulácia (anabolické procesy vs. kortizol); hodnotené ako nesprávne. d) učebnica uvádza pokles syntézy močoviny pri pôsobení inzulínu, nie priamo pokles sérovej koncentrácie. e) „hlavne“ – Turecký uvádza tri rovnocenné procesy; ak učiteľ chápe detoxikáciu amoniaku ako hlavný faktor, môže byť správne. Overiť c, d, e. Kľúč autorov zbierky „Cvičné otázky“ sa líši pri možnosti e. Nezávislá kontrola (Codex) hodnotí inak možnosť b, e.",
+            "byAnswer": [
+              "Nie – fyziologické rozmedzie je 2,5–8,4 mmol/l.",
+              "Áno – fyziologická koncentrácia je 2,5–8,4 mmol/l.",
+              "Nie – kortizol pôsobí katabolicky; pri anabolických procesoch močovina nestúpa.",
+              "Áno – inzulín aktivuje tvorbu bielkovín a znižuje syntézu močoviny.",
+              "Nie – detoxikácia amoniaku je len jedným z troch faktorov (tvorba NH₃, syntéza, vylučovanie obličkami).",
+              "Áno – závisí od tvorby voľného amoniaku a miery jeho detoxikácie.",
+              "Nie – anabolické procesy močovinu znižujú.",
+              "Áno – závisí od vylučovania močoviny obličkami."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "biochem 8 možnosti.pdf",
+          "questionNumber": 384,
+          "page": 39,
+          "answerLabels": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "textbookRefs": [
+            "Ďurfinová I, s. 87",
+            "Turecký I, s. 235–236",
+            "Turecký I, s. 242 (8.3.2)"
+          ],
+          "keyConfidence": "low",
+          "reviewNote": "c) vnútorne rozporná formulácia (anabolické procesy vs. kortizol); hodnotené ako nesprávne. d) učebnica uvádza pokles syntézy močoviny pri pôsobení inzulínu, nie priamo pokles sérovej koncentrácie. e) „hlavne“ – Turecký uvádza tri rovnocenné procesy; ak učiteľ chápe detoxikáciu amoniaku ako hlavný faktor, môže byť správne. Overiť c, d, e.",
+          "crossCheck": "Kľúč autorov zbierky „Cvičné otázky“ sa líši pri možnosti e. Nezávislá kontrola (Codex) hodnotí inak možnosť b, e."
+        },
+        "curriculum": {
+          "week": 11
+        }
+      },
+      {
+        "id": "bio8-385",
+        "question": "Stanovenie koncentrácie močoviny v sére a v moči:",
+        "answers": [
+          "môže nás informovať len o funkcii obličky",
+          "môže nás informovať len o miere katabolizmu bielkovín",
+          "je dvakrát citlivejšie pre posúdenie poškodenia obličky ako stanovenie kreatinínu",
+          "informuje nás o príčinách oligúrie",
+          "informuje nás o miere katabolizmu bielkovín a funkcii obličky",
+          "zvýšené vylučovanie močom je spojené so zvýšeným katabolizmom bielkovín",
+          "zvýšená hladina v sére, znížené vylučovanie svedčí o poškodení obličiek",
+          "slúži ako najvýznamnejší parameter pre posúdenie glomerulárnej filtrácie a spätnej tubulárnej rezorpcie"
+        ],
+        "correct": [
+          3,
+          4,
+          5,
+          6
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Stanovenie močoviny v sére a moči informuje o katabolizme bielkovín (dusíková bilancia) aj o funkcii obličiek a pomer močovina v moči/v sére rozlišuje prerenálnu a renálnu príčinu oligúrie. Na posúdenie poškodenia obličiek a glomerulárnej filtrácie je dvakrát citlivejší kreatinín (Ďurfinová I, s. 87–88). Poznámka: f), g) – učebnica to tvrdí nepriamo (dusíková bilancia, vzostup močoviny pri poškodení obličiek); kombinácia sérum + moč je odvodená.",
+            "byAnswer": [
+              "Nie – informuje aj o katabolizme bielkovín, nie len o funkcii obličky.",
+              "Nie – informuje aj o funkcii obličky.",
+              "Nie – je to naopak: kreatinín je dvakrát citlivejší.",
+              "Áno – pomer močovina v moči/v sére informuje o príčine oligúrie.",
+              "Áno – odráža katabolizmus bielkovín aj funkciu obličiek.",
+              "Áno – pri katabolizme stúpa odpad močoviny (negatívna dusíková bilancia).",
+              "Áno – vzostup v sére so zníženým vylučovaním svedčí o poškodení obličiek.",
+              "Nie – na posúdenie glomerulárnej filtrácie sa používa klírens kreatinínu."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "biochem 8 možnosti.pdf",
+          "questionNumber": 385,
+          "page": 39,
+          "answerLabels": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "textbookRefs": [
+            "Ďurfinová I, s. 87–88, 94",
+            "Turecký I, s. 241–242 (8.3.2)"
+          ],
+          "keyConfidence": "medium",
+          "reviewNote": "f), g) – učebnica to tvrdí nepriamo (dusíková bilancia, vzostup močoviny pri poškodení obličiek); kombinácia sérum + moč je odvodená."
+        },
+        "curriculum": {
+          "week": 11
+        }
+      },
+      {
+        "id": "bio8-386",
+        "question": "Amoniak je toxický:",
+        "answers": [
+          "hlavne pre bunky CNS",
+          "len pre bunky CNS",
+          "pri koncentrácii rádove 10⁻⁵ mmol/l",
+          "lebo mení acidobázickú rovnováhu tým, že znižuje pH",
+          "tým, že môže vyväzovať protóny, zvyšuje pH prostredia",
+          "lebo pri vysokých koncentráciách sa viaže na oxalacetát, ktorý je dôležitý medziprodukt Krebsovho cyklu",
+          "lebo sa viaže na 2-oxoglutarát redukčnou amináciou, a tým odčerpáva dôležitý energetický substrát pre Krebsov cyklus",
+          "pri koncentrácii rádove 10⁻³ mmol/l"
+        ],
+        "correct": [
+          0,
+          4,
+          6
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Amoniak je toxický v milimolárnych koncentráciách (fyziologicky do ~55 µmol/l), najcitlivejšie sú bunky CNS. Viaže protóny, čím posúva pH k alkalickým hodnotám, a väzbou na 2-oxoglutarát (GDH) odčerpáva intermediát Krebsovho cyklu; v mozgu je významná aj tvorba glutamínu s edémom (Turecký I, s. 240).",
+            "byAnswer": [
+              "Áno – najcitlivejšie na hyperamonémiu sú bunky CNS.",
+              "Nie – je toxický pre bunky všeobecne, CNS je len najcitlivejší.",
+              "Nie – 10⁻⁵ mmol/l je hlboko pod fyziologickou hladinou; toxické sú mmol/l.",
+              "Nie – amoniak viaže protóny a pH zvyšuje.",
+              "Áno – väzbou protónov posúva pH k alkalickým hodnotám.",
+              "Nie – amoniak sa viaže na 2-oxoglutarát, nie na oxalacetát.",
+              "Áno – redukčnou amináciou 2-oxoglutarátu sa znižuje intermediát Krebsovho cyklu a tvorba ATP.",
+              "Nie – 10⁻³ mmol/l (1 µmol/l) je pod fyziologickou koncentráciou; toxická je rádovo 1 mmol/l."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "biochem 8 možnosti.pdf",
+          "questionNumber": 386,
+          "page": 39,
+          "answerLabels": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "textbookRefs": [
+            "Turecký I, s. 240 (8.3)"
+          ],
+          "keyConfidence": "high",
+          "reviewNote": "c) exponent v skene je nezreteľný, čítané ako 10⁻⁵ mmol/l; nesprávne pri akomkoľvek zápornom exponente v mmol/l."
+        },
+        "curriculum": {
+          "week": 11
+        }
+      },
+      {
+        "id": "bio8-406",
+        "question": "Amid kyseliny glutámovej:",
+        "answers": [
+          "spolu s alanínom je transportnou formou amoniaku v krvi",
+          "vzniká v endergonickej reakcii katalyzovanej glutamínsyntázou",
+          "enzýmy, ktoré katalyzujú jeho syntézu a degradáciu na glutamát, sú lokalizované v mitochondrii bunky",
+          "reakcia, v ktorej vzniká, je endergonická a katalyzuje ju mitochondriový enzým glutamínsyntáza",
+          "5 % glutamínu prichádzajúceho krvou do obličky slúži na zabezpečenie acidobázickej rovnováhy",
+          "poskytuje aminoskupinu v reakcii syntézy AMP z XMP",
+          "pri syntéze purínových nukleotidov je donorom aminoskupín v purínovom kruhu",
+          "pre syntézu glutamínu sa vyžaduje ako zdroj energie GTP resp. ITP"
+        ],
+        "correct": [
+          0,
+          1,
+          4,
+          6
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Glutamín vzniká v cytosóle glutamínsyntetázou za spotreby ATP a spolu s alanínom je hlavnou transportnou formou amoniaku; v obličke sa glutaminázou uvoľnený amoniak využíva na udržiavanie pH moču a pri syntéze purínov dáva dusíky 3 a 9 a aminoskupinu pri tvorbe GMP z XMP (Turecký I, s. 229, 252–253). ⚠ Na overenie u vyučujúceho: e) Učebnica uvádza, že do obličky je krvou transportované „približne 5 %“ glutamínu; formulácia otázky („5 % glutamínu prichádzajúceho do obličky slúži…“) má iný význam – hodnotené ako správne podľa zjavného zámeru autora, overiť. Kľúč autorov zbierky „Cvičné otázky“ sa líši pri možnosti c, d. Nezávislá kontrola (Codex) hodnotí inak možnosť e.",
+            "byAnswer": [
+              "Áno – glutamín a alanín sú hlavné transportné formy amoniaku v krvi.",
+              "Áno – glutamínsyntetáza viaže NH₃ na glutamát za spotreby ATP.",
+              "Nie – glutamínsyntetáza je cytosolová (glutamináza je mitochondriová).",
+              "Nie – glutamínsyntetáza je cytosolový enzým.",
+              "Áno – asi 5 % glutamínu prichádza do obličky, kde amoniak z neho slúži na udržiavanie pH moču.",
+              "Nie – glutamín dáva aminoskupinu pri syntéze GMP z XMP, nie AMP.",
+              "Áno – amidová skupina glutamínu dáva dusíky purínového kruhu.",
+              "Nie – zdrojom energie pre glutamínsyntetázu je ATP."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "biochem 8 možnosti.pdf",
+          "questionNumber": 406,
+          "page": 42,
+          "answerLabels": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "textbookRefs": [
+            "Turecký I, s. 229 (obr. 8.7)",
+            "Turecký I, s. 252–253",
+            "Ďurfinová I, s. 81–82"
+          ],
+          "keyConfidence": "low",
+          "reviewNote": "e) Učebnica uvádza, že do obličky je krvou transportované „približne 5 %“ glutamínu; formulácia otázky („5 % glutamínu prichádzajúceho do obličky slúži…“) má iný význam – hodnotené ako správne podľa zjavného zámeru autora, overiť.",
+          "crossCheck": "Kľúč autorov zbierky „Cvičné otázky“ sa líši pri možnosti c, d. Nezávislá kontrola (Codex) hodnotí inak možnosť e."
+        },
+        "curriculum": {
+          "week": 11
+        }
+      },
+      {
+        "id": "bio8-428",
+        "question": "Ktoré tvrdenie o aminokyseline potrebnej na tvorbu fosforibozylamínu je správne:",
+        "answers": [
+          "je to esenciálna aminokyselina",
+          "je kyselina glutámová",
+          "je to látka, ktorá vzniká v reakcii katalyzovanej glutaminázou",
+          "je to aminokyselina, na tvorbu ktorej je potrebné ATP",
+          "je to aminokyselina, ktorá je zdrojom dvoch dusíkových atómov v purínovom heterocykle",
+          "je to aminokyselina, ktorá v iných metabolických cestách význam nemá",
+          "je to látka, ktorá je potrebná i pri regulácii acidobázickej rovnováhy v obličkách",
+          "je to látka, ktorá je tiež hlavnou transportnou formou amoniaku v krvi"
+        ],
+        "correct": [
+          3,
+          4,
+          6,
+          7
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Fosforibozylamín vzniká z PRPP a glutamínu. Glutamín vzniká z glutamátu a NH₃ glutamínsyntetázou za spotreby ATP a je hlavnou transportnou formou amoniaku. V obličke ho glutamináza štiepi a amoniak slúži na reguláciu ABR; v purínovom jadre dodáva 2 dusíky. (Turecký I, s. 229, 253)",
+            "byAnswer": [
+              "Nie – glutamín je neesenciálna aminokyselina.",
+              "Nie – donorom amidovej skupiny je glutamín, nie glutamát.",
+              "Nie – glutamináza glutamín štiepi na glutamát a NH₃, netvorí ho.",
+              "Áno – glutamínsyntetáza spotrebúva ATP.",
+              "Áno – glutamín dodáva v purínovom jadre dva dusíky (N3 a N9).",
+              "Nie – glutamín má viacero úloh (transport NH₃, ABR, pyrimidíny, GMP).",
+              "Áno – amoniak z glutamínu sa v obličke využíva na udržiavanie pH moču.",
+              "Áno – glutamín je hlavnou transportnou formou amoniaku z periférnych tkanív."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "biochem 8 možnosti.pdf",
+          "questionNumber": 428,
+          "page": 44,
+          "answerLabels": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "textbookRefs": [
+            "Turecký I, s. 229 (8.2.1.2)",
+            "Turecký I, s. 253 (8.4.4)"
+          ],
+          "keyConfidence": "high"
+        },
+        "curriculum": {
+          "week": 11
+        }
+      },
+      {
+        "id": "bio8-633",
+        "question": "Regulácie pri syntéze močoviny:",
+        "answers": [
+          "enzýmy ureogenézy patria medzi induktívne",
+          "karbamoylfosfátsyntáza je inhibovaná N-acetylglutamátom",
+          "pre tvorbu močoviny je dôležitá aktivita argininosukcinátsyntázy, ktorou sa do ureogenézy dostáva dusík z aspartátu",
+          "syntéza močoviny je závislá na degradácii bielkovín",
+          "enzýmy tvorby močoviny sú konštitučnej povahy",
+          "glukoneogenéza vedie ku zvýšenej tvorbe urey",
+          "zvýšená tvorba bielkovín neovplyvňuje tvorbu močoviny",
+          "argináza je hydrolytický enzým, ktorý štiepi substrát na kyselinu močovú a ornitín"
+        ],
+        "correct": [
+          0,
+          2,
+          3,
+          5
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Tvorba močoviny je úmerná prívodu a degradácii bielkovín, zvyšuje sa pri hladovaní a účinkom glukokortikoidov (glukoneogenéza z AK). CPS I aktivuje N-acetylglutamát; limitujúcim enzýmom je argininosukcinátsyntetáza, ktorou vstupuje dusík z aspartátu. (Turecký I, s. 232–234) Poznámka: Možnosti a, f a g Turecký I priamo nepomenúva (uvádza závislosť od prívodu bielkovín, hladovania a glukokortikoidov); hodnotené podľa všeobecných znalostí.",
+            "byAnswer": [
+              "Áno – množstvo enzýmov sa prispôsobuje prívodu bielkovín a glukokortikoidom (indukcia).",
+              "Nie – N-acetylglutamát CPS I aktivuje.",
+              "Áno – argininosukcinátsyntetáza má najnižšiu aktivitu a začleňuje dusík aspartátu.",
+              "Áno – substrát (NH₃) pochádza z degradácie bielkovín a AK.",
+              "Nie – enzýmy ureogenézy sú regulované indukciou, nie konštitučné.",
+              "Áno – pri glukoneogenéze z AK (hladovanie, glukokortikoidy) sa uvoľňuje viac NH₃ a tvorba močoviny stúpa.",
+              "Nie – zvýšená proteosyntéza spotrebúva AK a tvorbu močoviny znižuje.",
+              "Nie – argináza štiepi arginín na močovinu a ornitín, nie na kyselinu močovú."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "biochem 8 možnosti.pdf",
+          "questionNumber": 633,
+          "page": 66,
+          "answerLabels": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "textbookRefs": [
+            "Turecký I, s. 232–234 (8.2.1.3, Regulácia cyklu tvorby močoviny)"
+          ],
+          "keyConfidence": "medium",
+          "reviewNote": "Možnosti a, f a g Turecký I priamo nepomenúva (uvádza závislosť od prívodu bielkovín, hladovania a glukokortikoidov); hodnotené podľa všeobecných znalostí."
+        },
+        "curriculum": {
+          "week": 11
+        }
+      },
+      {
+        "id": "bio8-648",
+        "question": "Glukózo-alanínový cyklus:",
+        "answers": [
+          "uskutočňuje sa v systéme svalová bunka – krvné riečisko – oblička",
+          "umožňuje transport aminoskupiny aminokyselín zo svalu do pečene",
+          "vyžaduje aktivitu glutamátdehydrogenázy",
+          "umožňuje využitie aminokyselín na krytie energetickej potreby svalovej bunky",
+          "transport aminoskupiny zabezpečuje glutamín",
+          "vyžaduje aktivitu alanínaminotransferázy",
+          "umožňuje využitie ketolátok pre energetiku svalu",
+          "počas cyklu sa z pyruvátu vo svale vytvára glukóza"
+        ],
+        "correct": [
+          1,
+          2,
+          3,
+          5
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "V glukózo-alanínovom cykle prenáša ALT vo svale aminoskupinu z glutamátu na pyruvát a alanín ju krvou prenesie do pečene. V pečeni sa z alanínu glukoneogenézou tvorí glukóza, ktorá sa vracia do svalu. (Turecký I, s. 229–231) ⚠ Na overenie u vyučujúceho: Možnosti c a d sú nejednoznačné. GDH je na obr. 8.8 v pečeni aj vo svale (zber dusíka do glutamátu), takže autor ju mohol považovať za súčasť cyklu. Pri d svalu energiu dodáva glukóza, ktorá sa z pečene vracia. Kľúč overiť u vyučujúceho. c, d) Kľúč zmenený na správne podľa vypracovaného kľúča (YURO) a Codexu.",
+            "byAnswer": [
+              "Nie – cyklus prebieha medzi svalom a pečeňou, nie obličkou.",
+              "Áno – alanín prenáša aminodusík zo svalu do pečene.",
+              "Áno – v pečeni sa aminoskupina z glutamátu uvoľňuje glutamátdehydrogenázou ako NH₃ pre tvorbu močoviny (Turecký I, s. 230–231, obr. 8.8–8.9).",
+              "Áno – odsunom aminodusíka (ako alanínu) do pečene môže sval oxidovať uhlíkové kostry aminokyselín (najmä rozvetvených) na energiu (Turecký I, s. 229–230).",
+              "Nie – transportnou formou v tomto cykle je alanín, nie glutamín.",
+              "Áno – alanín vzniká z pyruvátu a glutamátu účinkom ALT.",
+              "Nie – ketolátky s cyklom nesúvisia.",
+              "Nie – glukóza z pyruvátu (alanínu) vzniká v pečeni, sval nemá glukoneogenézu."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "biochem 8 možnosti.pdf",
+          "questionNumber": 648,
+          "page": 68,
+          "answerLabels": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "textbookRefs": [
+            "Turecký I, s. 229–231 (8.2.1.2, obr. 8.8, 8.9)"
+          ],
+          "keyConfidence": "low",
+          "reviewNote": "Možnosti c a d sú nejednoznačné. GDH je na obr. 8.8 v pečeni aj vo svale (zber dusíka do glutamátu), takže autor ju mohol považovať za súčasť cyklu. Pri d svalu energiu dodáva glukóza, ktorá sa z pečene vracia. Kľúč overiť u vyučujúceho. c, d) Kľúč zmenený na správne podľa vypracovaného kľúča (YURO) a Codexu."
+        },
+        "curriculum": {
+          "week": 11
+        }
+      },
+      {
+        "id": "bio8-694",
+        "question": "V perivenóznej zóne pečeňového acinu:",
+        "answers": [
+          "je vyšší obsah glukózy ako v periportálnej zóne",
+          "je lokalizovaný enzým glutamináza",
+          "prebieha proces syntézy ketolátok",
+          "je sústredená najmä glykolýza",
+          "je nižší pO₂",
+          "je dominantný spôsob detoxikácie amoniaku ureogenézou",
+          "prebieha syntéza cholesterolu",
+          "prebieha syntéza vyšších karboxylových kyselín"
+        ],
+        "correct": [
+          2,
+          3,
+          4,
+          7
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Perivenózne hepatocyty majú nižší pO₂ a sústreďuje sa v nich glykolýza, lipogenéza (syntéza VKK a TAG), ketogenéza a syntéza glutamínu. Ureogenéza, glutamináza, glukoneogenéza a syntéza cholesterolu sú periportálne. (Turecký II, s. 93–96) Poznámka: Možnosť a Turecký II priamo nerieši; hodnotená podľa toho, že perivenózna zóna glukózu vychytáva. Otázka mieša témy (sacharidy, lipidy, amoniak); týždeň 11 priradený pre detoxikáciu amoniaku a možno ho zmeniť.",
+            "byAnswer": [
+              "Nie – glukóza sa v perivenóznej zóne vychytáva; obsah nie je vyšší ako v periportálnej krvi (pozri poznámku).",
+              "Nie – glutamináza je v periportálnych hepatocytoch.",
+              "Áno – ketogenéza je lokalizovaná v perivenóznych hepatocytoch.",
+              "Áno – glykolýza je sústredená perivenózne (nižší pO₂).",
+              "Áno – krv tu už prešla acinom, pO₂ je nižší.",
+              "Nie – ureogenéza je periportálna; perivenózne sa amoniak viaže do glutamínu.",
+              "Nie – syntéza cholesterolu je predominantne periportálna.",
+              "Áno – lipogenéza de novo je lokalizovaná perivenózne."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "biochem 8 možnosti.pdf",
+          "questionNumber": 694,
+          "page": 72,
+          "answerLabels": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "textbookRefs": [
+            "Turecký II, s. 93–96 (2.7.1, 2.7.4)"
+          ],
+          "keyConfidence": "medium",
+          "reviewNote": "Možnosť a Turecký II priamo nerieši; hodnotená podľa toho, že perivenózna zóna glukózu vychytáva. Otázka mieša témy (sacharidy, lipidy, amoniak); týždeň 11 priradený pre detoxikáciu amoniaku a možno ho zmeniť."
+        },
+        "curriculum": {
+          "week": 11
+        }
+      },
+      {
+        "id": "bio8-716",
+        "question": "Z hľadiska metabolizmu dusíkatých látok zohráva pečeň úlohu významnú pre celý organizmus:",
+        "answers": [
+          "syntézou plazmatických bielkovín",
+          "syntézou imunoglobulínov",
+          "syntézou hemokoagulačných faktorov",
+          "syntézou amoniaku ureázovou reakciou",
+          "uvoľnením amoniaku glutaminázovou reakciou",
+          "prítomnosťou arginázovej reakcie",
+          "dekarboxyláciou kyseliny glutámovej",
+          "syntézou žlčových kyselín"
+        ],
+        "correct": [
+          0,
+          2,
+          4,
+          5
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Pečeň syntetizuje plazmatické bielkoviny a koagulačné faktory a detoxikuje amoniak na močovinu. Periportálna glutamináza uvoľňuje NH₃ z glutamínu pre ureogenézu a argináza uvoľňuje močovinu z arginínu. Imunoglobulíny tvoria plazmatické bunky, ureázu majú baktérie čreva. (Turecký I, s. 232–234; Turecký II, s. 96) Poznámka: Možnosti a a c (syntéza bielkovín) podľa všeobecných znalostí. Pri h môže autor myslieť konjugáciu žlčových kyselín s glycínom/taurínom; hodnotené ako nesprávne.",
+            "byAnswer": [
+              "Áno – pečeň syntetizuje väčšinu plazmatických bielkovín (albumín).",
+              "Nie – imunoglobulíny tvoria plazmatické bunky (B-lymfocyty).",
+              "Áno – pečeň tvorí koagulačné faktory.",
+              "Nie – ureázu majú baktérie čreva, nie pečeň.",
+              "Áno – periportálna glutamináza uvoľňuje NH₃ z glutamínu pre syntézu močoviny.",
+              "Áno – argináza v pečeni uvoľňuje močovinu; extrahepatálne je jej aktivita minimálna.",
+              "Nie – dekarboxylácia glutamátu (GABA) prebieha v CNS.",
+              "Nie – žlčové kyseliny sú steroidy, ich syntéza nie je metabolizmom dusíkatých látok."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "biochem 8 možnosti.pdf",
+          "questionNumber": 716,
+          "page": 75,
+          "answerLabels": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "textbookRefs": [
+            "Turecký I, s. 232–234 (8.2.1.3)",
+            "Turecký II, s. 96 (2.7.4.2)"
+          ],
+          "keyConfidence": "medium",
+          "reviewNote": "Možnosti a a c (syntéza bielkovín) podľa všeobecných znalostí. Pri h môže autor myslieť konjugáciu žlčových kyselín s glycínom/taurínom; hodnotené ako nesprávne."
+        },
+        "curriculum": {
+          "week": 11
+        }
+      },
+      {
+        "id": "bio8-717",
+        "question": "V rámci pečeňového acinu je v periportálnej zóne vyššia aktivita",
+        "answers": [
+          "karbamoylfosfátsyntázy",
+          "glutamínsyntázy",
+          "β-hydroxy-β-metylglutaryl-CoA syntázy",
+          "acetyl-CoA karboxylázy",
+          "ornitínkarbamoyltransferázy",
+          "pyruvátkarboxylázy",
+          "ATP-citrátlyázy",
+          "UDP-glukuronyltransferázy"
+        ],
+        "correct": [
+          0,
+          2,
+          4,
+          5
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Periportálne sú enzýmy ureogenézy (CPS I, ornitínkarbamoyltransferáza, argináza) a glukoneogenézy (pyruvátkarboxyláza). Perivenózne sú glutamínsyntetáza, lipogenéza (ACC, ATP-citrátlyáza), ketogenéza a UDP-glukuronyltransferáza. (Turecký II, s. 93–96) ⚠ Na overenie u vyučujúceho: Možnosť c: cytosolová HMG-CoA-syntáza slúži syntéze cholesterolu, ktorá je periportálna. Ak autor nemyslel ketogenézu, c môže byť správna. Pyruvátkarboxyláza (f) je priradená podľa periportálnej glukoneogenézy, nie výslovne. c) Kľúč zmenený na správnu podľa vypracovaného kľúča (YURO) a Codexu; závisí od izoenzýmu.",
+            "byAnswer": [
+              "Áno – CPS I je lokalizovaná periportálne.",
+              "Nie – glutamínsyntetáza je len perivenózne okolo v. centralis.",
+              "Áno – periportálne prebieha syntéza cholesterolu, ktorá využíva cytosólovú HMG-CoA-syntázu; mitochondriová (ketogenéza) je perivenózna – otázka izoenzýmy nerozlišuje (Turecký II, s. 93–96).",
+              "Nie – acetyl-CoA-karboxyláza (lipogenéza) je perivenózna.",
+              "Áno – ornitínkarbamoyltransferáza je periportálna.",
+              "Áno – glukoneogenéza je periportálna.",
+              "Nie – ATP-citrátlyáza (lipogenéza) je perivenózna.",
+              "Nie – UDP-glukuronyltransferáza je perivenózna."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "biochem 8 možnosti.pdf",
+          "questionNumber": 717,
+          "page": 75,
+          "answerLabels": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "textbookRefs": [
+            "Turecký II, s. 93–96 (2.7.1, 2.7.4)"
+          ],
+          "keyConfidence": "low",
+          "reviewNote": "Možnosť c: cytosolová HMG-CoA-syntáza slúži syntéze cholesterolu, ktorá je periportálna. Ak autor nemyslel ketogenézu, c môže byť správna. Pyruvátkarboxyláza (f) je priradená podľa periportálnej glukoneogenézy, nie výslovne. c) Kľúč zmenený na správnu podľa vypracovaného kľúča (YURO) a Codexu; závisí od izoenzýmu."
+        },
+        "curriculum": {
+          "week": 11
+        }
+      },
+      {
+        "id": "bio8-720",
+        "question": "Pre detoxikáciu amoniaku v pečeni platí:",
+        "answers": [
+          "je pre ňu potrebná aktivita karbamoylfosfátsyntázy",
+          "v perivenóznej zóne pečeňového acinu prebieha účinkom glutaminázy",
+          "je potrebná spoluúčasť enzýmu ureáza",
+          "zúčastňuje sa na nej aj enzým argináza",
+          "je proces vyžadujúci dodanie energie vo forme ATP",
+          "Km pre amoniak je v prípade karbamoylfosfátsyntázy vyššia ako pre glutamínsyntázu",
+          "systém detoxikácie amoniaku v periportálnych hepatocytoch má vyššiu kapacitu ako systém v perivenóznych hepatocytoch",
+          "močovina vzniká hydrolýzou arginínu"
+        ],
+        "correct": [
+          0,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Periportálna ureogenéza (CPS I, ... argináza) je vysokokapacitný systém s nízkou afinitou: CPS má vysokú Km pre NH₃. Perivenózna glutamínsyntetáza je nízkokapacitná s vysokou afinitou. Oba procesy spotrebúvajú ATP a močovina vzniká hydrolýzou arginínu. (Turecký I, s. 232–234; Turecký II, s. 96)",
+            "byAnswer": [
+              "Áno – CPS I zabudováva NH₃ do karbamoylfosfátu.",
+              "Nie – perivenózne sa amoniak viaže glutamínsyntetázou; glutamináza je periportálna.",
+              "Nie – ureázu majú len baktérie čreva.",
+              "Áno – argináza uvoľňuje močovinu z arginínu.",
+              "Áno – ureogenéza spotrebuje 3 ATP (4 makroergické väzby), syntéza glutamínu tiež ATP.",
+              "Áno – CPS má vyššiu Km (nižšiu afinitu) pre amoniak ako glutamínsyntetáza.",
+              "Áno – periportálny systém je vysokokapacitný, perivenózny nízkokapacitný.",
+              "Áno – argináza hydrolyticky štiepi arginín na močovinu a ornitín."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "biochem 8 možnosti.pdf",
+          "questionNumber": 720,
+          "page": 75,
+          "answerLabels": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "textbookRefs": [
+            "Turecký I, s. 232–234 (8.2.1.3)",
+            "Turecký II, s. 96 (2.7.4.2)"
+          ],
+          "keyConfidence": "high"
+        },
+        "curriculum": {
+          "week": 11
+        }
+      },
+      {
+        "id": "bio8-723",
+        "question": "Amoniak",
+        "answers": [
+          "je pre ľudský organizmus toxický",
+          "jeho hladina v sére môže stúpať pri krvácaní do gastrointestinálneho traktu",
+          "vzniká aj v pečeni účinkom ureázy",
+          "vzniká v svaloch pri transaminácii aminokyselín",
+          "môže vznikať v periférnych tkanivách deamináciou aminokyselín",
+          "sa detoxikuje v pečeni výhradne tvorbou močoviny",
+          "amoniak vzniká aj v čreve rozkladom močoviny",
+          "sa detoxikuje aj v obličke činnosťou glutaminázy"
+        ],
+        "correct": [
+          0,
+          1,
+          4,
+          6
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Amoniak je toxický; v tkanivách vzniká deamináciou AK, v čreve bakteriálnou ureázou a deamináciou bielkovín. Krvácanie do GIT dodá veľa bielkovín, a tým amoniaku. Pečeň ho detoxikuje na močovinu aj glutamín; v obličke ho glutamináza uvoľňuje a vylučuje močom. (Turecký I, s. 229, 232) ⚠ Na overenie u vyučujúceho: Možnosť b podľa všeobecných znalostí. Možnosť h: oblička amoniak nedetoxikuje v pravom zmysle, ale vylučuje ho (Turecký s. 229); ak autor rozlišuje detoxikáciu a vylučovanie, h je nesprávna. h) Kľúč zmenený na nesprávnu podľa vypracovaného kľúča (YURO) a Codexu.",
+            "byAnswer": [
+              "Áno – voľný amoniak je pre bunky toxický.",
+              "Áno – rozkladom bielkovín krvi v čreve vzniká viac amoniaku.",
+              "Nie – ureázu majú baktérie črevnej flóry, nie pečeň.",
+              "Nie – transamináciou sa amoniak neuvoľňuje, aminoskupina sa len prenáša.",
+              "Áno – v periférnych tkanivách sa uvoľňuje (nepriamou) deamináciou AK.",
+              "Nie – pečeň ho viaže aj do glutamínu (perivenózne).",
+              "Áno – bakteriálna ureáza v čreve štiepi močovinu na NH₃.",
+              "Nie – obličková glutamináza amoniak z glutamínu uvoľňuje a ten sa vylúči močom ako NH₄⁺; nejde o jeho detoxikáciu (Turecký I, s. 229)."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "biochem 8 možnosti.pdf",
+          "questionNumber": 723,
+          "page": 75,
+          "answerLabels": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "textbookRefs": [
+            "Turecký I, s. 229, 232 (8.2.1.2, 8.2.1.3)"
+          ],
+          "keyConfidence": "low",
+          "reviewNote": "Možnosť b podľa všeobecných znalostí. Možnosť h: oblička amoniak nedetoxikuje v pravom zmysle, ale vylučuje ho (Turecký s. 229); ak autor rozlišuje detoxikáciu a vylučovanie, h je nesprávna. h) Kľúč zmenený na nesprávnu podľa vypracovaného kľúča (YURO) a Codexu."
+        },
+        "curriculum": {
+          "week": 11
+        }
+      },
+      {
+        "id": "bio8-724",
+        "question": "Proces ureogenézy v pečeni",
+        "answers": [
+          "môže byť ovplyvnený zmenou aktivity bakteriálnej flóry v čreve",
+          "býva zvýšený u ľudí v období rekonvalescencie",
+          "môže byť znížený pri zvýšenom prívode exogénnych bielkovín",
+          "je lokalizovaný v perivenóznej zóne pečeňového acinu",
+          "vytvára močovinu len z amoniaku vytvoreného v pečeni",
+          "označujeme ako nízkokapacitný vysokoafinitný systém detoxikácie amoniaku",
+          "môže byť zvýšený v prípade zvýšenej plazmatickej hladiny glukokortikoidov",
+          "vyžaduje prívod energie vo forme ATP"
+        ],
+        "correct": [
+          0,
+          6,
+          7
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Ureogenéza je periportálny, vysokokapacitný systém s nízkou afinitou, ktorý spotrebúva ATP. Spracúva aj amoniak z čreva (bakteriálna flóra), zvyšuje sa pri vysokom prívode bielkovín, hladovaní a účinkom glukokortikoidov. (Turecký I, s. 232–234; Turecký II, s. 96) Poznámka: Možnosť b (rekonvalescencia) podľa všeobecných znalostí.",
+            "byAnswer": [
+              "Áno – amoniak z čreva vzniká činnosťou bakteriálnej flóry (ureáza, deaminázy).",
+              "Nie – v rekonvalescencii prevláda anabolizmus, AK sa zabudovávajú do bielkovín.",
+              "Nie – zvýšený prívod bielkovín tvorbu močoviny zvyšuje.",
+              "Nie – ureogenéza je periportálna.",
+              "Nie – spracúva aj amoniak z čreva a z periférnych tkanív (glutamín, alanín).",
+              "Nie – ureogenéza je vysokokapacitný, nízkoafinitný systém.",
+              "Áno – glukokortikoidy zvyšujú degradáciu bielkovín, a tým tvorbu močoviny.",
+              "Áno – na 1 molekulu močoviny sa spotrebujú 3 ATP."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "biochem 8 možnosti.pdf",
+          "questionNumber": 724,
+          "page": 75,
+          "answerLabels": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "textbookRefs": [
+            "Turecký I, s. 232–234 (8.2.1.3)",
+            "Turecký II, s. 96 (2.7.4.2)"
+          ],
+          "keyConfidence": "medium",
+          "reviewNote": "Možnosť b (rekonvalescencia) podľa všeobecných znalostí."
+        },
+        "curriculum": {
+          "week": 11
+        }
+      },
+      {
+        "id": "bioM-014-024",
+        "question": "Glutamín:",
+        "answers": [
+          "je to netoxická transportná forma amoniaku v organizme",
+          "jeho tvorba je katalyzovaná glutamínsyntetázou",
+          "je donorom aminoskupiny pre syntézu neesenciálnych aminokyselín",
+          "v pečeni je štiepený glutaminázou"
+        ],
+        "correct": [
+          0,
+          1,
+          3
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Glutamín vzniká z glutamátu a NH₃ glutamínsyntetázou (ATP) a je hlavnou netoxickou transportnou formou amoniaku do pečene, kde ho štiepi glutamináza; aminoskupinu pre neesenciálne aminokyseliny dodáva transamináciou glutamát (Turecký I, s. 229, 232, 238). Poznámka: Možnosť c: učebnica uvádza transamináciu z glutamátu; glutamín je donorom amidového dusíka (napr. pri syntéze asparagínu), čo by sa dalo vyložiť aj ako „áno“.",
+            "byAnswer": [
+              "Áno – je hlavnou transportnou formou amoniaku z extrahepatálnych tkanív.",
+              "Áno – tvorí ho glutamínsyntetáza za spotreby ATP.",
+              "Nie – aminoskupinu pre neesenciálne aminokyseliny dodáva transamináciou glutamát, nie glutamín.",
+              "Áno – v periportálnych hepatocytoch sa z glutamínu uvoľňuje amoniak glutaminázou."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "vela random zozbieranych otazok.pdf",
+          "page": 14,
+          "questionNumber": 24,
+          "textbookRefs": [
+            "Turecký I, s. 229 (8.2.1.2)",
+            "Turecký I, s. 232",
+            "Turecký I, s. 238 (tab. 8.3)"
+          ],
+          "keyConfidence": "medium"
+        },
+        "curriculum": {
+          "week": 11
+        }
+      },
+      {
+        "id": "bioM-031-046",
+        "question": "O amoniaku možno povedať:",
+        "answers": [
+          "využíva sa čiastočne na syntézu neesenciálnych aminokyselín prostredníctvom glutamátu",
+          "zažívací trakt je jeho dôležitým zdrojom",
+          "v krvi je transportovaný prostredníctvom glutamínu, resp. alanínu",
+          "tvorí sa deamináciou aminokyselín, nukleotidov a nukleozidov"
+        ],
+        "correct": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Amoniak vzniká deamináciou aminokyselín, nukleotidov a nukleozidov a vo veľkom množstve aj v tráviacom trakte (ureáza baktérií, deaminázy); krvou sa prenáša ako glutamín a alanín a cez glutamát sa využíva na syntézu neesenciálnych aminokyselín (Turecký I, s. 229, 232, 238).",
+            "byAnswer": [
+              "Áno – redukčnou amináciou vzniká glutamát, ktorý dodáva aminoskupiny transamináciou.",
+              "Áno – v zažívacom trakte vzniká asi 0,23 mol amoniaku denne.",
+              "Áno – glutamín a alanín sú jeho hlavné transportné formy.",
+              "Áno – uvoľňuje sa deamináciou aminokyselín aj purínových nukleotidov a nukleozidov."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "vela random zozbieranych otazok.pdf",
+          "page": 31,
+          "questionNumber": 46,
+          "textbookRefs": [
+            "Turecký I, s. 229 (8.2.1.2)",
+            "Turecký I, s. 232 (8.2.1.3)",
+            "Turecký I, s. 238 (8.2.4)"
+          ],
+          "keyConfidence": "high"
+        },
+        "curriculum": {
+          "week": 11
+        }
+      },
+      {
+        "id": "bioM-045-008",
+        "question": "Koncentrácia močoviny v sére:",
+        "answers": [
+          "stúpa pri anabolických procesoch po vyplavení kortizolu",
+          "sa zvyšuje pri dlhodobom hladovaní",
+          "je 2,5 až 8,4 mmol/l",
+          "závisí hlavne od potreby detoxikovať amoniak"
+        ],
+        "correct": [
+          1,
+          2
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Koncentrácia močoviny v plazme závisí od troch procesov: tvorby a detoxikácie amoniaku, syntézy močoviny a jej vylučovania obličkami; stúpa pri zvýšenom katabolizme bielkovín (aj dlhodobé hladovanie, glukokortikoidy). Fyziologická hodnota je 2,5–8,4 mmol/l (Turecký I, s. 235, 242; Ďurfinová I, s. 87). ⚠ Na overenie u vyučujúceho: d) „hlavne“ – Turecký uvádza tri procesy bez určenia hlavného; ak vyučujúci chápe detoxikáciu amoniaku ako hlavný faktor, je možnosť správna (Moodle kľúč ju uvádza ako správnu). Rovnaká možnosť je v 8-možnostnej otázke týždňa 11 hodnotená ako nesprávna. a) vnútorne rozporná formulácia (anabolické procesy vs. kortizol). Turecký uvádza 2,5–8,1 mmol/l, Ďurfinová 2,5–8,4 mmol/l. Kľúč zo zozbieraných Moodle testov sa líši pri možnosti d.",
+            "byAnswer": [
+              "Nie – kortizol pôsobí katabolicky; pri anabolických procesoch močovina nestúpa.",
+              "Áno – dlhodobé hladovanie zvyšuje katabolizmus bielkovín a tým močovinu.",
+              "Áno – fyziologické rozmedzie je 2,5–8,4 mmol/l.",
+              "Nie – detoxikácia amoniaku je len jeden z troch rovnocenných faktorov (tvorba NH₃, syntéza, vylučovanie obličkami)."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "vela random zozbieranych otazok.pdf",
+          "page": 45,
+          "questionNumber": 8,
+          "textbookRefs": [
+            "Turecký I, s. 235 (8.2.1.3)",
+            "Turecký I, s. 242 (8.3)",
+            "Ďurfinová I, s. 87"
+          ],
+          "keyConfidence": "low",
+          "crossCheck": "Kľúč zo zozbieraných Moodle testov sa líši pri možnosti d."
+        },
+        "curriculum": {
+          "week": 11
+        }
+      },
+      {
+        "question": "Medzi základné pochody v metabolizme dusíka v organizme patria:",
+        "answers": [
+          "uvoľňovanie amoniaku v deaminačných reakciách aminokyselín",
+          "fixácia uvoľneného amoniaku",
+          "transport vo forme glutamínu do pečene",
+          "tvorba močoviny a jej vylučovanie močom"
+        ],
+        "correct": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "source": {
+          "file": "Biochémia 1 otázky.pdf",
+          "sequence": 589,
+          "questionNumber": 589,
+          "page": 77,
+          "endPage": 77,
+          "answerLabels": [
+            "a",
+            "b",
+            "c",
+            "d"
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "refs": [
+              "Turecký I, s. 224, 229–231"
+            ],
+            "confidence": "high"
+          },
+          "movedFrom": "Test – Na zaradenie.json"
+        },
+        "curriculum": {
+          "week": null,
+          "relatedWeeks": [],
+          "candidateWeeks": [
+            10,
+            11
+          ],
+          "topicGroup": "nezaradene_dusik_suhrn",
+          "reason": "Súhrnná otázka spája uvoľnenie, fixáciu a transport amoniaku s tvorbou a vylučovaním močoviny, teda ciele 10. aj 11. týždňa.",
+          "curriculumFile": "VL_-_Ty__z__denne___programy__ZS__2026-2027.pdf",
+          "curriculumPage": null,
+          "objectiveRefs": []
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Základné pochody metabolizmu dusíka: uvoľnenie amoniaku deamináciou AK, jeho fixácia (glutamín), transport do pečene (glutamín, alanín) a detoxikácia na močovinu vylučovanú močom (Turecký I, s. 224, 229–231).",
+            "byAnswer": [
+              "Áno – amoniak sa uvoľňuje deaminačnými reakciami.",
+              "Áno – voľný amoniak sa fixuje na glutamát (glutamín).",
+              "Áno – glutamín je hlavná transportná forma amoniaku.",
+              "Áno – v pečeni vzniká močovina, ktorá sa vylučuje močom."
+            ],
+            "sources": []
+          }
+        }
+      },
+      {
+        "question": "Medzi základné pochody v metabolizme dusíka v organizme patria:",
+        "answers": [
+          "fixácia uvoľneného amoniaku",
+          "transport amoniaku vo forme glutamínu do pečene",
+          "uvoľňovanie amoniaku v transaminačných reakciách",
+          "tvorba močoviny a jej vylučovanie močom"
+        ],
+        "correct": [
+          0,
+          1,
+          3
+        ],
+        "source": {
+          "file": "Biochémia 1 otázky.pdf",
+          "sequence": 651,
+          "questionNumber": 651,
+          "page": 85,
+          "endPage": 85,
+          "answerLabels": [
+            "a",
+            "b",
+            "c",
+            "d"
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "refs": [
+              "Turecký I, s. 226, 229–231"
+            ],
+            "confidence": "high",
+            "reviewNote": "Pôvodný kľúč uznával aj c; učebnica (s. 226) uvádza, že transaminácia len prenáša aminoskupinu a amoniak uvoľní až glutamátdehydrogenáza."
+          },
+          "movedFrom": "Test – Na zaradenie.json"
+        },
+        "curriculum": {
+          "week": null,
+          "relatedWeeks": [],
+          "candidateWeeks": [
+            10,
+            11
+          ],
+          "topicGroup": "nezaradene_dusik_suhrn_zaver",
+          "reason": "Otázka súčasne skúša fixáciu a transport amoniaku (10. týždeň) aj tvorbu a vylučovanie močoviny (11. týždeň).",
+          "curriculumFile": "VL_-_Ty__z__denne___programy__ZS__2026-2027.pdf",
+          "curriculumPage": null,
+          "objectiveRefs": []
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Amoniak sa uvoľňuje deamináciou (napr. glutamátdehydrogenázou), fixuje sa na glutamín, transportuje do pečene a mení na močovinu; transaminácia amoniak neuvoľňuje, len prenáša aminoskupinu na 2-oxokyselinu (Turecký I, s. 226, 229–231).",
+            "byAnswer": [
+              "Áno – amoniak sa fixuje na glutamát za vzniku glutamínu.",
+              "Áno – glutamín je hlavná transportná forma amoniaku.",
+              "Nie – transamináciou sa amoniak neuvoľňuje; uvoľní ho až deaminácia glutamátu.",
+              "Áno – močovina vzniká v pečeni a vylučuje sa močom."
+            ],
+            "sources": []
+          }
+        }
+      }
+    ]
+  }
+]

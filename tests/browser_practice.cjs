@@ -324,6 +324,11 @@ const fixture = {
             const text = document.getElementById('testList').textContent;
             const ok = text.includes('Filter B') && !text.includes('Filter A');
             ${filterCleanup} return ok; })()`);
+        await check('Reading item is a separate list entry', `(() => { tests.push({title: 'Čítanie X', testType: 'reading', studyMaterial: 'x.html', year: 2, category: 'Čítací predmet'});
+            setSelectedYear(2); setSelectedCategory('Čítací predmet');
+            const link = document.querySelector('.reading-item');
+            const ok = link && link.getAttribute('href') === '/api/assets/x.html' && !link.closest('.test-item-wrapper').querySelector('.test-checkbox');
+            tests.pop(); setSelectedCategory('Všetky'); return ok; })()`);
         await check('Server catalog unchanged', `(async () => (await (await fetch('/api/tests')).json()).length === ${catalogSize})()`);
         assert.equal(errors.length, 0, JSON.stringify(errors));
         fs.writeFileSync(path.join(output, 'results.json'), JSON.stringify({checks, errors}, null, 2));

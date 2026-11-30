@@ -64,7 +64,7 @@ def validate_learning(question):
 
 
 # Files in <tests>/assets/ referenced by name: solution images of self-check tasks
-# (.jpg/.png/.svg) and study pages (.html) linked from a test via `studyMaterial`.
+# (.jpg/.png/.svg) and study pages (.html) opened by a `testType: "reading"` item via `studyMaterial`.
 ASSET_NAME = re.compile(r'[A-Za-z0-9][A-Za-z0-9._-]{0,99}\.(?:jpg|png|svg|html)')
 STUDY_MATERIAL = re.compile(r'[A-Za-z0-9][A-Za-z0-9._-]{0,99}\.html(?:#[A-Za-z0-9-]{1,40})?')
 
@@ -89,10 +89,17 @@ def validate_tests(data):
             raise StoreError('Predchádzajúce názvy musia byť zoznam textov.')
         if 'sortOrder' in test and (type(test['sortOrder']) not in (int, float) or not math.isfinite(test['sortOrder'])):
             raise StoreError('Poradie testu musí byť konečné číslo.')
-        if 'studyMaterial' in test and not (isinstance(test['studyMaterial'], str) and STUDY_MATERIAL.fullmatch(test['studyMaterial'])):
-            raise StoreError('Materiál na čítanie musí byť názov HTML súboru z priečinka assets.')
-        if test.get('testType') not in (None, 'vocabulary', 'selfcheck'):
+        if test.get('testType') not in (None, 'vocabulary', 'selfcheck', 'reading'):
             raise StoreError('Neznámy typ testu.')
+        # A reading item is a list entry that opens a static study page; it has no questions.
+        if test.get('testType') == 'reading':
+            if not (isinstance(test.get('studyMaterial'), str) and STUDY_MATERIAL.fullmatch(test['studyMaterial'])):
+                raise StoreError('Materiál na čítanie musí byť názov HTML súboru z priečinka assets.')
+            if 'questions' in test or 'vocabulary' in test:
+                raise StoreError('Položka na čítanie nemá otázky.')
+            continue
+        if 'studyMaterial' in test:
+            raise StoreError('Materiál na čítanie je samostatná položka typu reading.')
         vocab = test.get('testType') == 'vocabulary'
         field = 'vocabulary' if vocab else 'questions'
         entries = test.get(field)
