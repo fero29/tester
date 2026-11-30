@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 735 203" width="735" height="203" font-family="DejaVu Sans, Arial, Helvetica, sans-serif"><rect width="100%" height="100%" fill="#fff"/>
+<text x="88.0" y="32.0" font-size="18.0" fill="#111" text-anchor="middle">C</text>
+<path d="M77.96000000000002,23.56 H51.96000000000002 M77.96000000000002,28.56 H51.96000000000002" stroke="#111" stroke-width="1.5"/>
+<text x="49.0" y="32.0" font-size="18.0" fill="#111" text-anchor="end">O</text>
+<path d="M98.00000000000001,26.06 q1.625,-5 3.25,0 t3.25,0 q1.625,-5 3.25,0 t3.25,0 q1.625,-5 3.25,0 t3.25,0 q1.625,-5 3.25,0 t3.25,0" fill="none" stroke="#111" stroke-width="1.6"/>
+<text x="127.0" y="32.0" font-size="18.0" fill="#111" text-anchor="start">S-CoA</text>
+<path d="M87.98000000000002,37.04 V56.30000000000001" stroke="#111" stroke-width="1.5"/>
+<text x="88.0" y="73.4" font-size="18.0" fill="#111" text-anchor="middle">CH₂</text>
+<path d="M87.98000000000002,78.44000000000001 V97.70000000000002" stroke="#111" stroke-width="1.5"/>
+<text x="88.0" y="114.8" font-size="18.0" fill="#111" text-anchor="middle">CH</text>
+<path d="M105.02000000000001,108.86 H131.02" stroke="#d0021b" stroke-width="1.5"/>
+<text x="134.0" y="114.8" font-size="18.0" fill="#d0021b" text-anchor="start">OH</text>
+<path d="M87.98000000000002,119.84 V139.1" stroke="#111" stroke-width="1.5"/>
+<text x="88.0" y="156.2" font-size="18.0" fill="#111" text-anchor="middle">R</text>
+<text x="88.0" y="185.0" font-size="13.5" fill="#555" text-anchor="middle">L-3-hydroxyacyl-CoA</text>
+<path d="M200.80000000000004,86.89999999999999 H470.3800000000002 M461.3800000000002,81.89999999999999 L470.3800000000002,86.89999999999999 L461.3800000000002,91.89999999999999" fill="none" stroke="#111" stroke-width="1.6"/>
+<text x="335.6" y="77.9" font-size="13.5" fill="#111" text-anchor="middle" font-style="italic">L-3-hydroxyacyl-CoA-dehydrogenáza</text>
+<text x="335.6" y="109.4" font-size="13.5" fill="#111" text-anchor="middle">NAD⁺ → NADH + H⁺</text>
+<text x="605.7" y="32.0" font-size="18.0" fill="#111" text-anchor="middle">C</text>
+<path d="M595.6500000000003,23.56 H569.6500000000003 M595.6500000000003,28.56 H569.6500000000003" stroke="#111" stroke-width="1.5"/>
+<text x="566.7" y="32.0" font-size="18.0" fill="#111" text-anchor="end">O</text>
+<path d="M615.6900000000003,26.06 q1.625,-5 3.25,0 t3.25,0 q1.625,-5 3.25,0 t3.25,0 q1.625,-5 3.25,0 t3.25,0 q1.625,-5 3.25,0 t3.25,0" fill="none" stroke="#111" stroke-width="1.6"/>
+<text x="644.7" y="32.0" font-size="18.0" fill="#111" text-anchor="start">S-CoA</text>
+<path d="M605.6700000000003,37.04 V56.30000000000001" stroke="#111" stroke-width="1.5"/>
+<text x="605.7" y="73.4" font-size="18.0" fill="#111" text-anchor="middle">CH₂</text>
+<path d="M605.6700000000003,78.44000000000001 V97.70000000000002" stroke="#111" stroke-width="1.5"/>
+<text x="605.7" y="114.8" font-size="18.0" fill="#111" text-anchor="middle">C</text>
+<path d="M615.6900000000003,106.36 H641.6900000000003 M615.6900000000003,111.36 H641.6900000000003" stroke="#d0021b" stroke-width="1.5"/>
+<text x="644.7" y="114.8" font-size="18.0" fill="#d0021b" text-anchor="start">O</text>
+<path d="M605.6700000000003,119.84 V139.1" stroke="#111" stroke-width="1.5"/>
+<text x="605.7" y="156.2" font-size="18.0" fill="#111" text-anchor="middle">R</text>
+<text x="605.7" y="185.0" font-size="13.5" fill="#555" text-anchor="middle">3-ketoacyl-CoA (β-ketoacyl-CoA)</text>
+</svg>

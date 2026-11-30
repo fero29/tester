@@ -1,190 +1,143 @@
 [
-  {
-    "title": "Biochémia – Úlohy na písanie mimo týždňov (kreatín, klírens)",
-    "description": "Úlohy na písanie vzorcov a reakcií z kariet „Tvorivé otázky“ (otvorené otázky kontrolných testov). Napíš riešenie na papier a porovnaj ho s ručne písanou ukážkou spolužiaka; ukážka nie je oficiálny kľúč.",
-    "testType": "selfcheck",
-    "year": 2,
-    "category": "Biochémia",
-    "sortOrder": 13.5,
-    "questions": [
-      {
-        "question": "Napíšte reakciu, ktorú katalyzuje arginínglycíntransamidináza.",
-        "solutionImages": [
-          "kreativne-s04.jpg"
-        ],
-        "solutionNote": "Ukážka riešenia variantu J: hľadaj úlohu č. 29. Ak na strane chýba, autor ukážky ju nevypracoval.",
-        "source": {
-          "file": "Kreatívne otázky.pdf",
-          "variant": "J",
-          "number": 29,
-          "page": 3,
-          "solutionPages": [
-            4
-          ]
-        }
-      },
-      {
-        "question": "Napíšte reakciu katalyzovanú guanidínacetátmetyltransferázou (donor metylovej skupiny vo vzorci).",
-        "solutionImages": [
-          "kreativne-s06.jpg"
-        ],
-        "solutionNote": "Ukážka riešenia variantu I: hľadaj úlohu č. 30. Ak na strane chýba, autor ukážky ju nevypracoval.",
-        "source": {
-          "file": "Kreatívne otázky.pdf",
-          "variant": "I",
-          "number": 30,
-          "page": 5,
-          "solutionPages": [
-            6
-          ]
-        }
-      },
-      {
-        "question": "Napíšte vzorec látky, z ktorej vzniká kreatinín.",
-        "solutionImages": [
-          "kreativne-s10.jpg",
-          "kreativne-s11.jpg"
-        ],
-        "solutionNote": "Ukážka riešenia variantu N: hľadaj úlohu č. 26. Ak na strane chýba, autor ukážky ju nevypracoval.",
-        "source": {
-          "file": "Kreatívne otázky.pdf",
-          "variant": "N",
-          "number": 26,
-          "page": 9,
-          "solutionPages": [
-            10,
-            11
-          ]
-        }
-      },
-      {
-        "question": "Napíšte vzorec pre výpočet klírens kreatinínu. Uveďte jednotky a vysvetlite symboly.",
-        "solutionImages": [
-          "kreativne-s13.jpg"
-        ],
-        "solutionNote": "Ukážka riešenia variantu U: hľadaj úlohu č. 30. Ak na strane chýba, autor ukážky ju nevypracoval.",
-        "source": {
-          "file": "Kreatívne otázky.pdf",
-          "variant": "U",
-          "number": 30,
-          "page": 12,
-          "solutionPages": [
-            13
-          ]
-        }
-      },
-      {
-        "question": "Napíšte názov a vzorec látky potrebnej na metyláciu guanidínacetátu.",
-        "solutionImages": [
-          "kreativne-s19.jpg"
-        ],
-        "solutionNote": "Ukážka riešenia variantu D: hľadaj úlohu č. 25. Ak na strane chýba, autor ukážky ju nevypracoval.",
-        "source": {
-          "file": "Kreatívne otázky.pdf",
-          "variant": "D",
-          "number": 25,
-          "page": 18,
-          "solutionPages": [
-            19
-          ]
-        }
-      },
-      {
-        "question": "Napíšte vzorec a názov aminokyseliny, ktorá poskytuje guanidínovú skupinu pre syntézu kreatínu.",
-        "solutionImages": [
-          "kreativne-s21.jpg"
-        ],
-        "solutionNote": "Ukážka riešenia variantu E: hľadaj úlohu č. 28. Ak na strane chýba, autor ukážky ju nevypracoval.",
-        "source": {
-          "file": "Kreatívne otázky.pdf",
-          "variant": "E",
-          "number": 28,
-          "page": 20,
-          "solutionPages": [
-            21
-          ]
-        }
-      },
-      {
-        "question": "Napíšte reakciu vzniku kreatínu z guanidínacetátu, názov enzýmu a donor metylovej skupiny skratkou.",
-        "solutionImages": [
-          "kreativne-s23.jpg"
-        ],
-        "solutionNote": "Ukážka riešenia variantu M: hľadaj úlohu č. 30. Ak na strane chýba, autor ukážky ju nevypracoval.",
-        "source": {
-          "file": "Kreatívne otázky.pdf",
-          "variant": "M",
-          "number": 30,
-          "page": 22,
-          "solutionPages": [
-            23
-          ]
-        }
-      },
-      {
-        "question": "Napíšte vzorec pre výpočet klírens kreatinínu. Uveďte jednotky a vysvetlite symboly.",
-        "solutionImages": [
-          "kreativne-s25.jpg"
-        ],
-        "solutionNote": "Ukážka riešenia variantu O: hľadaj úlohu č. 29. Ak na strane chýba, autor ukážky ju nevypracoval.",
-        "source": {
-          "file": "Kreatívne otázky.pdf",
-          "variant": "O",
-          "number": 29,
-          "page": 24,
-          "solutionPages": [
-            25
-          ]
-        }
-      },
-      {
-        "question": "Napíšte vzorec látky, ktorá vzniká pri syntéze guanidínacetátu v obličke.",
-        "solutionImages": [
-          "kreativne-s29.jpg"
-        ],
-        "solutionNote": "Ukážka riešenia variantu H: hľadaj úlohu č. 26. Ak na strane chýba, autor ukážky ju nevypracoval.",
-        "source": {
-          "file": "Kreatívne otázky.pdf",
-          "variant": "H",
-          "number": 26,
-          "page": 28,
-          "solutionPages": [
-            29
-          ]
-        }
-      },
-      {
-        "question": "Napíšte reakciu bezprostrednej tvorby kreatínu a uveďte názov enzýmu.",
-        "solutionImages": [
-          "kreativne-s39.jpg"
-        ],
-        "solutionNote": "Ukážka riešenia variantu B: hľadaj úlohu č. 30. Ak na strane chýba, autor ukážky ju nevypracoval.",
-        "source": {
-          "file": "Kreatívne otázky.pdf",
-          "variant": "B",
-          "number": 30,
-          "page": 38,
-          "solutionPages": [
-            39
-          ]
-        }
-      },
-      {
-        "question": "Napíšte reakciu metylácie guanidínacetátu, uveďte názov enzýmu a donor metylovej skupiny vo vzorci.",
-        "solutionImages": [
-          "kreativne-s41.jpg"
-        ],
-        "solutionNote": "Ukážka riešenia variantu L: hľadaj úlohu č. 30. Ak na strane chýba, autor ukážky ju nevypracoval.",
-        "source": {
-          "file": "Kreatívne otázky.pdf",
-          "variant": "L",
-          "number": 30,
-          "page": 40,
-          "solutionPages": [
-            41
-          ]
-        }
-      }
-    ]
-  }
+ {
+  "title": "Biochémia – Úlohy na písanie mimo týždňov (kreatín, klírens)",
+  "description": "Úlohy na písanie vzorcov a reakcií z kariet „Tvorivé otázky“ (otvorené otázky kontrolných testov). Napíš riešenie na papier a porovnaj ho s prekresleným riešením podľa skrípt (Turecký, Ďurfinová): odpoveď, vzorce, „Prečo“ a strana v učebnici.",
+  "testType": "selfcheck",
+  "year": 2,
+  "category": "Biochémia",
+  "sortOrder": 13.5,
+  "questions": [
+   {
+    "question": "Napíšte reakciu, ktorú katalyzuje arginínglycíntransamidináza.",
+    "solutionImages": [
+     "bio-x-arginin-glycin-transamidinaza.svg"
+    ],
+    "solutionNote": "Odpoveď: Arginín:glycín transamidináza (oblička): arginín + glycín → guanidínacetát + ornitín.\nPrečo: Prvý krok syntézy kreatínu: amidínová skupina arginínu (červená) sa prenesie na aminoskupinu glycínu. Prebieha v obličke; metylácia guanidínacetátu potom v pečeni.\nZdroj: Turecký I, s. 254–255 (obr. 8.23); Ďurfinová I, s. 92–93 (obr. 12.2)",
+    "source": {
+     "file": "Kreatívne otázky.pdf",
+     "variants": [
+      "J29"
+     ]
+    }
+   },
+   {
+    "question": "Napíšte vzorec látky, ktorá vzniká pri syntéze guanidínacetátu v obličke.",
+    "solutionImages": [
+     "bio-x-guanidinacetat-z-oblicky.svg"
+    ],
+    "solutionNote": "Odpoveď: Guanidínacetát (kyselina guanidínoctová) HN=C(NH₂)–NH–CH₂–COOH; vedľajší produkt ornitín.\nPrečo: V obličke arginín:glycín transamidináza prenesie amidínovú skupinu arginínu na glycín. Ak sa pýtajú na „látku vznikajúcu pri syntéze guanidínacetátu“, môže sa myslieť aj druhý produkt – ornitín.\nZdroj: Turecký I, s. 254–255 (obr. 8.23); Ďurfinová I, s. 92–93 (obr. 12.2)\nPozor: Zadanie je dvojznačné: produktom syntézy je guanidínacetát, „pri syntéze“ vzniká aj ornitín – kreslené sú oba.",
+    "source": {
+     "file": "Kreatívne otázky.pdf",
+     "variants": [
+      "H26"
+     ]
+    }
+   },
+   {
+    "question": "Napíšte vzorec a názov aminokyseliny, ktorá poskytuje guanidínovú skupinu pre syntézu kreatínu.",
+    "solutionImages": [
+     "bio-x-arginin-guanidinova-skupina.svg"
+    ],
+    "solutionNote": "Odpoveď: Arginín (glukogénna bázická AK s guanidínovou skupinou, červená).\nPrečo: Arginín odovzdá amidínovú časť guanidínovej skupiny glycínu (arginín:glycín transamidináza v obličke) a zostane ornitín. Glycín dáva kostru, SAM metylovú skupinu.\nZdroj: Turecký I, s. 254–255",
+    "source": {
+     "file": "Kreatívne otázky.pdf",
+     "variants": [
+      "E28"
+     ]
+    }
+   },
+   {
+    "question": "Napíšte reakciu katalyzovanú guanidínacetátmetyltransferázou (donor metylovej skupiny vo vzorci).",
+    "solutionImages": [
+     "bio-x-gamt-sam-vzorec.svg"
+    ],
+    "solutionNote": "Odpoveď: Guanidínacetát N-metyltransferáza (pečeň): guanidínacetát + S-adenozylmetionín → kreatín + S-adenozylhomocysteín.\nPrečo: Metylová skupina SAM (na sulfóniovej síre, červená) prechádza na dusík guanidínacetátu. Prebieha v pečeni; kreatín potom krvou prechádza do svalu.\nZdroj: Turecký I, s. 254–255 (obr. 8.23); Ďurfinová I, s. 92–93 (obr. 12.2)",
+    "source": {
+     "file": "Kreatívne otázky.pdf",
+     "variants": [
+      "I30"
+     ]
+    }
+   },
+   {
+    "question": "Napíšte reakciu metylácie guanidínacetátu, uveďte názov enzýmu a donor metylovej skupiny vo vzorci.",
+    "solutionImages": [
+     "bio-x-metylacia-guanidinacetatu.svg"
+    ],
+    "solutionNote": "Odpoveď: Guanidínacetát N-metyltransferáza: guanidínacetát + SAM → kreatín + SAH; donor = S-adenozylmetionín (vzorec na obrázku).\nPrečo: SAM je aktivovaná forma metionínu, univerzálny donor CH₃; po prenose vzniká S-adenozylhomocysteín. Metylácia prebieha v pečeni (nie v obličke).\nZdroj: Turecký I, s. 254–255 (obr. 8.23); Ďurfinová I, s. 92–93 (obr. 12.2)",
+    "source": {
+     "file": "Kreatívne otázky.pdf",
+     "variants": [
+      "L30"
+     ]
+    }
+   },
+   {
+    "question": "Napíšte reakciu vzniku kreatínu z guanidínacetátu, názov enzýmu a donor metylovej skupiny skratkou.",
+    "solutionImages": [
+     "bio-x-kreatin-z-guanidinacetatu.svg"
+    ],
+    "solutionNote": "Odpoveď: Guanidínacetát N-metyltransferáza: guanidínacetát + SAM → kreatín + SAH.\nPrečo: Druhý (posledný) krok syntézy kreatínu, v pečeni; CH₃ (červená) pochádza z S-adenozylmetionínu.\nZdroj: Turecký I, s. 254–255 (obr. 8.23); Ďurfinová I, s. 92–93 (obr. 12.2)",
+    "source": {
+     "file": "Kreatívne otázky.pdf",
+     "variants": [
+      "M30"
+     ]
+    }
+   },
+   {
+    "question": "Napíšte reakciu bezprostrednej tvorby kreatínu a uveďte názov enzýmu.",
+    "solutionImages": [
+     "bio-x-bezprostredna-tvorba-kreatinu.svg"
+    ],
+    "solutionNote": "Odpoveď: Guanidínacetát N-metyltransferáza: guanidínacetát + SAM → kreatín + SAH.\nPrečo: „Bezprostredná“ tvorba = posledný krok, metylácia guanidínacetátu v pečeni, nie transamidinácia v obličke.\nZdroj: Turecký I, s. 254–255 (obr. 8.23); Ďurfinová I, s. 92–93 (obr. 12.2)",
+    "source": {
+     "file": "Kreatívne otázky.pdf",
+     "variants": [
+      "B30"
+     ]
+    }
+   },
+   {
+    "question": "Napíšte názov a vzorec látky potrebnej na metyláciu guanidínacetátu.",
+    "solutionImages": [
+     "bio-x-sam.svg"
+    ],
+    "solutionNote": "Odpoveď: S-adenozylmetionín (SAM) – aktivovaná forma metionínu; prenášaná CH₃ na sulfóniovej síre (červená).\nPrečo: SAM vzniká z metionínu a ATP; po odovzdaní CH₃ zostáva S-adenozylhomocysteín. Nie je to tetrahydrofolát ani samotný metionín.\nZdroj: Turecký I, s. 254–255 (obr. 8.23); Ďurfinová I, s. 92–93 (obr. 12.2)",
+    "source": {
+     "file": "Kreatívne otázky.pdf",
+     "variants": [
+      "D25"
+     ]
+    }
+   },
+   {
+    "question": "Napíšte vzorec látky, z ktorej vzniká kreatinín.",
+    "solutionImages": [
+     "bio-x-kreatinfosfat.svg"
+    ],
+    "solutionNote": "Odpoveď: Kreatínfosfát (makroergická väzba N~P); kreatinín z neho vzniká neenzýmovo spontánnou defosforyláciou a cyklizáciou (v menšej miere aj z kreatínu odštiepením H₂O).\nPrečo: Kreatinín vzniká vo svale rovnomerne podľa svalovej hmoty a vylučuje sa glomerulárnou filtráciou – preto je markerom funkcie obličiek.\nZdroj: Ďurfinová I, s. 92–93 (obr. 12.2)\nPozor: Ďurfinová kreslí P ako krúžok Ⓟ; tu je napísaný ako PO₃H₂. Prípustná odpoveď môže byť aj kreatín (obr. 12.2 bodkovaná šípka, –H₂O).",
+    "source": {
+     "file": "Kreatívne otázky.pdf",
+     "variants": [
+      "N26"
+     ]
+    }
+   },
+   {
+    "question": "Napíšte vzorec pre výpočet klírens kreatinínu. Uveďte jednotky a vysvetlite symboly.",
+    "solutionImages": [
+     "bio-x-klirens-kreatininu.svg"
+    ],
+    "solutionNote": "Odpoveď: C = U · V / P [ml/s]; U = koncentrácia kreatinínu v moči, P = v sére [obe mmol/l], V = diuréza za 1 s [ml/s]. Norma ≈ 2 ml/s/1,73 m² (1,3–2,8 ml/s).\nPrečo: Klírens = objem plazmy úplne očistený od látky za jednotku času; kreatinín sa takmer iba filtruje, preto jeho klírens odhaduje glomerulárnu filtráciu. Podmienkou je úplný zber moču (24 h); pri vysokom sérovom kreatiníne je hodnota falošne vyššia (tubulárna sekrécia).\nZdroj: Ďurfinová I, s. 94 (vzorec), s. 97 (tab. 12.1)\nPozor: Sérový kreatinín sa udáva v µmol/l – pred dosadením ho treba previesť na rovnakú jednotku ako koncentráciu v moči (mmol/l).",
+    "source": {
+     "file": "Kreatívne otázky.pdf",
+     "variants": [
+      "U30",
+      "O29"
+     ]
+    }
+   }
+  ]
+ }
 ]

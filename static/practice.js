@@ -536,7 +536,7 @@ function renderSelfCheck() {
     const task = tasks[index];
     const images = (task.solutionImages || []).map(name => {
         const url = `/api/assets/${encodeURIComponent(name)}`;
-        return `<a href="${url}" target="_blank" rel="noopener" title="Otvoriť vo väčšej veľkosti"><img src="${url}" alt="Ručne písané ukážkové riešenie" loading="lazy"></a>`;
+        return `<a href="${url}" target="_blank" rel="noopener" title="Otvoriť vo väčšej veľkosti"><img src="${url}" alt="Ukážkové riešenie" loading="lazy"></a>`;
     }).join('');
     document.getElementById('selfCheckInterface').innerHTML = `
         <h2>${escapeHtml(test.title)}</h2>
@@ -544,7 +544,7 @@ function renderSelfCheck() {
         <p class="selfcheck-task">${escapeHtml(task.question)}</p>
         ${revealed ? `
             <div class="selfcheck-solution">
-                ${task.solutionNote ? `<p class="settings-note">${escapeHtml(task.solutionNote)}</p>` : ''}
+                ${task.solutionNote ? `<p class="settings-note selfcheck-note">${escapeHtml(task.solutionNote)}</p>` : ''}
                 ${images ? images + '<p class="settings-note">Ťukni na obrázok pre zväčšenie.</p>' : '<p class="settings-note">Ukážkové riešenie k tejto úlohe chýba.</p>'}
             </div>
             <div class="practice-actions">

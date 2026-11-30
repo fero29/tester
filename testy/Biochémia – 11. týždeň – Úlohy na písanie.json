@@ -1,28 +1,25 @@
 [
-  {
-    "title": "Biochémia – 11. týždeň – Úlohy na písanie",
-    "description": "Úlohy na písanie vzorcov a reakcií z kariet „Tvorivé otázky“ (otvorené otázky kontrolných testov). Napíš riešenie na papier a porovnaj ho s ručne písanou ukážkou spolužiaka; ukážka nie je oficiálny kľúč.",
-    "testType": "selfcheck",
-    "year": 2,
-    "category": "Biochémia",
-    "sortOrder": 11.5,
-    "questions": [
-      {
-        "question": "Napíšte reakciu tvorby karbamoylfosfátu pre syntézu močoviny, subcelulárnu lokalizáciu, nukleotidy skratkou.",
-        "solutionImages": [
-          "kreativne-s35.jpg"
-        ],
-        "solutionNote": "Ukážka riešenia variantu K: hľadaj úlohu č. 27. Ak na strane chýba, autor ukážky ju nevypracoval.",
-        "source": {
-          "file": "Kreatívne otázky.pdf",
-          "variant": "K",
-          "number": 27,
-          "page": 34,
-          "solutionPages": [
-            35
-          ]
-        }
-      }
-    ]
-  }
+ {
+  "title": "Biochémia – 11. týždeň – Úlohy na písanie",
+  "description": "Úlohy na písanie vzorcov a reakcií z kariet „Tvorivé otázky“ (otvorené otázky kontrolných testov). Napíš riešenie na papier a porovnaj ho s prekresleným riešením podľa skrípt (Turecký, Ďurfinová): odpoveď, vzorce, „Prečo“ a strana v učebnici.",
+  "testType": "selfcheck",
+  "year": 2,
+  "category": "Biochémia",
+  "sortOrder": 11.5,
+  "questions": [
+   {
+    "question": "Napíšte reakciu tvorby karbamoylfosfátu pre syntézu močoviny, subcelulárnu lokalizáciu, nukleotidy skratkou.",
+    "solutionImages": [
+     "bio-w11-carbamoyl-phosphate-cps1.svg"
+    ],
+    "solutionNote": "Odpoveď: NH₃ + HCO₃⁻ + H₂O + 2 ATP → karbamoylfosfát + 2 ADP + Pᵢ; karbamoylfosfátsyntetáza I, matrix mitochondrií hepatocytov (aktivátor N-acetylglutamát).\nPrečo: Spotrebujú sa 2 ATP (jeden aktivuje HCO₃⁻, druhý pri naviazaní NH₃). Pozor: CPS II je v cytosóle, berie dusík z glutamínu a tvorí karbamoylfosfát pre pyrimidíny.\nZdroj: Turecký I, s. 232–233 (obr. 8.10)\nPozor: Vodu ako substrát uvádza Turecký (text aj obr. 8.10); niektoré učebnice ju v rovnici nepíšu.",
+    "source": {
+     "file": "Kreatívne otázky.pdf",
+     "variants": [
+      "K27"
+     ]
+    }
+   }
+  ]
+ }
 ]

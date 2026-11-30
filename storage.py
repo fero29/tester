@@ -64,8 +64,8 @@ def validate_learning(question):
 
 
 # Files in <tests>/assets/ referenced by name: solution images of self-check tasks
-# (.jpg/.png) and study pages (.html) linked from a test via `studyMaterial`.
-ASSET_NAME = re.compile(r'[A-Za-z0-9][A-Za-z0-9._-]{0,99}\.(?:jpg|png|html)')
+# (.jpg/.png/.svg) and study pages (.html) linked from a test via `studyMaterial`.
+ASSET_NAME = re.compile(r'[A-Za-z0-9][A-Za-z0-9._-]{0,99}\.(?:jpg|png|svg|html)')
 STUDY_MATERIAL = re.compile(r'[A-Za-z0-9][A-Za-z0-9._-]{0,99}\.html(?:#[A-Za-z0-9-]{1,40})?')
 
 

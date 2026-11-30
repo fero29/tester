@@ -1,380 +1,251 @@
 [
-  {
-    "title": "Biochémia – 07. týždeň – Úlohy na písanie",
-    "description": "Úlohy na písanie vzorcov a reakcií z kariet „Tvorivé otázky“ (otvorené otázky kontrolných testov). Napíš riešenie na papier a porovnaj ho s ručne písanou ukážkou spolužiaka; ukážka nie je oficiálny kľúč.",
-    "testType": "selfcheck",
-    "year": 2,
-    "category": "Biochémia",
-    "sortOrder": 7.5,
-    "questions": [
-      {
-        "question": "Napíšte vzorec alosterického aktivátora acetyl-CoA karboxylázy.",
-        "solutionImages": [
-          "kreativne-s02.jpg"
-        ],
-        "solutionNote": "Ukážka riešenia variantu T: hľadaj úlohu č. 26. Ak na strane chýba, autor ukážky ju nevypracoval.",
-        "source": {
-          "file": "Kreatívne otázky.pdf",
-          "variant": "T",
-          "number": 26,
-          "page": 1,
-          "solutionPages": [
-            2
-          ]
-        }
-      },
-      {
-        "question": "Napíšte reakciu vzniku acetoacetyl-CoA v procese tvorby ketolátok (aj názov enzýmu).",
-        "solutionImages": [
-          "kreativne-s02.jpg"
-        ],
-        "solutionNote": "Ukážka riešenia variantu T: hľadaj úlohu č. 30. Ak na strane chýba, autor ukážky ju nevypracoval.",
-        "source": {
-          "file": "Kreatívne otázky.pdf",
-          "variant": "T",
-          "number": 30,
-          "page": 1,
-          "solutionPages": [
-            2
-          ]
-        }
-      },
-      {
-        "question": "Napíšte reakciu, ktorou pri oxidácii VKK vzniká enoyl-CoA (koenzým skratkou).",
-        "solutionImages": [
-          "kreativne-s04.jpg"
-        ],
-        "solutionNote": "Ukážka riešenia variantu J: hľadaj úlohu č. 28. Ak na strane chýba, autor ukážky ju nevypracoval.",
-        "source": {
-          "file": "Kreatívne otázky.pdf",
-          "variant": "J",
-          "number": 28,
-          "page": 3,
-          "solutionPages": [
-            4
-          ]
-        }
-      },
-      {
-        "question": "Napíšte reakciu vzniku acetoacetátu v ketogenéze (uveďte názov enzýmu).",
-        "solutionImages": [
-          "kreativne-s06.jpg"
-        ],
-        "solutionNote": "Ukážka riešenia variantu I: hľadaj úlohu č. 29. Ak na strane chýba, autor ukážky ju nevypracoval.",
-        "source": {
-          "file": "Kreatívne otázky.pdf",
-          "variant": "I",
-          "number": 29,
-          "page": 5,
-          "solutionPages": [
-            6
-          ]
-        }
-      },
-      {
-        "question": "Napíšte vzorec zlúčeniny, ktorá vzniká reakciou acetoacetyl-CoA s ďalšou molekulou acetyl-CoA.",
-        "solutionImages": [
-          "kreativne-s08.jpg"
-        ],
-        "solutionNote": "Ukážka riešenia variantu A: hľadaj úlohu č. 27. Ak na strane chýba, autor ukážky ju nevypracoval.",
-        "source": {
-          "file": "Kreatívne otázky.pdf",
-          "variant": "A",
-          "number": 27,
-          "page": 7,
-          "solutionPages": [
-            8
-          ]
-        }
-      },
-      {
-        "question": "Napíšte reakciu tvorby malonyl-CoA a uveďte názov enzýmu a koenzýmu.",
-        "solutionImages": [
-          "kreativne-s08.jpg"
-        ],
-        "solutionNote": "Ukážka riešenia variantu A: hľadaj úlohu č. 29. Ak na strane chýba, autor ukážky ju nevypracoval.",
-        "source": {
-          "file": "Kreatívne otázky.pdf",
-          "variant": "A",
-          "number": 29,
-          "page": 7,
-          "solutionPages": [
-            8
-          ]
-        }
-      },
-      {
-        "question": "Napíšte reakciu a názov enzýmu syntézy VKK, ktorá vyžaduje biotín ako koenzým.",
-        "solutionImages": [
-          "kreativne-s13.jpg"
-        ],
-        "solutionNote": "Ukážka riešenia variantu U: hľadaj úlohu č. 28. Ak na strane chýba, autor ukážky ju nevypracoval.",
-        "source": {
-          "file": "Kreatívne otázky.pdf",
-          "variant": "U",
-          "number": 28,
-          "page": 12,
-          "solutionPages": [
-            13
-          ]
-        }
-      },
-      {
-        "question": "Napíšte vzorec alosterického aktivátora acetyl-CoA karboxylázy.",
-        "solutionImages": [
-          "kreativne-s15.jpg"
-        ],
-        "solutionNote": "Ukážka riešenia variantu C: hľadaj úlohu č. 26. Ak na strane chýba, autor ukážky ju nevypracoval.",
-        "source": {
-          "file": "Kreatívne otázky.pdf",
-          "variant": "C",
-          "number": 26,
-          "page": 14,
-          "solutionPages": [
-            15
-          ]
-        }
-      },
-      {
-        "question": "Napíšte vzorec látky, ktorá sa aktivitou jantaryl-CoA-transferázy premieňa na acetoacetyl-CoA.",
-        "solutionImages": [
-          "kreativne-s15.jpg"
-        ],
-        "solutionNote": "Ukážka riešenia variantu C: hľadaj úlohu č. 27. Ak na strane chýba, autor ukážky ju nevypracoval.",
-        "source": {
-          "file": "Kreatívne otázky.pdf",
-          "variant": "C",
-          "number": 27,
-          "page": 14,
-          "solutionPages": [
-            15
-          ]
-        }
-      },
-      {
-        "question": "Napíšte reakciu oxidácie VKK, ktorá umožní vznik 3 ATP.",
-        "solutionImages": [
-          "kreativne-s21.jpg"
-        ],
-        "solutionNote": "Ukážka riešenia variantu E: hľadaj úlohu č. 26. Ak na strane chýba, autor ukážky ju nevypracoval.",
-        "source": {
-          "file": "Kreatívne otázky.pdf",
-          "variant": "E",
-          "number": 26,
-          "page": 20,
-          "solutionPages": [
-            21
-          ]
-        }
-      },
-      {
-        "question": "Napíšte reakciu katalyzovanú hlavným regulačným enzýmom syntézy VKK (uveďte názov enzýmu a koenzýmu).",
-        "solutionImages": [
-          "kreativne-s23.jpg"
-        ],
-        "solutionNote": "Ukážka riešenia variantu M: hľadaj úlohu č. 29. Ak na strane chýba, autor ukážky ju nevypracoval.",
-        "source": {
-          "file": "Kreatívne otázky.pdf",
-          "variant": "M",
-          "number": 29,
-          "page": 22,
-          "solutionPages": [
-            23
-          ]
-        }
-      },
-      {
-        "question": "Napíšte reakciu vzniku acetoacetyl-CoA v procese tvorby ketolátok (aj názov enzýmu).",
-        "solutionImages": [
-          "kreativne-s25.jpg"
-        ],
-        "solutionNote": "Ukážka riešenia variantu O: hľadaj úlohu č. 28. Ak na strane chýba, autor ukážky ju nevypracoval.",
-        "source": {
-          "file": "Kreatívne otázky.pdf",
-          "variant": "O",
-          "number": 28,
-          "page": 24,
-          "solutionPages": [
-            25
-          ]
-        }
-      },
-      {
-        "question": "Napíšte vzorec látky, ktorá vzniká v Krebsovom cykle a využíva sa na aktiváciu kyseliny acetoctovej.",
-        "solutionImages": [
-          "kreativne-s27.jpg"
-        ],
-        "solutionNote": "Ukážka riešenia variantu P: hľadaj úlohu č. 27. Ak na strane chýba, autor ukážky ju nevypracoval.",
-        "source": {
-          "file": "Kreatívne otázky.pdf",
-          "variant": "P",
-          "number": 27,
-          "page": 26,
-          "solutionPages": [
-            27
-          ]
-        }
-      },
-      {
-        "question": "Napíšte reakciu β-oxidácie, v ktorej dochádza k adícii vody, a uveďte názov enzýmu.",
-        "solutionImages": [
-          "kreativne-s27.jpg"
-        ],
-        "solutionNote": "Ukážka riešenia variantu P: hľadaj úlohu č. 28. Ak na strane chýba, autor ukážky ju nevypracoval.",
-        "source": {
-          "file": "Kreatívne otázky.pdf",
-          "variant": "P",
-          "number": 28,
-          "page": 26,
-          "solutionPages": [
-            27
-          ]
-        }
-      },
-      {
-        "question": "Napíšte prvú reakciu, ktorá je podmienkou využitia kyseliny β-hydroxymaslovej pri … (koniec zadania na fotke chýba)",
-        "solutionImages": [
-          "kreativne-s27.jpg"
-        ],
-        "solutionNote": "Ukážka riešenia variantu P: hľadaj úlohu č. 30. Ak na strane chýba, autor ukážky ju nevypracoval.",
-        "source": {
-          "file": "Kreatívne otázky.pdf",
-          "variant": "P",
-          "number": 30,
-          "page": 26,
-          "solutionPages": [
-            27
-          ]
-        }
-      },
-      {
-        "question": "Napíšte reakciu β-oxidácie, v ktorej dochádza k adícii vody, a uveďte názov enzýmu.",
-        "solutionImages": [
-          "kreativne-s29.jpg"
-        ],
-        "solutionNote": "Ukážka riešenia variantu H: hľadaj úlohu č. 29. Ak na strane chýba, autor ukážky ju nevypracoval.",
-        "source": {
-          "file": "Kreatívne otázky.pdf",
-          "variant": "H",
-          "number": 29,
-          "page": 28,
-          "solutionPages": [
-            29
-          ]
-        }
-      },
-      {
-        "question": "Napíšte reakciu a názov enzýmu syntézy VKK, ktorá vyžaduje biotín ako koenzým.",
-        "solutionImages": [
-          "kreativne-s31.jpg"
-        ],
-        "solutionNote": "Ukážka riešenia variantu G: hľadaj úlohu č. 25. Ak na strane chýba, autor ukážky ju nevypracoval.",
-        "source": {
-          "file": "Kreatívne otázky.pdf",
-          "variant": "G",
-          "number": 25,
-          "page": 30,
-          "solutionPages": [
-            31
-          ]
-        }
-      },
-      {
-        "question": "Napíšte vzorec látky, ktorá vzniká v Krebsovom cykle a využíva sa na aktiváciu kyseliny acetoctovej.",
-        "solutionImages": [
-          "kreativne-s31.jpg"
-        ],
-        "solutionNote": "Ukážka riešenia variantu G: hľadaj úlohu č. 29. Ak na strane chýba, autor ukážky ju nevypracoval.",
-        "source": {
-          "file": "Kreatívne otázky.pdf",
-          "variant": "G",
-          "number": 29,
-          "page": 30,
-          "solutionPages": [
-            31
-          ]
-        }
-      },
-      {
-        "question": "Napíšte reakciu, ktorou pri využívaní ketolátok v extrahepatálnych tkanivách vzniká acetyl-CoA, a napíšte názov enzýmu.",
-        "solutionImages": [
-          "kreativne-s35.jpg"
-        ],
-        "solutionNote": "Ukážka riešenia variantu K: hľadaj úlohu č. 26. Ak na strane chýba, autor ukážky ju nevypracoval.",
-        "source": {
-          "file": "Kreatívne otázky.pdf",
-          "variant": "K",
-          "number": 26,
-          "page": 34,
-          "solutionPages": [
-            35
-          ]
-        }
-      },
-      {
-        "question": "Napíšte vzorec látky, ktorá je intermediátom citrátového cyklu a podieľa sa aj na vzniku acetoacetyl-CoA aktivitou CoA-transferázy.",
-        "solutionImages": [
-          "kreativne-s37.jpg"
-        ],
-        "solutionNote": "Ukážka riešenia variantu ? (s. 36): hľadaj úlohu č. 27. Ak na strane chýba, autor ukážky ju nevypracoval.",
-        "source": {
-          "file": "Kreatívne otázky.pdf",
-          "variant": "? (s. 36)",
-          "number": 27,
-          "page": 36,
-          "solutionPages": [
-            37
-          ]
-        }
-      },
-      {
-        "question": "Napíšte vzorec látky, z ktorej aktivitou tiolázy vzniká acetyl-CoA.",
-        "solutionImages": [
-          "kreativne-s39.jpg"
-        ],
-        "solutionNote": "Ukážka riešenia variantu B: hľadaj úlohu č. 26. Ak na strane chýba, autor ukážky ju nevypracoval.",
-        "source": {
-          "file": "Kreatívne otázky.pdf",
-          "variant": "B",
-          "number": 26,
-          "page": 38,
-          "solutionPages": [
-            39
-          ]
-        }
-      },
-      {
-        "question": "Napíšte vo vzorcoch reakciu vzniku β-hydroxybutyrátu v ketogenéze.",
-        "solutionImages": [
-          "kreativne-s39.jpg"
-        ],
-        "solutionNote": "Ukážka riešenia variantu B: hľadaj úlohu č. 29. Ak na strane chýba, autor ukážky ju nevypracoval.",
-        "source": {
-          "file": "Kreatívne otázky.pdf",
-          "variant": "B",
-          "number": 29,
-          "page": 38,
-          "solutionPages": [
-            39
-          ]
-        }
-      },
-      {
-        "question": "Napíšte reakciu tvorby zlúčeniny, ktorá je inhibítorom vstupu VKK do mitochondrie, uveďte názov enzýmu a koenzýmu.",
-        "solutionImages": [
-          "kreativne-s41.jpg"
-        ],
-        "solutionNote": "Ukážka riešenia variantu L: hľadaj úlohu č. 28. Ak na strane chýba, autor ukážky ju nevypracoval.",
-        "source": {
-          "file": "Kreatívne otázky.pdf",
-          "variant": "L",
-          "number": 28,
-          "page": 40,
-          "solutionPages": [
-            41
-          ]
-        }
-      }
-    ]
-  }
+ {
+  "title": "Biochémia – 07. týždeň – Úlohy na písanie",
+  "description": "Úlohy na písanie vzorcov a reakcií z kariet „Tvorivé otázky“ (otvorené otázky kontrolných testov). Napíš riešenie na papier a porovnaj ho s prekresleným riešením podľa skrípt (Turecký, Ďurfinová): odpoveď, vzorce, „Prečo“ a strana v učebnici.",
+  "testType": "selfcheck",
+  "year": 2,
+  "category": "Biochémia",
+  "sortOrder": 7.5,
+  "questions": [
+   {
+    "question": "Napíšte vzorec alosterického aktivátora acetyl-CoA karboxylázy.",
+    "solutionImages": [
+     "bio-w07-acc-aktivator-citrat.svg"
+    ],
+    "solutionNote": "Odpoveď: Citrát (kyselina citrónová): HOOC–CH₂–C(OH)(COOH)–CH₂–COOH.\nPrečo: Citrát sa viaže na regulačnú podjednotku a premení neaktívny monomér ACC na aktívny polymér; zároveň je to forma, v ktorej sa acetyl-CoA dostáva z mitochondrie do cytosólu na syntézu VKK.\nZdroj: Turecký I, s. 151; s. 149 (obr. 6.14)",
+    "source": {
+     "file": "Kreatívne otázky.pdf",
+     "variants": [
+      "T26",
+      "C26"
+     ]
+    }
+   },
+   {
+    "question": "Napíšte reakciu vzniku acetoacetyl-CoA v procese tvorby ketolátok (aj názov enzýmu).",
+    "solutionImages": [
+     "bio-w07-acetoacetyl-coa-vznik.svg"
+    ],
+    "solutionNote": "Odpoveď: Acetoacetyl-CoA-tioláza (tioláza): 2 acetyl-CoA ⇌ acetoacetyl-CoA + HS-CoA.\nPrečo: Je to opačná tiolázová reakcia v mitochondriách pečene – kondenzácia dvoch acetyl-CoA; nezamieňať s HMG-CoA-syntázou, ktorá pridáva až tretí acetyl-CoA.\nZdroj: Turecký I, s. 211 (obr. 7.4)\nPozor: Obr. 7.4 enzým označuje len „tioláza“, text s. 212 pri ketolýze „acetoacetyl-CoA-tioláza“; uvedené sú oba názvy.",
+    "source": {
+     "file": "Kreatívne otázky.pdf",
+     "variants": [
+      "T30",
+      "O28"
+     ]
+    }
+   },
+   {
+    "question": "Napíšte reakciu, ktorou pri oxidácii VKK vzniká enoyl-CoA (koenzým skratkou).",
+    "solutionImages": [
+     "bio-w07-enoyl-coa-vznik.svg"
+    ],
+    "solutionNote": "Odpoveď: Acyl-CoA-dehydrogenáza: acyl-CoA + FAD → trans-Δ²-enoyl-CoA + FADH₂.\nPrečo: Prvá reakcia β-oxidácie – dehydrogenácia medzi α- a β-uhlíkom; koenzýmom je FAD (nie NAD⁺), preto tento krok dáva 1,5 ATP.\nZdroj: Turecký I, s. 142 (obr. 6.9)\nPozor: Trans-konfigurácia dvojitej väzby je vyjadrená len názvom, vzorec ju geometricky nekreslí.",
+    "source": {
+     "file": "Kreatívne otázky.pdf",
+     "variants": [
+      "J28"
+     ]
+    }
+   },
+   {
+    "question": "Napíšte reakciu vzniku acetoacetátu v ketogenéze (uveďte názov enzýmu).",
+    "solutionImages": [
+     "bio-w07-acetoacetat-vznik.svg"
+    ],
+    "solutionNote": "Odpoveď: HMG-CoA-lyáza: HMG-CoA → acetoacetát + acetyl-CoA.\nPrečo: Štiepenie HMG-CoA v mitochondriách pečene uvoľní voľný acetoacetát; rýchlosť limitujúcim enzýmom ketogenézy je však predchádzajúca HMG-CoA-syntáza.\nZdroj: Turecký I, s. 211 (obr. 7.4)",
+    "source": {
+     "file": "Kreatívne otázky.pdf",
+     "variants": [
+      "I29"
+     ]
+    }
+   },
+   {
+    "question": "Napíšte vzorec zlúčeniny, ktorá vzniká reakciou acetoacetyl-CoA s ďalšou molekulou acetyl-CoA.",
+    "solutionImages": [
+     "bio-w07-hmg-coa-vzorec.svg"
+    ],
+    "solutionNote": "Odpoveď: β-Hydroxy-β-metylglutaryl-CoA (HMG-CoA): HOOC–CH₂–C(OH)(CH₃)–CH₂–CO~S-CoA.\nPrečo: Vzniká účinkom mitochondriovej HMG-CoA-syntázy, rýchlosť limitujúceho enzýmu ketogenézy (len v pečeni); cytosólová HMG-CoA slúži na syntézu cholesterolu.\nZdroj: Turecký I, s. 211 (obr. 7.4)",
+    "source": {
+     "file": "Kreatívne otázky.pdf",
+     "variants": [
+      "A27"
+     ]
+    }
+   },
+   {
+    "question": "Napíšte reakciu tvorby malonyl-CoA a uveďte názov enzýmu a koenzýmu.",
+    "solutionImages": [
+     "bio-w07-malonyl-coa-tvorba.svg"
+    ],
+    "solutionNote": "Odpoveď: Acetyl-CoA-karboxyláza, koenzým biotín: acetyl-CoA + HCO₃⁻ + ATP → malonyl-CoA + ADP + Pᵢ.\nPrečo: Prvý krok syntézy VKK v cytosóle; biotín (kovalentne viazaný na enzým) prenáša „aktívny CO₂“ a jeho uhlík sa stáva voľnou karboxylovou skupinou malonyl-CoA.\nZdroj: Turecký I, s. 150–151 (acetyl-CoA-karboxyláza); s. 149 (tab. 6.3)",
+    "source": {
+     "file": "Kreatívne otázky.pdf",
+     "variants": [
+      "A29"
+     ]
+    }
+   },
+   {
+    "question": "Napíšte reakciu a názov enzýmu syntézy VKK, ktorá vyžaduje biotín ako koenzým.",
+    "solutionImages": [
+     "bio-w07-synteza-vkk-biotin.svg"
+    ],
+    "solutionNote": "Odpoveď: Acetyl-CoA-karboxyláza: acetyl-CoA + HCO₃⁻ + ATP → malonyl-CoA + ADP + Pᵢ.\nPrečo: Jediná biotín-dependentná reakcia syntézy VKK (karboxylácia); ostatné kroky prebiehajú na syntáze VKK a vyžadujú NADPH, nie biotín.\nZdroj: Turecký I, s. 150–151 (acetyl-CoA-karboxyláza); s. 149 (tab. 6.3)",
+    "source": {
+     "file": "Kreatívne otázky.pdf",
+     "variants": [
+      "U28",
+      "G25"
+     ]
+    }
+   },
+   {
+    "question": "Napíšte vzorec látky, ktorá sa aktivitou jantaryl-CoA-transferázy premieňa na acetoacetyl-CoA.",
+    "solutionImages": [
+     "bio-w07-acetoacetat-vzorec.svg"
+    ],
+    "solutionNote": "Odpoveď: Kyselina acetooctová (acetoacetát): CH₃–CO–CH₂–COOH.\nPrečo: V extrahepatálnych tkanivách sa acetoacetát aktivuje prenosom CoA zo sukcinyl-CoA (CoA-transferáza); pečeň tento enzým nemá, preto ketolátky nevyužíva.\nZdroj: Turecký I, s. 212 (obr. 7.5)\nPozor: Jantaryl-CoA = sukcinyl-CoA; Turecký enzým volá „sukcinyl-CoA/acetoacetyl-CoA-transferáza (CoA-transferáza)“.",
+    "source": {
+     "file": "Kreatívne otázky.pdf",
+     "variants": [
+      "C27"
+     ]
+    }
+   },
+   {
+    "question": "Napíšte reakciu oxidácie VKK, ktorá umožní vznik 3 ATP.",
+    "solutionImages": [
+     "bio-w07-beta-oxidacia-3-atp.svg"
+    ],
+    "solutionNote": "Odpoveď: L-3-Hydroxyacyl-CoA-dehydrogenáza: L-3-hydroxyacyl-CoA + NAD⁺ → 3-ketoacyl-CoA + NADH + H⁺.\nPrečo: Zadanie myslí krok β-oxidácie, ktorý tvorí NADH (staršia hodnota P/O = 3); podľa Tureckého dá NADH v dýchacom reťazci 2,5 ATP, FADH₂ z acyl-CoA-dehydrogenázy len 1,5 ATP.\nZdroj: Turecký I, s. 142 (obr. 6.9), s. 144 (energetická bilancia)\nPozor: „3 ATP“ zodpovedá staršiemu prepočtu NADH = 3 ATP; Turecký uvádza 2,5 ATP. Odpoveď je NADH-tvoriaci krok.",
+    "source": {
+     "file": "Kreatívne otázky.pdf",
+     "variants": [
+      "E26"
+     ]
+    }
+   },
+   {
+    "question": "Napíšte reakciu katalyzovanú hlavným regulačným enzýmom syntézy VKK (uveďte názov enzýmu a koenzýmu).",
+    "solutionImages": [
+     "bio-w07-acc-regulacny-enzym.svg"
+    ],
+    "solutionNote": "Odpoveď: Acetyl-CoA-karboxyláza, koenzým biotín: acetyl-CoA + HCO₃⁻ + ATP → malonyl-CoA + ADP + Pᵢ.\nPrečo: Limitujúca reakcia syntézy VKK; enzým aktivuje citrát (alostericky) a inzulín, pri prevahe glukagónu je neaktívny.\nZdroj: Turecký I, s. 150–151 (acetyl-CoA-karboxyláza); s. 149 (tab. 6.3)",
+    "source": {
+     "file": "Kreatívne otázky.pdf",
+     "variants": [
+      "M29"
+     ]
+    }
+   },
+   {
+    "question": "Napíšte vzorec látky, ktorá vzniká v Krebsovom cykle a využíva sa na aktiváciu kyseliny acetooctovej.",
+    "solutionImages": [
+     "bio-w07-sukcinyl-coa-aktivacia.svg"
+    ],
+    "solutionNote": "Odpoveď: Sukcinyl-CoA: HOOC–CH₂–CH₂–CO~S-CoA.\nPrečo: Sukcinyl-CoA je donorom CoA pre acetoacetát (CoA-transferáza) v extrahepatálnych tkanivách; pečeň CoA-transferázu nemá, preto ketolátky nevyužíva.\nZdroj: Turecký I, s. 212 (obr. 7.5)\nPozor: Zadanie na karte má „kyseliny acetoctovej“ – opravené na „acetooctovej“. Kyslá forma (COOH) podľa obr. 7.4; obr. 6.10 kreslí sukcinyl-CoA ako anión.",
+    "source": {
+     "file": "Kreatívne otázky.pdf",
+     "variants": [
+      "P27",
+      "G29"
+     ]
+    }
+   },
+   {
+    "question": "Napíšte reakciu β-oxidácie, v ktorej dochádza k adícii vody, a uveďte názov enzýmu.",
+    "solutionImages": [
+     "bio-w07-enoyl-coa-hydrataza.svg"
+    ],
+    "solutionNote": "Odpoveď: Enoyl-CoA-hydratáza (krotonáza): trans-Δ²-enoyl-CoA + H₂O ⇌ L-3-hydroxyacyl-CoA.\nPrečo: Druhá reakcia β-oxidácie, stereošpecifická hydratácia – vzniká L-izomér, ktorý ďalej oxiduje NAD⁺-dependentná L-3-hydroxyacyl-CoA-dehydrogenáza; OH je na β-uhlíku (C3).\nZdroj: Turecký I, s. 142 (obr. 6.9)",
+    "source": {
+     "file": "Kreatívne otázky.pdf",
+     "variants": [
+      "P28",
+      "H29"
+     ]
+    }
+   },
+   {
+    "question": "Napíšte prvú reakciu, ktorá je podmienkou využitia kyseliny β-hydroxymaslovej pri … (koniec zadania na fotke chýba).",
+    "solutionImages": [
+     "bio-w07-beta-hydroxybutyrat-oxidacia.svg"
+    ],
+    "solutionNote": "Odpoveď: β-Hydroxybutyrát-dehydrogenáza: β-hydroxybutyrát + NAD⁺ → acetoacetát + NADH + H⁺.\nPrečo: V extrahepatálnych tkanivách sa β-hydroxybutyrát musí najprv oxidovať na acetoacetát; až ten sa aktivuje sukcinyl-CoA na acetoacetyl-CoA.\nZdroj: Turecký I, s. 212 (obr. 7.5)\nPozor: Koniec zadania je na fotke karty P odrezaný (posledný riadok končí „…kyseliny β-hydroxymaslovej pri“) a riešenie v PDF túto úlohu nemá; predpokladá sa „…pri ketolýze / v extrahepatálnych tkanivách“.",
+    "source": {
+     "file": "Kreatívne otázky.pdf",
+     "variants": [
+      "P30"
+     ]
+    }
+   },
+   {
+    "question": "Napíšte reakciu, ktorou pri využívaní ketolátok v extrahepatálnych tkanivách vzniká acetyl-CoA, a napíšte názov enzýmu.",
+    "solutionImages": [
+     "bio-w07-ketolyza-acetyl-coa.svg"
+    ],
+    "solutionNote": "Odpoveď: Acetoacetyl-CoA-tioláza: acetoacetyl-CoA + HS-CoA → 2 acetyl-CoA.\nPrečo: Posledný krok ketolýzy; 2 acetyl-CoA vstupujú do Krebsovho cyklu (spolu 20 ATP), na čo tkanivo potrebuje dostatok oxalacetátu.\nZdroj: Turecký I, s. 212 (obr. 7.5)",
+    "source": {
+     "file": "Kreatívne otázky.pdf",
+     "variants": [
+      "K26"
+     ]
+    }
+   },
+   {
+    "question": "Napíšte vzorec látky, ktorá je intermediátom citrátového cyklu a podieľa sa aj na vzniku acetoacetyl-CoA aktivitou CoA-transferázy.",
+    "solutionImages": [
+     "bio-w07-sukcinyl-coa-coa-transferaza.svg"
+    ],
+    "solutionNote": "Odpoveď: Sukcinyl-CoA: HOOC–CH₂–CH₂–CO~S-CoA.\nPrečo: CoA-transferáza prenáša CoA zo sukcinyl-CoA na acetoacetát (vzniká acetoacetyl-CoA a sukcinát); pečeň enzým nemá, preto ketolátky iba tvorí.\nZdroj: Turecký I, s. 212 (obr. 7.5)\nPozor: Písmeno variantu na fotke (PDF s. 36) nie je čitateľné.",
+    "source": {
+     "file": "Kreatívne otázky.pdf",
+     "variants": [
+      "?27 (PDF s. 36)"
+     ]
+    }
+   },
+   {
+    "question": "Napíšte vzorec látky, z ktorej aktivitou tiolázy vzniká acetyl-CoA.",
+    "solutionImages": [
+     "bio-w07-tiolaza-substrat.svg"
+    ],
+    "solutionNote": "Odpoveď: Acetoacetyl-CoA: CH₃–CO–CH₂–CO~S-CoA (v β-oxidácii všeobecne 3-ketoacyl-CoA).\nPrečo: Tioláza štiepi väzbu medzi C2 a C3 β-ketoacyl-CoA za vstupu HS-CoA; pri ketolýze je substrátom acetoacetyl-CoA, v β-oxidácii 3-ketoacyl-CoA (β-ketotioláza).\nZdroj: Turecký I, s. 212 (obr. 7.5); s. 142 (obr. 6.9)\nPozor: Zadanie neurčuje dráhu; uznateľné je acetoacetyl-CoA (ketolýza) aj 3-ketoacyl-CoA (β-oxidácia), nakreslené sú oba.",
+    "source": {
+     "file": "Kreatívne otázky.pdf",
+     "variants": [
+      "B26"
+     ]
+    }
+   },
+   {
+    "question": "Napíšte vo vzorcoch reakciu vzniku β-hydroxybutyrátu v ketogenéze.",
+    "solutionImages": [
+     "bio-w07-beta-hydroxybutyrat-vznik.svg"
+    ],
+    "solutionNote": "Odpoveď: β-Hydroxybutyrát-dehydrogenáza: acetoacetát + NADH + H⁺ → β-hydroxybutyrát + NAD⁺.\nPrečo: Redukcia v mitochondriách pečene; pri β-oxidácii je pomer NADH/NAD⁺ vysoký, preto prevažuje β-hydroxybutyrát (asi 3/4 uvoľnených ketolátok).\nZdroj: Turecký I, s. 211 (obr. 7.4); s. 212",
+    "source": {
+     "file": "Kreatívne otázky.pdf",
+     "variants": [
+      "B29"
+     ]
+    }
+   },
+   {
+    "question": "Napíšte reakciu tvorby zlúčeniny, ktorá je inhibítorom vstupu VKK do mitochondrie, uveďte názov enzýmu a koenzýmu.",
+    "solutionImages": [
+     "bio-w07-malonyl-coa-inhibitor-cat.svg"
+    ],
+    "solutionNote": "Odpoveď: Acetyl-CoA-karboxyláza, koenzým biotín: acetyl-CoA + HCO₃⁻ + ATP → malonyl-CoA + ADP + Pᵢ.\nPrečo: Malonyl-CoA inhibuje karnitín-acyltransferázu I, takže syntéza a β-oxidácia VKK neprebiehajú naraz; pri nedostatku inzulínu malonyl-CoA chýba a VKK sa vo zvýšenej miere oxidujú.\nZdroj: Turecký I, s. 150–151 (acetyl-CoA-karboxyláza); s. 149 (tab. 6.3); s. 214 (inhibícia CAT I)",
+    "source": {
+     "file": "Kreatívne otázky.pdf",
+     "variants": [
+      "L28"
+     ]
+    }
+   }
+  ]
+ }
 ]

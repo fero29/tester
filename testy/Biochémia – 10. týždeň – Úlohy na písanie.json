@@ -1,256 +1,195 @@
 [
-  {
-    "title": "Biochémia – 10. týždeň – Úlohy na písanie",
-    "description": "Úlohy na písanie vzorcov a reakcií z kariet „Tvorivé otázky“ (otvorené otázky kontrolných testov). Napíš riešenie na papier a porovnaj ho s ručne písanou ukážkou spolužiaka; ukážka nie je oficiálny kľúč.",
-    "testType": "selfcheck",
-    "year": 2,
-    "category": "Biochémia",
-    "sortOrder": 10.5,
-    "questions": [
-      {
-        "question": "Napíšte reakciu, ktorú katalyzuje glutamátdehydrogenáza, koenzým skratkou.",
-        "solutionImages": [
-          "kreativne-s02.jpg"
-        ],
-        "solutionNote": "Ukážka riešenia variantu T: hľadaj úlohu č. 29. Ak na strane chýba, autor ukážky ju nevypracoval.",
-        "source": {
-          "file": "Kreatívne otázky.pdf",
-          "variant": "T",
-          "number": 29,
-          "page": 1,
-          "solutionPages": [
-            2
-          ]
-        }
-      },
-      {
-        "question": "Napíšte reakciu katalyzovanú alanínaminotransferázou (ALT), koenzým skratkou.",
-        "solutionImages": [
-          "kreativne-s08.jpg"
-        ],
-        "solutionNote": "Ukážka riešenia variantu A: hľadaj úlohu č. 30. Ak na strane chýba, autor ukážky ju nevypracoval.",
-        "source": {
-          "file": "Kreatívne otázky.pdf",
-          "variant": "A",
-          "number": 30,
-          "page": 7,
-          "solutionPages": [
-            8
-          ]
-        }
-      },
-      {
-        "question": "Napíšte vzorec a názov zlúčeniny, ktorá je koenzýmom aminotransferáz.",
-        "solutionImages": [
-          "kreativne-s10.jpg",
-          "kreativne-s11.jpg"
-        ],
-        "solutionNote": "Ukážka riešenia variantu N: hľadaj úlohu č. 27. Ak na strane chýba, autor ukážky ju nevypracoval.",
-        "source": {
-          "file": "Kreatívne otázky.pdf",
-          "variant": "N",
-          "number": 27,
-          "page": 9,
-          "solutionPages": [
-            10,
-            11
-          ]
-        }
-      },
-      {
-        "question": "Napíšte reakciu katalyzovanú aspartátaminotransferázou (AST), koenzým skratkou.",
-        "solutionImages": [
-          "kreativne-s10.jpg",
-          "kreativne-s11.jpg"
-        ],
-        "solutionNote": "Ukážka riešenia variantu N: hľadaj úlohu č. 28. Ak na strane chýba, autor ukážky ju nevypracoval.",
-        "source": {
-          "file": "Kreatívne otázky.pdf",
-          "variant": "N",
-          "number": 28,
-          "page": 9,
-          "solutionPages": [
-            10,
-            11
-          ]
-        }
-      },
-      {
-        "question": "Napíšte reakciu katalyzovanú glutaminázou.",
-        "solutionImages": [
-          "kreativne-s15.jpg"
-        ],
-        "solutionNote": "Ukážka riešenia variantu C: hľadaj úlohu č. 29. Ak na strane chýba, autor ukážky ju nevypracoval.",
-        "source": {
-          "file": "Kreatívne otázky.pdf",
-          "variant": "C",
-          "number": 29,
-          "page": 14,
-          "solutionPages": [
-            15
-          ]
-        }
-      },
-      {
-        "question": "Napíšte reakciu tvorby aspartátu, ktorá vyžaduje pyridoxalfosfát ako koenzým, a uveďte názov enzýmu.",
-        "solutionImages": [
-          "kreativne-s19.jpg"
-        ],
-        "solutionNote": "Ukážka riešenia variantu D: hľadaj úlohu č. 29. Ak na strane chýba, autor ukážky ju nevypracoval.",
-        "source": {
-          "file": "Kreatívne otázky.pdf",
-          "variant": "D",
-          "number": 29,
-          "page": 18,
-          "solutionPages": [
-            19
-          ]
-        }
-      },
-      {
-        "question": "Napíšte reakciu vzniku hlavnej transportnej netoxickej formy amoniaku a uveďte názov enzýmu, nukleotidy skratkou.",
-        "solutionImages": [
-          "kreativne-s21.jpg"
-        ],
-        "solutionNote": "Ukážka riešenia variantu E: hľadaj úlohu č. 27. Ak na strane chýba, autor ukážky ju nevypracoval.",
-        "source": {
-          "file": "Kreatívne otázky.pdf",
-          "variant": "E",
-          "number": 27,
-          "page": 20,
-          "solutionPages": [
-            21
-          ]
-        }
-      },
-      {
-        "question": "Napíšte vzorec produktu reakcie katalyzovanej glutamínsyntázou.",
-        "solutionImages": [
-          "kreativne-s23.jpg"
-        ],
-        "solutionNote": "Ukážka riešenia variantu M: hľadaj úlohu č. 27. Ak na strane chýba, autor ukážky ju nevypracoval.",
-        "source": {
-          "file": "Kreatívne otázky.pdf",
-          "variant": "M",
-          "number": 27,
-          "page": 22,
-          "solutionPages": [
-            23
-          ]
-        }
-      },
-      {
-        "question": "Napíšte reakciu katalyzovanú glutamínsyntázou, nukleotidy skratkou.",
-        "solutionImages": [
-          "kreativne-s27.jpg"
-        ],
-        "solutionNote": "Ukážka riešenia variantu P: hľadaj úlohu č. 29. Ak na strane chýba, autor ukážky ju nevypracoval.",
-        "source": {
-          "file": "Kreatívne otázky.pdf",
-          "variant": "P",
-          "number": 29,
-          "page": 26,
-          "solutionPages": [
-            27
-          ]
-        }
-      },
-      {
-        "question": "Napíšte vzorec a názov látky, ktorá vznikne dekarboxyláciou serínu.",
-        "solutionImages": [
-          "kreativne-s29.jpg"
-        ],
-        "solutionNote": "Ukážka riešenia variantu H: hľadaj úlohu č. 25. Ak na strane chýba, autor ukážky ju nevypracoval.",
-        "source": {
-          "file": "Kreatívne otázky.pdf",
-          "variant": "H",
-          "number": 25,
-          "page": 28,
-          "solutionPages": [
-            29
-          ]
-        }
-      },
-      {
-        "question": "Napíšte reakciu, ktorú katalyzuje glutamátdehydrogenáza (koenzým skratkou).",
-        "solutionImages": [
-          "kreativne-s29.jpg"
-        ],
-        "solutionNote": "Ukážka riešenia variantu H: hľadaj úlohu č. 30. Ak na strane chýba, autor ukážky ju nevypracoval.",
-        "source": {
-          "file": "Kreatívne otázky.pdf",
-          "variant": "H",
-          "number": 30,
-          "page": 28,
-          "solutionPages": [
-            29
-          ]
-        }
-      },
-      {
-        "question": "Napíšte reakciu, ktorá je 2. krokom nepriamej deaminácie aminokyselín, a uveďte názov enzýmu (koenzým skratkou).",
-        "solutionImages": [
-          "kreativne-s31.jpg"
-        ],
-        "solutionNote": "Ukážka riešenia variantu G: hľadaj úlohu č. 27. Ak na strane chýba, autor ukážky ju nevypracoval.",
-        "source": {
-          "file": "Kreatívne otázky.pdf",
-          "variant": "G",
-          "number": 27,
-          "page": 30,
-          "solutionPages": [
-            31
-          ]
-        }
-      },
-      {
-        "question": "Napíšte vzorec produktu dekarboxylácie glutamátu.",
-        "solutionImages": [
-          "kreativne-s31.jpg"
-        ],
-        "solutionNote": "Ukážka riešenia variantu G: hľadaj úlohu č. 30. Ak na strane chýba, autor ukážky ju nevypracoval.",
-        "source": {
-          "file": "Kreatívne otázky.pdf",
-          "variant": "G",
-          "number": 30,
-          "page": 30,
-          "solutionPages": [
-            31
-          ]
-        }
-      },
-      {
-        "question": "Napíšte vzorce transportných foriem amoniaku z periférnych tkanív do pečene.",
-        "solutionImages": [
-          "kreativne-s35.jpg"
-        ],
-        "solutionNote": "Ukážka riešenia variantu K: hľadaj úlohu č. 28. Ak na strane chýba, autor ukážky ju nevypracoval.",
-        "source": {
-          "file": "Kreatívne otázky.pdf",
-          "variant": "K",
-          "number": 28,
-          "page": 34,
-          "solutionPages": [
-            35
-          ]
-        }
-      },
-      {
-        "question": "Napíšte vzorec a názov látky, ktorá vznikne dekarboxyláciou kyseliny glutámovej.",
-        "solutionImages": [
-          "kreativne-s39.jpg"
-        ],
-        "solutionNote": "Ukážka riešenia variantu B: hľadaj úlohu č. 25. Ak na strane chýba, autor ukážky ju nevypracoval.",
-        "source": {
-          "file": "Kreatívne otázky.pdf",
-          "variant": "B",
-          "number": 25,
-          "page": 38,
-          "solutionPages": [
-            39
-          ]
-        }
-      }
-    ]
-  }
+ {
+  "title": "Biochémia – 10. týždeň – Úlohy na písanie",
+  "description": "Úlohy na písanie vzorcov a reakcií z kariet „Tvorivé otázky“ (otvorené otázky kontrolných testov). Napíš riešenie na papier a porovnaj ho s prekresleným riešením podľa skrípt (Turecký, Ďurfinová): odpoveď, vzorce, „Prečo“ a strana v učebnici.",
+  "testType": "selfcheck",
+  "year": 2,
+  "category": "Biochémia",
+  "sortOrder": 10.5,
+  "questions": [
+   {
+    "question": "Napíšte reakciu, ktorú katalyzuje glutamátdehydrogenáza, koenzým skratkou.",
+    "solutionImages": [
+     "bio-w10-glutamatdehydrogenaza.svg"
+    ],
+    "solutionNote": "Odpoveď: Glutamátdehydrogenáza (GDH): glutamát + NAD⁺ + H₂O ⇌ 2-oxoglutarát + NH₃ + NADH + H⁺ (cez medziprodukt iminoglutamát).\nPrečo: Priama (oxidačná) deaminácia glutamátu v mitochondriách – 2. krok nepriamej deaminácie, ktorým sa uvoľní NH₃ a obnoví 2-oxoglutarát. Reakcia je vratná: v opačnom smere (redukčná aminácia, NADH resp. NADPH) glutamát vzniká.\nZdroj: Turecký I, s. 225–226 (obr. 8.4, 8.5), s. 252–253 (obr. 8.22)",
+    "source": {
+     "file": "Kreatívne otázky.pdf",
+     "variants": [
+      "T29",
+      "H30"
+     ]
+    }
+   },
+   {
+    "question": "Napíšte reakciu, ktorá je 2. krokom nepriamej deaminácie aminokyselín, a uveďte názov enzýmu (koenzým skratkou).",
+    "solutionImages": [
+     "bio-w10-nepriama-deaminacia-2-krok.svg"
+    ],
+    "solutionNote": "Odpoveď: Glutamátdehydrogenáza: glutamát + NAD⁺ + H₂O ⇌ 2-oxoglutarát + NH₃ + NADH + H⁺.\nPrečo: 1. krok je transaminácia (aminotransferáza, PLP) – NH₂ sa sústredí do glutamátu; až 2. krok, priama deaminácia glutamátu GDH, uvoľní voľný NH₃ a regeneruje 2-oxoglutarát. Chyba je napísať transamináciu.\nZdroj: Turecký I, s. 226 (obr. 8.5)",
+    "source": {
+     "file": "Kreatívne otázky.pdf",
+     "variants": [
+      "G27"
+     ]
+    }
+   },
+   {
+    "question": "Napíšte reakciu katalyzovanú alanínaminotransferázou (ALT), koenzým skratkou.",
+    "solutionImages": [
+     "bio-w10-alt.svg"
+    ],
+    "solutionNote": "Odpoveď: ALT (koenzým PLP): alanín + 2-oxoglutarát ⇌ pyruvát + glutamát.\nPrečo: Vratná transaminácia: v pečeni alanín odovzdá NH₂ a pyruvát ide do glukoneogenézy, vo svale naopak vzniká alanín z pyruvátu (glukózo-alanínový cyklus). Koenzým je pyridoxal-5′-fosfát, nie NAD⁺.\nZdroj: Turecký I, s. 230–231 (obr. 8.9), s. 253",
+    "source": {
+     "file": "Kreatívne otázky.pdf",
+     "variants": [
+      "A30"
+     ]
+    }
+   },
+   {
+    "question": "Napíšte vzorec a názov zlúčeniny, ktorá je koenzýmom aminotransferáz.",
+    "solutionImages": [
+     "bio-w10-plp.svg"
+    ],
+    "solutionNote": "Odpoveď: Pyridoxal-5′-fosfát (PLP) – koenzýmová forma vitamínu B₆; aldehydová skupina (červená) viaže aminokyselinu ako Schiffovu bázu.\nPrečo: Pri transaminácii sa PLP prechodne mení na pyridoxamínfosfát a späť. PLP je aj koenzým dekarboxyláz AK; netreba ho zamieňať s pyridoxínom (forma v potrave).\nZdroj: Turecký I, s. 227 (obr. 8.6)\nPozor: Pyridínový dusík kreslený protonovaný (+NH), ako v obr. 8.6; neutrálna forma je C₈H₁₀NO₆P.",
+    "source": {
+     "file": "Kreatívne otázky.pdf",
+     "variants": [
+      "N27"
+     ]
+    }
+   },
+   {
+    "question": "Napíšte reakciu katalyzovanú aspartátaminotransferázou (AST), koenzým skratkou.",
+    "solutionImages": [
+     "bio-w10-ast.svg"
+    ],
+    "solutionNote": "Odpoveď: AST (koenzým PLP): aspartát + 2-oxoglutarát ⇌ oxalacetát + glutamát.\nPrečo: Vratná transaminácia: aspartát poskytuje oxalacetát (glukoneogenéza, Krebsov cyklus) a naopak z oxalacetátu vzniká aspartát potrebný pre močovinový cyklus. Koenzým je PLP.\nZdroj: Turecký I, s. 251–253 (obr. 8.21, 8.22)",
+    "source": {
+     "file": "Kreatívne otázky.pdf",
+     "variants": [
+      "N28"
+     ]
+    }
+   },
+   {
+    "question": "Napíšte reakciu tvorby aspartátu, ktorá vyžaduje pyridoxalfosfát ako koenzým, a uveďte názov enzýmu.",
+    "solutionImages": [
+     "bio-w10-tvorba-aspartatu-plp.svg"
+    ],
+    "solutionNote": "Odpoveď: Aspartátaminotransferáza (AST, PLP): oxalacetát + glutamát ⇌ aspartát + 2-oxoglutarát.\nPrečo: Aspartát vzniká transamináciou oxalacetátu (medziprodukt Krebsovho cyklu), donorom NH₂ je glutamát. Pýtajú sa na smer tvorby aspartátu – oxalacetát je substrát.\nZdroj: Turecký I, s. 251–252 (obr. 8.21)",
+    "source": {
+     "file": "Kreatívne otázky.pdf",
+     "variants": [
+      "D29"
+     ]
+    }
+   },
+   {
+    "question": "Napíšte reakciu katalyzovanú glutaminázou.",
+    "solutionImages": [
+     "bio-w10-glutaminaza.svg"
+    ],
+    "solutionNote": "Odpoveď: Glutamináza: glutamín + H₂O → glutamát + NH₃.\nPrečo: Hydrolýza amidovej skupiny glutamínu v pečeni (NH₃ do močoviny) a v obličke, kde uvoľnený NH₃ (→ NH₄⁺ do moču) slúži na reguláciu acidobázickej rovnováhy. ATP sa nevyužíva ani netvorí.\nZdroj: Turecký I, s. 229, s. 253 (obr. 8.22)",
+    "source": {
+     "file": "Kreatívne otázky.pdf",
+     "variants": [
+      "C29"
+     ]
+    }
+   },
+   {
+    "question": "Napíšte reakciu vzniku hlavnej transportnej netoxickej formy amoniaku a uveďte názov enzýmu, nukleotidy skratkou.",
+    "solutionImages": [
+     "bio-w10-glutaminsyntetaza-transport.svg"
+    ],
+    "solutionNote": "Odpoveď: Glutamínsyntetáza: glutamát + NH₃ + ATP → glutamín + ADP + Pᵢ.\nPrečo: Glutamín je hlavná transportná forma NH₃ z periférnych tkanív do pečene (a ~5 % do obličky). Fixácia NH₃ prebieha v cytosóle a spotrebuje ATP – na rozdiel od tvorby alanínu.\nZdroj: Turecký I, s. 229 (obr. 8.7), s. 253 (obr. 8.22)",
+    "source": {
+     "file": "Kreatívne otázky.pdf",
+     "variants": [
+      "E27"
+     ]
+    }
+   },
+   {
+    "question": "Napíšte reakciu katalyzovanú glutamínsyntázou, nukleotidy skratkou.",
+    "solutionImages": [
+     "bio-w10-glutaminsyntetaza.svg"
+    ],
+    "solutionNote": "Odpoveď: Glutamínsyntetáza: glutamát + NH₃ + ATP → glutamín + ADP + Pᵢ.\nPrečo: Učebnica enzým volá glutamínsyntetáza – „syntetáza“ = syntéza spojená so štiepením ATP (vzniká ADP + Pᵢ, nie AMP + PPᵢ). Amidovú skupinu dostáva γ-karboxyl glutamátu.\nZdroj: Turecký I, s. 229 (obr. 8.7), s. 253 (obr. 8.22)",
+    "source": {
+     "file": "Kreatívne otázky.pdf",
+     "variants": [
+      "P29"
+     ]
+    }
+   },
+   {
+    "question": "Napíšte vzorec produktu reakcie katalyzovanej glutamínsyntázou.",
+    "solutionImages": [
+     "bio-w10-glutamin-produkt.svg"
+    ],
+    "solutionNote": "Odpoveď: Glutamín (amid kyseliny glutámovej, amidová skupina na C5).\nPrečo: Glutamín je netoxická transportná forma amoniaku; amidová skupina (červená) vzniká z γ-COOH glutamátu a NH₃. Pozor, α-aminoskupina zostáva nezmenená.\nZdroj: Turecký I, s. 229 (obr. 8.7)",
+    "source": {
+     "file": "Kreatívne otázky.pdf",
+     "variants": [
+      "M27"
+     ]
+    }
+   },
+   {
+    "question": "Napíšte vzorce transportných foriem amoniaku z periférnych tkanív do pečene.",
+    "solutionImages": [
+     "bio-w10-transportne-formy-nh3.svg"
+    ],
+    "solutionNote": "Odpoveď: Glutamín (hlavná forma) a alanín (najmä zo svalu; glukózo-alanínový cyklus).\nPrečo: Spolu tvoria asi 80 % aminokyselín prinášajúcich NH₃ do pečene. Tvorba alanínu (ALT, z pyruvátu) nespotrebuje ATP, tvorba glutamínu áno. Voľný NH₃ sa krvou neprenáša (toxický).\nZdroj: Turecký I, s. 229–230 (obr. 8.8)",
+    "source": {
+     "file": "Kreatívne otázky.pdf",
+     "variants": [
+      "K28"
+     ]
+    }
+   },
+   {
+    "question": "Napíšte vzorec a názov látky, ktorá vznikne dekarboxyláciou serínu.",
+    "solutionImages": [
+     "bio-w10-etanolamin.svg"
+    ],
+    "solutionNote": "Odpoveď: Etanolamín: HO–CH₂–CH₂–NH₂ (serín – CO₂).\nPrečo: Dekarboxyláciou AK (koenzým PLP) vznikajú biogénne amíny; etanolamín slúži na tvorbu cholínu, fosfolipidov (fosfatidyletanolamín) a acetylcholínu.\nZdroj: Turecký I, s. 228 (tab. 8.2)\nPozor: Turecký uvádza serín → etanolamín iba v tabuľke 8.2, enzým nemenuje (u človeka vzniká etanolamín najmä dekarboxyláciou fosfatidylserínu – to učebnica tu nerozoberá).",
+    "source": {
+     "file": "Kreatívne otázky.pdf",
+     "variants": [
+      "H25"
+     ]
+    }
+   },
+   {
+    "question": "Napíšte vzorec produktu dekarboxylácie glutamátu.",
+    "solutionImages": [
+     "bio-w10-gaba.svg"
+    ],
+    "solutionNote": "Odpoveď: γ-Aminobutyrát (kyselina γ-aminomaslová, GABA): H₂N–CH₂–CH₂–CH₂–COOH.\nPrečo: Glutamátdekarboxyláza (PLP) odstráni α-COOH; vzniká inhibičný neuromediátor CNS. Ostáva γ-karboxyl, preto je aminoskupina v polohe γ (častá chyba: kreslenie α-aminokyseliny).\nZdroj: Turecký I, s. 228 (tab. 8.2), s. 253 (obr. 8.22)",
+    "source": {
+     "file": "Kreatívne otázky.pdf",
+     "variants": [
+      "G30"
+     ]
+    }
+   },
+   {
+    "question": "Napíšte vzorec a názov látky, ktorá vznikne dekarboxyláciou kyseliny glutámovej.",
+    "solutionImages": [
+     "bio-w10-gaba-nazov.svg"
+    ],
+    "solutionNote": "Odpoveď: Kyselina γ-aminomaslová (γ-aminobutyrát, GABA): H₂N–CH₂–CH₂–CH₂–COOH; enzým glutamátdekarboxyláza (PLP).\nPrečo: GABA je hlavný inhibičný neuromediátor v CNS; degraduje sa transamináciou cez semialdehyd sukcinátu na sukcinát (Krebsov cyklus).\nZdroj: Turecký I, s. 228 (tab. 8.2), s. 253 (obr. 8.22)",
+    "source": {
+     "file": "Kreatívne otázky.pdf",
+     "variants": [
+      "B25"
+     ]
+    }
+   }
+  ]
+ }
 ]

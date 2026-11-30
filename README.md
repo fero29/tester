@@ -168,7 +168,7 @@ archive/                   historické testy sledované Gitom
   ]
 }
 ```
-Študent napíše riešenie na papier, odkryje ukážku a sám označí, či úlohu vedel. Výsledok sa ukladá iba za prvý prechod testu; opakovanie nevedených úloh sa nezapočítava. `solutionImages` sú názvy súborov (`.jpg`/`.png`, bez ciest) v priečinku `testy/assets/`, ktoré aplikácia poskytuje na `/api/assets/<názov>`. Tieto testy sa nespájajú s inými a editor ich neupravuje.
+Študent napíše riešenie na papier, odkryje ukážku a sám označí, či úlohu vedel. Výsledok sa ukladá iba za prvý prechod testu; opakovanie nevedených úloh sa nezapočítava. `solutionImages` sú názvy súborov (`.jpg`/`.png`/`.svg`, bez ciest) v priečinku `testy/assets/`, ktoré aplikácia poskytuje na `/api/assets/<názov>`; SVG sa posiela so zákazom skriptov. `solutionNote` je text riešenia, zalomenia riadkov sa zachovajú (napr. „Odpoveď: …“, „Prečo: …“, zdroj). Tieto testy sa nespájajú s inými a editor ich neupravuje.
 
 Ľubovoľný test môže mať voliteľné pole `studyMaterial` s názvom HTML stránky v `testy/assets/` a voliteľnou kotvou (napr. `"anglictina-zapocty.html#z1"`). Zoznam testov potom zobrazí odkaz **📖 Vypracované zadanie na čítanie**, ktorý stránku otvorí v novej karte. Stránka je statický materiál na učenie, ktorý pripravuje správca mimo aplikácie.
 

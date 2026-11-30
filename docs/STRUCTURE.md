@@ -86,6 +86,8 @@ Príprava pomôcok biochémie je v `work/biochemia-learning/`; pri pokračovaní
 
 Testy `testy/Biochémia – WW. týždeň – Otázky s 8 možnosťami.json` (týždne 7–12) generuje `work/biochemia-8moznosti/build.py` z overených výstupov `out/*.json` (prepis zo zbierky „biochem 8 možnosti“ v `sources/testy-mix/`, kľúč overený v učebniciach a nezávislou slepou kontrolou `verify/`). Súbory nesú značku `generator`; skript neprepíše cudzí súbor. Otázky s neistým kľúčom majú vo vysvetlení upozornenie a zoznam pre kontrolu je v `work/biochemia-8moznosti/review.md`.
 
+Úlohy na písanie biochémie pre týždne 7–12 a mimo týždňov majú prekreslené riešenia: `work/biochemia-kreativne/chem.py` kreslí vzorce a reakcie do SVG, zadania s odpoveďou, „Prečo“ a zdrojom sú v `work/biochemia-kreativne/v2/tasks_*.py` a `v2/build.py` (beží v dočasnom kontajneri s RDKit) zapisuje `testy/assets/bio-<kľúč>.svg` a príslušné testy `selfcheck`. Týždne 1–6 zatiaľ používajú pôvodné ručne písané strany `kreativne-sNN.jpg`.
+
 ## Ručné nástroje
 
 `tools/manage.sh` poskytuje `local|lan|public` a akcie `up|down|status`; beží v Bashi na hostiteľovi a spája existujúce príkazy Compose. `tools/prepare_local.py` vykonáva prípravu lokálnych dát v kontajneri, s `--environment lan` vytvára oddelené LAN dáta. Ostatné skripty a tri konfiguračné JSON súbory sú v `tools/imports/`. Nie sú súčasťou produkčného image; testovací Docker stage zahŕňa importy aj správu prostredí pre regresné kontroly.

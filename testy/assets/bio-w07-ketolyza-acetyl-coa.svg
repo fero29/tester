@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 686 203" width="686" height="203" font-family="DejaVu Sans, Arial, Helvetica, sans-serif"><rect width="100%" height="100%" fill="#fff"/>
+<text x="72.3" y="32.0" font-size="18.0" fill="#111" text-anchor="middle">C</text>
+<path d="M62.3,23.56 H36.3 M62.3,28.56 H36.3" stroke="#111" stroke-width="1.5"/>
+<text x="33.3" y="32.0" font-size="18.0" fill="#111" text-anchor="end">O</text>
+<path d="M82.33999999999999,26.06 q1.625,-5 3.25,0 t3.25,0 q1.625,-5 3.25,0 t3.25,0 q1.625,-5 3.25,0 t3.25,0 q1.625,-5 3.25,0 t3.25,0" fill="none" stroke="#111" stroke-width="1.6"/>
+<text x="111.3" y="32.0" font-size="18.0" fill="#111" text-anchor="start">S-CoA</text>
+<path d="M72.32,37.04 V56.30000000000001" stroke="#111" stroke-width="1.5"/>
+<text x="72.3" y="73.4" font-size="18.0" fill="#111" text-anchor="middle">CH₂</text>
+<path d="M72.32,78.44000000000001 V97.70000000000002" stroke="#d0021b" stroke-width="1.5"/>
+<text x="72.3" y="114.8" font-size="18.0" fill="#111" text-anchor="middle">C</text>
+<path d="M82.33999999999999,106.36 H108.33999999999999 M82.33999999999999,111.36 H108.33999999999999" stroke="#111" stroke-width="1.5"/>
+<text x="111.3" y="114.8" font-size="18.0" fill="#111" text-anchor="start">O</text>
+<path d="M72.32,119.84 V139.1" stroke="#111" stroke-width="1.5"/>
+<text x="72.3" y="156.2" font-size="18.0" fill="#111" text-anchor="middle">CH₃</text>
+<text x="72.3" y="185.0" font-size="13.5" fill="#555" text-anchor="middle">acetoacetyl-CoA</text>
+<text x="186.4" y="91.9" font-size="18.0" fill="#111" text-anchor="middle">+</text>
+<text x="242.5" y="91.9" font-size="18.0" fill="#111" text-anchor="middle">HS-CoA</text>
+<path d="M297.4200000000001,86.89999999999999 H481.68000000000006 M472.68000000000006,81.89999999999999 L481.68000000000006,86.89999999999999 L472.68000000000006,91.89999999999999" fill="none" stroke="#111" stroke-width="1.6"/>
+<text x="389.6" y="77.9" font-size="13.5" fill="#111" text-anchor="middle" font-style="italic">acetoacetyl-CoA-tioláza</text>
+<text x="506.9" y="91.9" font-size="18.0" fill="#111" text-anchor="middle">2</text>
+<text x="579.2" y="73.4" font-size="18.0" fill="#111" text-anchor="middle">C</text>
+<path d="M569.1600000000001,64.96 H543.1600000000001 M569.1600000000001,69.96 H543.1600000000001" stroke="#111" stroke-width="1.5"/>
+<text x="540.2" y="73.4" font-size="18.0" fill="#111" text-anchor="end">O</text>
+<path d="M589.2,67.46 q1.625,-5 3.25,0 t3.25,0 q1.625,-5 3.25,0 t3.25,0 q1.625,-5 3.25,0 t3.25,0 q1.625,-5 3.25,0 t3.25,0" fill="none" stroke="#111" stroke-width="1.6"/>
+<text x="618.2" y="73.4" font-size="18.0" fill="#111" text-anchor="start">S-CoA</text>
+<path d="M579.1800000000001,78.44 V97.69999999999999" stroke="#111" stroke-width="1.5"/>
+<text x="579.2" y="114.8" font-size="18.0" fill="#111" text-anchor="middle">CH₃</text>
+<text x="579.2" y="143.6" font-size="13.5" fill="#555" text-anchor="middle">acetyl-CoA</text>
+</svg>

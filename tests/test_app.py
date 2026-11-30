@@ -187,6 +187,10 @@ def test_selfcheck_tests_and_assets(client, tmp_path):
     assert 'max-age=86400' in response.headers['Cache-Control']
     for name in ('missing.jpg', '..%2Fapp.py', 'x.json', '.hidden.jpg'):
         assert client.get(f'/api/assets/{name}').status_code == 404
+    (assets / 'vzorec.svg').write_text('<svg xmlns="http://www.w3.org/2000/svg"/>')
+    drawing = client.get('/api/assets/vzorec.svg')
+    assert drawing.status_code == 200 and drawing.mimetype == 'image/svg+xml'
+    assert "script-src 'none'" in drawing.headers['Content-Security-Policy']
     (assets / 'zadanie.html').write_text('<p>study</p>')
     page = client.get('/api/assets/zadanie.html')
     assert page.data == b'<p>study</p>' and 'max-age=0' in page.headers['Cache-Control']

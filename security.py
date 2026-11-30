@@ -69,6 +69,9 @@ def init_security(app):
         response.headers['X-Frame-Options'] = 'DENY'
         response.headers['Referrer-Policy'] = 'same-origin'
         response.headers['Content-Security-Policy'] = "object-src 'none'; base-uri 'self'; frame-ancestors 'none'"
+        if request.path.endswith('.svg'):
+            # An SVG opened directly in a tab is a document; it must never run scripts.
+            response.headers['Content-Security-Policy'] += "; script-src 'none'"
         if request.path.startswith('/admin') or request.path == '/':
             response.headers['Cache-Control'] = 'no-store'
         return response
