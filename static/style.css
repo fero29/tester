@@ -2710,3 +2710,10 @@ input[type="checkbox"], input[type="radio"] { accent-color: var(--primary); }
 .selfcheck-solution .settings-note { color: #444; }
 .selfcheck-solution img { display: block; width: 100%; height: auto; margin: 8px 0; }
 .selfcheck-note { white-space: pre-line; }
+.selfcheck-image { display: block; width: 100%; padding: 0; margin: 8px 0; border: 0; background: none; cursor: zoom-in; }
+.selfcheck-image img { margin: 0; }
+body.image-viewer-open { overflow: hidden; }
+.image-viewer { position: fixed; inset: 0; z-index: 2000; background: rgba(0, 0, 0, .92); display: flex; align-items: center; justify-content: center; overflow: hidden; touch-action: none; }
+.image-viewer-img { max-width: 100%; max-height: 100%; background: #fff; transform-origin: center; user-select: none; -webkit-user-select: none; cursor: grab; }
+.image-viewer-close { position: absolute; top: 10px; right: 10px; width: 44px; height: 44px; border-radius: 50%; border: none; background: rgba(255, 255, 255, .9); color: #111; font-size: 1.3rem; cursor: pointer; }
+.image-viewer-hint { position: absolute; bottom: 8px; left: 0; right: 0; margin: 0; text-align: center; color: #ddd; font-size: .8rem; pointer-events: none; }

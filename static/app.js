@@ -196,6 +196,12 @@ function setupNavigationProtection() {
 
     // Zachytiť browser back button a presmerovať na domovskú obrazovku
     window.addEventListener('popstate', function(e) {
+        // Späť pri zväčšenom obrázku zatvorí iba prehliadač; vlastné history.back() sa ignoruje.
+        if (imageViewerIgnorePop) {
+            imageViewerIgnorePop = false;
+            return;
+        }
+        if (closeImageViewer(true)) return;
         if (currentTest !== null ||
             currentVocabTest !== null ||
             document.getElementById('testInterface').style.display === 'block' ||

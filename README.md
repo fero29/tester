@@ -240,6 +240,6 @@ Predvoľba Učenie zapína pomoc, automatické vysvetlenia a opakovanie, vypína
 - **Spustenie viacerých testov:** Zaškrtnite checkboxy pri testoch a kliknite "Spustiť vybrané testy"
 - **Štatistiky:** Pri každom teste sa zobrazujú štatistiky (absolvované, posledný výsledok, priemer)
 - **Nahlásiť problém:** Pod otázkou v teste možno nahlásiť zlý kľúč, chybu v texte alebo vo vysvetlení. Hlásenie nevyžaduje prihlásenie; správca ho vidí na stránke **Nahlásené problémy** (`/admin/reports`) spolu so súborom, v ktorom sa otázka nachádza, a označí ho ako vyriešené. Otázky sa automaticky nemenia.
-- **Úlohy na písanie:** Testy typu `selfcheck` zobrazia zadanie (napr. vzorec alebo reakciu), po napísaní na papier ukážku riešenia a vlastné hodnotenie „Vedel(a) som / Nevedel(a) som“.
+- **Úlohy na písanie:** Testy typu `selfcheck` zobrazia zadanie (napr. vzorec alebo reakciu), po napísaní na papier ukážku riešenia (obrázok sa po ťuknutí otvorí cez celú obrazovku s priblížením a posunom) a vlastné hodnotenie „Vedel(a) som / Nevedel(a) som“.
 - **Na čítanie:** Test s poľom `studyMaterial` má v zozname odkaz na statickú stránku (prepis zadania s odpoveďami alebo výťah učiva zo skrípt); samotný test potom slúži na overenie.
 - **Prehľad učiva:** Zobrazí celý otázkový test so správnymi odpoveďami bez ukladania výsledku alebo pokroku

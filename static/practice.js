@@ -536,7 +536,7 @@ function renderSelfCheck() {
     const task = tasks[index];
     const images = (task.solutionImages || []).map(name => {
         const url = `/api/assets/${encodeURIComponent(name)}`;
-        return `<a href="${url}" target="_blank" rel="noopener" title="Otvoriť vo väčšej veľkosti"><img src="${url}" alt="Ukážkové riešenie" loading="lazy"></a>`;
+        return `<button type="button" class="selfcheck-image" data-src="${escapeHtml(url)}" onclick="openImageViewer(this.dataset.src)" title="Zväčšiť"><img src="${escapeHtml(url)}" alt="Ukážkové riešenie" loading="lazy"></button>`;
     }).join('');
     document.getElementById('selfCheckInterface').innerHTML = `
         <h2>${escapeHtml(test.title)}</h2>
@@ -588,4 +588,97 @@ function finishSelfCheck() {
             ${missed.length ? '<button type="button" onclick="startSelfCheck(selfCheck.test, selfCheck.missed, true)">Zopakovať úlohy, ktoré som nevedel(a)</button>' : ''}
             <button type="button" class="btn-secondary" onclick="backToList()">Späť na zoznam</button>
         </div>`;
+}
+
+// Prehliadač obrázka na tej istej karte: priblíženie dvoma prstami, kolieskom alebo dvojklikom,
+// posun ťahaním. Tlačidlo Späť ho zatvorí (vlastný záznam v histórii).
+let imageViewer = null;
+let imageViewerIgnorePop = false;
+
+function openImageViewer(url) {
+    closeImageViewer(true);
+    const overlay = document.createElement('div');
+    overlay.className = 'image-viewer';
+    overlay.setAttribute('role', 'dialog');
+    overlay.setAttribute('aria-modal', 'true');
+    overlay.setAttribute('aria-label', 'Zväčšený obrázok');
+    overlay.innerHTML = `<img class="image-viewer-img" src="${escapeHtml(url)}" alt="Ukážkové riešenie" draggable="false">
+        <button type="button" class="image-viewer-close" aria-label="Zavrieť">✕</button>
+        <p class="image-viewer-hint">Priblíž dvoma prstami, kolieskom alebo dvojklikom · posúvaj ťahaním</p>`;
+    document.body.appendChild(overlay);
+    document.body.classList.add('image-viewer-open');
+    const img = overlay.querySelector('img');
+    const v = {overlay, img, scale: 1, x: 0, y: 0, pointers: new Map(), pinch: null, lastTap: 0, moved: false,
+               onKey: e => { if (e.key === 'Escape') closeImageViewer(); }};
+    imageViewer = v;
+    const apply = () => { img.style.transform = `translate(${v.x}px, ${v.y}px) scale(${v.scale})`; };
+    const center = (cx, cy) => { const r = overlay.getBoundingClientRect(); return [cx - r.left - r.width / 2, cy - r.top - r.height / 2]; };
+    const zoomAt = (scale, cx, cy) => {
+        const next = Math.min(8, Math.max(1, scale));
+        const [px, py] = center(cx, cy);
+        v.x = px - (px - v.x) * next / v.scale;
+        v.y = py - (py - v.y) * next / v.scale;
+        v.scale = next;
+        if (next === 1) { v.x = 0; v.y = 0; }
+        apply();
+    };
+    overlay.querySelector('.image-viewer-close').addEventListener('click', () => closeImageViewer());
+    overlay.addEventListener('wheel', e => { e.preventDefault(); zoomAt(v.scale * Math.exp(-e.deltaY / 300), e.clientX, e.clientY); }, {passive: false});
+    overlay.addEventListener('dblclick', e => zoomAt(v.scale > 1 ? 1 : 2.5, e.clientX, e.clientY));
+    overlay.addEventListener('pointerdown', e => {
+        if (e.target.closest('.image-viewer-close')) return;
+        overlay.setPointerCapture(e.pointerId);
+        v.pointers.set(e.pointerId, {x: e.clientX, y: e.clientY});
+        v.moved = false;
+        if (v.pointers.size === 2) {
+            const [a, b] = [...v.pointers.values()];
+            v.pinch = {dist: Math.hypot(a.x - b.x, a.y - b.y), scale: v.scale, mx: (a.x + b.x) / 2, my: (a.y + b.y) / 2};
+        }
+    });
+    overlay.addEventListener('pointermove', e => {
+        const prev = v.pointers.get(e.pointerId);
+        if (!prev) return;
+        v.pointers.set(e.pointerId, {x: e.clientX, y: e.clientY});
+        if (Math.abs(e.clientX - prev.x) + Math.abs(e.clientY - prev.y) > 2) v.moved = true;
+        if (v.pointers.size === 2 && v.pinch) {
+            const [a, b] = [...v.pointers.values()];
+            const mx = (a.x + b.x) / 2, my = (a.y + b.y) / 2;
+            v.x += mx - v.pinch.mx;
+            v.y += my - v.pinch.my;
+            v.pinch.mx = mx;
+            v.pinch.my = my;
+            zoomAt(v.pinch.scale * Math.hypot(a.x - b.x, a.y - b.y) / v.pinch.dist, mx, my);
+        } else if (v.pointers.size === 1 && v.scale > 1) {
+            v.x += e.clientX - prev.x;
+            v.y += e.clientY - prev.y;
+            apply();
+        }
+    });
+    const release = e => {
+        if (!v.pointers.delete(e.pointerId)) return;
+        if (v.pointers.size < 2) v.pinch = null;
+        if (e.type === 'pointerup' && e.pointerType === 'touch' && !v.moved && v.pointers.size === 0) {
+            const now = Date.now();
+            if (now - v.lastTap < 300) { zoomAt(v.scale > 1 ? 1 : 2.5, e.clientX, e.clientY); v.lastTap = 0; } else v.lastTap = now;
+        }
+    };
+    overlay.addEventListener('pointerup', release);
+    overlay.addEventListener('pointercancel', release);
+    document.addEventListener('keydown', v.onKey);
+    history.pushState({imageViewer: true}, '', window.location.href);
+    overlay.querySelector('.image-viewer-close').focus();
+}
+
+// fromHistory: zatvorené tlačidlom Späť (záznam už odišiel) alebo pri otvorení ďalšieho obrázka.
+function closeImageViewer(fromHistory = false) {
+    if (!imageViewer) return false;
+    document.removeEventListener('keydown', imageViewer.onKey);
+    imageViewer.overlay.remove();
+    imageViewer = null;
+    document.body.classList.remove('image-viewer-open');
+    if (!fromHistory) {
+        imageViewerIgnorePop = true;
+        history.back();
+    }
+    return true;
 }

@@ -297,6 +297,12 @@ const fixture = {
         await check('Self-check hides solution until reveal', "document.getElementById('selfCheckInterface').style.display === 'block' && !document.querySelector('.selfcheck-solution') && document.querySelector('.selfcheck-task').textContent.includes('ATP')");
         await evaluate('revealSelfCheck()');
         await check('Self-check shows solution image and note', "document.querySelector('.selfcheck-solution img').getAttribute('src') === '/api/assets/neexistuje.jpg' && document.querySelector('.selfcheck-solution').textContent.includes('Úloha 25.')");
+        await evaluate("document.querySelector('.selfcheck-image').click()");
+        await check('Image viewer opens on the same page', "document.querySelector('.image-viewer img') !== null && document.body.classList.contains('image-viewer-open')");
+        await evaluate("document.querySelector('.image-viewer').dispatchEvent(new WheelEvent('wheel', {deltaY: -300, clientX: 200, clientY: 300, bubbles: true, cancelable: true}))");
+        await check('Image viewer zooms with the wheel', "imageViewer.scale > 1 && document.querySelector('.image-viewer img').style.transform.includes('scale')");
+        await evaluate("document.dispatchEvent(new KeyboardEvent('keydown', {key: 'Escape'}))");
+        await check('Image viewer closes and the task stays', "document.querySelector('.image-viewer') === null && document.getElementById('selfCheckInterface').style.display === 'block'");
         await evaluate('answerSelfCheck(true); revealSelfCheck()');
         await check('Self-check without image says so', "document.querySelector('.selfcheck-solution').textContent.includes('chýba')");
         await evaluate('answerSelfCheck(false)');
