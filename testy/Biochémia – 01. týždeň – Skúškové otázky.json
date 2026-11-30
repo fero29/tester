@@ -6,43 +6,2616 @@
     "sortOrder": 1.1,
     "sectionLabel": "Týždeň",
     "section": "01. týždeň",
-    "description": "Otázky z fotiek skúškových testov (T-8, SK-T10) a z rekonštrukcie testu č. 11. Kľúč je overený v skriptách; značky študenta na hárku nie sú kľúč.",
+    "description": "Otázky so 8 možnosťami (a–h) zo zbierky testových otázok k skúške; viac možností môže byť správnych. Kľúč je overený v skriptách, pri každej možnosti je vysvetlenie so stranou v učebnici.",
     "questions": [
       {
-        "id": "bioS-010-002",
-        "question": "Pre tvorbu ATP platí:",
+        "id": "bio8c-167",
+        "question": "Bunky získavajú energiu pre svoje funkcie:",
         "answers": [
-          "je potrebná tvorba gradientu protónov pre jeho vznik substrátovou fosforyláciou",
-          "oxidácia jedného acetyl-CoA umožní tvorbu 10 ATP v mitochondriách",
-          "substrátovou fosforyláciou vzniká v Krebsovom cykle 1 GTP",
-          "vo svale môže vznikať aj z kreatínfosfátu"
+          "anaeróbnou oxidáciou cukrov, tukov, bielkovín",
+          "anaeróbnou redukciou glukózy na laktát",
+          "hlavne oxidáciou cukrov a tukov",
+          "prostredníctvom oxidačno-redukčných procesov",
+          "v procesoch zhrnutých pod pojmom intermediárny metabolizmus",
+          "v reakciách prebiehajúcich za účasti enzýmov, ale aj bez enzýmov",
+          "v reakciách, z ktorých sa za účasti enzýmov môže tvoriť energia aj v sére",
+          "oxidáciou organických a anorganických zlúčenín"
         ],
         "correct": [
-          1,
           2,
-          3
+          3,
+          4
         ],
         "learning": {
           "status": "reviewed",
           "explanation": {
-            "summary": "ATP vzniká oxidačnou fosforyláciou (potrebný protónový gradient) a substrátovou fosforyláciou (v Krebsovom cykle 1 GTP); oxidáciou acetyl-CoA vzniká 10 ATP, vo svale sa ATP rýchlo obnovuje z kreatínfosfátu (Turecký I, s. 45, 144).",
+            "summary": "Ľudské bunky sú chemoorganotrofné: energiu získavajú enzýmovo katalyzovanou postupnou oxidáciou organických živín, hlavne cukrov a tukov, v rámci intermediárneho metabolizmu (Turecký I, s. 41–42, 203). Poznámka: Možnosť e („intermediárny metabolizmus“) učebnica explicitne nedefinuje; hodnotené zhodne s autormi.",
             "byAnswer": [
-              "Nie – protónový gradient je potrebný pre oxidačnú, nie substrátovú fosforyláciu.",
-              "Áno – podľa súčasnej bilancie (NADH 2,5; FADH₂ 1,5) dáva acetyl-CoA 10 ATP (staršie údaje 12).",
-              "Áno – sukcinyl-CoA-syntetáza tvorí substrátovou fosforyláciou 1 GTP.",
-              "Áno – kreatínkináza prenáša fosfát z kreatínfosfátu na ADP."
+              "Nie – tuky sa oxidujú iba aeróbne; anaeróbne sa energia získava len z glukózy.",
+              "Nie – v anaeróbnej glykolýze sa glukóza oxiduje (redukuje sa až pyruvát na laktát).",
+              "Áno – hlavným zdrojom energie je oxidácia cukrov a tukov.",
+              "Áno – energia sa uvoľňuje v oxidačno-redukčných reakciách.",
+              "Áno – tieto procesy sú súčasťou intermediárneho metabolizmu.",
+              "Nie – oxidácie v bunkách pri normotermii umožňujú enzýmy; bez enzýmov neprebiehajú dostatočne rýchlo.",
+              "Nie – energia sa tvorí v bunkách, nie v sére.",
+              "Nie – človek je organotrof; energiu získava z organických látok."
             ],
             "sources": []
           }
         },
         "source": {
-          "file": "test skuskovy.pdf",
-          "page": 10,
-          "questionNumber": 2,
-          "examLabel": "T-8, otázka 2",
+          "file": "cvicne otazky.pdf",
+          "questionNumber": 167,
+          "answerLabels": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
           "textbookRefs": [
+            "Turecký I, s. 41–42 (3.1)",
+            "Turecký I, s. 203",
+            "Turecký I, s. 206"
+          ],
+          "keyConfidence": "medium",
+          "reviewNote": "Možnosť e („intermediárny metabolizmus“) učebnica explicitne nedefinuje; hodnotené zhodne s autormi."
+        },
+        "curriculum": {
+          "week": 1
+        }
+      },
+      {
+        "id": "bio8c-169",
+        "question": "Úplná oxidácia živín:",
+        "answers": [
+          "má rovnaké koncové produkty v podmienkach „ in vivo“ aj „in vitro“",
+          "môže prebiehať, podľa typu buniek v organizme aeróbne alebo anaeróbne",
+          "v bunkách prebieha postupne za tvorby medziproduktov",
+          "je doprevádzaná v bunkách tvorbou redukovaných koenzýmov a tepla",
+          "je v organizme viazaná na využitie slnečnej energie",
+          "je v bunkách podmienená prítomnosťou biokatalyzátorov",
+          "glukózy a VKK poskytuje oxidáciou 1g rovnaké množstvo energie",
+          "napr. aminokyselín z bielkovín má ako koncové produkty CO2 a H2O"
+        ],
+        "correct": [
+          0,
+          2,
+          3,
+          5
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Úplná oxidácia živín je aeróbna, v bunkách prebieha postupne cez medziprodukty, katalyzujú ju enzýmy a vznikajú redukované koenzýmy a teplo; konečné produkty sú rovnaké ako pri spaľovaní (CO₂, H₂O), aminokyseliny navyše dávajú NH₃ (Turecký I, s. 41–42). Poznámka: Možnosť a platí pre sacharidy a tuky; pri aminokyselinách sa dusík in vivo vylučuje ako močovina – formulácia je zjednodušená, hodnotené zhodne s autormi.",
+            "byAnswer": [
+              "Áno – konečné produkty (CO₂, H₂O) sú rovnaké ako pri spaľovaní mimo organizmu.",
+              "Nie – úplná oxidácia vyžaduje kyslík, anaeróbne prebieha len glykolýza.",
+              "Áno – oxidácia prebieha postupne cez veľký počet medziproduktov.",
+              "Áno – vznikajú redukované koenzýmy a časť energie sa uvoľní ako teplo.",
+              "Nie – človek je chemotrof, slnečnú energiu nevyužíva.",
+              "Áno – oxidácie v bunkách umožňujú enzýmy (biokatalyzátory).",
+              "Nie – 1 g VKK poskytne asi 2,5-krát viac energie ako 1 g glukózy.",
+              "Nie – pri oxidácii aminokyselín vzniká okrem CO₂ a H₂O aj NH₃."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "cvicne otazky.pdf",
+          "questionNumber": 169,
+          "answerLabels": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "textbookRefs": [
+            "Turecký I, s. 41–42 (3.1)"
+          ],
+          "keyConfidence": "medium",
+          "reviewNote": "Možnosť a platí pre sacharidy a tuky; pri aminokyselinách sa dusík in vivo vylučuje ako močovina – formulácia je zjednodušená, hodnotené zhodne s autormi."
+        },
+        "curriculum": {
+          "week": 1
+        }
+      },
+      {
+        "id": "bio8c-170",
+        "question": "O chemickej energii platí:",
+        "answers": [
+          "je to všetka energia, ktorá sa uvoľní oxidáciou substrátov",
+          "je to energia transformovaná do makroergických zlúčenín",
+          "táto energia sa získava napríklad v cykle priamej oxidácie glukózy",
+          "je obsiahnutá napr. v ATP",
+          "časť z nej sa uvoľňuje v podobe tepla",
+          "sa získava prostredníctvom redukovaných koenzýmov v oxidačnej fosforylácii",
+          "sa môže získať aj za anaeróbnych podmienok",
+          "sa môže získať v reakcii tvorby laktátu, katalyzovanej laktátdehydrogenázou"
+        ],
+        "correct": [
+          1,
+          3,
+          4,
+          5,
+          6
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Chemická energia je tá časť energie z oxidácie substrátov, ktorú bunka zachytí v makroergických zlúčeninách (ATP) – oxidačnou fosforyláciou aj substrátovou fosforyláciou za anaeróbnych podmienok; zvyšok sa uvoľní ako teplo (Turecký I, s. 42, 54, 64–65). Poznámka: Možnosť e je formulačne nejasná (teplo vzniká pri uvoľnení energie, nie „z“ chemickej energie); prijatá zhodne s autormi.",
+            "byAnswer": [
+              "Nie – do chemickej formy sa zachytí len časť uvoľnenej energie.",
+              "Áno – je to energia uložená v makroergických zlúčeninách.",
+              "Nie – v pentózovom cykle vzniká NADPH, nie ATP.",
+              "Áno – typickým nosičom chemickej energie je ATP.",
+              "Áno – energia sa pri premenách nevyužije úplne, časť sa uvoľní ako teplo.",
+              "Áno – ATP vzniká oxidačnou fosforyláciou z energie redukovaných koenzýmov.",
+              "Áno – substrátová fosforylácia v glykolýze prebieha aj anaeróbne.",
+              "Nie – v reakcii laktátdehydrogenázy ATP nevzniká."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "cvicne otazky.pdf",
+          "questionNumber": 170,
+          "answerLabels": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "textbookRefs": [
+            "Turecký I, s. 42 (3.1)",
+            "Turecký I, s. 54 (3.8)",
+            "Turecký I, s. 64–65 (3.12)"
+          ],
+          "keyConfidence": "medium",
+          "reviewNote": "Možnosť e je formulačne nejasná (teplo vzniká pri uvoľnení energie, nie „z“ chemickej energie); prijatá zhodne s autormi."
+        },
+        "curriculum": {
+          "week": 1
+        }
+      },
+      {
+        "id": "bio8c-171",
+        "question": "Látka sa oxiduje:",
+        "answers": [
+          "ak prijíma elektróny",
+          "ak odovzdáva elektróny",
+          "reakciou s NADH2",
+          "reakciou napr. s NADP",
+          "prijatím vodíka",
+          "prijatím protónu",
+          "zlučovaním s kyslíkom",
+          "dehydrogenáciou"
+        ],
+        "correct": [
+          1,
+          3,
+          6,
+          7
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Oxidácia je odovzdanie elektrónov; v živých systémoch najčastejšie ako dehydrogenácia (odovzdanie 2 H akceptoru, napr. NAD(P)⁺), menej zlučovaním s kyslíkom (Turecký I, s. 42–43).",
+            "byAnswer": [
+              "Nie – prijatie elektrónov je redukcia.",
+              "Áno – oxidovaná látka je donorom elektrónov.",
+              "Nie – NADH je redukčné činidlo; látka reagujúca s ním sa redukuje.",
+              "Áno – NADP⁺ prijíma vodíky, substrát sa pritom oxiduje (dehydrogenuje).",
+              "Nie – prijatie vodíka je redukcia.",
+              "Nie – prijatie protónu nie je oxidácia.",
+              "Áno – zlučovanie s kyslíkom je tretia forma oxidácie.",
+              "Áno – dehydrogenácia je najčastejšia forma biologickej oxidácie."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "cvicne otazky.pdf",
+          "questionNumber": 171,
+          "answerLabels": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "textbookRefs": [
+            "Turecký I, s. 42–43 (3.2)"
+          ],
+          "keyConfidence": "high"
+        },
+        "curriculum": {
+          "week": 1
+        }
+      },
+      {
+        "id": "bio8c-172",
+        "question": "Látka sa redukuje:",
+        "answers": [
+          "ak prijíma elektróny",
+          "ak odovzdáva elektróny",
+          "reakciou s NADH2",
+          "reakciou napr. s NADP",
+          "prijatím vodíka",
+          "prijatím protónu",
+          "zlučovaním s kyslíkom",
+          "dehydrogenáciou"
+        ],
+        "correct": [
+          0,
+          2,
+          4
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Redukcia je prijatie elektrónov, napr. prijatím vodíkov z NADH; odovzdanie elektrónov, dehydrogenácia a zlučovanie s kyslíkom sú oxidácie (Turecký I, s. 42–43).",
+            "byAnswer": [
+              "Áno – akceptor elektrónov sa redukuje.",
+              "Nie – odovzdanie elektrónov je oxidácia.",
+              "Áno – NADH(+H⁺) odovzdáva vodíky, substrát sa redukuje.",
+              "Nie – NADP⁺ je oxidovaná forma, substrát by sa oxidoval.",
+              "Áno – prijatie vodíkov (2e⁻ + 2H⁺) je redukcia.",
+              "Nie – samotné prijatie protónu nie je redukcia.",
+              "Nie – zlučovanie s kyslíkom je oxidácia.",
+              "Nie – dehydrogenácia je oxidácia."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "cvicne otazky.pdf",
+          "questionNumber": 172,
+          "answerLabels": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "textbookRefs": [
+            "Turecký I, s. 42–43 (3.2)"
+          ],
+          "keyConfidence": "high"
+        },
+        "curriculum": {
+          "week": 1
+        }
+      },
+      {
+        "id": "bio8c-173",
+        "question": "O dehydrogenácii platí:",
+        "answers": [
+          "patrí sem premena napr. alkoholu na aldehyd",
+          "vznikajú pri nej redukované koenzýmy",
+          "je to spôsob redukcie substrátov",
+          "dochádza pri nej k uvoľneniu vody",
+          "je to častý spôsob oxidačno-redukčných reakcií",
+          "je to spôsob oxidácie látok napr. v citrátovom cykle",
+          "je to spôsob oxidácie substrátov napr. pri syntéze VKK",
+          "enzýmy, ktoré ju katalyzujú majú koenzýmy odvodené od vitamínu B6"
+        ],
+        "correct": [
+          0,
+          1,
+          4,
+          5
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Dehydrogenácia je odovzdanie dvoch vodíkov zo substrátu na koenzým (NAD⁺, FAD), napr. etanol → etanal; je najčastejším spôsobom biologickej oxidácie (napr. v citrátovom cykle) (Turecký I, s. 42–43, 49, 71).",
+            "byAnswer": [
+              "Áno – oxidácia etanolu na etanal je príklad dehydrogenácie.",
+              "Áno – vodíky sa prenášajú na koenzým, ktorý sa redukuje (NADH, FADH₂).",
+              "Nie – dehydrogenácia je oxidácia substrátu.",
+              "Nie – uvoľnenie vody je dehydratácia, nie dehydrogenácia.",
+              "Áno – je najčastejšou formou oxidácie v živých systémoch.",
+              "Áno – izocitrát-, 2-oxoglutarát-, sukcinát- a malátdehydrogenáza oxidujú substráty cyklu.",
+              "Nie – syntéza VKK je redukčná, spotrebúva NADPH.",
+              "Nie – koenzýmy dehydrogenáz sú odvodené od niacínu (NAD⁺) a riboflavínu (FAD), nie od B6."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "cvicne otazky.pdf",
+          "questionNumber": 173,
+          "answerLabels": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "textbookRefs": [
+            "Turecký I, s. 42–43 (3.2)",
+            "Turecký I, s. 49 (3.6.2)",
+            "Turecký I, s. 71"
+          ],
+          "keyConfidence": "high"
+        },
+        "curriculum": {
+          "week": 1
+        }
+      },
+      {
+        "id": "bio8c-174",
+        "question": "Množstvo energie uvoľnenej v reakcii:",
+        "answers": [
+          "sa dá vypočítať aj pomocou Nernstovej-Patersovej rovnice",
+          "pre príslušnú reakciu je dané plynovou konštantou",
+          "závisí od počtu prenesených elektrónov",
+          "je vysoké, pokiaľ sa jedná o hydrolýzu bežnej zlúčeniny",
+          "sa môže využiť na tvorbu ATP substrátovou fosforyláciou",
+          "je úmerné pomeru koncentrácie oxidovanej a redukovanej zložky",
+          "závisí od absolútnej teploty",
+          "oxidácie glukózy je v každej bunke rovnaké"
+        ],
+        "correct": [
+          0,
+          2,
+          4,
+          5
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Zmena voľnej energie redoxnej reakcie ΔG = −n·F·ΔE závisí od počtu prenesených elektrónov a rozdielu redox potenciálov, ktoré sa počítajú Nernstovou-Petersovou rovnicou z pomeru oxidovanej a redukovanej zložky (Turecký I, s. 43–44); hydrolýza bežných väzieb uvoľní len 10–15 kJ/mol (s. 45). ⚠ Na overenie u vyučujúceho: Otázka je formulačne nejasná. g: Nernstova-Petersova rovnica obsahuje absolútnu teplotu, takže formálne by g mohla platiť; f: závislosť od pomeru je logaritmická, nie priama úmernosť. Učebnica to nerozhoduje; ponechaný kľúč autorov, overiť u vyučujúceho.",
+            "byAnswer": [
+              "Áno – redox potenciály pre výpočet ΔG sa počítajú Nernstovou-Petersovou rovnicou.",
+              "Nie – plynová konštanta je univerzálna konštanta, energiu reakcie neurčuje.",
+              "Áno – ΔG = −n·F·ΔE, závisí od počtu elektrónov n.",
+              "Nie – hydrolýzou bežných väzieb sa uvoľní len 10–15 kJ/mol.",
+              "Áno – energia makroergickej väzby (1,3-BPG, PEP) sa využíva na substrátovú fosforyláciu.",
+              "Áno – redox potenciál a tým aj uvoľnená energia závisia od pomeru oxidovanej a redukovanej zložky.",
+              "Nie – podľa kľúča autorov neplatí; teplota organizmu je prakticky konštantná (pozri poznámku).",
+              "Nie – v erytrocytoch sa glukóza oxiduje iba na laktát, takže uvoľnená energia nie je v každej bunke rovnaká."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "cvicne otazky.pdf",
+          "questionNumber": 174,
+          "answerLabels": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "textbookRefs": [
+            "Turecký I, s. 43–44 (3.3, 3.4)",
+            "Turecký I, s. 45 (3.5)"
+          ],
+          "keyConfidence": "low",
+          "reviewNote": "Otázka je formulačne nejasná. g: Nernstova-Petersova rovnica obsahuje absolútnu teplotu, takže formálne by g mohla platiť; f: závislosť od pomeru je logaritmická, nie priama úmernosť. Učebnica to nerozhoduje; ponechaný kľúč autorov, overiť u vyučujúceho."
+        },
+        "curriculum": {
+          "week": 1
+        }
+      },
+      {
+        "id": "bio8c-175",
+        "question": "Energia sa uvoľňuje:",
+        "answers": [
+          "pri prenose elektrónov z látky s nižším redoxpotenciálom na látku s vyšším redoxpotenciálom",
+          "pri prenose elektrónov z látky s vyšším redoxpotenciálom na látku s nižším redoxpotenciálom",
+          "v reakcii katalyzovanej malátdehydrogenázou a vzniká priamo ATP",
+          "v reakcii katalyzovanej malátdehydrogenázou a súčasne vzniká NADH",
+          "oxidáciou redukovaných koenzýmov (NADH, NADPH, FADH2) v terminálnej oxidácii",
+          "oxidáciou redukovaných koenzýmov v terminálnej oxidácii a vytvára gradient vodíkov",
+          "aj oxidáciou redukovaných koenzýmov v terminálnej oxidácii",
+          "aj oxidáciou redukovaných koenzýmov priamo v reakcii katalyzovanej laktátdehydrogenázou, za súčasného vzniku ATP"
+        ],
+        "correct": [
+          0,
+          3,
+          6
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Energia sa uvoľňuje pri prenose elektrónov zo systému s nižším na systém s vyšším redox potenciálom, napr. pri oxidácii NADH a FADH₂ v terminálnej oxidácii, kde sa vytvára gradient protónov (Turecký I, s. 44, 57). ⚠ Na overenie u vyučujúceho: d: reakcia malátdehydrogenázy je za štandardných podmienok endergonická (všeobecná znalosť), učebnica to nerieši; f: „gradient vodíkov“ odmietnutý len pre terminológiu (protóny vs. atómy vodíka). Ponechaný kľúč autorov, overiť.",
+            "byAnswer": [
+              "Áno – smer prenosu elektrónov s uvoľnením energie je od nižšieho k vyššiemu redox potenciálu.",
+              "Nie – opačný smer energiu vyžaduje.",
+              "Nie – v reakcii malátdehydrogenázy ATP priamo nevzniká.",
+              "Áno – energia oxidácie malátu sa zachytí v redukovanom NADH (zhodne s autormi, pozri poznámku).",
+              "Nie – NADPH sa v terminálnej oxidácii neoxiduje.",
+              "Nie – vytvára sa gradient protónov, nie „vodíkov“ (autori túto formuláciu hodnotia ako nesprávnu).",
+              "Áno – oxidácia NADH a FADH₂ v dýchacom reťazci uvoľňuje energiu.",
+              "Nie – v reakcii laktátdehydrogenázy ATP nevzniká."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "cvicne otazky.pdf",
+          "questionNumber": 175,
+          "answerLabels": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "textbookRefs": [
+            "Turecký I, s. 44 (3.4)",
+            "Turecký I, s. 57 (3.9.2)",
+            "Turecký I, s. 71"
+          ],
+          "keyConfidence": "low",
+          "reviewNote": "d: reakcia malátdehydrogenázy je za štandardných podmienok endergonická (všeobecná znalosť), učebnica to nerieši; f: „gradient vodíkov“ odmietnutý len pre terminológiu (protóny vs. atómy vodíka). Ponechaný kľúč autorov, overiť."
+        },
+        "curriculum": {
+          "week": 1
+        }
+      },
+      {
+        "id": "bio8c-176",
+        "question": "O makroergických zlúčeninách môžeme povedať:",
+        "answers": [
+          "vznikajú v organizme len za aeróbnych podmienok",
+          "hlavné množstvo ATP vzniká v organizme v mitochondriách",
+          "všetky majú obsah energie, pod 15 kJ·mol⁻¹ takejto zlúčeniny",
+          "obsahujú bunkami využiteľnú chemickú formu energie",
+          "patrí medzi ne fosfodiesterová väzba",
+          "patrí medzi ne difosfátová väzba",
+          "acylfosfátová väzba vzniká v priebehu glykolýzy",
+          "acylfosfátová väzba vzniká v priebehu citrátového cyklu"
+        ],
+        "correct": [
+          1,
+          3,
+          5,
+          6
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Makroergické zlúčeniny vznikajú aeróbne aj anaeróbne, ATP hlavne oxidačnou fosforyláciou v mitochondriách; hydrolýzou uvoľnia 30–60 kJ/mol; typy väzieb sú difosfátová, acylfosfátová (napr. 1,3-bisfosfoglycerát v glykolýze), enolfosfátová, guanidínfosfátová a tioesterová (Turecký I, s. 45–47).",
+            "byAnswer": [
+              "Nie – vznikajú aj anaeróbne (substrátová fosforylácia v glykolýze).",
+              "Áno – ATP vzniká predovšetkým oxidačnou fosforyláciou v mitochondriách.",
+              "Nie – makroergické väzby uvoľnia 30–60 kJ/mol, bežné väzby 10–15 kJ/mol.",
+              "Áno – obsahujú chemickú formu energie využiteľnú bunkami.",
+              "Nie – fosfodiesterová väzba nie je makroergická.",
+              "Áno – difosfátová (fosfoanhydridová) väzba je makroergická.",
+              "Áno – 1,3-bisfosfoglycerát s acylfosfátovou väzbou vzniká v glykolýze.",
+              "Nie – v citrátovom cykle vzniká tioesterová väzba (sukcinyl-CoA), nie acylfosfátová."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "cvicne otazky.pdf",
+          "questionNumber": 176,
+          "answerLabels": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "textbookRefs": [
+            "Turecký I, s. 45–47 (3.5, 3.5.1)"
+          ],
+          "keyConfidence": "high"
+        },
+        "curriculum": {
+          "week": 1
+        }
+      },
+      {
+        "id": "bio8c-177",
+        "question": "O makroergických zlúčeninách platí:",
+        "answers": [
+          "vznikajú v organizme za aerobných aj anaeróbnych podmienok",
+          "ATP vzniká v oxidačnej fosforylácii lokalizovanej len v mitochondriách pečene",
+          "všetky majú vysoký obsah energie, viazaný na energetický stav celej zlúčeniny",
+          "obsahujú bunkami využiteľnú tepelnú formu energie",
+          "patrí medzi ne fosfoesterová väzba",
+          "patrí medzi ne tioesterová väzba",
+          "acylfosfátová väzba sa využíva na substrátovú fosforyláciu v glykolýze",
+          "acylfosfátová väzba vzniká pri aktivácii aminokyselín v proteosyntéze"
+        ],
+        "correct": [
+          0,
+          2,
+          5,
+          6,
+          7
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Makroergické zlúčeniny vznikajú aeróbne aj anaeróbne; ich energia nie je uložená v samotnej väzbe, ale súvisí s energetickým stavom celej molekuly. Medzi typy patrí tioesterová väzba; acylfosfátová väzba slúži na substrátovú fosforyláciu v glykolýze a vzniká pri aktivácii aminokyselín (aminoacyladenylát) (Turecký I, s. 45–47).",
+            "byAnswer": [
+              "Áno – vznikajú za aeróbnych aj anaeróbnych podmienok.",
+              "Nie – oxidačná fosforylácia prebieha v mitochondriách všetkých buniek, ktoré ich majú.",
+              "Áno – uvoľnená energia zodpovedá energetickému stavu celej molekuly, nie samotnej väzbe.",
+              "Nie – obsahujú chemickú, nie tepelnú formu energie.",
+              "Nie – fosfoesterová väzba nie je makroergická.",
+              "Áno – tioesterová väzba (acyl-CoA) je makroergická.",
+              "Áno – 1,3-bisfosfoglycerát odovzdáva fosfát na ADP (substrátová fosforylácia).",
+              "Áno – pri aktivácii aminokyselín vzniká aminoacyladenylát s acylfosfátovou väzbou."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "cvicne otazky.pdf",
+          "questionNumber": 177,
+          "answerLabels": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "textbookRefs": [
+            "Turecký I, s. 45–47 (3.5, 3.5.1)"
+          ],
+          "keyConfidence": "high"
+        },
+        "curriculum": {
+          "week": 1
+        }
+      },
+      {
+        "id": "bio8c-178",
+        "question": "V bunkách sa makroergické zlúčeniny:",
+        "answers": [
+          "využívajú na oxidáciu substrátov",
+          "tvoria využívaním gradientu protónov na vnútornej mitochondriovej membráne",
+          "tvoria využívaním gradientu elektrónov na vnútornej mitochondriovej membráne",
+          "tvoria využívaním gradientu vodíkov na vnútornej mitochondriovej membráne",
+          "využívajú pre priebeh katabolických procesov",
+          "využívajú pre priebeh anabolických procesov",
+          "tvoria aj v priebehu oxidačnej dekarboxylácie pyruvátu",
+          "využívajú pre aktiváciu glukózy"
+        ],
+        "correct": [
+          1,
+          4,
+          5,
+          6,
+          7
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Makroergické zlúčeniny vznikajú využitím gradientu protónov na vnútornej mitochondriovej membráne (oxidačná fosforylácia) a pri oxidácii substrátov (napr. acetyl-CoA pri oxidačnej dekarboxylácii pyruvátu); ATP sa spotrebúva v anabolických dejoch aj na aktiváciu substrátov katabolizmu (glukóza, VKK) (Turecký I, s. 45–47, 55, 78, 144). Poznámka: Autori označili e ako nesprávnu, hoci sami uznávajú h (aktivácia glukózy je krokom katabolizmu – glykolýzy); podľa učebnice ponechané e ako správne. Kľúč autorov zbierky „Cvičné otázky“ sa líši pri možnosti e.",
+            "byAnswer": [
+              "Nie – na oxidáciu substrátov sa makroergické zlúčeniny nevyužívajú, oxidáciou naopak vznikajú.",
+              "Áno – gradient protónov poháňa syntézu ATP v Greenovom komplexe V.",
+              "Nie – gradient sa tvorí z protónov, nie z elektrónov.",
+              "Nie – gradient tvoria protóny (H⁺), nie atómy vodíka (zhodne s autormi).",
+              "Áno – katabolické dráhy ATP spotrebúvajú na aktiváciu substrátov (fosforylácia glukózy, aktivácia VKK).",
+              "Áno – anabolické procesy sú hlavným spotrebiteľom ATP.",
+              "Áno – vzniká acetyl-CoA s makroergickou tioesterovou väzbou.",
+              "Áno – glukóza sa aktivuje fosforyláciou pomocou ATP."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "cvicne otazky.pdf",
+          "questionNumber": 178,
+          "answerLabels": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "textbookRefs": [
+            "Turecký I, s. 45–47 (3.5)",
+            "Turecký I, s. 55 (3.9)",
+            "Turecký I, s. 78 (5.2.1)",
+            "Turecký I, s. 144"
+          ],
+          "keyConfidence": "medium",
+          "reviewNote": "Autori označili e ako nesprávnu, hoci sami uznávajú h (aktivácia glukózy je krokom katabolizmu – glykolýzy); podľa učebnice ponechané e ako správne.",
+          "crossCheck": "Kľúč autorov zbierky „Cvičné otázky“ sa líši pri možnosti e."
+        },
+        "curriculum": {
+          "week": 1
+        }
+      },
+      {
+        "id": "bio8c-179",
+        "question": "Makroergické zlúčeniny v bunkách:",
+        "answers": [
+          "vznikajú v mitochondriách aj v cytozole bunky",
+          "vznikajú len v mitochondriách",
+          "využívajú sa na syntetické procesy, napr. ATP a GTP na syntézu glykogénu",
+          "využívajú sa na syntetické procesy, napr. ATP a GTP pri glukoneogenéze",
+          "majú aj regulačnú funkciu, napr. ATP reguluje glykolýzu",
+          "vznikajú v pentózovom cykle, napr. ribóza-5-fosfát",
+          "vznikajú aj pri premene substrátov, napr. v glykolýze vzniká 1,3-bisfosfoglycerát",
+          "obsahujú aj dve na energiu bohaté väzby, napr. v 1,3-bisfosfoglyceráte"
+        ],
+        "correct": [
+          0,
+          3,
+          4,
+          6
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Makroergické zlúčeniny vznikajú v mitochondriách aj v cytosole (1,3-bisfosfoglycerát v glykolýze); využívajú sa na syntézy (napr. ATP a GTP v glukoneogenéze, ATP a UTP pri syntéze glykogénu) a ATP alostericky reguluje glykolýzu (Turecký I, s. 45–47, 100–101, 110).",
+            "byAnswer": [
+              "Áno – vznikajú v mitochondriách (oxidačná fosforylácia) aj v cytosole (glykolýza).",
+              "Nie – vznikajú aj v cytosole.",
+              "Nie – syntéza glykogénu využíva ATP a UTP, nie GTP.",
+              "Áno – pyruvátkarboxyláza spotrebúva ATP a PEP-karboxykináza GTP.",
+              "Áno – ATP alostericky inhibuje fosfofruktokinázu.",
+              "Nie – ribóza-5-fosfát nemá makroergickú väzbu.",
+              "Áno – 1,3-bisfosfoglycerát s acylfosfátovou väzbou vzniká v glykolýze.",
+              "Nie – 1,3-bisfosfoglycerát má len jednu makroergickú (acylfosfátovú) väzbu, fosfát na C3 je esterový."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "cvicne otazky.pdf",
+          "questionNumber": 179,
+          "answerLabels": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "textbookRefs": [
+            "Turecký I, s. 45–47 (3.5)",
+            "Turecký I, s. 100–101",
+            "Turecký I, s. 110"
+          ],
+          "keyConfidence": "high"
+        },
+        "curriculum": {
+          "week": 1
+        }
+      },
+      {
+        "id": "bio8c-180",
+        "question": "Medzi makroergické väzby nepatrí väzba:",
+        "answers": [
+          "fosfoesterová",
+          "difosfátová",
+          "guanidínfosfátová",
+          "medzi nukleotidmi v DNA",
+          "peptidová",
+          "enolfosfátová",
+          "1,6-glykozidová v glykogéne",
+          "karboxyfosfátová"
+        ],
+        "correct": [
+          0,
+          3,
+          4,
+          6
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Makroergické sú väzby difosfátová, acylfosfátová (karboxyfosfátová), enolfosfátová, guanidínfosfátová a tioesterová; esterové, fosfodiesterové, peptidové a glykozidové väzby nie (Turecký I, s. 45–47).",
+            "byAnswer": [
+              "Áno – fosfoesterová väzba nie je makroergická.",
+              "Nie – difosfátová väzba je makroergická.",
+              "Nie – guanidínfosfátová väzba (kreatínfosfát) je makroergická.",
+              "Áno – fosfodiesterová väzba v DNA nie je makroergická.",
+              "Áno – peptidová väzba nie je makroergická.",
+              "Nie – enolfosfátová väzba je makroergická (najbohatšia).",
+              "Áno – glykozidová väzba nie je makroergická.",
+              "Nie – karboxyfosfátová (acylfosfátová) väzba je makroergická."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "cvicne otazky.pdf",
+          "questionNumber": 180,
+          "answerLabels": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "textbookRefs": [
+            "Turecký I, s. 45–47 (3.5, 3.5.1)"
+          ],
+          "keyConfidence": "high"
+        },
+        "curriculum": {
+          "week": 1
+        }
+      },
+      {
+        "id": "bio8c-181",
+        "question": "Medzi makroergické zlúčeniny patrí:",
+        "answers": [
+          "fruktóza-1,6-bisfosfát",
+          "kyselina 2-fosfoglycerová",
+          "aminoacyladenylát",
+          "acetyllipoová kyselina",
+          "karnitín",
+          "kyselina enolpyrohroznová",
+          "acetyl-CoA",
+          "kreatinín"
+        ],
+        "correct": [
+          2,
+          3,
+          6
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Makroergické sú napr. aminoacyladenylát (acylfosfát) a tioestery acetyl-CoA a acetyllipoovej kyseliny; hexózafosfáty, 2-fosfoglycerát, karnitín, enolpyruvát bez fosfátu ani kreatinín makroergické nie sú (Turecký I, s. 45–47, 71). Poznámka: Acetyllipoová kyselina (acetyldihydrolipoamid) ako tioester je hodnotená podľa všeobecnej znalosti; učebnica tioester opisuje na koenzýme A.",
+            "byAnswer": [
+              "Nie – fosfáty fruktóza-1,6-bisfosfátu sú esterovo viazané.",
+              "Nie – 2-fosfoglycerát má esterovo viazaný fosfát (makroergický je až PEP).",
+              "Áno – aminoacyladenylát obsahuje makroergickú acylfosfátovú väzbu.",
+              "Áno – acetyl je na lipoát viazaný makroergickou tioesterovou väzbou.",
+              "Nie – samotný karnitín makroergickú väzbu nemá.",
+              "Nie – enolpyruvát bez fosfátu nie je makroergická zlúčenina.",
+              "Áno – acetyl-CoA má tioesterovú väzbu.",
+              "Nie – kreatinín je odpadový produkt bez makroergickej väzby."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "cvicne otazky.pdf",
+          "questionNumber": 181,
+          "answerLabels": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "textbookRefs": [
+            "Turecký I, s. 45–47 (3.5.1)",
+            "Turecký I, s. 71"
+          ],
+          "keyConfidence": "medium",
+          "reviewNote": "Acetyllipoová kyselina (acetyldihydrolipoamid) ako tioester je hodnotená podľa všeobecnej znalosti; učebnica tioester opisuje na koenzýme A."
+        },
+        "curriculum": {
+          "week": 1
+        }
+      },
+      {
+        "id": "bio8c-182",
+        "question": "Medzi zlúčeniny obsahujúce makroergickú väzbu patrí:",
+        "answers": [
+          "NAD+",
+          "FMN",
+          "S-adenozylmetionín",
+          "UDP-glukóza",
+          "glukóza-6-fosfát",
+          "sukcinyl-CoA",
+          "acyladenylát",
+          "látka vytváraná glykogénfosforylázou"
+        ],
+        "correct": [
+          0,
+          2,
+          3,
+          5,
+          6
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Makroergickú väzbu obsahujú zlúčeniny s difosfátovou väzbou (UDP-glukóza, aj dinukleotid NAD⁺), tioesterom (sukcinyl-CoA), acylfosfátom (acyladenylát) a S-adenozylmetionín; FMN, glukóza-6-fosfát a glukóza-1-fosfát majú len esterovo viazaný fosfát (Turecký I, s. 45–47, 113). Poznámka: SAM nepatrí medzi päť typov makroergických väzieb uvedených v učebnici; hodnotené podľa všeobecnej znalosti a zhodne s autormi.",
+            "byAnswer": [
+              "Áno – NAD⁺ obsahuje difosfátovú (pyrofosfátovú) väzbu medzi dvoma nukleotidmi.",
+              "Nie – FMN má fosfát viazaný esterovo.",
+              "Áno – S-adenozylmetionín je vysokoenergetický donor metylu (sulfóniová väzba).",
+              "Áno – UDP-glukóza obsahuje difosfátovú väzbu.",
+              "Nie – glukóza-6-fosfát má esterovú väzbu.",
+              "Áno – sukcinyl-CoA má makroergickú tioesterovú väzbu.",
+              "Áno – acyladenylát má acylfosfátovú väzbu.",
+              "Nie – glykogénfosforyláza tvorí glukóza-1-fosfát s esterovou väzbou."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "cvicne otazky.pdf",
+          "questionNumber": 182,
+          "answerLabels": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "textbookRefs": [
+            "Turecký I, s. 45–47 (3.5.1)",
+            "Turecký I, s. 112"
+          ],
+          "keyConfidence": "medium",
+          "reviewNote": "SAM nepatrí medzi päť typov makroergických väzieb uvedených v učebnici; hodnotené podľa všeobecnej znalosti a zhodne s autormi."
+        },
+        "curriculum": {
+          "week": 1
+        }
+      },
+      {
+        "id": "bio8c-183",
+        "question": "Pre tvorbu ATP platí:",
+        "answers": [
+          "v mitochondriách vzniká hlavne oxidačnou, ale aj substrátovou fosforyláciou",
+          "tvorba gradientu protónov je potrebná pre jeho vznik substrátovou fosforyláciou",
+          "tvorba gradientu protónov je potrebná pre jeho vznik oxidačnou fosforyláciou",
+          "oxidácia jedného acetyl-CoA umožní tvorbu 12 ATP v mitochondriách",
+          "vzniká oxidáciou NADH",
+          "na vzniku 38 ATP z jednej glukózy je potrebná substrátová aj oxidačná fosforylácia",
+          "vo svale môže vznikať aj z kreatínfosfátu",
+          "vo svale môže vznikať aj z fosfoenolpyruvátu"
+        ],
+        "correct": [
+          0,
+          2,
+          4,
+          6,
+          7
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "ATP vzniká v mitochondriách hlavne oxidačnou fosforyláciou (vyžaduje gradient protónov), ale aj substrátovou (sukcinyl-CoA → GTP); podľa učebnice dáva acetyl-CoA 10 ATP a glukóza 30–32 ATP (staré hodnoty 12 a 38 ATP). Vo svale vzniká ATP aj z kreatínfosfátu a fosfoenolpyruvátu (Turecký I, s. 54, 61, 71, 144, 203). Poznámka: Autori hodnotia d (12 ATP) a f (38 ATP) ako správne podľa staršej konvencie; kľúč sa riadi učebnicou (NADH 2,5, FADH₂ 1,5, acetyl-CoA 10, glukóza 30–32 ATP). Kľúč autorov zbierky „Cvičné otázky“ sa líši pri možnosti d, f.",
+            "byAnswer": [
+              "Áno – v mitochondriách vzniká ATP hlavne oxidačnou, ale aj substrátovou fosforyláciou (sukcinyltiokináza).",
+              "Nie – substrátová fosforylácia gradient protónov nepotrebuje.",
+              "Áno – oxidačná fosforylácia využíva energiu protónového gradientu.",
+              "Nie – podľa učebnice umožní oxidácia acetyl-CoA vznik 10 ATP (12 ATP je staršia konvencia NADH = 3, FADH₂ = 2).",
+              "Áno – oxidácia NADH v dýchacom reťazci umožní vznik ATP (2,5 ATP).",
+              "Nie – podľa učebnice vzniká z glukózy 30–32 ATP, nie 38 (staršia konvencia).",
+              "Áno – kreatínkináza prenáša fosfát z kreatínfosfátu na ADP.",
+              "Áno – pyruvátkináza prenáša fosfát z PEP na ADP (substrátová fosforylácia)."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "cvicne otazky.pdf",
+          "questionNumber": 183,
+          "answerLabels": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "textbookRefs": [
+            "Turecký I, s. 54 (3.8)",
+            "Turecký I, s. 61",
+            "Turecký I, s. 71",
             "Turecký I, s. 144",
-            "Turecký I, s. 45 (kreatínfosfát)"
+            "Turecký I, s. 203"
+          ],
+          "keyConfidence": "medium",
+          "reviewNote": "Autori hodnotia d (12 ATP) a f (38 ATP) ako správne podľa staršej konvencie; kľúč sa riadi učebnicou (NADH 2,5, FADH₂ 1,5, acetyl-CoA 10, glukóza 30–32 ATP).",
+          "crossCheck": "Kľúč autorov zbierky „Cvičné otázky“ sa líši pri možnosti d, f."
+        },
+        "curriculum": {
+          "week": 1
+        }
+      },
+      {
+        "id": "bio8c-184",
+        "question": "Tioesterová makroergická väzba sa nachádza v:",
+        "answers": [
+          "homocysteíne",
+          "S-adenozylmetioníne",
+          "kyseline acetyllipoovej",
+          "metioníne",
+          "aktivovanej VKK",
+          "acetyl-CoA",
+          "v produkte oxidačnej dekarboxylácie 2-oxoglutarátu",
+          "aktivovanom vitamíne B1"
+        ],
+        "correct": [
+          2,
+          4,
+          5,
+          6
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Tioesterová väzba vzniká naviazaním acylu na –SH skupinu: acyl-CoA (aktivovaná VKK), acetyl-CoA, sukcinyl-CoA (produkt oxidačnej dekarboxylácie 2-oxoglutarátu) a acetyllipoát (Turecký I, s. 47, 71).",
+            "byAnswer": [
+              "Nie – homocysteín má voľnú –SH skupinu, nie tioester.",
+              "Nie – SAM obsahuje sulfóniovú, nie tioesterovú väzbu.",
+              "Áno – acetyl je na dihydrolipoát viazaný tioesterovo.",
+              "Nie – metionín obsahuje tioéter, nie tioester.",
+              "Áno – aktivovaná VKK je acyl-CoA s tioesterovou väzbou.",
+              "Áno – acetyl-CoA je typický tioester.",
+              "Áno – produktom je sukcinyl-CoA s tioesterovou väzbou.",
+              "Nie – tiamíndifosfát má difosfát, nie tioester."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "cvicne otazky.pdf",
+          "questionNumber": 184,
+          "answerLabels": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "textbookRefs": [
+            "Turecký I, s. 47 (3.5.1)",
+            "Turecký I, s. 71"
+          ],
+          "keyConfidence": "high"
+        },
+        "curriculum": {
+          "week": 1
+        }
+      },
+      {
+        "id": "bio8c-185",
+        "question": "Makroergické väzby sa odlišujú:",
+        "answers": [
+          "množstvom energie uvoľnenej pri ich tvorbe",
+          "množstvom energie uvoľnenej pri ich hydrolýze",
+          "rôznym typom obsiahnutým v ATP a GTP",
+          "rôznym typom obsiahnutým v NAD+ a FAD",
+          "obsahom energie, pričom jej najvyšší obsah má difosfátová väzba",
+          "obsahom energie, pričom jej najvyšší obsah má enolfosfátová väzba v enolpyruváte",
+          "obsahom energie, pričom jej najvyšší obsah má enolfosfátová väzba",
+          "aj tým, že CoA obsahuje makroergicky viazanú síru, ostatné fosfát"
+        ],
+        "correct": [
+          1,
+          6
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Makroergické väzby sa líšia množstvom energie uvoľnenej pri hydrolýze; najviac uvoľní enolfosfátová väzba (61 kJ/mol, fosfoenolpyruvát), difosfátová ~30,5 kJ/mol (Turecký I, s. 46–47). Poznámka: Niektoré možnosti skriptá výslovne neuvádzajú; kľúč vychádza zo všeobecnej biochémie.",
+            "byAnswer": [
+              "Nie – rozhoduje energia uvoľnená pri hydrolýze, nie pri tvorbe (tvorba energiu vyžaduje).",
+              "Áno – typy sa líšia množstvom energie uvoľnenej hydrolýzou.",
+              "Nie – ATP aj GTP obsahujú rovnaký typ (difosfátové) väzieb.",
+              "Nie – NAD⁺ aj FAD obsahujú rovnakú difosfátovú väzbu.",
+              "Nie – difosfátová väzba (30,5 kJ/mol) nie je najbohatšia.",
+              "Nie – enolpyruvát neobsahuje fosfát; enolfosfátová väzba je vo fosfoenolpyruváte.",
+              "Áno – enolfosfátová väzba je energeticky najbohatšia (61 kJ/mol).",
+              "Nie – voľný CoA nemá makroergickú väzbu; tioesterová väzba vzniká až v acyl-CoA."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "cvicne otazky.pdf",
+          "questionNumber": 185,
+          "answerLabels": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "textbookRefs": [
+            "Turecký I, s. 46–47 (3.5.1)"
+          ],
+          "keyConfidence": "medium"
+        },
+        "curriculum": {
+          "week": 1
+        }
+      },
+      {
+        "id": "bio8c-186",
+        "question": "Štiepením uvoľnená energia makroergickej väzby:",
+        "answers": [
+          "sa využíva pre transport iónov kalcia do bunky",
+          "difosfátovej je 30,5 kJ·mol⁻¹",
+          "ATP sa využíva v reakcii tvorby fosfoenolpyruvátu z pyruvátu",
+          "fosfodiesterovej v CTP sa využíva pri tvorbe fosfolipidov",
+          "ATP a UTP sa využíva v reakciách syntézy glykogénu",
+          "enolfosfátovej je v porovnaní s inými makroergami najvyššia",
+          "acetylcholínu sa využíva pri vedení nervového vzruchu",
+          "S-adenozylmetionínu sa využíva pre metylačné procesy"
+        ],
+        "correct": [
+          1,
+          4,
+          5,
+          7
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Difosfátová väzba ATP uvoľní ~30,5 kJ/mol, enolfosfátová najviac (61 kJ/mol); ATP a UTP sa spotrebúvajú pri syntéze glykogénu, CTP (difosfátová väzba) pri syntéze zložených lipidov a S-adenozylmetionín pri metyláciách (Turecký I, s. 46–47, 110). ⚠ Na overenie u vyučujúceho: c: premena pyruvátu na PEP spotrebúva ATP (pyruvátkarboxyláza, Turecký I s. 100) aj GTP (PEP-karboxykináza, s. 101); autori ju hodnotia ako nesprávnu, zrejme preto, že samotnú enolfosfátovú väzbu tvorí GTP. Učebnica to jednoznačne nerozhoduje, overiť u vyučujúceho.",
+            "byAnswer": [
+              "Nie – Ca²⁺-ATPáza pumpuje vápnik z cytosolu von, nie do bunky.",
+              "Áno – hydrolýza difosfátovej väzby uvoľní ~30,5 kJ/mol.",
+              "Nie – makroergickú enolfosfátovú väzbu PEP tvorí PEP-karboxykináza pomocou GTP (pozri poznámku).",
+              "Nie – CTP obsahuje difosfátové, nie fosfodiesterové väzby.",
+              "Áno – ATP fosforyluje glukózu a UTP tvorí UDP-glukózu.",
+              "Áno – enolfosfátová väzba uvoľní najviac energie (61 kJ/mol).",
+              "Nie – acetylcholín je neurotransmiter, nie zdroj energie pre vedenie vzruchu.",
+              "Áno – SAM je donorom metylových skupín."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "cvicne otazky.pdf",
+          "questionNumber": 186,
+          "answerLabels": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "textbookRefs": [
+            "Turecký I, s. 46–47 (3.5.1)",
+            "Turecký I, s. 100–101",
+            "Turecký I, s. 110"
+          ],
+          "keyConfidence": "low",
+          "reviewNote": "c: premena pyruvátu na PEP spotrebúva ATP (pyruvátkarboxyláza, Turecký I s. 100) aj GTP (PEP-karboxykináza, s. 101); autori ju hodnotia ako nesprávnu, zrejme preto, že samotnú enolfosfátovú väzbu tvorí GTP. Učebnica to jednoznačne nerozhoduje, overiť u vyučujúceho."
+        },
+        "curriculum": {
+          "week": 1
+        }
+      },
+      {
+        "id": "bio8c-187",
+        "question": "Makroergické väzby vytvárané pomocou kináz za využitia ATP sa nachádzajú:",
+        "answers": [
+          "v glukóza-6-fosfáte",
+          "v kreatínfosfáte",
+          "vo fruktóza-1,6-bisfosfáte",
+          "v 5-fosforibozyl-1-difosfáte",
+          "v ADP, účinkom adenylátkinázy",
+          "vo flavínmononukleotide",
+          "v ribulóza-5-fosfáte",
+          "v acetyl-CoA, pri jeho vzniku z pyruvátu"
+        ],
+        "correct": [
+          1,
+          3,
+          4
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Kinázy s ATP tvoria makroergické väzby v kreatínfosfáte (kreatínkináza), PRPP (difosfát z ATP) a ADP (adenylátkináza); glukóza-6-fosfát, fruktóza-1,6-bisfosfát, FMN a ribulóza-5-fosfát majú esterové väzby, acetyl-CoA nevzniká kinázou (Turecký I, s. 45–47, 139). Poznámka: Možnosť d (PRPP) hodnotená podľa všeobecnej znalosti (difosfátová väzba).",
+            "byAnswer": [
+              "Nie – v glukóza-6-fosfáte je esterová väzba.",
+              "Áno – kreatínkináza tvorí guanidínfosfátovú väzbu z ATP.",
+              "Nie – fosfáty vo fruktóza-1,6-bisfosfáte sú esterové.",
+              "Áno – PRPP-syntetáza prenáša z ATP difosfát s makroergickou väzbou.",
+              "Áno – adenylátkináza tvorí z AMP a ATP dve ADP s difosfátovou väzbou.",
+              "Nie – FMN má esterovo viazaný fosfát.",
+              "Nie – ribulóza-5-fosfát má esterovú väzbu.",
+              "Nie – acetyl-CoA vzniká pyruvátdehydrogenázou, nie kinázou."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "cvicne otazky.pdf",
+          "questionNumber": 187,
+          "answerLabels": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "textbookRefs": [
+            "Turecký I, s. 45–47 (3.5, 3.5.1)",
+            "Turecký I, s. 139"
+          ],
+          "keyConfidence": "medium",
+          "reviewNote": "Možnosť d (PRPP) hodnotená podľa všeobecnej znalosti (difosfátová väzba)."
+        },
+        "curriculum": {
+          "week": 1
+        }
+      },
+      {
+        "id": "bio8c-188",
+        "question": "O enzýmoch oxidačno-redukčných reakcií platí:",
+        "answers": [
+          "oxidázy prenášajú elektróny alebo vodík zo substrátu priamo na kyslík, za vzniku vody",
+          "koenzýmom oxidáz D aminokyselín je FMN, ktorý prenáša vodíky zo substrátu na O2 bez tvorby ATP a za vzniku H2O2",
+          "koenzýmom dehydrogenáz (napr. laktátdehydrogenáza) je nikotínamidmononukleotid",
+          "koenzýmom dehydrogenáz (napr. laktátdehydrogenáza) je NAD+",
+          "medzi hemoproteiny patrí kataláza",
+          "sukcinátdehydrogenáza má koenzým FMN",
+          "oxigenázy prenášajú vodíky priamo na kyslík",
+          "hydroperoxidázy majú koenzým FMN a v reakcii vzniká peroxid vodíka"
+        ],
+        "correct": [
+          0,
+          1,
+          3,
+          4
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Oxidázy prenášajú vodíky/elektróny priamo na kyslík za vzniku vody; oxidázy D-aminokyselín (FMN) tvoria H₂O₂; dehydrogenázy ako LDH majú NAD⁺, sukcinátdehydrogenáza FAD; hydroperoxidázy (kataláza, peroxidáza) sú hemoproteíny (Turecký I, s. 47–50).",
+            "byAnswer": [
+              "Áno – oxidázy prenášajú elektróny/vodík priamo na O₂ za vzniku vody.",
+              "Áno – FMN oxidáz D-aminokyselín prenáša vodíky na O₂ za vzniku H₂O₂ bez tvorby ATP.",
+              "Nie – koenzýmom LDH je NAD⁺ (dinukleotid), nie nikotínamidmononukleotid.",
+              "Áno – laktátdehydrogenáza má koenzým NAD⁺.",
+              "Áno – kataláza je hemoproteín.",
+              "Nie – sukcinátdehydrogenáza má koenzým FAD.",
+              "Nie – oxygenázy zabudovávajú kyslík do substrátu.",
+              "Nie – hydroperoxidázy sú hemoproteíny a H₂O₂ odbúravajú."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "cvicne otazky.pdf",
+          "questionNumber": 188,
+          "answerLabels": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "textbookRefs": [
+            "Turecký I, s. 47–50 (3.6)"
+          ],
+          "keyConfidence": "high"
+        },
+        "curriculum": {
+          "week": 1
+        }
+      },
+      {
+        "id": "bio8c-189",
+        "question": "Medzi oxidoreduktázy patrí:",
+        "answers": [
+          "enzým premeny UDP-glukózy na UDP-glukurónovú kyselinu",
+          "glykogénfosforyláza",
+          "kataláza",
+          "tryptofánpyroláza",
+          "transketoláza",
+          "regulačný enzým syntézy cholesterolu",
+          "regulačný enzým syntézy hému",
+          "karbamoylfosfátsyntáza II"
+        ],
+        "correct": [
+          0,
+          2,
+          3,
+          5
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Oxidoreduktázy sú napr. UDP-glukózodehydrogenáza, kataláza, tryptofánpyroláza (dioxygenáza) a HMG-CoA-reduktáza; glykogénfosforyláza, transketoláza, ALA-syntáza a karbamoylfosfátsyntáza II do nich nepatria (Turecký I, s. 48–50, 182). Poznámka: Zaradenie UDP-glukózodehydrogenázy, ALA-syntázy a CPS II do tried enzýmov je podľa všeobecnej znalosti.",
+            "byAnswer": [
+              "Áno – UDP-glukóza sa na UDP-glukuronát oxiduje dehydrogenázou (NAD⁺).",
+              "Nie – glykogénfosforyláza je transferáza (fosforolýza).",
+              "Áno – kataláza je hydroperoxidáza, teda oxidoreduktáza.",
+              "Áno – tryptofánpyroláza je dioxygenáza.",
+              "Nie – transketoláza je transferáza.",
+              "Áno – HMG-CoA-reduktáza redukuje HMG-CoA pomocou NADPH.",
+              "Nie – ALA-syntáza kondenzuje glycín so sukcinyl-CoA, nie je oxidoreduktáza.",
+              "Nie – karbamoylfosfátsyntáza II je ligáza."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "cvicne otazky.pdf",
+          "questionNumber": 189,
+          "answerLabels": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "textbookRefs": [
+            "Turecký I, s. 49–50 (3.6.3, 3.6.4)",
+            "Turecký I, s. 182"
+          ],
+          "keyConfidence": "medium",
+          "reviewNote": "Zaradenie UDP-glukózodehydrogenázy, ALA-syntázy a CPS II do tried enzýmov je podľa všeobecnej znalosti."
+        },
+        "curriculum": {
+          "week": 1
+        }
+      },
+      {
+        "id": "bio8c-190",
+        "question": "Oxygenázy:",
+        "answers": [
+          "prenášajú vodík zo substrátu na kyslík",
+          "katalyzujú zabudovanie atómu kyslíka do substrátu",
+          "katalyzujú zabudovanie molekuly kyslíka do substrátu",
+          "sú hemoproteiny a katalyzujú zabudovanie kyslíka do peroxidu vodíka",
+          "pre hydroxyláciu vyžadujú prítomnosť NADP+ a kyslíka",
+          "pre hydroxyláciu vyžadujú prítomnosť NADPH a kyslíka",
+          "majú koenzým B1",
+          "sú kataláza a peroxidáza"
+        ],
+        "correct": [
+          1,
+          2,
+          5
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Oxygenázy zabudovávajú do substrátu atóm (monooxygenázy, vyžadujú donor vodíka, napr. NADPH alebo THB) alebo celú molekulu kyslíka (dioxygenázy) (Turecký I, s. 50).",
+            "byAnswer": [
+              "Nie – prenos vodíka na kyslík robia oxidázy.",
+              "Áno – monooxygenázy zabudujú jeden atóm kyslíka.",
+              "Áno – dioxygenázy zabudujú celú molekulu kyslíka.",
+              "Nie – hemoproteíny pracujúce s H₂O₂ sú hydroperoxidázy.",
+              "Nie – potrebný je redukovaný donor (NADPH), nie NADP⁺.",
+              "Áno – hydroxylácia vyžaduje kyslík a donor vodíka (napr. NADPH).",
+              "Nie – koenzým B1 (TDP) oxygenázy nemajú.",
+              "Nie – kataláza a peroxidáza sú hydroperoxidázy."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "cvicne otazky.pdf",
+          "questionNumber": 190,
+          "answerLabels": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "textbookRefs": [
+            "Turecký I, s. 50 (3.6.4)"
+          ],
+          "keyConfidence": "high"
+        },
+        "curriculum": {
+          "week": 1
+        }
+      },
+      {
+        "id": "bio8c-191",
+        "question": "Hlavná tvorba ATP u človeka:",
+        "answers": [
+          "je viazaná na proces terminálnej oxidácie",
+          "vyžaduje vytvorenie gradientu protónov",
+          "je fotosyntetická fosforylácia",
+          "vyžaduje za sebou nadväzujúce procesy: glykolýza anaerobná, citrátový cyklus, terminálna oxidácia a oxidačná fosforylácia",
+          "je v erytrocytoch viazaná na oxidačnú fosforyláciu",
+          "prebieha v procese oxidácie NADPH v mitochondriách",
+          "z glukózy vyžaduje procesy lokalizované v cytosole a mitochondriách",
+          "je zabezpečovaná prostredníctvom oxidačnej fosforylácie"
+        ],
+        "correct": [
+          0,
+          1,
+          6,
+          7
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Hlavná tvorba ATP u človeka je oxidačná fosforylácia v mitochondriách, ktorá využíva gradient protónov vytvorený terminálnou oxidáciou; pri glukóze sú potrebné cytosol (glykolýza) aj mitochondrie (Turecký I, s. 54–55, 60).",
+            "byAnswer": [
+              "Áno – je spojená s terminálnou oxidáciou v dýchacom reťazci.",
+              "Áno – syntéza ATP využíva energiu protónového gradientu.",
+              "Nie – fotosyntetická fosforylácia prebieha v rastlinách.",
+              "Nie – nadväzuje aeróbna glykolýza; ATP vzniká aj z VKK bez glykolýzy.",
+              "Nie – erytrocyty nemajú mitochondrie, získavajú ATP len glykolýzou.",
+              "Nie – NADPH sa v dýchacom reťazci neoxiduje.",
+              "Áno – glykolýza prebieha v cytosole, ďalšie kroky v mitochondriách.",
+              "Áno – dominantným spôsobom tvorby ATP je oxidačná fosforylácia."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "cvicne otazky.pdf",
+          "questionNumber": 191,
+          "answerLabels": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "textbookRefs": [
+            "Turecký I, s. 54–55 (3.8, 3.9)",
+            "Turecký I, s. 60 (3.10)",
+            "Turecký I, s. 92"
+          ],
+          "keyConfidence": "high"
+        },
+        "curriculum": {
+          "week": 1
+        }
+      },
+      {
+        "id": "bio8c-192",
+        "question": "Zložkou Greenových komplexov sú:",
+        "answers": [
+          "oxidačno-redukčné enzýmy",
+          "cytochrómy, napr. b5",
+          "cytochrómy, z ktorých všetky obsahujú len katióny Fe",
+          "cytochrómy b,c, a1 a3",
+          "cytochróm c oxidáza",
+          "ubichinón-cytochróm c oxidáza",
+          "NADH-ubichinónreduktáza",
+          "cytochróm P450 oxidáza"
+        ],
+        "correct": [
+          0,
+          3,
+          4,
+          6
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Greenove komplexy I–IV sú oxidoreduktázy vnútornej mitochondriovej membrány: NADH-ubichinónreduktáza (I), sukcinát-ubichinónreduktáza (II), ubichinón-cytochróm c-reduktáza s cyt. b a c₁ (III) a cytochróm c-oxidáza s cyt. a, a₃ a Cu (IV) (Turecký I, s. 56). Poznámka: Možnosť d uvádza „b, c, a1 a3“ – zrejme myslené cytochrómy b, c₁, a, a₃; voľný cytochróm c nie je pevnou súčasťou komplexov.",
+            "byAnswer": [
+              "Áno – komplexy sú enzýmy katalyzujúce prenos elektrónov.",
+              "Nie – cytochróm b₅ je mikrozómový, nie súčasť dýchacieho reťazca.",
+              "Nie – komplex IV obsahuje okrem železa aj katióny medi.",
+              "Áno – cytochrómy b, c₁ (III) a a, a₃ (IV) sú súčasťou komplexov.",
+              "Áno – cytochróm c-oxidáza je komplex IV.",
+              "Nie – komplex III je ubichinón-cytochróm c-reduktáza, nie oxidáza.",
+              "Áno – NADH-ubichinónreduktáza je komplex I.",
+              "Nie – cytochróm P450 je mikrozómový systém."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "cvicne otazky.pdf",
+          "questionNumber": 192,
+          "answerLabels": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "textbookRefs": [
+            "Turecký I, s. 56 (3.9.1)"
+          ],
+          "keyConfidence": "medium",
+          "reviewNote": "Možnosť d uvádza „b, c, a1 a3“ – zrejme myslené cytochrómy b, c₁, a, a₃; voľný cytochróm c nie je pevnou súčasťou komplexov."
+        },
+        "curriculum": {
+          "week": 1
+        }
+      },
+      {
+        "id": "bio8c-193",
+        "question": "Redox systémy v dýchacom reťazci:",
+        "answers": [
+          "sú v dýchacom reťazci umiestnené od najmenšieho po najvyšší redoxpotenciál",
+          "sú v dýchacom reťazci umiestnené od kladných po záporné redoxpotenciály",
+          "sú napr. NAD+ / NADH, koenzým Q / QH2",
+          "Fe2+/ Fe3+ v cytochrómoch",
+          "prenášajú elektróny na kyslík",
+          "prenášajú protóny na kyslík a vzniká voda",
+          "enzýmom ubichinón-cytochróm c reduktázou dochádza v cytochróme c ku premene Fe2+ na Fe3+",
+          "nie sú súčasťou Greenových komplexov"
+        ],
+        "correct": [
+          0,
+          2,
+          3,
+          4
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Zložky dýchacieho reťazca sú zoradené od najnižšieho (NAD⁺/NADH, −0,32 V) po najvyšší redox potenciál (½O₂/H₂O, +0,82 V); patria sem NAD⁺/NADH, CoQ/QH₂ a Fe³⁺/Fe²⁺ cytochrómov a elektróny sa prenášajú na kyslík (Turecký I, s. 56–58).",
+            "byAnswer": [
+              "Áno – sú zoradené v smere narastajúceho redox potenciálu.",
+              "Nie – smer je od záporných ku kladným potenciálom.",
+              "Áno – NAD⁺/NADH a koenzým Q/QH₂ sú redox systémy reťazca.",
+              "Áno – Fe³⁺/Fe²⁺ v cytochrómoch je redox systém.",
+              "Áno – konečným akceptorom elektrónov je kyslík.",
+              "Nie – na kyslík sa prenášajú elektróny, O²⁻ potom viaže protóny z matrix.",
+              "Nie – v cytochróme c sa Fe³⁺ redukuje na Fe²⁺.",
+              "Nie – sú súčasťou Greenových komplexov."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "cvicne otazky.pdf",
+          "questionNumber": 193,
+          "answerLabels": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "textbookRefs": [
+            "Turecký I, s. 56–58 (3.9.1, tab. 3.1)"
+          ],
+          "keyConfidence": "high"
+        },
+        "curriculum": {
+          "week": 1
+        }
+      },
+      {
+        "id": "bio8c-194",
+        "question": "Tvorba protónového gradientu:",
+        "answers": [
+          "je viazaná na oxidáciu redukovaných koenzýmov tvorených v citrátovom cykle",
+          "je viazaná na oxidáciu redukovaných koenzýmov tvorených pri syntéze VKK",
+          "je viazaná na oxidáciu redukovaných koenzýmov tvorených v glykolýze",
+          "je viazaná na oxidáciu redukovaných koenzýmov tvorených v pentózovom cykle",
+          "je realizovaná enzýmom Greenovho komplexu V",
+          "je zabezpečená prenosom elektrónov v systéme dýchacieho reťazca",
+          "využíva energiu ATP",
+          "využíva energiu uvoľnenú postupnou oxidáciou redukovaných koenzýmov"
+        ],
+        "correct": [
+          0,
+          2,
+          5,
+          7
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Protónový gradient vzniká pri prenose elektrónov z NADH a FADH₂ (z citrátového cyklu, z glykolýzy cez člnky) v dýchacom reťazci; využíva energiu postupnej oxidácie redukovaných koenzýmov, komplex V ho spotrebúva na tvorbu ATP (Turecký I, s. 55, 57, 60, 91).",
+            "byAnswer": [
+              "Áno – NADH a FADH₂ z citrátového cyklu sa oxidujú v dýchacom reťazci.",
+              "Nie – syntéza VKK redukované koenzýmy (NADPH) spotrebúva.",
+              "Áno – NADH z glykolýzy sa cez člnky oxiduje v dýchacom reťazci.",
+              "Nie – NADPH z pentózového cyklu sa v dýchacom reťazci neoxiduje.",
+              "Nie – komplex V gradient nevytvára, ale využíva.",
+              "Áno – prenos elektrónov je spojený s transportom protónov.",
+              "Nie – tvorba gradientu ATP nespotrebúva.",
+              "Áno – využíva energiu uvoľnenú oxidáciou redukovaných koenzýmov."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "cvicne otazky.pdf",
+          "questionNumber": 194,
+          "answerLabels": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "textbookRefs": [
+            "Turecký I, s. 55, 57 (3.9.2)",
+            "Turecký I, s. 60 (3.10)",
+            "Turecký I, s. 91"
+          ],
+          "keyConfidence": "high"
+        },
+        "curriculum": {
+          "week": 1
+        }
+      },
+      {
+        "id": "bio8c-195",
+        "question": "NADH-ubichinónreduktáza:",
+        "answers": [
+          "prenáša vodíky z matrix mitochondrie do dýchacieho reťazca",
+          "je Greenov komplex I",
+          "svojou činnosťou zabezpečí prenos dvoch protónov do cytoplazmy",
+          "svojou činnosťou zabezpečí prenos dvoch protónov do medzimembránového priestoru mitochondrie",
+          "svojou činnosťou zabezpečí prenos dvoch protónov do matrix mitochondrie",
+          "svojou činnosťou zabezpečí prenos jedného protónu do medzimembránového priestoru mitochondrie",
+          "svojou činnosťou umožní vznik 3 ATP na oxidáciu jedného NADH",
+          "svojou činnosťou umožní vznik 2 ATP na oxidáciu jedného FADH2"
+        ],
+        "correct": [
+          0,
+          1,
+          3
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "NADH-ubichinónreduktáza (komplex I) preberá vodíky z NADH z matrix a prenáša elektróny na koenzým Q; podľa Mitchellovej schémy prenesie 2 protóny do medzimembránového priestoru (novšie 4); oxidácia NADH dáva 2,5 ATP (Turecký I, s. 56, 58–59, 61). Poznámka: Možnosť d platí podľa Mitchellovej schémy, podľa novších pohľadov komplex I prenáša 4 protóny (Turecký I, s. 58–59).",
+            "byAnswer": [
+              "Áno – NADH sa nachádza v matrix a jeho vodíky vstupujú cez komplex I do reťazca.",
+              "Áno – je to Greenov komplex I.",
+              "Nie – protóny sa prenášajú do medzimembránového priestoru, nie do cytoplazmy.",
+              "Áno – podľa Mitchellovej teórie komplex I prenesie dva protóny do medzimembránového priestoru (podľa novších pohľadov štyri).",
+              "Nie – protóny sa z matrix pumpujú von, nie do matrix.",
+              "Nie – prenesú sa dva (novšie štyri) protóny, nie jeden.",
+              "Nie – oxidácia NADH umožní vznik 2,5 ATP (3 ATP je staršia konvencia) a nie je to činnosť samotného komplexu I.",
+              "Nie – FADH₂ vstupuje cez komplex II, nie cez komplex I."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "cvicne otazky.pdf",
+          "questionNumber": 195,
+          "answerLabels": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "textbookRefs": [
+            "Turecký I, s. 56 (3.9.1)",
+            "Turecký I, s. 58–59 (3.9.2, 3.9.4)",
+            "Turecký I, s. 61"
+          ],
+          "keyConfidence": "medium",
+          "reviewNote": "Možnosť d platí podľa Mitchellovej schémy, podľa novších pohľadov komplex I prenáša 4 protóny (Turecký I, s. 58–59)."
+        },
+        "curriculum": {
+          "week": 1
+        }
+      },
+      {
+        "id": "bio8c-196",
+        "question": "Ak sa prenášajú vodíky z FADH2 do dýchacieho reťazca:",
+        "answers": [
+          "využíva sa Greenov komplex II",
+          "zabezpečuje prenos sukcinát-ubichinón reduktáza",
+          "pri redukcii jedného koenzýmu v dýchacom reťazci sa vytvoria 2 ATP",
+          "sa ďalej v procese oxidačnej fosforylácie vytvoria 2 ATP",
+          "sa ďalej v procese oxidačnej fosforylácie vytvoria 3 ATP",
+          "môžu to byť aj vodíky pochádzajúce z glykolýzy",
+          "odovzdávajú sa na FMN Greenovho komplexu I",
+          "vstupujú do terminálnej oxidácie prostredníctvom ubichinónu"
+        ],
+        "correct": [
+          0,
+          1,
+          5,
+          7
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Vodíky z FADH₂ vstupujú cez sukcinát-ubichinónreduktázu (komplex II) na ubichinón, komplex I obchádzajú; podľa učebnice dávajú 1,5 ATP (staršie 2 ATP). FADH₂ môže pochádzať aj z NADH glykolýzy cez glycerolfosfátový člnok (Turecký I, s. 56, 58–59, 61, 91). Poznámka: Autori hodnotia d (2 ATP) ako správne podľa staršej konvencie; kľúč sa riadi učebnicou (FADH₂ = 1,5 ATP). Kľúč autorov zbierky „Cvičné otázky“ sa líši pri možnosti d.",
+            "byAnswer": [
+              "Áno – FADH₂ sa oxiduje cez Greenov komplex II.",
+              "Áno – prenos zabezpečuje sukcinát-ubichinónreduktáza.",
+              "Nie – vytvorí sa 1,5 ATP, nie 2, a nie pri redukcii, ale pri oxidácii koenzýmu.",
+              "Nie – podľa učebnice umožní oxidácia FADH₂ vznik 1,5 ATP (2 ATP je staršia konvencia).",
+              "Nie – 3 ATP nevznikajú ani podľa starej konvencie.",
+              "Áno – NADH z glykolýzy dáva cez glycerolfosfátový člnok mitochondriový FADH₂.",
+              "Nie – FMN je v komplexe I, FADH₂ ho obchádza.",
+              "Áno – vodíky z FADH₂ vstupujú do reťazca cez ubichinón."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "cvicne otazky.pdf",
+          "questionNumber": 196,
+          "answerLabels": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "textbookRefs": [
+            "Turecký I, s. 56 (3.9.1)",
+            "Turecký I, s. 58–59 (3.9.3)",
+            "Turecký I, s. 61",
+            "Turecký I, s. 91"
+          ],
+          "keyConfidence": "medium",
+          "reviewNote": "Autori hodnotia d (2 ATP) ako správne podľa staršej konvencie; kľúč sa riadi učebnicou (FADH₂ = 1,5 ATP).",
+          "crossCheck": "Kľúč autorov zbierky „Cvičné otázky“ sa líši pri možnosti d."
+        },
+        "curriculum": {
+          "week": 1
+        }
+      },
+      {
+        "id": "bio8c-197",
+        "question": "Elektróny cytochrómu b:",
+        "answers": [
+          "sa prostredníctvom cytochrómu obsahujúcemu ióny Cu prenášajú na kyslík",
+          "spolu s protónmi z matrix mitochondrie sa podieľajú na redukcii ubichinónu",
+          "sa pri jeho oxidácii odovzdávajú na cytochróm c",
+          "prijímajú protóny a spolu s kyslíkom vytvárajú vodu",
+          "cirkulujú medzi týmto cytochrómom a koenzýmom Q",
+          "redukujú ióny železa a medi nachádzajúce sa v tomto cytochróme",
+          "môžu pochádzať z NADPH",
+          "sa odovzdávajú na Fe-S proteín"
+        ],
+        "correct": [
+          1,
+          4
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Podľa Mitchellovej schémy sa elektrón z redukovaného cytochrómu b spolu s protónom z matrix prenáša na semichinón za vzniku hydrochinónu; z hydrochinónu sa jeden elektrón vracia na cytochróm b, elektróny teda cirkulujú medzi cyt. b a koenzýmom Q (Turecký I, s. 58). Poznámka: Hodnotené podľa Mitchellovej schémy v učebnici; zjednodušená lineárna schéma (obr. 3.15) by mohla viesť k inému výkladu možnosti c.",
+            "byAnswer": [
+              "Nie – elektróny cytochrómu b sa vracajú na ubichinón, na kyslík ich prenáša cytochróm c-oxidáza.",
+              "Áno – elektrón z cyt. b a protón z matrix redukujú semichinón na hydrochinón.",
+              "Nie – na cytochróm c₁ sa prenáša druhý elektrón z hydrochinónu, nie elektrón cyt. b.",
+              "Nie – vodu tvorí O²⁻ s protónmi v komplexe IV.",
+              "Áno – elektróny cirkulujú medzi cytochrómom b a koenzýmom Q.",
+              "Nie – cytochróm b obsahuje železo, nie meď.",
+              "Nie – NADPH sa v dýchacom reťazci neoxiduje.",
+              "Nie – podľa opísanej schémy sa odovzdávajú na ubichinón, nie na Fe-S proteín."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "cvicne otazky.pdf",
+          "questionNumber": 197,
+          "answerLabels": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "textbookRefs": [
+            "Turecký I, s. 58 (3.9.2)"
+          ],
+          "keyConfidence": "medium",
+          "reviewNote": "Hodnotené podľa Mitchellovej schémy v učebnici; zjednodušená lineárna schéma (obr. 3.15) by mohla viesť k inému výkladu možnosti c."
+        },
+        "curriculum": {
+          "week": 1
+        }
+      },
+      {
+        "id": "bio8c-198",
+        "question": "Oxidácia redukovaných koenzýmov v terminálnej oxidácii:",
+        "answers": [
+          "vedie k postupnému uvoľňovaniu energie, ktorá sa priamo využije na tvorbu gradientu protónov",
+          "vedie k postupnému uvoľňovaniu energie, ktorá sa priamo využije na tvorbu ATP",
+          "sa zvyšuje pri dostatku ATP v bunkách",
+          "sa zvyšuje pri vzostupe ADP v matrix mitochondrie",
+          "má za následok inhibíciu citrátového cyklu, či glykolýzy",
+          "má za následok aktiváciu metabolických cyklov",
+          "podmieňuje aktiváciu mitochondriálnej ATP-ázy",
+          "môže byť inhibovaná nedostatkom ATP"
+        ],
+        "correct": [
+          0,
+          3,
+          5,
+          6
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Energia oxidácie redukovaných koenzýmov sa priamo využije na tvorbu gradientu protónov, ktorý poháňa ATP-ázu (komplex V); oxidácia sa zrýchľuje pri vzostupe ADP a reoxidácia NADH aktivuje citrátový cyklus a glykolýzu (Turecký I, s. 57, 60, 62). Poznámka: Možnosť g („aktivácia ATP-ázy“) je formulačne voľná; prijatá zhodne s autormi, keďže gradient protónov poháňa syntézu ATP.",
+            "byAnswer": [
+              "Áno – energia sa priamo využíva na transport protónov (gradient).",
+              "Nie – ATP vzniká až nepriamo cez protónový gradient.",
+              "Nie – pri dostatku ATP (málo ADP) sa oxidácia spomaľuje.",
+              "Áno – vzostup ADP v matrix stimuluje vybíjanie gradientu a oxidáciu.",
+              "Nie – oxidácia NADH citrátový cyklus a glykolýzu aktivuje.",
+              "Áno – oxidované koenzýmy aktivujú základné metabolické dráhy.",
+              "Áno – vytvorený gradient protónov poháňa mitochondriovú ATP-ázu.",
+              "Nie – inhibuje ju nadbytok ATP, nie jeho nedostatok."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "cvicne otazky.pdf",
+          "questionNumber": 198,
+          "answerLabels": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "textbookRefs": [
+            "Turecký I, s. 57 (3.9.2)",
+            "Turecký I, s. 60 (3.10)",
+            "Turecký I, s. 62 (3.11)"
+          ],
+          "keyConfidence": "medium",
+          "reviewNote": "Možnosť g („aktivácia ATP-ázy“) je formulačne voľná; prijatá zhodne s autormi, keďže gradient protónov poháňa syntézu ATP."
+        },
+        "curriculum": {
+          "week": 1
+        }
+      },
+      {
+        "id": "bio8c-199",
+        "question": "Mitochondriálna ATP-ázová aktivita:",
+        "answers": [
+          "je obsiahnutá v Greenovom komplexe IV",
+          "zabezpečuje hydrolýzu ATP",
+          "využíva energiu gradientu protónov na syntézu ATP",
+          "využíva priamo energiu uvoľnenú pri oxidácii redukovaných koenzýmov na syntézu ATP",
+          "je súčasťou Greenovho komplexu V",
+          "je spojená s kanálom pre transport protónov v smere do matrix mitochondrie",
+          "je spojená s kanálom pre transport protónov v smere z matrix mitochondrie",
+          "je spojená s kanálom pre transport elektrónov v terminálnej oxidácii"
+        ],
+        "correct": [
+          2,
+          4,
+          5
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Mitochondriová ATP-áza (F₀F₁, Greenov komplex V) využíva energiu gradientu protónov na syntézu ATP; F₀ tvorí kanál, ktorým protóny prechádzajú z medzimembránového priestoru do matrix (Turecký I, s. 56, 60–61).",
+            "byAnswer": [
+              "Nie – ATP-áza je komplex V, komplex IV je cytochróm c-oxidáza.",
+              "Nie – v mitochondrii slúži na syntézu, nie hydrolýzu ATP.",
+              "Áno – energia vybitia gradientu protónov poháňa syntézu ATP.",
+              "Nie – energia oxidácie sa najprv premení na gradient protónov.",
+              "Áno – je súčasťou Greenovho komplexu V.",
+              "Áno – protóny tečú kanálom F₀ do matrix.",
+              "Nie – smer toku protónov kanálom je do matrix.",
+              "Nie – elektróny sa cez ATP-ázu neprenášajú."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "cvicne otazky.pdf",
+          "questionNumber": 199,
+          "answerLabels": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "textbookRefs": [
+            "Turecký I, s. 56 (3.9.1)",
+            "Turecký I, s. 60–61 (3.10)"
+          ],
+          "keyConfidence": "high"
+        },
+        "curriculum": {
+          "week": 1
+        }
+      },
+      {
+        "id": "bio8c-200",
+        "question": "Pre ADP a ATP platí:",
+        "answers": [
+          "vnútorná mitochondriová membrána je pre ne priepustná",
+          "ADP je substrátom mitochondriovej ATP-ázy",
+          "cez membránu mitochondrie sú prenášané translokázou",
+          "transportér prenáša ADP do mitochondrie a ATP do cytoplazmy",
+          "transportér prenáša ADP z mitochondrie a ATP z cytoplazmy do mitochondrie",
+          "transport ATP do cytoplazmy je primárny aktívny transport",
+          "ich transport cez membrány mitochondrie patrí medzi antiportný transportný systém",
+          "ADP inhibuje a ATP aktivuje procesy terminálnej oxidácie"
+        ],
+        "correct": [
+          1,
+          2,
+          3,
+          6
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Vnútorná mitochondriová membrána je pre ATP a ADP nepriepustná; ATP/ADP-translokáza (antiport) prenáša ADP do matrix a ATP do cytosolu; ADP je substrátom ATP-ázy a jeho vzostup aktivuje terminálnu oxidáciu (Turecký I, s. 62).",
+            "byAnswer": [
+              "Nie – vnútorná membrána je pre ne nepriepustná.",
+              "Áno – ADP a fosfát sú substrátmi syntézy ATP.",
+              "Áno – prenáša ich ATP/ADP-translokáza.",
+              "Áno – ADP ide do mitochondrie, ATP do cytoplazmy.",
+              "Nie – smer je opačný.",
+              "Nie – je to antiport bez priamej spotreby ATP, nie primárny aktívny transport.",
+              "Áno – translokáza je antiportný systém.",
+              "Nie – ADP terminálnu oxidáciu aktivuje a nadbytok ATP ju tlmí."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "cvicne otazky.pdf",
+          "questionNumber": 200,
+          "answerLabels": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "textbookRefs": [
+            "Turecký I, s. 62 (3.10.1, 3.11)"
+          ],
+          "keyConfidence": "high"
+        },
+        "curriculum": {
+          "week": 1
+        }
+      },
+      {
+        "id": "bio8c-201",
+        "question": "Pre priebeh terminálnej oxidácie platí:",
+        "answers": [
+          "pri znížení prívodu kyslíka k bunkám je inhibovaná",
+          "pri znížení prívodu kyslíka k bunkám je aktivovaná, lebo bunky majú málo ATP",
+          "zníženie pH pri hypoxii ju aktivuje",
+          "ak je inhibovaná, napr. rybím jedom zastavuje sa aj oxidačná fosforylácia",
+          "ak je inhibovaná, napr. rybím jedom aktivuje sa oxidačná fosforylácia",
+          "rozpojovače, ktoré rušia gradient protónov rušia aj terminálnu oxidáciu",
+          "rozpojovače, ktoré rušia gradient protónov vytvorený terminálnou oxidáciou neovplyvňujú oxidačnú fosforyláciu",
+          "je regulovaná hormonálne"
+        ],
+        "correct": [
+          0,
+          3
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Hypoxia inhibuje terminálnu oxidáciu aj oxidačnú fosforyláciu; inhibítory (rotenón – rybí jed) zastavia prenos elektrónov a tým aj tvorbu ATP; rozpojovače vybíjajú gradient bez tvorby ATP, terminálna oxidácia však pokračuje; reguluje ju energetický stav bunky (Turecký I, s. 62–65). Poznámka: Možnosť h: hormóny štítnej žľazy zvyšujú spotrebu kyslíka (Ďurfinová, s. 46), no priamu hormonálnu reguláciu terminálnej oxidácie učebnica neuvádza; hodnotené zhodne s autormi ako nesprávne.",
+            "byAnswer": [
+              "Áno – pri hypoxii je terminálna oxidácia inhibovaná.",
+              "Nie – nedostatok kyslíka terminálnu oxidáciu neaktivuje.",
+              "Nie – pokles pH pri hypoxii ju neaktivuje, poškodzuje bunku.",
+              "Áno – rotenón blokuje komplex I, zastaví sa aj oxidačná fosforylácia (z NADH).",
+              "Nie – inhibícia terminálnej oxidácie oxidačnú fosforyláciu zastaví.",
+              "Nie – rozpojovače rušia gradient, ale terminálnu oxidáciu nezastavujú.",
+              "Nie – rozpojovače znemožnia tvorbu ATP oxidačnou fosforyláciou.",
+              "Nie – učebnica uvádza reguláciu koncentráciou NADH/NAD⁺, O₂, gradientom pH a pomerom ATP/ADP, nie hormonálnu."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "cvicne otazky.pdf",
+          "questionNumber": 201,
+          "answerLabels": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "textbookRefs": [
+            "Turecký I, s. 62–65 (3.11, 3.11.1, 3.11.2, 3.12)"
+          ],
+          "keyConfidence": "medium",
+          "reviewNote": "Možnosť h: hormóny štítnej žľazy zvyšujú spotrebu kyslíka (Ďurfinová, s. 46), no priamu hormonálnu reguláciu terminálnej oxidácie učebnica neuvádza; hodnotené zhodne s autormi ako nesprávne."
+        },
+        "curriculum": {
+          "week": 1
+        }
+      },
+      {
+        "id": "bio8c-202",
+        "question": "Oxidáciou látky je:",
+        "answers": [
+          "keď látka stráca molekulu vody",
+          "keď na seba viaže elektróny",
+          "keď odovzdáva dva atómy vodíka",
+          "premena pyruvátu na laktát",
+          "keď odovzdáva elektróny",
+          "premena peroxidu vodíka na molekulový kyslík",
+          "keď na seba viaže kyslík",
+          "keď látka odovzdáva dva protóny"
+        ],
+        "correct": [
+          2,
+          4,
+          5,
+          6
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Oxidácia je odovzdanie elektrónov, odovzdanie dvoch vodíkov (dehydrogenácia) alebo zlučovanie s kyslíkom; pri katalázovej reakcii sa jedna molekula H₂O₂ oxiduje na O₂ (Turecký I, s. 42–43, 49).",
+            "byAnswer": [
+              "Nie – strata vody je dehydratácia.",
+              "Nie – viazanie elektrónov je redukcia.",
+              "Áno – odovzdanie dvoch atómov vodíka je dehydrogenácia.",
+              "Nie – premena pyruvátu na laktát je redukcia.",
+              "Áno – odovzdanie elektrónov je oxidácia.",
+              "Áno – v reakcii katalázy sa H₂O₂ oxiduje na O₂.",
+              "Áno – zlučovanie s kyslíkom je oxidácia.",
+              "Nie – odovzdanie protónov (bez elektrónov) nie je oxidácia."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "cvicne otazky.pdf",
+          "questionNumber": 202,
+          "answerLabels": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "textbookRefs": [
+            "Turecký I, s. 42–43 (3.2)",
+            "Turecký I, s. 49 (3.6.3)"
+          ],
+          "keyConfidence": "high"
+        },
+        "curriculum": {
+          "week": 1
+        }
+      },
+      {
+        "id": "bio8c-203",
+        "question": "Oxidoredukčný systém:",
+        "answers": [
+          "je to napr. zmes NAD+ a NADH+ H+",
+          "je schopný viazať na seba elektróny",
+          "môže elektróny odovzdávať",
+          "môže elektróny odovzdávať i prijímať",
+          "je prítomný iba v biologických systémoch",
+          "môže to byť zmes NAD+ a FADH2",
+          "jeho afinitu k elektrónom udáva jeho redox potenciál",
+          "obsahuje oxidovanú i redukovanú formu tej istej látky"
+        ],
+        "correct": [
+          0,
+          1,
+          2,
+          3,
+          6,
+          7
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Redox systém je dvojica oxidovanej a redukovanej formy tej istej látky (napr. NAD⁺/NADH + H⁺), ktorá môže elektróny prijímať aj odovzdávať; jeho afinitu k elektrónom vyjadruje redox potenciál (Turecký I, s. 43).",
+            "byAnswer": [
+              "Áno – NAD⁺ a NADH + H⁺ tvoria redox systém.",
+              "Áno – oxidovaná zložka viaže elektróny.",
+              "Áno – redukovaná zložka elektróny odovzdáva.",
+              "Áno – systém môže elektróny prijímať aj odovzdávať.",
+              "Nie – redox systémy existujú aj mimo živých systémov (Zn²⁺/Zn, Cu²⁺/Cu).",
+              "Nie – NAD⁺ a FADH₂ sú formy dvoch rôznych látok.",
+              "Áno – mierou afinity k elektrónom je redox potenciál.",
+              "Áno – tvorí ho oxidovaná a redukovaná forma tej istej látky."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "cvicne otazky.pdf",
+          "questionNumber": 203,
+          "answerLabels": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "textbookRefs": [
+            "Turecký I, s. 43 (3.3)"
+          ],
+          "keyConfidence": "high"
+        },
+        "curriculum": {
+          "week": 1
+        }
+      },
+      {
+        "id": "bio8c-204",
+        "question": "Redox potenciál oxidoredukčného systému:",
+        "answers": [
+          "jeho hodnota závisí aj od štandardného redox potenciálu",
+          "ovplyvňuje smer pohybu elektrónov pri oxidoredukčnej reakcii",
+          "zvyšovanie redukovanej zložky systému zvyšuje redox potenciál",
+          "pre jeho výpočet platí Nernstova-Petersova rovnica",
+          "jeho hodnota je úmerná pomeru oxidovanej a redukovanej formy",
+          "zvýšenie oxidovanej zložky systému vedie k zvýšeniu redox potenciálu",
+          "je vždy vyšší ako štandardný redox potenciál toho istého systému",
+          "pri rovnakej koncentrácii oxidovanej a redukovanej zložky je redox potenciál rovný štandardnému potenciálu"
+        ],
+        "correct": [
+          0,
+          1,
+          3,
+          4,
+          5,
+          7
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Redox potenciál sa počíta Nernstovou-Petersovou rovnicou; závisí od štandardného potenciálu a od pomeru oxidovanej a redukovanej zložky, pri rovnakých koncentráciách sa rovná E°; určuje smer prenosu elektrónov (Turecký I, s. 43–44). Poznámka: Možnosť e: učebnica hovorí o závislosti od pomeru; presne ide o logaritmickú závislosť, nie priamu úmernosť. Hodnotené zhodne s autormi.",
+            "byAnswer": [
+              "Áno – E závisí od štandardného redox potenciálu E°.",
+              "Áno – elektróny sa prenášajú od nižšieho k vyššiemu potenciálu.",
+              "Nie – nárast redukovanej zložky potenciál znižuje.",
+              "Áno – platí Nernstova-Petersova rovnica.",
+              "Áno – hodnota závisí od pomeru [ox]/[red] (logaritmicky).",
+              "Áno – vzostup oxidovanej zložky potenciál zvyšuje.",
+              "Nie – môže byť vyšší aj nižší ako E°, podľa pomeru zložiek.",
+              "Áno – pri [ox] = [red] je ln člen nulový a E = E°."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "cvicne otazky.pdf",
+          "questionNumber": 204,
+          "answerLabels": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "textbookRefs": [
+            "Turecký I, s. 43–44 (3.3)"
+          ],
+          "keyConfidence": "medium",
+          "reviewNote": "Možnosť e: učebnica hovorí o závislosti od pomeru; presne ide o logaritmickú závislosť, nie priamu úmernosť. Hodnotené zhodne s autormi."
+        },
+        "curriculum": {
+          "week": 1
+        }
+      },
+      {
+        "id": "bio8c-205",
+        "question": "Makroergické väzby:",
+        "answers": [
+          "pri hydrolýze jedného molu sa uvoľní okolo 15 kJ energie",
+          "môže byť väzba difosfátová",
+          "vzniká napr. pri oxidoredukčných reakciách",
+          "nachádza sa v niektorých medziproduktoch glykolýzy",
+          "je obyčajne veľmi stabilnou väzbou",
+          "nachádza sa v molekule 1,3-bisfosfoglycerátu",
+          "enolfosfátová sa nachádza v kreatínfosfáte",
+          "jej súčasťou musí byť vždy zvyšok kyseliny fosforečnej"
+        ],
+        "correct": [
+          1,
+          2,
+          3,
+          5
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Makroergické väzby uvoľnia 30–60 kJ/mol; vznikajú pri oxidácii substrátov (napr. 1,3-bisfosfoglycerát v glykolýze); patrí k nim difosfátová a tioesterová väzba (bez fosfátu); kreatínfosfát má guanidínfosfátovú väzbu (Turecký I, s. 45–47).",
+            "byAnswer": [
+              "Nie – 10–15 kJ/mol uvoľnia bežné väzby; makroergické 30–60 kJ/mol.",
+              "Áno – difosfátová väzba je makroergická.",
+              "Áno – vznikajú pri oxidácii substrátov (napr. oxidácia glyceraldehyd-3-fosfátu).",
+              "Áno – 1,3-bisfosfoglycerát a PEP sú medziprodukty glykolýzy.",
+              "Nie – hydrolýzou sa ľahko štiepia s veľkým uvoľnením energie.",
+              "Áno – 1,3-bisfosfoglycerát obsahuje acylfosfátovú väzbu.",
+              "Nie – kreatínfosfát má guanidínfosfátovú väzbu.",
+              "Nie – tioesterová väzba fosfát neobsahuje."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "cvicne otazky.pdf",
+          "questionNumber": 205,
+          "answerLabels": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "textbookRefs": [
+            "Turecký I, s. 45–47 (3.5, 3.5.1)"
+          ],
+          "keyConfidence": "high"
+        },
+        "curriculum": {
+          "week": 1
+        }
+      },
+      {
+        "id": "bio8c-206",
+        "question": "O enzýmoch oxidoredukčných reakcií môžeme povedať:",
+        "answers": [
+          "patrí sem aj kataláza",
+          "oxygenázy zabudujú do substrátu vždy dva atómy kyslíka",
+          "sú aktívne aj bez koenzýmovej zložky",
+          "dehydrogenázy môžu prenášať dva vodíky z koenzýmu na substrát",
+          "medzi hydroperoxidázy zaraďujeme aj monooxygenázy",
+          "z hľadiska tvorby energie v bunke sú dôležité dioxygenázy",
+          "dehydrogenázy katalyzujú vratné reakcie",
+          "tvoria súčasť enzýmov dýchacieho reťazca"
+        ],
+        "correct": [
+          0,
+          3,
+          6,
+          7
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Oxidoreduktázy sú oxidázy, dehydrogenázy, hydroperoxidázy (kataláza, peroxidáza) a oxygenázy; obsahujú koenzýmovú zložku; dehydrogenázy (napr. LDH) katalyzujú vratné reakcie a môžu redukovať iný substrát; tvoria dýchací reťazec (Turecký I, s. 47–50, 56). Poznámka: Možnosť g platí pre väčšinu dehydrogenáz (LDH, MDH), nie pre všetky (napr. pyruvátdehydrogenáza je nevratná); hodnotené zhodne s autormi.",
+            "byAnswer": [
+              "Áno – kataláza je hydroperoxidáza.",
+              "Nie – monooxygenázy zabudujú jeden atóm kyslíka.",
+              "Nie – oxidoreduktázy obsahujú koenzýmovú zložku.",
+              "Áno – vodíky z redukovaného koenzýmu môžu redukovať iný substrát (LDH: pyruvát → laktát).",
+              "Nie – monooxygenázy patria k oxygenázam, nie k hydroperoxidázam.",
+              "Nie – pre tvorbu energie sú dôležité dehydrogenázy, nie dioxygenázy.",
+              "Áno – napr. LDH katalyzuje vzájomnú premenu pyruvátu a laktátu.",
+              "Áno – NADH-dehydrogenáza a sukcinátdehydrogenáza sú súčasťou dýchacieho reťazca."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "cvicne otazky.pdf",
+          "questionNumber": 206,
+          "answerLabels": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "textbookRefs": [
+            "Turecký I, s. 47–50 (3.6, 3.7)",
+            "Turecký I, s. 56 (3.9.1)"
+          ],
+          "keyConfidence": "medium",
+          "reviewNote": "Možnosť g platí pre väčšinu dehydrogenáz (LDH, MDH), nie pre všetky (napr. pyruvátdehydrogenáza je nevratná); hodnotené zhodne s autormi."
+        },
+        "curriculum": {
+          "week": 1
+        }
+      },
+      {
+        "id": "bio8c-207",
+        "question": "NAD+:",
+        "answers": [
+          "je flavínový koenzým",
+          "vo svojej molekule obsahuje aj adenínový nukleotid",
+          "elektróny v koenzýme sa pri jeho redukcii viažu na pyridínový derivát",
+          "je koenzýmom sukcinátdehydrogenázy",
+          "pri redukcii viaže na seba dva elektróny a jeden protón",
+          "jeho redukovaná forma vzniká v reakciách pentózového cyklu",
+          "jeho súčasťou je nikotínamid",
+          "tvorí koenzým alkoholdehydrogenázy"
+        ],
+        "correct": [
+          1,
+          2,
+          4,
+          6,
+          7
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "NAD⁺ je nikotínamidový dinukleotid (adenín + nikotínamid); pri redukcii prijme dva elektróny a jeden protón na pyridínové jadro nikotínamidu; je koenzýmom napr. alkoholdehydrogenázy a LDH (Turecký I, s. 42, 49, 51).",
+            "byAnswer": [
+              "Nie – NAD⁺ je nikotínamidový, nie flavínový koenzým.",
+              "Áno – obsahuje adenínový nukleotid.",
+              "Áno – vodík a elektrón sa viažu na pyridínové jadro nikotínamidu.",
+              "Nie – sukcinátdehydrogenáza má FAD.",
+              "Áno – viaže dva elektróny a jeden protón (druhý protón ostáva v roztoku).",
+              "Nie – v pentózovom cykle vzniká NADPH, nie NADH.",
+              "Áno – účinnou zložkou je nikotínamid.",
+              "Áno – alkoholdehydrogenáza oxiduje etanol pomocou NAD⁺."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "cvicne otazky.pdf",
+          "questionNumber": 207,
+          "answerLabels": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "textbookRefs": [
+            "Turecký I, s. 51 (3.7.1)",
+            "Turecký I, s. 42, 49"
+          ],
+          "keyConfidence": "high"
+        },
+        "curriculum": {
+          "week": 1
+        }
+      },
+      {
+        "id": "bio8c-208",
+        "question": "O flavínových enzýmoch platí:",
+        "answers": [
+          "tvoria súčasť hydroperoxidáz",
+          "FMN je súčasť reťazca terminálnej oxidácie",
+          "vo svojej štruktúre obsahuje vitamín B6",
+          "FAD je koenzýmom alkoholdehydrogenázy",
+          "FMN pri svojej redukcii viaže dva elektróny a dva protóny",
+          "FAD je koenzýmom jedného z enzýmov ββ-oxidácie vyšších karboxylových kyselín",
+          "vitamín B2 je súčasťou oboch koenzýmov",
+          "súčasťou pyruvátdehydrogenázového komplexu je aj FMN"
+        ],
+        "correct": [
+          1,
+          4,
+          5,
+          6
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Flavínové koenzýmy FMN a FAD obsahujú riboflavín (B2); izoaloxazínové jadro prijíma 2 elektróny a 2 protóny; FMN je v komplexe I dýchacieho reťazca, FAD je koenzýmom napr. acyl-CoA-dehydrogenázy β-oxidácie a PDH (Turecký I, s. 52, 56, 144).",
+            "byAnswer": [
+              "Nie – hydroperoxidázy sú hemoproteíny.",
+              "Áno – FMN je súčasťou komplexu I.",
+              "Nie – obsahujú vitamín B2, nie B6.",
+              "Nie – alkoholdehydrogenáza má NAD⁺.",
+              "Áno – izoaloxazínové jadro viaže dva elektróny a dva protóny.",
+              "Áno – acyl-CoA-dehydrogenáza β-oxidácie má FAD.",
+              "Áno – riboflavín (B2) je súčasťou FMN aj FAD.",
+              "Nie – pyruvátdehydrogenázový komplex obsahuje FAD, nie FMN."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "cvicne otazky.pdf",
+          "questionNumber": 208,
+          "answerLabels": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "textbookRefs": [
+            "Turecký I, s. 52 (3.7.2)",
+            "Turecký I, s. 56",
+            "Turecký I, s. 144"
+          ],
+          "keyConfidence": "high"
+        },
+        "curriculum": {
+          "week": 1
+        }
+      },
+      {
+        "id": "bio8c-209",
+        "question": "Koenzým Q:",
+        "answers": [
+          "je súčasťou dýchacieho reťazca mitochondrie",
+          "tvorí súčasť cytochróm c oxidázy pri terminálnej oxidácii",
+          "základnou štruktúrou je chinón",
+          "v oxidovanej forme tvorí hydrochinón",
+          "prijatím elektrónu a protónu sa mení na hydrochinón",
+          "má lipofilný charakter",
+          "pri redukcii priberá dva elektróny a dva protóny",
+          "obsahuje tetrapyrolový kruh"
+        ],
+        "correct": [
+          0,
+          2,
+          5,
+          6
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Koenzým Q (ubichinón) je lipofilný benzochinónový derivát, mobilný prenášač dýchacieho reťazca medzi flavoproteínmi a cytochrómami; prijatím 2 elektrónov a 2 protónov sa dvojstupňovo (cez semichinón) redukuje na hydrochinón (Turecký I, s. 53).",
+            "byAnswer": [
+              "Áno – je mobilným prenášačom dýchacieho reťazca.",
+              "Nie – nie je súčasťou cytochróm c-oxidázy.",
+              "Áno – základom je chinónová (benzochinónová) štruktúra.",
+              "Nie – hydrochinón je redukovaná forma.",
+              "Nie – prijatím jedného elektrónu a protónu vzniká semichinón.",
+              "Áno – izoprenoidný reťazec mu dáva lipofilný charakter.",
+              "Áno – prijíma dva elektróny a dva protóny.",
+              "Nie – tetrapyrol obsahujú cytochrómy, nie CoQ."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "cvicne otazky.pdf",
+          "questionNumber": 209,
+          "answerLabels": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "textbookRefs": [
+            "Turecký I, s. 53 (3.7.4)"
+          ],
+          "keyConfidence": "high"
+        },
+        "curriculum": {
+          "week": 1
+        }
+      },
+      {
+        "id": "bio8c-210",
+        "question": "O cytochrómoch platí:",
+        "answers": [
+          "sú to hemoproteíny",
+          "prenášajú protóny a elektróny",
+          "elektrón sa viaže v cytochróme na Fe3+ katión",
+          "v redukovanom stave obsahuje katión Fe3+",
+          "prostetickou skupinou cytochrómov je chinónová štruktúra",
+          "v cytochróm c oxidáze sa nachádza cytochróm b",
+          "pri redukcii viaže cytochróm jeden elektrón",
+          "obsahuje tetrapyrol ako prostetickú skupinu"
+        ],
+        "correct": [
+          0,
+          2,
+          6,
+          7
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Cytochrómy sú hemoproteíny s porfyrínom (tetrapyrolom) a železom; prenášajú iba elektróny – elektrón sa viaže na Fe³⁺, ktoré sa redukuje na Fe²⁺ (Turecký I, s. 53, 56).",
+            "byAnswer": [
+              "Áno – cytochrómy sú hemoproteíny.",
+              "Nie – prenášajú iba elektróny.",
+              "Áno – elektrón sa viaže na Fe³⁺ prostetickej skupiny.",
+              "Nie – v redukovanom stave obsahujú Fe²⁺.",
+              "Nie – prostetickou skupinou je porfyrín so železom; chinón má CoQ.",
+              "Nie – cytochróm c-oxidáza obsahuje cytochrómy a a a₃, cytochróm b je v komplexe III.",
+              "Áno – pri redukcii prijíma jeden elektrón (Fe³⁺ → Fe²⁺).",
+              "Áno – prostetickou skupinou je tetrapyrol (porfyrín)."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "cvicne otazky.pdf",
+          "questionNumber": 210,
+          "answerLabels": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "textbookRefs": [
+            "Turecký I, s. 53 (3.7.3)",
+            "Turecký I, s. 56"
+          ],
+          "keyConfidence": "high"
+        },
+        "curriculum": {
+          "week": 1
+        }
+      },
+      {
+        "id": "bio8c-211",
+        "question": "Terminálna oxidácia:",
+        "answers": [
+          "prebieha v mitochondrii bunky",
+          "je to prenos elektrónov z NADH2 na kyslík",
+          "vytvára sa pri nej protónový gradient v medzimembránovom priestore mitochondrie",
+          "dochádza pri nej k tvorbe ATP",
+          "zúčastňujú sa jej aj cytochrómy",
+          "jej prvú fázu katalyzuje cytochróm c oxidáza",
+          "na prenos elektrónov sa v nej zúčastňujú Fe-S-proteíny",
+          "protóny sa pri nej prenášajú z NADH2 do matrix mitochondrie"
+        ],
+        "correct": [
+          0,
+          1,
+          2,
+          4,
+          6
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Terminálna oxidácia je prenos elektrónov z NADH (a FADH₂) na kyslík v dýchacom reťazci vnútornej mitochondriovej membrány cez Fe-S proteíny, CoQ a cytochrómy; tvorí gradient protónov v medzimembránovom priestore; ATP vzniká až v nadväzujúcej oxidačnej fosforylácii (Turecký I, s. 55–58).",
+            "byAnswer": [
+              "Áno – prebieha v mitochondriách.",
+              "Áno – elektróny sa prenášajú z NADH(+H⁺) na kyslík.",
+              "Áno – protóny sa pumpujú do medzimembránového priestoru.",
+              "Nie – ATP vzniká v samostatnom procese, oxidačnej fosforylácii.",
+              "Áno – cytochrómy b, c₁, c, a, a₃ sú súčasťou reťazca.",
+              "Nie – cytochróm c-oxidáza katalyzuje poslednú, nie prvú fázu.",
+              "Áno – Fe-S proteíny prenášajú elektróny (komplexy I–III).",
+              "Nie – protóny sa pumpujú z matrix do medzimembránového priestoru."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "cvicne otazky.pdf",
+          "questionNumber": 211,
+          "answerLabels": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g",
+            "h"
+          ],
+          "textbookRefs": [
+            "Turecký I, s. 55–58 (3.9)"
           ],
           "keyConfidence": "high"
         },
