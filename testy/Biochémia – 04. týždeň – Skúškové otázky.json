@@ -1,0 +1,339 @@
+[
+  {
+    "title": "Biochémia – 04. týždeň – Skúškové otázky",
+    "description": "Otázky z fotiek skúškových testov (T-8, SK-T10) a z rekonštrukcie testu č. 11. Kľúč je overený v skriptách; značky študenta na hárku nie sú kľúč.",
+    "year": 2,
+    "category": "Biochémia",
+    "sortOrder": 4.35,
+    "generator": "work/biochemia-moodle/build.py",
+    "sectionLabel": "Týždeň",
+    "section": "04. týždeň",
+    "studyMaterial": "biochemia-w04-citanie.html",
+    "questions": [
+      {
+        "id": "bioS-001-002",
+        "question": "Glukokináza:",
+        "answers": [
+          "má vyššiu Km ako hexokináza",
+          "má nižšiu Km ako hexokináza",
+          "nachádza sa v pečeni",
+          "je inhibovaná glukóza-6-fosfátom"
+        ],
+        "correct": [
+          0,
+          2
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Glukokináza je pečeňový enzým s vyššou Km (10 mM) ako hexokináza (0,2 mM) a na rozdiel od hexokinázy ju glukóza-6-fosfát neinhibuje (Turecký I, s. 78–79).",
+            "byAnswer": [
+              "Áno – Km 10 mM.",
+              "Nie – nižšiu Km má hexokináza.",
+              "Áno – je v pečeni (a β-bunkách).",
+              "Nie – G6P inhibuje hexokinázu, nie glukokinázu."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "test skuskovy.pdf",
+          "page": 1,
+          "questionNumber": 2,
+          "examLabel": "TEST č. 11 (rekonštrukcia z pamäti)",
+          "textbookRefs": [
+            "Turecký I, s. 78–79 (5.2.1)"
+          ],
+          "keyConfidence": "high"
+        },
+        "curriculum": {
+          "week": 4
+        }
+      },
+      {
+        "id": "bioS-001-004",
+        "question": "Čo neinhibuje fosfofruktokinázu 1:",
+        "answers": [
+          "ATP",
+          "citrát",
+          "NAD⁺",
+          "ADP"
+        ],
+        "correct": [
+          2,
+          3
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Alosterickými inhibítormi PFK‑1 sú ATP a citrát; ADP a AMP ju aktivujú, NAD⁺ nie je jej efektorom (Turecký I, s. 85).",
+            "byAnswer": [
+              "Nie – ATP je alosterický inhibítor.",
+              "Nie – citrát je alosterický inhibítor.",
+              "Áno – NAD⁺ PFK‑1 neinhibuje.",
+              "Áno – ADP pôsobí aktivačne."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "test skuskovy.pdf",
+          "page": 1,
+          "questionNumber": 4,
+          "examLabel": "TEST č. 11 (rekonštrukcia z pamäti)",
+          "textbookRefs": [
+            "Turecký I, s. 85"
+          ],
+          "keyConfidence": "high"
+        },
+        "curriculum": {
+          "week": 4
+        }
+      },
+      {
+        "id": "bioS-009-001",
+        "question": "Koenzým, oxidáciou ktorého môžeme získať 2,5 ATP, je tvorený v Krebsovom cykle:",
+        "answers": [
+          "v reakcii, ktorú katalyzuje izocitrátdehydrogenáza",
+          "v reakcii premeny sukcinátu",
+          "v 3 reakciách",
+          "v reakcii syntézy oxalacetátu"
+        ],
+        "correct": [
+          0,
+          2,
+          3
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Oxidáciou NADH vzniká 2,5 ATP. V Krebsovom cykle vzniká NADH v 3 reakciách: izocitrátdehydrogenáza, 2-oxoglutarátdehydrogenáza a malátdehydrogenáza (tvorí oxalacetát); pri premene sukcinátu vzniká FADH₂ (Turecký I, s. 144). Poznámka: Možnosť d: „syntéza oxalacetátu“ chápaná ako malátdehydrogenázová reakcia cyklu; ak by sa myslela pyruvátkarboxyláza, NADH nevzniká. Kľúč študenta v skúškovom teste sa líši pri možnosti d.",
+            "byAnswer": [
+              "Áno – izocitrátdehydrogenáza tvorí NADH.",
+              "Nie – sukcinátdehydrogenáza tvorí FADH₂ (1,5 ATP).",
+              "Áno – NADH vzniká v 3 reakciách cyklu.",
+              "Áno – malátdehydrogenáza tvorí oxalacetát a NADH."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "test skuskovy.pdf",
+          "page": 9,
+          "questionNumber": 1,
+          "examLabel": "T-8, otázka 9",
+          "textbookRefs": [
+            "Turecký I, s. 144"
+          ],
+          "keyConfidence": "medium",
+          "crossCheck": "Kľúč študenta v skúškovom teste sa líši pri možnosti d."
+        },
+        "curriculum": {
+          "week": 4
+        }
+      },
+      {
+        "id": "bioS-010-004",
+        "question": "Aktivácia glukózy je katalyzovaná:",
+        "answers": [
+          "v pečeni glukokinázou",
+          "v tukovom tkanive hexokinázou",
+          "enterokinázou",
+          "enzýmom vyžadujúcim ATP"
+        ],
+        "correct": [
+          0,
+          1,
+          3
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Glukózu fosforyluje za spotreby ATP hexokináza (väčšina tkanív vrátane tukového) a v pečeni glukokináza; enterokináza je proteáza aktivujúca trypsinogén (Turecký I, s. 78–79).",
+            "byAnswer": [
+              "Áno – v pečeni glukózu fosforyluje glukokináza.",
+              "Áno – v extrahepatálnych tkanivách (aj tukovom) pôsobí hexokináza.",
+              "Nie – enterokináza aktivuje trypsinogén, nefosforyluje glukózu.",
+              "Áno – hexokináza aj glukokináza spotrebúvajú ATP."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "test skuskovy.pdf",
+          "page": 10,
+          "questionNumber": 4,
+          "examLabel": "T-8, otázka 4",
+          "textbookRefs": [
+            "Turecký I, s. 78–79 (5.2.1)"
+          ],
+          "keyConfidence": "high"
+        },
+        "curriculum": {
+          "week": 4
+        }
+      },
+      {
+        "id": "bioS-010-005",
+        "question": "O energetike glykolýzy možno povedať:",
+        "answers": [
+          "nevyžaduje dodanie energie",
+          "na aktiváciu glukózy je potrebné ATP",
+          "v jej priebehu substrátovou fosforyláciou vznikajú 4 molekuly ATP",
+          "vyžaduje prítomnosť UTP"
+        ],
+        "correct": [
+          1,
+          2
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Glykolýza spotrebuje 2 ATP na aktiváciu (hexokináza, PFK‑1) a substrátovou fosforyláciou vytvorí 4 ATP, čistý zisk je 2 ATP; UTP nepotrebuje (Turecký I, s. 78–83).",
+            "byAnswer": [
+              "Nie – na aktiváciu glukózy a fruktóza-6-fosfátu sa spotrebujú 2 ATP.",
+              "Áno – hexokináza/glukokináza spotrebuje ATP.",
+              "Áno – fosfoglycerátkináza a pyruvátkináza dajú spolu 4 ATP na molekulu glukózy (čistý zisk 2).",
+              "Nie – UTP je potrebné pri syntéze glykogénu (UDP-glukóza), nie v glykolýze."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "test skuskovy.pdf",
+          "page": 10,
+          "questionNumber": 5,
+          "examLabel": "T-8, otázka 5",
+          "textbookRefs": [
+            "Turecký I, s. 78–83 (5.2)"
+          ],
+          "keyConfidence": "high"
+        },
+        "curriculum": {
+          "week": 4
+        }
+      },
+      {
+        "id": "bioS-019-004",
+        "question": "Ktorý výrok o glukóze je nesprávny:",
+        "answers": [
+          "je jediným zdrojom energie pre erytrocyt",
+          "vo vode je nerozpustná",
+          "možno ju syntetizovať aj z fruktózy",
+          "nemetabolizuje sa vo svale"
+        ],
+        "correct": [
+          1,
+          3
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Glukóza je vo vode dobre rozpustná, je jediným zdrojom energie erytrocytov, môže vznikať aj z fruktózy a sval ju intenzívne metabolizuje (Turecký I, s. 75–80). Poznámka: Rozpustnosť a premena fruktózy podľa všeobecných poznatkov.",
+            "byAnswer": [
+              "Nie (správny výrok) – erytrocyt bez mitochondrií využíva len glukózu.",
+              "Áno (nesprávny výrok) – glukóza je vo vode dobre rozpustná.",
+              "Nie (správny výrok) – fruktóza sa cez medziprodukty glykolýzy môže premeniť na glukózu.",
+              "Áno (nesprávny výrok) – sval glukózu metabolizuje (glykolýza, glykogén)."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "test skuskovy.pdf",
+          "page": 19,
+          "questionNumber": 4,
+          "examLabel": "SK-T10 (21-22), otázka 4",
+          "textbookRefs": [
+            "Turecký I, s. 75–80"
+          ],
+          "keyConfidence": "medium"
+        },
+        "curriculum": {
+          "week": 4
+        }
+      },
+      {
+        "id": "bioS-019-005",
+        "question": "Medzi vratné reakcie glykolýzy patrí:",
+        "answers": [
+          "premena glukóza-6-fosfátu na fruktóza-6-fosfát",
+          "premena fruktózy na fruktóza-6-fosfát",
+          "premena fruktóza-6-fosfátu na fruktóza-1,6-bisfosfát",
+          "reakcia katalyzovaná aldolázou"
+        ],
+        "correct": [
+          0,
+          3
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Nevratné sú v glykolýze reakcie hexokinázy, fosfofruktokinázy 1 a pyruvátkinázy; izomerácia glukóza-6-P ↔ fruktóza-6-P a aldolázová reakcia sú vratné (Turecký I, s. 78–83).",
+            "byAnswer": [
+              "Áno – fosfoglukoizomeráza katalyzuje vratnú reakciu.",
+              "Nie – fosforylácia fruktózy hexokinázou je nevratná.",
+              "Nie – PFK‑1 je nevratný regulačný krok.",
+              "Áno – aldolázová reakcia je vratná."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "test skuskovy.pdf",
+          "page": 19,
+          "questionNumber": 5,
+          "examLabel": "SK-T10 (21-22), otázka 5",
+          "textbookRefs": [
+            "Turecký I, s. 78–83 (5.2)"
+          ],
+          "keyConfidence": "high"
+        },
+        "curriculum": {
+          "week": 4
+        }
+      },
+      {
+        "id": "bioS-019-006",
+        "question": "Fosfoenolpyruvát:",
+        "answers": [
+          "obsahuje makroergickú enolfosfátovú väzbu",
+          "obsahuje dvojitú väzbu",
+          "vzniká v procese glykolýzy v nevratnej reakcii",
+          "vzniká účinkom fosfoenolpyruvátkarboxykinázy"
+        ],
+        "correct": [
+          0,
+          1,
+          3
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Fosfoenolpyruvát má makroergickú enolfosfátovú väzbu a dvojitú väzbu C=C; v glykolýze vzniká vratnou enolázovou reakciou, v glukoneogenéze ho tvorí fosfoenolpyruvátkarboxykináza (Turecký I, s. 45, 82, 104).",
+            "byAnswer": [
+              "Áno – enolfosfátová väzba je makroergická.",
+              "Áno – enolová forma obsahuje dvojitú väzbu.",
+              "Nie – enoláza katalyzuje vratnú reakciu.",
+              "Áno – PEPCK tvorí PEP z oxalacetátu."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "test skuskovy.pdf",
+          "page": 19,
+          "questionNumber": 6,
+          "examLabel": "SK-T10 (21-22), otázka 6",
+          "textbookRefs": [
+            "Turecký I, s. 45, 82, 104"
+          ],
+          "keyConfidence": "high"
+        },
+        "curriculum": {
+          "week": 4
+        }
+      }
+    ]
+  }
+]

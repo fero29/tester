@@ -1,0 +1,259 @@
+[
+  {
+    "title": "Biochémia – 08. týždeň – Skúškové otázky",
+    "description": "Otázky z fotiek skúškových testov (T-8, SK-T10) a z rekonštrukcie testu č. 11. Kľúč je overený v skriptách; značky študenta na hárku nie sú kľúč.",
+    "year": 2,
+    "category": "Biochémia",
+    "sortOrder": 8.35,
+    "generator": "work/biochemia-moodle/build.py",
+    "sectionLabel": "Týždeň",
+    "section": "08. týždeň",
+    "studyMaterial": "biochemia-w08-citanie.html",
+    "questions": [
+      {
+        "id": "bioS-001-003",
+        "question": "Ktorý enzým nie je súčasťou syntézy VKK:",
+        "answers": [
+          "enoyl-CoA hydratáza",
+          "acyl-CoA dehydrogenáza",
+          "tioesteráza",
+          "ketoacylsyntáza"
+        ],
+        "correct": [
+          0,
+          1
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Syntáza VKK obsahuje ketoacylsyntázu, ketoacylreduktázu, dehydratázu, enoylreduktázu a tioesterázu; enoyl-CoA hydratáza a acyl-CoA dehydrogenáza sú enzýmy β-oxidácie (Turecký I, s. 142–143, 152–154). Kľúč študenta v skúškovom teste sa líši pri možnosti c.",
+            "byAnswer": [
+              "Áno (nie je súčasťou) – enzým β-oxidácie.",
+              "Áno (nie je súčasťou) – enzým β-oxidácie.",
+              "Nie – tioesteráza uvoľňuje palmitát zo syntázy.",
+              "Nie – β-ketoacylsyntáza katalyzuje kondenzáciu."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "test skuskovy.pdf",
+          "page": 1,
+          "questionNumber": 3,
+          "examLabel": "TEST č. 11 (rekonštrukcia z pamäti)",
+          "textbookRefs": [
+            "Turecký I, s. 142–143",
+            "Turecký I, s. 152–154"
+          ],
+          "keyConfidence": "high",
+          "crossCheck": "Kľúč študenta v skúškovom teste sa líši pri možnosti c."
+        },
+        "curriculum": {
+          "week": 8
+        }
+      },
+      {
+        "id": "bioS-009-002",
+        "question": "Zdrojom glycerol-3-fosfátu v adipocytoch je:",
+        "answers": [
+          "produkt reakcie, ktorý vzniká z 3-fosfoglyceraldehydu izomerázou",
+          "dihydroxyacetónfosfát",
+          "xylulóza-5-fosfát",
+          "ribulóza-5-fosfát"
+        ],
+        "correct": [
+          0,
+          1
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "V adipocytoch takmer chýba glycerolkináza, preto glycerol-3-fosfát vzniká redukciou dihydroxyacetónfosfátu z glykolýzy (DHAP vzniká z glyceraldehyd-3-fosfátu triózafosfátizomerázou) (Turecký I, s. 161, 201).",
+            "byAnswer": [
+              "Áno – je to dihydroxyacetónfosfát (produkt triózafosfátizomerázy).",
+              "Áno – DHAP sa redukuje glycerol-3-fosfátdehydrogenázou.",
+              "Nie – xylulóza-5-fosfát je medziprodukt pentózového cyklu.",
+              "Nie – ribulóza-5-fosfát je produkt oxidačnej časti pentózového cyklu."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "test skuskovy.pdf",
+          "page": 9,
+          "questionNumber": 2,
+          "examLabel": "T-8, otázka 10",
+          "textbookRefs": [
+            "Turecký I, s. 161, 201"
+          ],
+          "keyConfidence": "high"
+        },
+        "curriculum": {
+          "week": 8
+        }
+      },
+      {
+        "id": "bioS-009-005",
+        "question": "Ktorý výrok o syntéze vyšších karboxylových kyselín je nesprávny:",
+        "answers": [
+          "obsahuje fosfopanteteín",
+          "využíva acetyl-CoA ako substrát na predlžovanie reťazca",
+          "nachádza sa v mitochondriách",
+          "je inhibovaná cAMP-dependentnou fosforyláciou"
+        ],
+        "correct": [
+          2
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Syntéza VKK de novo prebieha v cytosóle na syntáze VKK s 4-fosfopanteteínom (ACP); acetyl-CoA je primer, reťazec sa predlžuje o zvyšky z malonyl-CoA. Acetyl-CoA-karboxylázu inhibuje fosforylácia proteínkinázou A (Turecký I, s. 150–159). ⚠ Na overenie u vyučujúceho: Možnosť b: pri syntéze de novo predlžuje reťazec malonyl-CoA (z acetyl-CoA), acetyl-CoA je len primer; mitochondriová elongácia (s. 155) však acetyl-CoA priamo využíva a prebieha v mitochondriách – b aj c sú tak sporné.",
+            "byAnswer": [
+              "Nie – výrok je správny: ACP syntázy obsahuje 4-fosfopanteteín.",
+              "Nie – výrok berieme ako správny: všetky C₂ jednotky pochádzajú z acetyl-CoA (priamo predlžuje malonyl-CoA vzniknutý z acetyl-CoA).",
+              "Áno – výrok je nesprávny: syntéza de novo prebieha v cytosóle.",
+              "Nie – výrok je správny: cAMP → PKA fosforyluje a inhibuje acetyl-CoA-karboxylázu."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "test skuskovy.pdf",
+          "page": 9,
+          "questionNumber": 5,
+          "examLabel": "T-8, otázka 13",
+          "textbookRefs": [
+            "Turecký I, s. 150–155 (6.2.2)",
+            "Turecký I, s. 159"
+          ],
+          "keyConfidence": "low"
+        },
+        "curriculum": {
+          "week": 8
+        }
+      },
+      {
+        "id": "bioS-009-007",
+        "question": "Pre aktiváciu lipoproteínovej lipázy je potrebná prítomnosť:",
+        "answers": [
+          "alkalickej fosfatázy",
+          "žlčových kyselín",
+          "apoproteínu CII",
+          "inzulínu"
+        ],
+        "correct": [
+          2
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Esenciálnym kofaktorom lipoproteínovej lipázy je apoproteín CII; inzulín zvyšuje aktivitu LPL v tukovom tkanive, ale vo svale ju inhibuje (Turecký I, s. 164). Poznámka: Možnosť d: inzulín aktivuje LPL v tukovom tkanive; berieme ju ako nesprávnu, lebo kofaktorom aktivácie je apoCII.",
+            "byAnswer": [
+              "Nie – alkalická fosfatáza s LPL nesúvisí.",
+              "Nie – žlčové kyseliny potrebuje pankreatická lipáza pri trávení.",
+              "Áno – apoCII je esenciálny aktivátor LPL.",
+              "Nie – inzulín LPL v tuku aktivuje (indukuje), nie je však podmienkou aktivity enzýmu."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "test skuskovy.pdf",
+          "page": 9,
+          "questionNumber": 7,
+          "examLabel": "T-8, otázka 15",
+          "textbookRefs": [
+            "Turecký I, s. 164"
+          ],
+          "keyConfidence": "medium"
+        },
+        "curriculum": {
+          "week": 8
+        }
+      },
+      {
+        "id": "bioS-020-004",
+        "question": "Acetyl-CoA karboxylázová reakcia vyžaduje:",
+        "answers": [
+          "acetyl-CoA",
+          "biotín",
+          "ATP",
+          "pyridoxal-5-fosfát"
+        ],
+        "correct": [
+          0,
+          1,
+          2
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Acetyl-CoA-karboxyláza karboxyluje acetyl-CoA (HCO₃⁻) na malonyl-CoA za spotreby ATP; koenzýmom je biotín (Turecký I, s. 150–151).",
+            "byAnswer": [
+              "Áno – substrát.",
+              "Áno – koenzým karboxylácie.",
+              "Áno – reakcia spotrebúva ATP.",
+              "Nie – PLP je koenzým transamináz a dekarboxyláz aminokyselín."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "test skuskovy.pdf",
+          "page": 20,
+          "questionNumber": 4,
+          "examLabel": "SK-T10 (21-22), otázka 12",
+          "textbookRefs": [
+            "Turecký I, s. 150–151"
+          ],
+          "keyConfidence": "high"
+        },
+        "curriculum": {
+          "week": 8
+        }
+      },
+      {
+        "id": "bioS-020-006",
+        "question": "Ktorý výrok o metabolizme lipidov nie je správny:",
+        "answers": [
+          "lipáza tukového tkaniva je aktivovaná defosforyláciou",
+          "glycerol uvoľnený počas lipolýzy je v adipocytoch fosforylovaný glycerolkinázou",
+          "počas hladovania sa zvyšuje oxidácia VKK vo svalovom tkanive",
+          "počas hladovania sa v pečeni tvoria z VKK vo väčšom množstve ketolátky"
+        ],
+        "correct": [
+          0,
+          1
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Hormón-senzitívna lipáza sa aktivuje fosforyláciou (PKA); adipocyty nemajú glycerolkinázu, glycerol odchádza do pečene. Pri hladovaní sval viac oxiduje VKK a pečeň tvorí ketolátky (Turecký I, s. 165–166, 201, 211).",
+            "byAnswer": [
+              "Áno (nesprávny výrok) – lipáza sa aktivuje fosforyláciou.",
+              "Áno (nesprávny výrok) – aktivita glycerolkinázy v tukovom tkanive je veľmi nízka.",
+              "Nie (správny výrok) – pri hladovaní sval využíva VKK.",
+              "Nie (správny výrok) – ketogenéza v pečeni stúpa."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "test skuskovy.pdf",
+          "page": 20,
+          "questionNumber": 6,
+          "examLabel": "SK-T10 (21-22), otázka 14",
+          "textbookRefs": [
+            "Turecký I, s. 165–166",
+            "Turecký I, s. 201",
+            "Turecký I, s. 211"
+          ],
+          "keyConfidence": "high"
+        },
+        "curriculum": {
+          "week": 8
+        }
+      }
+    ]
+  }
+]

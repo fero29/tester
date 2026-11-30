@@ -1,0 +1,594 @@
+[
+  {
+    "title": "Biochémia – 10. týždeň – Skúškové otázky",
+    "description": "Otázky z fotiek skúškových testov (T-8, SK-T10) a z rekonštrukcie testu č. 11. Kľúč je overený v skriptách; značky študenta na hárku nie sú kľúč.",
+    "year": 2,
+    "category": "Biochémia",
+    "sortOrder": 10.35,
+    "generator": "work/biochemia-moodle/build.py",
+    "sectionLabel": "Týždeň",
+    "section": "10. týždeň",
+    "studyMaterial": "biochemia-w10-citanie.html",
+    "questions": [
+      {
+        "id": "bioS-002-003",
+        "question": "Serín:",
+        "answers": [
+          "dekarboxyláciou z neho vzniká glycín",
+          "vzniká z neho glycín pôsobením serínhydroxymetyltransferázy",
+          "je substrátom pre vznik 18-uhlíkového aminoalkoholu sfingozínu",
+          "využíva sa na tvorbu serínfosfatidov"
+        ],
+        "correct": [
+          1,
+          2,
+          3
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Serín vzniká z 3-fosfoglycerátu; serínhydroxymetyltransferáza z neho tvorí glycín, dekarboxyláciou vzniká etanolamín; so palmitoyl-CoA tvorí sfingozín a je súčasťou serínfosfatidov (Turecký I, s. 243, 246).",
+            "byAnswer": [
+              "Nie – dekarboxyláciou vzniká etanolamín.",
+              "Áno – SHMT (PLP, THF).",
+              "Áno – serín + palmitoyl-CoA → 3-ketosfinganín → sfingozín.",
+              "Áno – fosfatidylserín."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "test skuskovy.pdf",
+          "page": 2,
+          "questionNumber": 3,
+          "examLabel": "TEST č. 11 (rekonštrukcia z pamäti)",
+          "textbookRefs": [
+            "Turecký I, s. 243",
+            "Turecký I, s. 246"
+          ],
+          "keyConfidence": "high"
+        },
+        "curriculum": {
+          "week": 10
+        }
+      },
+      {
+        "id": "bioS-008-001",
+        "question": "Prvým krokom nepriamej deaminácie aminokyselín je:",
+        "answers": [
+          "transaminácia umožňujúca preniesť aminoskupinu z aminokyseliny na oxokyselinu, napr. 2-oxoglutarát",
+          "reakcia, pre priebeh ktorej je nevyhnutný pyridoxal-5-fosfát",
+          "reakcia, ktorá je nevratná",
+          "reakcia, ktorej jeden z produktov je 2-oxokyselina"
+        ],
+        "correct": [
+          0,
+          1,
+          3
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Prvým krokom nepriamej deaminácie je vratná transaminácia (PLP) – aminoskupina sa prenesie na 2-oxoglutarát a z aminokyseliny vznikne 2-oxokyselina; druhým krokom je deaminácia glutamátu GDH (Turecký I, s. 226–227).",
+            "byAnswer": [
+              "Áno – transaminácia na 2-oxoglutarát za vzniku glutamátu.",
+              "Áno – transaminázy majú koenzým pyridoxal-5′-fosfát.",
+              "Nie – transaminácie sú vratné reakcie.",
+              "Áno – z aminokyseliny vzniká príslušná 2-oxokyselina."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "test skuskovy.pdf",
+          "page": 8,
+          "questionNumber": 1,
+          "examLabel": "T-8, otázka 17",
+          "textbookRefs": [
+            "Turecký I, s. 226–227 (8.2.1.1)",
+            "Turecký I, s. 239"
+          ],
+          "keyConfidence": "high"
+        },
+        "curriculum": {
+          "week": 10
+        }
+      },
+      {
+        "id": "bioS-008-002",
+        "question": "Pre D-aminokyseliny platí:",
+        "answers": [
+          "deamináciu katalyzujú oxidázy D-aminokyselín s koenzýmom FMN",
+          "deaminácia prebieha v cytosóle bunky",
+          "deaminácia prebieha v peroxizómoch",
+          "v reakcii vzniká oxokyselina, amoniak a peroxid vodíka"
+        ],
+        "correct": [
+          2,
+          3
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "D-aminokyseliny deaminujú D-oxidázy v peroxizómoch pečene a obličky za vzniku oxokyseliny, NH₃ a FADH₂, ktorý sa reoxiduje kyslíkom na H₂O₂ (Turecký I, s. 225). ⚠ Na overenie u vyučujúceho: Turecký I je nejednotný: s. 225 uvádza pre D-oxidázy FAD, s. 48 FMN. Kľúč pri možnosti a závisí od vyučujúceho.",
+            "byAnswer": [
+              "Nie – koenzýmom D-oxidáz je podľa s. 225 FAD (FMN majú L-oxidázy).",
+              "Nie – prebieha v peroxizómoch.",
+              "Áno – v peroxizómoch pečene a obličky.",
+              "Áno – vzniká oxokyselina, amoniak a peroxid vodíka."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "test skuskovy.pdf",
+          "page": 8,
+          "questionNumber": 2,
+          "examLabel": "T-8, otázka 18",
+          "textbookRefs": [
+            "Turecký I, s. 225 (8.2.1.1)",
+            "Turecký I, s. 48"
+          ],
+          "keyConfidence": "low"
+        },
+        "curriculum": {
+          "week": 10
+        }
+      },
+      {
+        "id": "bioS-008-003",
+        "question": "Dekarboxyláciou serínu vzniká:",
+        "answers": [
+          "látka, ktorej metyláciou vzniká cholín",
+          "serotonín",
+          "inhibičný neuromediátor",
+          "etanolamín"
+        ],
+        "correct": [
+          0,
+          3
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Dekarboxyláciou serínu (seríndekarboxyláza, PLP) vzniká etanolamín, ktorého trojnásobnou metyláciou (SAM) vzniká cholín (Turecký I, s. 246).",
+            "byAnswer": [
+              "Áno – etanolamín je prekurzor cholínu.",
+              "Nie – serotonín vzniká z tryptofánu.",
+              "Nie – inhibičný mediátor GABA vzniká dekarboxyláciou glutamátu.",
+              "Áno – vzniká etanolamín."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "test skuskovy.pdf",
+          "page": 8,
+          "questionNumber": 3,
+          "examLabel": "T-8, otázka 19",
+          "textbookRefs": [
+            "Turecký I, s. 246"
+          ],
+          "keyConfidence": "high"
+        },
+        "curriculum": {
+          "week": 10
+        }
+      },
+      {
+        "id": "bioS-008-005",
+        "question": "Dehydrogenáza kyseliny glutámovej:",
+        "answers": [
+          "v metabolizme aminokyselín nemá význam",
+          "má koenzým NAD⁺ resp. NADP⁺",
+          "na subcelulárnej úrovni je lokalizovaná v cytosóle bunky",
+          "zúčastňuje sa nepriamej deaminácie aminokyselín"
+        ],
+        "correct": [
+          1,
+          3
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Glutamátdehydrogenáza je mitochondriový enzým s NAD⁺ alebo NADP⁺, ústredný v metabolizme dusíka; je druhým krokom nepriamej deaminácie (Turecký I, s. 16, 226, 239).",
+            "byAnswer": [
+              "Nie – má ústredný význam v metabolizme aminokyselín.",
+              "Áno – využíva NAD⁺ resp. NADP⁺.",
+              "Nie – je lokalizovaná v matrix mitochondrie.",
+              "Áno – deaminuje glutamát v druhom kroku nepriamej deaminácie."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "test skuskovy.pdf",
+          "page": 8,
+          "questionNumber": 5,
+          "examLabel": "T-8, otázka 21",
+          "textbookRefs": [
+            "Turecký I, s. 16, 226, 239"
+          ],
+          "keyConfidence": "high"
+        },
+        "curriculum": {
+          "week": 10
+        }
+      },
+      {
+        "id": "bioS-008-006",
+        "question": "Aminokyselina esenciálna pre deti počas rastu:",
+        "answers": [
+          "sa tvorí v cykle tvorby močoviny",
+          "je ketogénna aminokyselina",
+          "v cytosóle periportálneho hepatocytu sa štiepi na močovinu a ornitín",
+          "obsahuje v molekule guanidínovú skupinu, ktorá sa využíva pre syntézu kreatínu"
+        ],
+        "correct": [
+          0,
+          2,
+          3
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Arginín je v období rastu esenciálny; tvorí sa v močovinovom cykle, cytosólová argináza periportálnych hepatocytov ho štiepi na močovinu a ornitín a jeho guanidínová skupina slúži na syntézu kreatínu (Turecký I, s. 232, 243, 254–255).",
+            "byAnswer": [
+              "Áno – arginín vzniká v cykle tvorby močoviny.",
+              "Nie – arginín je glukogénny.",
+              "Áno – argináza je cytosólová a ureogenéza je periportálna.",
+              "Áno – guanidínová skupina sa prenáša na glycín (guanidínacetát → kreatín)."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "test skuskovy.pdf",
+          "page": 8,
+          "questionNumber": 6,
+          "examLabel": "T-8, otázka 22",
+          "textbookRefs": [
+            "Turecký I, s. 232",
+            "Turecký I, s. 243",
+            "Turecký I, s. 254–255"
+          ],
+          "keyConfidence": "high"
+        },
+        "curriculum": {
+          "week": 10
+        }
+      },
+      {
+        "id": "bioS-009-008",
+        "question": "O esenciálnych aminokyselinách platí:",
+        "answers": [
+          "nie sme schopní si ich syntetizovať",
+          "v prípade dostatku glukózy si ich môžeme syntetizovať",
+          "pre proteosyntézu sú nevyhnutné",
+          "prijímame ich v potrave prostredníctvom živočíšnych bielkovín"
+        ],
+        "correct": [
+          0,
+          2,
+          3
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Esenciálne aminokyseliny si organizmus nevie syntetizovať a musí ich prijímať potravou; sú nevyhnutné pre proteosyntézu. Najbohatším zdrojom sú plnohodnotné živočíšne bielkoviny (Turecký I, s. 221, 240). Poznámka: Možnosť d: zdrojom sú aj rastlinné bielkoviny; výrok považujeme za pravdivý (nie výlučný).",
+            "byAnswer": [
+              "Áno – organizmus nemá enzýmy na ich syntézu.",
+              "Nie – nemôžeme ich syntetizovať ani pri dostatku glukózy.",
+              "Áno – bez nich proteosyntéza neprebieha.",
+              "Áno – prijímame ich potravou, hlavne v plnohodnotných živočíšnych bielkovinách."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "test skuskovy.pdf",
+          "page": 9,
+          "questionNumber": 8,
+          "examLabel": "T-8, otázka 16",
+          "textbookRefs": [
+            "Turecký I, s. 221 (tab. 8.1)",
+            "Turecký I, s. 240"
+          ],
+          "keyConfidence": "medium"
+        },
+        "curriculum": {
+          "week": 10
+        }
+      },
+      {
+        "id": "bioS-015-006",
+        "question": "Metionín:",
+        "answers": [
+          "je ketogénna aminokyselina",
+          "aktivuje sa s ATP a vytvára S-adenozylmetionín",
+          "po aktivácii sa podieľa na vzniku cholínu a kreatínu",
+          "používa sa pri syntéze dTMP z dUMP"
+        ],
+        "correct": [
+          1,
+          2
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Metionín je glukogénny (sukcinyl-CoA); s ATP tvorí S-adenozylmetionín, donor metylov pre syntézu kreatínu a cholínu. Metyl pre dTMP poskytuje N⁵,N¹⁰-metylén-THF (Turecký I, s. 246, 250–251, 290).",
+            "byAnswer": [
+              "Nie – metionín je glukogénny.",
+              "Áno – SAM.",
+              "Áno – SAM metyluje guanidínacetát a etanolamín.",
+              "Nie – donorom je N⁵,N¹⁰-metylén-THF."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "test skuskovy.pdf",
+          "page": 15,
+          "questionNumber": 6,
+          "examLabel": "TEST č. 11 (rekonštrukcia z pamäti)",
+          "textbookRefs": [
+            "Turecký I, s. 246, 250–251",
+            "Turecký I, s. 255",
+            "Turecký I, s. 290"
+          ],
+          "keyConfidence": "high"
+        },
+        "curriculum": {
+          "week": 10
+        }
+      },
+      {
+        "id": "bioS-020-008",
+        "question": "O neesenciálnych aminokyselinách platí:",
+        "answers": [
+          "môžeme si ich syntetizovať z medziproduktov metabolizmu glukózy",
+          "patrí k nim glycín, serín, tyrozín",
+          "patrí k nim alanín, ktorý je súčasť glukózo-alanínového cyklu",
+          "patrí k nim kyselina glutámová, ktorá je inhibičný neuromediátor CNS cicavcov"
+        ],
+        "correct": [
+          0,
+          1,
+          2
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Neesenciálne AK vznikajú z medziproduktov metabolizmu glukózy (alanín, serín, glycín…), tyrozín z fenylalanínu; alanín je súčasťou glukózo-alanínového cyklu. Glutamát je excitačný mediátor (Turecký I, s. 240). Poznámka: Možnosť b: tyrozín je podmienečne esenciálny; ako neesenciálny ho berie aj tabuľka Turecký I, s. 221.",
+            "byAnswer": [
+              "Áno – naviazaním NH₃ na oxokyseliny z metabolizmu cukrov.",
+              "Áno – tyrozín je neesenciálny (podmienečne esenciálny, vzniká z fenylalanínu).",
+              "Áno – alanín prenáša dusík zo svalu do pečene.",
+              "Nie – glutamát je excitačný neuromediátor."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "test skuskovy.pdf",
+          "page": 20,
+          "questionNumber": 8,
+          "examLabel": "SK-T10 (21-22), otázka 16",
+          "textbookRefs": [
+            "Turecký I, s. 240 (8.2.4)",
+            "Turecký I, s. 230"
+          ],
+          "keyConfidence": "medium"
+        },
+        "curriculum": {
+          "week": 10
+        }
+      },
+      {
+        "id": "bioS-021-001",
+        "question": "Oxidačná deaminácia glutamátu:",
+        "answers": [
+          "prebieha v cytosóle bunky",
+          "je katalyzovaná mitochondriálnou glutamátdehydrogenázou",
+          "produktom reakcie je amoniak, 2-oxoglutarát a NADP⁺",
+          "je druhým stupňom nepriamej deaminácie aminokyselín"
+        ],
+        "correct": [
+          1,
+          3
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Oxidačnú deamináciu glutamátu katalyzuje mitochondriová glutamátdehydrogenáza; vzniká NH₃, 2-oxoglutarát a NAD(P)H; je druhým krokom nepriamej deaminácie (Turecký I, s. 226, 239).",
+            "byAnswer": [
+              "Nie – prebieha v mitochondriách.",
+              "Áno – mitochondriová GDH.",
+              "Nie – produktom je redukovaný NAD(P)H, nie NADP⁺.",
+              "Áno – druhý krok nepriamej deaminácie."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "test skuskovy.pdf",
+          "page": 21,
+          "questionNumber": 1,
+          "examLabel": "SK-T10 (21-22), otázka 17",
+          "textbookRefs": [
+            "Turecký I, s. 226, 239"
+          ],
+          "keyConfidence": "high"
+        },
+        "curriculum": {
+          "week": 10
+        }
+      },
+      {
+        "id": "bioS-021-002",
+        "question": "Dekarboxylázy aminokyselín:",
+        "answers": [
+          "využívajú ako koenzým biotín",
+          "katalyzujú syntézu biologicky významných látok, ktoré patria medzi primárne amíny",
+          "využívajú ako koenzým pyridoxal-5-fosfát",
+          "katalyzujú tvorbu oxidu uhličitého a príslušného sekundárneho amínu"
+        ],
+        "correct": [
+          1,
+          2
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Dekarboxylázy aminokyselín majú koenzým pyridoxal-5′-fosfát a tvoria biogénne primárne amíny (histamín, GABA, etanolamín…) a CO₂ (Turecký I, s. 228, 246, 255).",
+            "byAnswer": [
+              "Nie – biotín je koenzým karboxyláz.",
+              "Áno – vznikajú biogénne primárne amíny.",
+              "Áno – koenzým PLP.",
+              "Nie – vznikajú primárne amíny."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "test skuskovy.pdf",
+          "page": 21,
+          "questionNumber": 2,
+          "examLabel": "SK-T10 (21-22), otázka 18",
+          "textbookRefs": [
+            "Turecký I, s. 228",
+            "Turecký I, s. 246, 255"
+          ],
+          "keyConfidence": "high"
+        },
+        "curriculum": {
+          "week": 10
+        }
+      },
+      {
+        "id": "bioS-021-003",
+        "question": "Valín a izoleucín:",
+        "answers": [
+          "vstupujú do metabolizmu cez sukcinyl-CoA",
+          "sú glukogénne aminokyseliny",
+          "patria medzi esenciálne aminokyseliny",
+          "sú rozvetvené aminokyseliny metabolizované prednostne v pečeni"
+        ],
+        "correct": [
+          0,
+          1,
+          2
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Valín je glukogénny, izoleucín glukogénny aj ketogénny; oba vstupujú cez propionyl-CoA a sukcinyl-CoA. Sú esenciálne rozvetvené AK metabolizované hlavne v kostrovom svale (Turecký I, s. 256–257). Poznámka: Možnosť b: izoleucín je glukogénny aj ketogénny; výrok berieme ako pravdivý. Kľúč študenta v skúškovom teste sa líši pri možnosti b.",
+            "byAnswer": [
+              "Áno – oba poskytujú sukcinyl-CoA.",
+              "Áno – oba majú glukogénnu zložku (izoleucín je aj ketogénny).",
+              "Áno – patria medzi esenciálne AK.",
+              "Nie – metabolizujú sa hlavne vo svale, v pečeni je transaminácia nízka."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "test skuskovy.pdf",
+          "page": 21,
+          "questionNumber": 3,
+          "examLabel": "SK-T10 (21-22), otázka 19",
+          "textbookRefs": [
+            "Turecký I, s. 256–257 (8.4.6)"
+          ],
+          "keyConfidence": "medium",
+          "crossCheck": "Kľúč študenta v skúškovom teste sa líši pri možnosti b."
+        },
+        "curriculum": {
+          "week": 10
+        }
+      },
+      {
+        "id": "bioS-021-004",
+        "question": "Označte nepravdivé tvrdenie o transaminázach:",
+        "answers": [
+          "katalyzujú nevratné reakcie",
+          "pri poškodení buniek ich aktivity v sére klesajú",
+          "patria medzi funkčné enzýmy krvnej plazmy",
+          "aktivita ALT stúpa v sére pri poškodení pečene"
+        ],
+        "correct": [
+          0,
+          1,
+          2
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Transaminázy katalyzujú vratné reakcie, sú bunkové (nie funkčné plazmatické) enzýmy a ich aktivita v sére pri poškodení buniek stúpa; ALT je marker poškodenia pečene (Turecký I, s. 239; Ďurfinová I, s. 82–83).",
+            "byAnswer": [
+              "Áno (nepravdivé) – reakcie sú vratné.",
+              "Áno (nepravdivé) – aktivita v sére stúpa.",
+              "Áno (nepravdivé) – sú to bunkové enzýmy.",
+              "Nie (pravdivé) – ALT stúpa pri poškodení hepatocytov."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "test skuskovy.pdf",
+          "page": 21,
+          "questionNumber": 4,
+          "examLabel": "SK-T10 (21-22), otázka 20",
+          "textbookRefs": [
+            "Turecký I, s. 239",
+            "Ďurfinová I, s. 82–83 (10.2)"
+          ],
+          "keyConfidence": "high"
+        },
+        "curriculum": {
+          "week": 10
+        }
+      },
+      {
+        "id": "bioS-025-001",
+        "question": "Pri vzniku oxidu dusnatého:",
+        "answers": [
+          "dochádza k štiepeniu arginínu na NO a ornitín",
+          "uplatňuje sa 5 koenzýmov – NAD⁺, tetrahydrobiopterín, FMN, FAD a hem",
+          "v závislosti od typu tkaniva sa využívajú 2 druhy NO syntáz",
+          "je potrebný vápnik"
+        ],
+        "correct": [
+          3
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "NO-syntáza tvorí z arginínu NO a citrulín; kofaktory sú NADPH, FAD, FMN, tetrahydrobiopterín a hem; konštitutívne izoformy (endotelová, neuronálna) potrebujú Ca²⁺/kalmodulín (Turecký I, s. 232, 255). ⚠ Na overenie u vyučujúceho: Kofaktory a izoformy NOS sú podľa všeobecných poznatkov (Turecký I ich neuvádza). Možnosť c je sporná: ak sa delia na konštitutívne a inducibilné, sú to 2 druhy. Kľúč študenta v skúškovom teste sa líši pri možnosti c.",
+            "byAnswer": [
+              "Nie – vzniká NO a citrulín, nie ornitín.",
+              "Nie – koenzýmom je NADPH, nie NAD⁺.",
+              "Nie – izoformy NO-syntázy sú tri (neuronálna, endotelová, inducibilná).",
+              "Áno – konštitutívne izoformy aktivuje Ca²⁺/kalmodulín."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "test skuskovy.pdf",
+          "page": 25,
+          "questionNumber": 1,
+          "examLabel": "SK-T10 (21-22), otázka 49",
+          "textbookRefs": [
+            "Turecký I, s. 232, 255"
+          ],
+          "keyConfidence": "low",
+          "crossCheck": "Kľúč študenta v skúškovom teste sa líši pri možnosti c."
+        },
+        "curriculum": {
+          "week": 10
+        }
+      }
+    ]
+  }
+]

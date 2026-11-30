@@ -1,0 +1,890 @@
+[
+  {
+    "title": "Biochémia – 10. týždeň – Ďalšie otázky",
+    "description": "Otázky z pôvodného testu „Na zaradenie“, ktoré patria k tomuto týždňu.",
+    "year": 2,
+    "category": "Biochémia",
+    "sortOrder": 10.4,
+    "sectionLabel": "Týždeň",
+    "section": "10. týždeň",
+    "studyMaterial": "biochemia-w10-citanie.html",
+    "questions": [
+      {
+        "question": "Donorom metylovej skupiny pri syntéze kreatínu je:",
+        "answers": [
+          "metionín",
+          "cysteín",
+          "S-adenozylmetionín",
+          "metylovaný guanidínacetát"
+        ],
+        "correct": [
+          2
+        ],
+        "source": {
+          "file": "Biochémia 1 otázky.pdf",
+          "sequence": 558,
+          "questionNumber": 558,
+          "page": 73,
+          "endPage": 73,
+          "answerLabels": [
+            "a",
+            "b",
+            "c",
+            "d"
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              2
+            ],
+            "refs": [
+              "Turecký I, s. 255",
+              "Ďurfinová I, s. 92–93 (obr. 12.2)"
+            ],
+            "confidence": "high"
+          },
+          "movedFrom": "Test – Na zaradenie.json"
+        },
+        "curriculum": {
+          "week": null,
+          "relatedWeeks": [],
+          "candidateWeeks": [
+            1,
+            10
+          ],
+          "topicGroup": "nezaradene_synteza_kreatinu",
+          "reason": "Detailná biosyntéza kreatínu a guanidínacetátu nie je v pláne výslovne priradená; presahuje makroergické zlúčeniny aj všeobecné ciele metabolizmu aminokyselín.",
+          "curriculumFile": "VL_-_Ty__z__denne___programy__ZS__2026-2027.pdf",
+          "curriculumPage": null,
+          "objectiveRefs": []
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Donorom metylovej skupiny pri metylácii guanidínacetátu na kreatín je S-adenozylmetionín (aktivovaný metionín) (Turecký I, s. 255; Ďurfinová I, s. 92–93).",
+            "byAnswer": [
+              "Nie – metionín je len prekurzor; donorom je jeho aktivovaná forma SAM.",
+              "Nie – cysteín nie je donor metylu.",
+              "Áno – S-adenozylmetionín.",
+              "Nie – metylovaný guanidínacetát je už kreatín, produkt reakcie."
+            ],
+            "sources": []
+          }
+        }
+      },
+      {
+        "question": "Guanidínacetát je látká, ktorá:",
+        "answers": [
+          "vzniká z arginínu a ornitínu v obličke",
+          "sa metyluje v pečeni prostredníctvom S-adenozylmetionínu",
+          "vzniká za katalýzy arginínglycíntransamidinázy",
+          "sa transportuje z pečene krvou do obličky"
+        ],
+        "correct": [
+          1,
+          2
+        ],
+        "source": {
+          "file": "Biochémia 1 otázky.pdf",
+          "sequence": 567,
+          "questionNumber": 567,
+          "page": 74,
+          "endPage": 74,
+          "answerLabels": [
+            "a",
+            "b",
+            "c",
+            "d"
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              1,
+              2
+            ],
+            "refs": [
+              "Turecký I, s. 255",
+              "Ďurfinová I, s. 92–93"
+            ],
+            "confidence": "high"
+          },
+          "movedFrom": "Test – Na zaradenie.json"
+        },
+        "curriculum": {
+          "week": null,
+          "relatedWeeks": [],
+          "candidateWeeks": [
+            1,
+            10
+          ],
+          "topicGroup": "nezaradene_synteza_kreatinu",
+          "reason": "Detailná biosyntéza kreatínu a guanidínacetátu nie je v pláne výslovne priradená; presahuje makroergické zlúčeniny aj všeobecné ciele metabolizmu aminokyselín.",
+          "curriculumFile": "VL_-_Ty__z__denne___programy__ZS__2026-2027.pdf",
+          "curriculumPage": null,
+          "objectiveRefs": []
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Guanidínacetát vzniká v obličke z arginínu a glycínu (arginín:glycín transamidináza, vedľajší produkt ornitín), krvou prechádza do pečene a tam sa metyluje SAM na kreatín (Turecký I, s. 255; Ďurfinová I, s. 92–93).",
+            "byAnswer": [
+              "Nie – vzniká z arginínu a glycínu; ornitín je vedľajší produkt.",
+              "Áno – v pečeni sa metyluje S-adenozylmetionínom.",
+              "Áno – vzniká pôsobením arginín:glycín transamidinázy.",
+              "Nie – transportuje sa z obličky do pečene."
+            ],
+            "sources": []
+          }
+        }
+      },
+      {
+        "question": "Z guanidínacetátu sa kreatín tvorí:",
+        "answers": [
+          "najmä v pečeni",
+          "najmä v obličke",
+          "metylačnou reakciou prostredníctvom S-adenozylmetionínu",
+          "za vzniku homocysteínu"
+        ],
+        "correct": [
+          0,
+          2,
+          3
+        ],
+        "source": {
+          "file": "Biochémia 1 otázky.pdf",
+          "sequence": 588,
+          "questionNumber": 588,
+          "page": 77,
+          "endPage": 77,
+          "answerLabels": [
+            "a",
+            "b",
+            "c",
+            "d"
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              0,
+              2,
+              3
+            ],
+            "refs": [
+              "Turecký I, s. 255",
+              "Ďurfinová I, s. 92–93 (obr. 12.2)"
+            ],
+            "confidence": "low",
+            "reviewNote": "Možnosť d: učebnice uvádzajú ako produkt S-adenozylhomocysteín (SAH), nie homocysteín; kľúč ju uznáva v širšom zmysle. Porovnaj otázku i=96 („za vzniku homocysteínu a ornitínu“ – nesprávne kvôli ornitínu)."
+          },
+          "movedFrom": "Test – Na zaradenie.json"
+        },
+        "curriculum": {
+          "week": null,
+          "relatedWeeks": [],
+          "candidateWeeks": [
+            1,
+            10
+          ],
+          "topicGroup": "nezaradene_kreatin_dalsie",
+          "reason": "Otázka sa týka biosyntézy kreatínu/guanidínacetátu a jej orgánovej lokalizácie; explicitný týždeň v pláne chýba.",
+          "curriculumFile": "VL_-_Ty__z__denne___programy__ZS__2026-2027.pdf",
+          "curriculumPage": null,
+          "objectiveRefs": []
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Kreatín vzniká z guanidínacetátu hlavne v pečeni metyláciou pomocou SAM (guanidínacetát metyltransferáza); vedľajším produktom je S-adenozylhomocysteín, z ktorého hydrolýzou vzniká homocysteín (Turecký I, s. 255; Ďurfinová I, s. 92–93). ⚠ Na overenie u vyučujúceho: Možnosť d: učebnice uvádzajú ako produkt S-adenozylhomocysteín (SAH), nie homocysteín; kľúč ju uznáva v širšom zmysle. Porovnaj otázku i=96 („za vzniku homocysteínu a ornitínu“ – nesprávne kvôli ornitínu).",
+            "byAnswer": [
+              "Áno – metylácia prebieha v pečeni.",
+              "Nie – v obličke vzniká len guanidínacetát.",
+              "Áno – donorom metylu je S-adenozylmetionín.",
+              "Áno – podľa kľúča; priamym produktom je S-adenozylhomocysteín, homocysteín vzniká až jeho hydrolýzou."
+            ],
+            "sources": []
+          }
+        }
+      },
+      {
+        "question": "Z metabolických dráh je v obličke lokalizovaná:",
+        "answers": [
+          "syntéza guanidínacetátu",
+          "fosforylácia metylovaného guanidínacetátu",
+          "metylácia guanidínacetátu",
+          "fosforylácia kreatínu"
+        ],
+        "correct": [
+          0
+        ],
+        "source": {
+          "file": "Biochémia 1 otázky.pdf",
+          "sequence": 596,
+          "questionNumber": 596,
+          "page": 78,
+          "endPage": 78,
+          "answerLabels": [
+            "a",
+            "b",
+            "c",
+            "d"
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              0
+            ],
+            "refs": [
+              "Turecký I, s. 255",
+              "Ďurfinová I, s. 92–93 (obr. 12.2)"
+            ],
+            "confidence": "high"
+          },
+          "movedFrom": "Test – Na zaradenie.json"
+        },
+        "curriculum": {
+          "week": null,
+          "relatedWeeks": [],
+          "candidateWeeks": [
+            1,
+            10
+          ],
+          "topicGroup": "nezaradene_kreatin_dalsie",
+          "reason": "Otázka sa týka biosyntézy kreatínu/guanidínacetátu a jej orgánovej lokalizácie; explicitný týždeň v pláne chýba.",
+          "curriculumFile": "VL_-_Ty__z__denne___programy__ZS__2026-2027.pdf",
+          "curriculumPage": null,
+          "objectiveRefs": []
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "V obličke vzniká guanidínacetát (arginín:glycín transamidináza); metylácia na kreatín prebieha v pečeni a fosforylácia kreatínu kreatínkinázou vo svale (Turecký I, s. 255; Ďurfinová I, s. 92–93).",
+            "byAnswer": [
+              "Áno – syntéza guanidínacetátu prebieha v obličke.",
+              "Nie – metylovaný guanidínacetát je kreatín, fosforyluje sa vo svale.",
+              "Nie – metylácia prebieha v pečeni.",
+              "Nie – kreatínkináza pôsobí vo svale."
+            ],
+            "sources": []
+          }
+        }
+      },
+      {
+        "question": "Guanidínacetát je látka, ktorá:",
+        "answers": [
+          "sa metyluje v obličkách prostredníctvom S-adenozylmetionínu",
+          "vzniká z arginínu a glycínu v pečeni",
+          "transportuje sa z obličky do pečene",
+          "vzniká z arginínu a ornitínu v obličke"
+        ],
+        "correct": [
+          2
+        ],
+        "source": {
+          "file": "Biochémia 1 otázky.pdf",
+          "sequence": 621,
+          "questionNumber": 621,
+          "page": 81,
+          "endPage": 81,
+          "answerLabels": [
+            "a",
+            "b",
+            "c",
+            "d"
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              2
+            ],
+            "refs": [
+              "Turecký I, s. 255",
+              "Ďurfinová I, s. 92–93"
+            ],
+            "confidence": "high"
+          },
+          "movedFrom": "Test – Na zaradenie.json"
+        },
+        "curriculum": {
+          "week": null,
+          "relatedWeeks": [],
+          "candidateWeeks": [
+            1,
+            10
+          ],
+          "topicGroup": "nezaradene_kreatin_dalsie",
+          "reason": "Otázka sa týka biosyntézy kreatínu/guanidínacetátu a jej orgánovej lokalizácie; explicitný týždeň v pláne chýba.",
+          "curriculumFile": "VL_-_Ty__z__denne___programy__ZS__2026-2027.pdf",
+          "curriculumPage": null,
+          "objectiveRefs": []
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Guanidínacetát vzniká v obličke z arginínu a glycínu, krvou sa prenáša do pečene a tam sa metyluje SAM na kreatín (Turecký I, s. 255; Ďurfinová I, s. 92–93).",
+            "byAnswer": [
+              "Nie – metyluje sa v pečeni, nie v obličkách.",
+              "Nie – vzniká z arginínu a glycínu v obličke, nie v pečeni.",
+              "Áno – transportuje sa z obličky do pečene.",
+              "Nie – vzniká z arginínu a glycínu; ornitín je vedľajší produkt."
+            ],
+            "sources": []
+          }
+        }
+      },
+      {
+        "question": "V obličke sú lokalizované metabolické dráhy:",
+        "answers": [
+          "syntéza kreatínu z guanidínacetátu",
+          "aktivácia vitamínu D",
+          "fosforylácia kreatínu enzýmom kreatínkináza",
+          "syntéza guanidínacetátu"
+        ],
+        "correct": [
+          1,
+          3
+        ],
+        "source": {
+          "file": "Biochémia 1 otázky.pdf",
+          "sequence": 622,
+          "questionNumber": 622,
+          "page": 81,
+          "endPage": 81,
+          "answerLabels": [
+            "a",
+            "b",
+            "c",
+            "d"
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              1,
+              3
+            ],
+            "refs": [
+              "Ďurfinová I, s. 92–93"
+            ],
+            "confidence": "high"
+          },
+          "movedFrom": "Test – Na zaradenie.json"
+        },
+        "curriculum": {
+          "week": null,
+          "relatedWeeks": [],
+          "candidateWeeks": [
+            11
+          ],
+          "topicGroup": "nezaradene_oblicky_dalsie",
+          "reason": "Funkcia obličiek, tvorba moču, tubulárna resorpcia, kreatinín alebo jeho stanovenie nie sú v pláne samostatnou týždennou témou.",
+          "curriculumFile": "VL_-_Ty__z__denne___programy__ZS__2026-2027.pdf",
+          "curriculumPage": null,
+          "objectiveRefs": []
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "V obličke prebieha syntéza guanidínacetátu a aktivácia vitamínu D (1α-hydroxylácia na 1,25-di-OH-cholekalciferol); metylácia na kreatín je v pečeni a kreatínkináza pôsobí vo svale (Ďurfinová I, s. 92–93).",
+            "byAnswer": [
+              "Nie – kreatín z guanidínacetátu vzniká v pečeni.",
+              "Áno – α-1-hydroxyláza v obličke tvorí aktívny vitamín D.",
+              "Nie – kreatínkináza pôsobí vo svale.",
+              "Áno – guanidínacetát vzniká v obličke."
+            ],
+            "sources": []
+          }
+        }
+      },
+      {
+        "question": "Guanidín-acetát metyltransferáza:",
+        "answers": [
+          "je enzým potrebný pre tvorbu guanidínacetátu v obličke",
+          "zabezpečuje tvorbu kreatínu v pečeni",
+          "ako substráty využíva arginín a glycín",
+          "zabezpečuje metyláciu guanidínacetátu v obličke"
+        ],
+        "correct": [
+          1
+        ],
+        "source": {
+          "file": "Biochémia 1 otázky.pdf",
+          "sequence": 628,
+          "questionNumber": 628,
+          "page": 82,
+          "endPage": 82,
+          "answerLabels": [
+            "a",
+            "b",
+            "c",
+            "d"
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              1
+            ],
+            "refs": [
+              "Turecký I, s. 255",
+              "Ďurfinová I, s. 92–93 (obr. 12.2)"
+            ],
+            "confidence": "high"
+          },
+          "movedFrom": "Test – Na zaradenie.json"
+        },
+        "curriculum": {
+          "week": null,
+          "relatedWeeks": [],
+          "candidateWeeks": [
+            1,
+            10
+          ],
+          "topicGroup": "nezaradene_kreatin_dalsie",
+          "reason": "Otázka sa týka biosyntézy kreatínu/guanidínacetátu a jej orgánovej lokalizácie; explicitný týždeň v pláne chýba.",
+          "curriculumFile": "VL_-_Ty__z__denne___programy__ZS__2026-2027.pdf",
+          "curriculumPage": null,
+          "objectiveRefs": []
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Guanidínacetát metyltransferáza v pečeni metyluje guanidínacetát (donor SAM) na kreatín; substráty arginín a glycín využíva arginín:glycín transamidináza v obličke (Turecký I, s. 255; Ďurfinová I, s. 92–93).",
+            "byAnswer": [
+              "Nie – guanidínacetát v obličke tvorí arginín:glycín transamidináza.",
+              "Áno – tvorí kreatín v pečeni.",
+              "Nie – substrátmi sú guanidínacetát a SAM.",
+              "Nie – metylácia prebieha v pečeni."
+            ],
+            "sources": []
+          }
+        }
+      },
+      {
+        "question": "V obličke sú lokalizované metabolické dráhy:",
+        "answers": [
+          "syntéza kreatínu z guanidínacetátu",
+          "metylácia guanidínacetátu za účasti S-adenozylmetionínu",
+          "fosforylácia kreatínu enzýmom kreatínkináza",
+          "syntéza guanidínacetátu"
+        ],
+        "correct": [
+          3
+        ],
+        "source": {
+          "file": "Biochémia 1 otázky.pdf",
+          "sequence": 636,
+          "questionNumber": 636,
+          "page": 83,
+          "endPage": 83,
+          "answerLabels": [
+            "a",
+            "b",
+            "c",
+            "d"
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              3
+            ],
+            "refs": [
+              "Turecký I, s. 255",
+              "Ďurfinová I, s. 92–93"
+            ],
+            "confidence": "high"
+          },
+          "movedFrom": "Test – Na zaradenie.json"
+        },
+        "curriculum": {
+          "week": null,
+          "relatedWeeks": [],
+          "candidateWeeks": [
+            1,
+            10
+          ],
+          "topicGroup": "nezaradene_kreatin_dalsie",
+          "reason": "Otázka sa týka biosyntézy kreatínu/guanidínacetátu a jej orgánovej lokalizácie; explicitný týždeň v pláne chýba.",
+          "curriculumFile": "VL_-_Ty__z__denne___programy__ZS__2026-2027.pdf",
+          "curriculumPage": null,
+          "objectiveRefs": []
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "V obličke vzniká len guanidínacetát z arginínu a glycínu; metylácia SAM na kreatín prebieha v pečeni a fosforylácia kreatínu vo svale (Turecký I, s. 255; Ďurfinová I, s. 92–93).",
+            "byAnswer": [
+              "Nie – kreatín vzniká v pečeni.",
+              "Nie – metylácia guanidínacetátu prebieha v pečeni.",
+              "Nie – kreatínkináza pôsobí vo svale.",
+              "Áno – syntéza guanidínacetátu prebieha v obličke."
+            ],
+            "sources": []
+          }
+        }
+      },
+      {
+        "question": "Z guanidínacetátu sa kreatín tvorí:",
+        "answers": [
+          "metylačnou reakciou v obličke",
+          "za vzniku homocysteínu a ornitínu",
+          "metyláciou prostredníctvom S-adenozylmetionínu",
+          "v pečeni z arginínu a glycínu"
+        ],
+        "correct": [
+          2
+        ],
+        "source": {
+          "file": "Biochémia 1 otázky.pdf",
+          "sequence": 644,
+          "questionNumber": 644,
+          "page": 84,
+          "endPage": 84,
+          "answerLabels": [
+            "a",
+            "b",
+            "c",
+            "d"
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              2
+            ],
+            "refs": [
+              "Turecký I, s. 255",
+              "Ďurfinová I, s. 92–93"
+            ],
+            "confidence": "high"
+          },
+          "movedFrom": "Test – Na zaradenie.json"
+        },
+        "curriculum": {
+          "week": null,
+          "relatedWeeks": [],
+          "candidateWeeks": [
+            1,
+            10
+          ],
+          "topicGroup": "nezaradene_kreatin_dalsie",
+          "reason": "Otázka sa týka biosyntézy kreatínu/guanidínacetátu a jej orgánovej lokalizácie; explicitný týždeň v pláne chýba.",
+          "curriculumFile": "VL_-_Ty__z__denne___programy__ZS__2026-2027.pdf",
+          "curriculumPage": null,
+          "objectiveRefs": []
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Kreatín vzniká z guanidínacetátu metyláciou pomocou SAM v pečeni; vedľajším produktom je S-adenozylhomocysteín, ornitín vzniká už v obličke pri tvorbe guanidínacetátu (Turecký I, s. 255; Ďurfinová I, s. 92–93).",
+            "byAnswer": [
+              "Nie – metylácia prebieha v pečeni.",
+              "Nie – ornitín vzniká v predchádzajúcom kroku v obličke; tu vzniká S-adenozylhomocysteín.",
+              "Áno – donorom metylu je S-adenozylmetionín.",
+              "Nie – z arginínu a glycínu vzniká v obličke guanidínacetát, nie kreatín."
+            ],
+            "sources": []
+          }
+        }
+      },
+      {
+        "question": "Arginínglycíntransamidináza je:",
+        "answers": [
+          "enzým potrebný pre tvorbu arginínu",
+          "zabezpečuje tvorbu metylovaného guanidínacetátu v pečeni",
+          "ako substráty využíva arginín a ornitín",
+          "zabezpečuje tvorbu guanidínacetátu v obličke"
+        ],
+        "correct": [
+          3
+        ],
+        "source": {
+          "file": "Biochémia 1 otázky.pdf",
+          "sequence": 653,
+          "questionNumber": 653,
+          "page": 85,
+          "endPage": 85,
+          "answerLabels": [
+            "a",
+            "b",
+            "c",
+            "d"
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              3
+            ],
+            "refs": [
+              "Turecký I, s. 255",
+              "Ďurfinová I, s. 92–93 (obr. 12.2)"
+            ],
+            "confidence": "high"
+          },
+          "movedFrom": "Test – Na zaradenie.json"
+        },
+        "curriculum": {
+          "week": null,
+          "relatedWeeks": [],
+          "candidateWeeks": [
+            1,
+            10
+          ],
+          "topicGroup": "nezaradene_kreatin_zaver",
+          "reason": "Biosyntéza kreatínu/guanidínacetátu a príslušné enzýmy nemajú v pláne explicitný týždeň.",
+          "curriculumFile": "VL_-_Ty__z__denne___programy__ZS__2026-2027.pdf",
+          "curriculumPage": null,
+          "objectiveRefs": []
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Arginín:glycín transamidináza v obličke prenáša amidínovú skupinu arginínu na glycín, vzniká guanidínacetát a ornitín (Turecký I, s. 255; Ďurfinová I, s. 92–93).",
+            "byAnswer": [
+              "Nie – arginín je jej substrát, nie produkt.",
+              "Nie – metylovaný guanidínacetát (kreatín) tvorí v pečeni metyltransferáza.",
+              "Nie – substrátmi sú arginín a glycín; ornitín je produkt.",
+              "Áno – tvorí guanidínacetát v obličke."
+            ],
+            "sources": []
+          }
+        }
+      },
+      {
+        "question": "Guanidín-acetát metyltransferáza:",
+        "answers": [
+          "je enzým lokalizovaný v obličke",
+          "zabezpečuje tvorbu kreatínu v pečeni",
+          "ako substráty využíva arginín a glycín",
+          "zabezpečuje metyláciu guanidínacetátu v obličke"
+        ],
+        "correct": [
+          1
+        ],
+        "source": {
+          "file": "Biochémia 1 otázky.pdf",
+          "sequence": 659,
+          "questionNumber": 659,
+          "page": 86,
+          "endPage": 86,
+          "answerLabels": [
+            "a",
+            "b",
+            "c",
+            "d"
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              1
+            ],
+            "refs": [
+              "Turecký I, s. 255",
+              "Ďurfinová I, s. 92–93 (obr. 12.2)"
+            ],
+            "confidence": "high"
+          },
+          "movedFrom": "Test – Na zaradenie.json"
+        },
+        "curriculum": {
+          "week": null,
+          "relatedWeeks": [],
+          "candidateWeeks": [
+            1,
+            10
+          ],
+          "topicGroup": "nezaradene_kreatin_zaver",
+          "reason": "Biosyntéza kreatínu/guanidínacetátu a príslušné enzýmy nemajú v pláne explicitný týždeň.",
+          "curriculumFile": "VL_-_Ty__z__denne___programy__ZS__2026-2027.pdf",
+          "curriculumPage": null,
+          "objectiveRefs": []
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Guanidínacetát metyltransferáza je pečeňový enzým, ktorý metyláciou guanidínacetátu (SAM) tvorí kreatín (Turecký I, s. 255; Ďurfinová I, s. 92–93).",
+            "byAnswer": [
+              "Nie – je lokalizovaná v pečeni.",
+              "Áno – tvorí kreatín v pečeni.",
+              "Nie – arginín a glycín sú substráty transamidinázy v obličke.",
+              "Nie – metylácia prebieha v pečeni."
+            ],
+            "sources": []
+          }
+        }
+      },
+      {
+        "question": "V obličke sú lokalizované metabolické dráhy:",
+        "answers": [
+          "syntéza kreatínu z guanidínacetátu",
+          "metylácia guanidínacetátu za účasti S-adenozylmetionínu",
+          "tvorba kreatínfosfátu enzýmom kreatínkináza",
+          "syntéza guanidínacetátu z arginínu a glycínu"
+        ],
+        "correct": [
+          3
+        ],
+        "source": {
+          "file": "Biochémia 1 otázky.pdf",
+          "sequence": 663,
+          "questionNumber": 663,
+          "page": 86,
+          "endPage": 86,
+          "answerLabels": [
+            "a",
+            "b",
+            "c",
+            "d"
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              3
+            ],
+            "refs": [
+              "Turecký I, s. 255",
+              "Ďurfinová I, s. 92–93"
+            ],
+            "confidence": "high"
+          },
+          "movedFrom": "Test – Na zaradenie.json"
+        },
+        "curriculum": {
+          "week": null,
+          "relatedWeeks": [],
+          "candidateWeeks": [
+            1,
+            10
+          ],
+          "topicGroup": "nezaradene_kreatin_zaver",
+          "reason": "Biosyntéza kreatínu/guanidínacetátu a príslušné enzýmy nemajú v pláne explicitný týždeň.",
+          "curriculumFile": "VL_-_Ty__z__denne___programy__ZS__2026-2027.pdf",
+          "curriculumPage": null,
+          "objectiveRefs": []
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "V obličke prebieha len syntéza guanidínacetátu z arginínu a glycínu; metylácia na kreatín je v pečeni a kreatínfosfát vzniká kreatínkinázou vo svale (Turecký I, s. 255; Ďurfinová I, s. 92–93).",
+            "byAnswer": [
+              "Nie – kreatín vzniká v pečeni.",
+              "Nie – metylácia prebieha v pečeni.",
+              "Nie – kreatínfosfát tvorí kreatínkináza vo svale.",
+              "Áno – guanidínacetát vzniká v obličke z arginínu a glycínu."
+            ],
+            "sources": []
+          }
+        }
+      },
+      {
+        "question": "Guanidínacetát je látka, ktorá:",
+        "answers": [
+          "sa transportuje z obličky do pečene",
+          "vzniká z arginínu a glycínu v pečeni",
+          "vzniká z arginínu a ornitínu v obličke",
+          "sa metyluje v obličkách prostredníctvom S-adenozylmetionínu"
+        ],
+        "correct": [
+          0
+        ],
+        "source": {
+          "file": "Biochémia 1 otázky.pdf",
+          "sequence": 666,
+          "questionNumber": 666,
+          "page": 87,
+          "endPage": 87,
+          "answerLabels": [
+            "a",
+            "b",
+            "c",
+            "d"
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              0
+            ],
+            "refs": [
+              "Turecký I, s. 255",
+              "Ďurfinová I, s. 92–93"
+            ],
+            "confidence": "high"
+          },
+          "movedFrom": "Test – Na zaradenie.json"
+        },
+        "curriculum": {
+          "week": null,
+          "relatedWeeks": [],
+          "candidateWeeks": [
+            1,
+            10
+          ],
+          "topicGroup": "nezaradene_kreatin_zaver",
+          "reason": "Biosyntéza kreatínu/guanidínacetátu a príslušné enzýmy nemajú v pláne explicitný týždeň.",
+          "curriculumFile": "VL_-_Ty__z__denne___programy__ZS__2026-2027.pdf",
+          "curriculumPage": null,
+          "objectiveRefs": []
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Guanidínacetát vzniká v obličke z arginínu a glycínu, transportuje sa krvou do pečene a tam sa metyluje SAM na kreatín (Turecký I, s. 255; Ďurfinová I, s. 92–93).",
+            "byAnswer": [
+              "Áno – transportuje sa z obličky do pečene.",
+              "Nie – vzniká v obličke, nie v pečeni.",
+              "Nie – vzniká z arginínu a glycínu; ornitín je vedľajší produkt.",
+              "Nie – metyluje sa v pečeni."
+            ],
+            "sources": []
+          }
+        }
+      },
+      {
+        "question": "Arginínglycíntransamidináza je enzým, ktorý:",
+        "answers": [
+          "je potrebný pre tvorbu metylovaného guanidínacetátu",
+          "zabezpečuje tvorbu guanidínacetátu v pečeni",
+          "ako substráty využíva arginín a ornitín",
+          "zabezpečuje tvorbu guanidínacetátu v obličke"
+        ],
+        "correct": [
+          3
+        ],
+        "source": {
+          "file": "Biochémia 1 otázky.pdf",
+          "sequence": 674,
+          "questionNumber": 674,
+          "page": 88,
+          "endPage": 88,
+          "answerLabels": [
+            "a",
+            "b",
+            "c",
+            "d"
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              3
+            ],
+            "refs": [
+              "Turecký I, s. 255",
+              "Ďurfinová I, s. 92–93"
+            ],
+            "confidence": "medium",
+            "reviewNote": "Možnosť a: transamidináza je nepriamo „potrebná“ (tvorí prekurzor); kľúč ju zamieta ako enzým priamo netvoriaci metylovaný produkt."
+          },
+          "movedFrom": "Test – Na zaradenie.json"
+        },
+        "curriculum": {
+          "week": null,
+          "relatedWeeks": [],
+          "candidateWeeks": [
+            1,
+            10
+          ],
+          "topicGroup": "nezaradene_kreatin_zaver",
+          "reason": "Biosyntéza kreatínu/guanidínacetátu a príslušné enzýmy nemajú v pláne explicitný týždeň.",
+          "curriculumFile": "VL_-_Ty__z__denne___programy__ZS__2026-2027.pdf",
+          "curriculumPage": null,
+          "objectiveRefs": []
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Arginín:glycín transamidináza tvorí v obličke guanidínacetát z arginínu a glycínu (vedľajší produkt ornitín); metyláciu na kreatín v pečeni zabezpečuje iný enzým (Turecký I, s. 255; Ďurfinová I, s. 92–93). Poznámka: Možnosť a: transamidináza je nepriamo „potrebná“ (tvorí prekurzor); kľúč ju zamieta ako enzým priamo netvoriaci metylovaný produkt.",
+            "byAnswer": [
+              "Nie – podľa kľúča; metylovaný guanidínacetát (kreatín) tvorí metyltransferáza, transamidináza dodáva len jeho prekurzor.",
+              "Nie – guanidínacetát vzniká v obličke.",
+              "Nie – substrátmi sú arginín a glycín.",
+              "Áno – tvorí guanidínacetát v obličke."
+            ],
+            "sources": []
+          }
+        }
+      }
+    ]
+  }
+]

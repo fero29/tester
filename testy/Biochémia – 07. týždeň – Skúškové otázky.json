@@ -1,0 +1,217 @@
+[
+  {
+    "title": "Biochémia – 07. týždeň – Skúškové otázky",
+    "description": "Otázky z fotiek skúškových testov (T-8, SK-T10) a z rekonštrukcie testu č. 11. Kľúč je overený v skriptách; značky študenta na hárku nie sú kľúč.",
+    "year": 2,
+    "category": "Biochémia",
+    "sortOrder": 7.35,
+    "generator": "work/biochemia-moodle/build.py",
+    "sectionLabel": "Týždeň",
+    "section": "07. týždeň",
+    "studyMaterial": "biochemia-w07-citanie.html",
+    "questions": [
+      {
+        "id": "bioS-009-004",
+        "question": "Acyl-CoA dehydrogenáza:",
+        "answers": [
+          "je lokalizovaná v cytosole",
+          "je lokalizovaná v mitochondriách",
+          "využíva ako koenzým FAD",
+          "využíva ako koenzým NADH"
+        ],
+        "correct": [
+          1,
+          2
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Acyl-CoA dehydrogenáza katalyzuje prvú dehydrogenáciu β-oxidácie v matrix mitochondrie, jej koenzýmom je FAD (Turecký I, s. 142–143).",
+            "byAnswer": [
+              "Nie – β-oxidácia prebieha v mitochondriách.",
+              "Áno – je mitochondriovým enzýmom.",
+              "Áno – koenzýmom je FAD.",
+              "Nie – NAD⁺ využíva až 3-hydroxyacyl-CoA dehydrogenáza."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "test skuskovy.pdf",
+          "page": 9,
+          "questionNumber": 4,
+          "examLabel": "T-8, otázka 12",
+          "textbookRefs": [
+            "Turecký I, s. 142–143 (6.2.1)"
+          ],
+          "keyConfidence": "high"
+        },
+        "curriculum": {
+          "week": 7
+        }
+      },
+      {
+        "id": "bioS-014-009",
+        "question": "Karnitínacyltransferáza I:",
+        "answers": [
+          "katalyzuje vznik acyl-CoA z acylkarnitínu",
+          "nachádza sa na vonkajšej strane vnútornej membrány mitochondrií",
+          "je inhibovaná malonyl-CoA",
+          "katalyzuje vznik acylkarnitínu z acyl-CoA"
+        ],
+        "correct": [
+          2,
+          3
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Karnitínacyltransferáza I je súčasťou vonkajšej mitochondriovej membrány, tvorí acylkarnitín z acyl-CoA a je inhibovaná malonyl-CoA; acyl-CoA z acylkarnitínu uvoľňuje CAT II na vnútornej strane vnútornej membrány (Turecký I, s. 141, 145). Kľúč študenta v skúškovom teste sa líši pri možnosti b.",
+            "byAnswer": [
+              "Nie – to robí CAT II v matrix.",
+              "Nie – CAT I je vo vonkajšej mitochondriovej membráne.",
+              "Áno – malonyl-CoA je hlavný inhibítor.",
+              "Áno – prenáša acyl z CoA na karnitín."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "test skuskovy.pdf",
+          "page": 14,
+          "questionNumber": 9,
+          "examLabel": "TEST č. 11 (rekonštrukcia z pamäti)",
+          "textbookRefs": [
+            "Turecký I, s. 141, 145"
+          ],
+          "keyConfidence": "high",
+          "crossCheck": "Kľúč študenta v skúškovom teste sa líši pri možnosti b."
+        },
+        "curriculum": {
+          "week": 7
+        }
+      },
+      {
+        "id": "bioS-020-002",
+        "question": "Aktivácia vyšších karboxylových kyselín:",
+        "answers": [
+          "prebieha v cytosóle buniek",
+          "jej medziproduktom je aminoacyladenylát",
+          "jej medziproduktom je látka s makroergickou väzbou",
+          "vyžaduje acetyl-CoA"
+        ],
+        "correct": [
+          0,
+          2
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Aktiváciu VKK katalyzuje acyl-CoA syntetáza na vonkajšej mitochondriovej membráne a ER za spotreby ATP; medziproduktom je acyladenylát s makroergickou acylfosfátovou väzbou; potrebný je CoA, nie acetyl-CoA (Turecký I, s. 45, 139). ⚠ Na overenie u vyučujúceho: Možnosť a: učebnica uvádza vonkajšiu mitochondriovú membránu a ER, nie „cytosól“; uznanie „v cytosóle buniek“ treba overiť.",
+            "byAnswer": [
+              "Áno – prebieha mimo mitochondriovej matrix (na vonkajšej membráne a ER, na strane cytosólu).",
+              "Nie – medziproduktom je acyladenylát; aminoacyladenylát vzniká pri aktivácii aminokyselín.",
+              "Áno – acyladenylát obsahuje makroergickú väzbu.",
+              "Nie – potrebný je koenzým A, nie acetyl-CoA."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "test skuskovy.pdf",
+          "page": 20,
+          "questionNumber": 2,
+          "examLabel": "SK-T10 (21-22), otázka 10",
+          "textbookRefs": [
+            "Turecký I, s. 139",
+            "Turecký I, s. 45"
+          ],
+          "keyConfidence": "low"
+        },
+        "curriculum": {
+          "week": 7
+        }
+      },
+      {
+        "id": "bioS-020-003",
+        "question": "Proces β-oxidácie VKK v jednom cykle:",
+        "answers": [
+          "obsahuje jednu oxidačno-redukčnú reakciu",
+          "obsahuje dve oxidačno-redukčné reakcie",
+          "obsahuje tri oxidačno-redukčné reakcie",
+          "vyžaduje FAD⁺ a NAD⁺"
+        ],
+        "correct": [
+          1,
+          3
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Jeden cyklus β-oxidácie má dve dehydrogenácie – acyl-CoA dehydrogenáza (FAD) a 3-hydroxyacyl-CoA dehydrogenáza (NAD⁺) (Turecký I, s. 142–143).",
+            "byAnswer": [
+              "Nie – oxidačno-redukčné reakcie sú dve.",
+              "Áno – dve dehydrogenácie.",
+              "Nie – hydratácia a tiolýza nie sú redoxné reakcie.",
+              "Áno – potrebné sú FAD a NAD⁺ (v zadaní nepresne „FAD⁺“)."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "test skuskovy.pdf",
+          "page": 20,
+          "questionNumber": 3,
+          "examLabel": "SK-T10 (21-22), otázka 11",
+          "textbookRefs": [
+            "Turecký I, s. 142–143 (6.2.1)"
+          ],
+          "keyConfidence": "high"
+        },
+        "curriculum": {
+          "week": 7
+        }
+      },
+      {
+        "id": "bioS-020-007",
+        "question": "Nález ktorého metabolitu v moči potvrdzuje, že pacient držal hladovku?",
+        "answers": [
+          "glukóza",
+          "acetón",
+          "β-hydroxybutyrát",
+          "cAMP"
+        ],
+        "correct": [
+          1,
+          2
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Pri hladovaní stúpa ketogenéza a ketolátky (acetoacetát, β-hydroxybutyrát, acetón) sa vylučujú močom (ketonúria); glukóza v moči je typická pre diabetes (Turecký I, s. 211–213).",
+            "byAnswer": [
+              "Nie – glykozúria nie je znakom hladovania.",
+              "Áno – acetón je ketolátka.",
+              "Áno – β-hydroxybutyrát je hlavná ketolátka.",
+              "Nie – cAMP nie je diagnostický ukazovateľ hladovania."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "test skuskovy.pdf",
+          "page": 20,
+          "questionNumber": 7,
+          "examLabel": "SK-T10 (21-22), otázka 15",
+          "textbookRefs": [
+            "Turecký I, s. 211–213 (7.3)"
+          ],
+          "keyConfidence": "high"
+        },
+        "curriculum": {
+          "week": 7
+        }
+      }
+    ]
+  }
+]

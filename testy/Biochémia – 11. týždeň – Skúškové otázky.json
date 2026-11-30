@@ -1,0 +1,180 @@
+[
+  {
+    "title": "Biochémia – 11. týždeň – Skúškové otázky",
+    "description": "Otázky z fotiek skúškových testov (T-8, SK-T10) a z rekonštrukcie testu č. 11. Kľúč je overený v skriptách; značky študenta na hárku nie sú kľúč.",
+    "year": 2,
+    "category": "Biochémia",
+    "sortOrder": 11.35,
+    "generator": "work/biochemia-moodle/build.py",
+    "sectionLabel": "Týždeň",
+    "section": "11. týždeň",
+    "studyMaterial": "biochemia-w11-citanie.html",
+    "questions": [
+      {
+        "id": "bioS-003-003",
+        "question": "Syntéza močoviny prebieha:",
+        "answers": [
+          "v pečeni, kde sa nachádzajú všetky potrebné indukovateľné enzýmy",
+          "v pečeni a obličke",
+          "v periportálnych hepatocytoch",
+          "v perivenóznych hepatocytoch"
+        ],
+        "correct": [
+          0,
+          2
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Kompletnú výbavu enzýmov cyklu tvorby močoviny má len pečeň; enzýmy sú v periportálnych hepatocytoch, ich syntéza je indukovateľná (príjem bielkovín) (Turecký I, s. 232, 235; Turecký II, s. 93). Poznámka: Rekonštrukcia z pamäti študenta, znenie mohlo byť v originálnom teste odlišné.",
+            "byAnswer": [
+              "Áno – len pečeň má všetky enzýmy cyklu.",
+              "Nie – oblička tvorí len arginín.",
+              "Áno – periportálna zóna.",
+              "Nie – perivenózne je glutamínsyntetáza."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "test skuskovy.pdf",
+          "page": 3,
+          "questionNumber": 3,
+          "examLabel": "TEST č. 11 (rekonštrukcia z pamäti)",
+          "textbookRefs": [
+            "Turecký I, s. 232, 235",
+            "Turecký II, s. 93"
+          ],
+          "keyConfidence": "medium"
+        },
+        "curriculum": {
+          "week": 11
+        }
+      },
+      {
+        "id": "bioS-007-006",
+        "question": "V rámci pečeňového acinu je v periportálnej zóne vyššia aktivita:",
+        "answers": [
+          "glutaminázy",
+          "β-hydroxy-β-metylglutaryl-CoA syntázy pre syntézu cholesterolu",
+          "acetyl-CoA karboxylázy",
+          "glukóza-6-fosfatázy"
+        ],
+        "correct": [
+          0,
+          1,
+          3
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "V periportálnych hepatocytoch prevláda oxidačný metabolizmus, glukoneogenéza (glukóza-6-fosfatáza), ureogenéza a syntéza cholesterolu; lipogenéza (acetyl-CoA karboxyláza) a ketogenéza sú perivenózne (Turecký II, s. 92–93). Poznámka: Možnosť a: glutamináza nie je v texte zonality výslovne uvedená; odvodené zo spojenia s periportálnou ureogenézou. Kľúč študenta v skúškovom teste sa líši pri možnosti b.",
+            "byAnswer": [
+              "Áno – glutamináza dodáva NH₃ pre periportálnu ureogenézu.",
+              "Áno – syntéza cholesterolu je predominantne periportálna.",
+              "Nie – lipogenéza (ACC) je perivenózna.",
+              "Áno – glukóza-6-fosfatáza je periportálne."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "test skuskovy.pdf",
+          "page": 7,
+          "questionNumber": 6,
+          "examLabel": "T-8, otázka 38",
+          "textbookRefs": [
+            "Turecký II, s. 92–93 (2.7.1)"
+          ],
+          "keyConfidence": "medium",
+          "crossCheck": "Kľúč študenta v skúškovom teste sa líši pri možnosti b."
+        },
+        "curriculum": {
+          "week": 11
+        }
+      },
+      {
+        "id": "bioS-008-004",
+        "question": "O amoniaku platí:",
+        "answers": [
+          "je pre organizmus toxický v nanomolárnych koncentráciách",
+          "je transportovaný z periférnych tkanív do pečene prostredníctvom glutamátu",
+          "u ureotelných organizmov je vylučovaný vo forme močoviny",
+          "pri acidóze je obličkou vylučovaný ako amóniový katión"
+        ],
+        "correct": [
+          2,
+          3
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Amoniak je toxický v milimolárnych koncentráciách (fyziologicky do ~55 µmol/l); z periférie sa transportuje hlavne ako glutamín a alanín, u človeka sa vylučuje ako močovina a pri acidóze oblička vylučuje NH₄⁺ (Turecký I, s. 230, 240).",
+            "byAnswer": [
+              "Nie – toxický je v milimolárnych koncentráciách.",
+              "Nie – transportnou formou je glutamín (a alanín), nie glutamát.",
+              "Áno – človek je ureotelný organizmus.",
+              "Áno – pri acidóze sa zvyšuje vylučovanie NH₄⁺ obličkou (glutamináza)."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "test skuskovy.pdf",
+          "page": 8,
+          "questionNumber": 4,
+          "examLabel": "T-8, otázka 20",
+          "textbookRefs": [
+            "Turecký I, s. 230",
+            "Turecký I, s. 240 (8.3)",
+            "Turecký I, s. 106 (obličky)"
+          ],
+          "keyConfidence": "high"
+        },
+        "curriculum": {
+          "week": 11
+        }
+      },
+      {
+        "id": "bioS-021-005",
+        "question": "Genetické poruchy enzýmov cyklu tvorby močoviny:",
+        "answers": [
+          "vedú ku zvýšenej koncentrácii amoniaku v krvi",
+          "sa prejavujú príznakmi spojenými s hypoamonémiou",
+          "prejavujú sa už u novorodencov",
+          "v staršom veku sa prejavujú ako dôsledok acidózy"
+        ],
+        "correct": [
+          0,
+          2
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Poruchy enzýmov cyklu močoviny vedú k hyperamonémii, encefalopatii a alkalóze; ťažké formy sa prejavujú už u novorodencov (Turecký I, s. 240–241).",
+            "byAnswer": [
+              "Áno – hyperamonémia.",
+              "Nie – hladina amoniaku stúpa.",
+              "Áno – edém mozgu u novorodencov.",
+              "Nie – charakteristická je alkalóza."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "test skuskovy.pdf",
+          "page": 21,
+          "questionNumber": 5,
+          "examLabel": "SK-T10 (21-22), otázka 21",
+          "textbookRefs": [
+            "Turecký I, s. 240–241 (8.3, 8.3.1)"
+          ],
+          "keyConfidence": "high"
+        },
+        "curriculum": {
+          "week": 11
+        }
+      }
+    ]
+  }
+]

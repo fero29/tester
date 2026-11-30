@@ -79,6 +79,10 @@ def validate_tests(data):
         for field in ('description', 'category'):
             if field in test and not isinstance(test[field], str):
                 raise StoreError(f'Pole {field} musí byť text.')
+        # Optional third list filter inside a subject: label (e.g. "Týždeň") and this test's value.
+        for field in ('sectionLabel', 'section'):
+            if field in test and not (isinstance(test[field], str) and 0 < len(test[field].strip()) <= 60):
+                raise StoreError('Filter v predmete musí byť text do 60 znakov.')
         if 'year' in test and (isinstance(test['year'], bool) or test['year'] not in (1, 2, '1', '2')):
             raise StoreError('Ročník musí byť 1 alebo 2.')
         if 'previousTitles' in test and (not isinstance(test['previousTitles'], list) or not all(isinstance(t, str) for t in test['previousTitles'])):

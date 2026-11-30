@@ -1,0 +1,57 @@
+[
+  {
+    "title": "Biochémia – 06. týždeň – Skúškové otázky",
+    "description": "Otázky z fotiek skúškových testov (T-8, SK-T10) a z rekonštrukcie testu č. 11. Kľúč je overený v skriptách; značky študenta na hárku nie sú kľúč.",
+    "year": 2,
+    "category": "Biochémia",
+    "sortOrder": 6.35,
+    "generator": "work/biochemia-moodle/build.py",
+    "sectionLabel": "Týždeň",
+    "section": "06. týždeň",
+    "studyMaterial": "biochemia-w06-citanie.html",
+    "questions": [
+      {
+        "id": "bioS-023-001",
+        "question": "O glukagóne možno konštatovať:",
+        "answers": [
+          "v účinnej forme sa vylučuje z α-buniek pankreasu",
+          "označuje sa ako anabolický proteohormón",
+          "v pečeni aktivuje glykogenolýzu",
+          "mechanizmus jeho účinku je sprostredkovaný Gs-proteínom"
+        ],
+        "correct": [
+          0,
+          2,
+          3
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Glukagón sa vylučuje z α-buniek pankreasu, je katabolický hormón; cez receptor s Gs-proteínom a cAMP aktivuje v pečeni glykogenolýzu a glukoneogenézu (Turecký I, s. 118; Ďurfinová I, s. 46–47).",
+            "byAnswer": [
+              "Áno – α-bunky Langerhansových ostrovčekov.",
+              "Nie – je katabolický hormón.",
+              "Áno – aktivuje glykogénfosforylázu.",
+              "Áno – receptor je spriahnutý s Gs-proteínom."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "test skuskovy.pdf",
+          "page": 23,
+          "questionNumber": 1,
+          "examLabel": "SK-T10 (21-22), otázka 33",
+          "textbookRefs": [
+            "Turecký I, s. 118",
+            "Ďurfinová I, s. 46–47"
+          ],
+          "keyConfidence": "high"
+        },
+        "curriculum": {
+          "week": 6
+        }
+      }
+    ]
+  }
+]

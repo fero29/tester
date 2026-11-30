@@ -146,6 +146,13 @@ def test_invalid_answer_indices(classic, correct):
         validate_tests(classic)
 
 
+def test_section_filter_fields(classic):
+    validate_tests({**classic, 'sectionLabel': 'Týždeň', 'section': '07. týždeň'})
+    for bad in ({'section': ''}, {'section': 7}, {'sectionLabel': 'x' * 61}, {'sectionLabel': '  '}):
+        with pytest.raises(StoreError):
+            validate_tests({**classic, **bad})
+
+
 def test_zero_correct_answers_and_scalar_are_supported(classic):
     for correct in ([], 0, [0, 1]):
         classic['questions'][0]['correct'] = correct

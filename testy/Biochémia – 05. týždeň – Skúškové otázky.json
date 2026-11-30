@@ -1,0 +1,341 @@
+[
+  {
+    "title": "Biochémia – 05. týždeň – Skúškové otázky",
+    "description": "Otázky z fotiek skúškových testov (T-8, SK-T10) a z rekonštrukcie testu č. 11. Kľúč je overený v skriptách; značky študenta na hárku nie sú kľúč.",
+    "year": 2,
+    "category": "Biochémia",
+    "sortOrder": 5.35,
+    "generator": "work/biochemia-moodle/build.py",
+    "sectionLabel": "Týždeň",
+    "section": "05. týždeň",
+    "studyMaterial": "biochemia-w05-citanie.html",
+    "questions": [
+      {
+        "id": "bioS-001-007",
+        "question": "Aký substrát sa využíva pri glukoneogenéze:",
+        "answers": [
+          "leucín v pečeni",
+          "propionyl-CoA",
+          "laktát vo svale",
+          "glycerolfosfát"
+        ],
+        "correct": [
+          1,
+          3
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Substrátmi glukoneogenézy sú laktát (zo svalu, v pečeni), glycerol (glycerol-3-fosfát), glukogénne AK a propionyl-CoA; leucín je čisto ketogénny a sval glukoneogenézu nerobí (Turecký I, s. 104–106). ⚠ Na overenie u vyučujúceho: Rekonštrukcia z pamäti študenta, znenie mohlo byť v originálnom teste odlišné. Druhá verzia rekonštrukcie (s. 17 PDF) uvádza „laktát zo svalu“ – ten by bol správny.",
+            "byAnswer": [
+              "Nie – leucín je čisto ketogénny.",
+              "Áno – propionyl-CoA → sukcinyl-CoA → oxalacetát.",
+              "Nie – laktát sa využíva v pečeni, nie vo svale.",
+              "Áno – glycerol-3-fosfát → dihydroxyacetónfosfát."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "test skuskovy.pdf",
+          "page": 1,
+          "questionNumber": 7,
+          "examLabel": "TEST č. 11 (rekonštrukcia z pamäti)",
+          "textbookRefs": [
+            "Turecký I, s. 104–106 (5.4.3)",
+            "Turecký I, s. 257"
+          ],
+          "keyConfidence": "low"
+        },
+        "curriculum": {
+          "week": 5
+        }
+      },
+      {
+        "id": "bioS-001-008",
+        "question": "V reakcii katalyzovanej 6-fosfoglukonátdehydrogenázou vzniká:",
+        "answers": [
+          "ribóza-5-fosfát",
+          "xylulóza-5-fosfát",
+          "ribulóza-5-fosfát",
+          "izomér ribóza-5-fosfátu"
+        ],
+        "correct": [
+          2,
+          3
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "6-fosfoglukonátdehydrogenáza oxidačne dekarboxyluje 6-fosfoglukonát na ribulóza-5-fosfát, CO₂ a NADPH; ribulóza-5-fosfát je ketózový izomér ribóza-5-fosfátu (Turecký I, s. 95–96). Poznámka: Rekonštrukcia z pamäti študenta, znenie mohlo byť v originálnom teste odlišné.",
+            "byAnswer": [
+              "Nie – ribóza-5-fosfát vzniká až izomerázou.",
+              "Nie – xylulóza-5-fosfát vzniká epimerázou.",
+              "Áno – produktom je ribulóza-5-fosfát.",
+              "Áno – ribulóza-5-P je izomér ribóza-5-P."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "test skuskovy.pdf",
+          "page": 1,
+          "questionNumber": 8,
+          "examLabel": "TEST č. 11 (rekonštrukcia z pamäti)",
+          "textbookRefs": [
+            "Turecký I, s. 95–96 (5.3)"
+          ],
+          "keyConfidence": "medium"
+        },
+        "curriculum": {
+          "week": 5
+        }
+      },
+      {
+        "id": "bioS-010-006",
+        "question": "Glykogenín je:",
+        "answers": [
+          "polysacharid",
+          "oligosacharid",
+          "enzým, ktorý po glykozylácii slúži ako jadro, na ktorom začína syntéza glykogénu",
+          "bielkovina s glukozyltransferázovou aktivitou"
+        ],
+        "correct": [
+          2,
+          3
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Glykogenín je glykoproteín s glukozyltransferázovou aktivitou, ktorý sa autoglykozyluje (oligosacharid z 8 glukóz) a slúži ako jadro (primer) pre glykogénsyntázu (Turecký I, s. 109–111). Kľúč študenta v skúškovom teste sa líši pri možnosti a, d.",
+            "byAnswer": [
+              "Nie – je to bielkovina (glykoproteín), nie polysacharid.",
+              "Nie – oligosacharid na ňom len vzniká, sám je proteín.",
+              "Áno – po autoglykozylácii tvorí jadro, na ktoré glykogénsyntáza pripája glukózy.",
+              "Áno – má glukozyltransferázovú aktivitu (substrát UDP-glukóza)."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "test skuskovy.pdf",
+          "page": 10,
+          "questionNumber": 6,
+          "examLabel": "T-8, otázka 6",
+          "textbookRefs": [
+            "Turecký I, s. 109–111 (5.5)"
+          ],
+          "keyConfidence": "high",
+          "crossCheck": "Kľúč študenta v skúškovom teste sa líši pri možnosti a, d."
+        },
+        "curriculum": {
+          "week": 5
+        }
+      },
+      {
+        "id": "bioS-010-007",
+        "question": "Medzi regulačné enzýmy glukoneogenézy patrí:",
+        "answers": [
+          "pyruvátkarboxyláza",
+          "fosfofruktokináza II",
+          "hexokináza",
+          "aldoláza"
+        ],
+        "correct": [
+          0,
+          1
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Hlavnými regulačnými enzýmami glukoneogenézy sú pyruvátkarboxyláza, tandemový enzým (PFK‑2/fruktóza-2,6-bisfosfatáza) a glukóza-6-fosfatáza; hexokináza a aldoláza nie (Turecký I, s. 106).",
+            "byAnswer": [
+              "Áno – pyruvátkarboxyláza je regulačný enzým (aktivátor acetyl-CoA).",
+              "Áno – fosfofruktokináza 2 je súčasťou tandemového enzýmu, ktorý reguluje glukoneogenézu cez fruktóza-2,6-bisfosfát.",
+              "Nie – hexokináza je enzým glykolýzy.",
+              "Nie – aldoláza katalyzuje vratnú reakciu spoločnú pre oba smery."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "test skuskovy.pdf",
+          "page": 10,
+          "questionNumber": 7,
+          "examLabel": "T-8, otázka 7",
+          "textbookRefs": [
+            "Turecký I, s. 106 (5.4.5)",
+            "Turecký I, s. 87–89"
+          ],
+          "keyConfidence": "high"
+        },
+        "curriculum": {
+          "week": 5
+        }
+      },
+      {
+        "id": "bioS-010-008",
+        "question": "Pentózový cyklus je dôležitým zdrojom NADPH pre:",
+        "answers": [
+          "syntézu vyšších mastných kyselín",
+          "syntézu cholesterolu",
+          "syntézu laktátu",
+          "syntézu kyseliny tetrahydrolistovej"
+        ],
+        "correct": [
+          0,
+          1,
+          3
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Pentózový cyklus dodáva NADPH najmä pre syntézu mastných kyselín a cholesterolu; NADPH potrebuje aj dihydrofolátreduktáza pri tvorbe tetrahydrofolátu. Laktát vzniká redukciou NADH (Turecký I, s. 99). Poznámka: Možnosť d: tvorba THF dihydrofolátreduktázou s NADPH je zo všeobecných poznatkov; Turecký I ju v zozname spotrebiteľov NADPH neuvádza.",
+            "byAnswer": [
+              "Áno – syntéza VKK je najväčší spotrebiteľ NADPH.",
+              "Áno – v pečeni a kôre nadobličky je NADPH potrebné aj pre syntézu cholesterolu.",
+              "Nie – laktátdehydrogenáza využíva NADH.",
+              "Áno – redukcia dihydrofolátu na tetrahydrofolát využíva NADPH."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "test skuskovy.pdf",
+          "page": 10,
+          "questionNumber": 8,
+          "examLabel": "T-8, otázka 8",
+          "textbookRefs": [
+            "Turecký I, s. 99 (5.3.3)"
+          ],
+          "keyConfidence": "medium"
+        },
+        "curriculum": {
+          "week": 5
+        }
+      },
+      {
+        "id": "bioS-019-007",
+        "question": "Využitie glykogénových zásob pre udržiavanie glykémie umožňuje:",
+        "answers": [
+          "glukokináza",
+          "glukóza-6-fosfatáza",
+          "fosfofruktokináza 2",
+          "enzým lokalizovaný na endoplazmatickom retikule"
+        ],
+        "correct": [
+          1,
+          3
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Glykogén pečene udržiava glykémiu vďaka glukóza-6-fosfatáze lokalizovanej na endoplazmatickom retikule, ktorá uvoľní voľnú glukózu (Turecký I, s. 103, 115).",
+            "byAnswer": [
+              "Nie – glukokináza glukózu fosforyluje (vychytáva).",
+              "Áno – glukóza-6-fosfatáza uvoľní glukózu do krvi.",
+              "Nie – PFK‑2 reguluje glykolýzu/glukoneogenézu.",
+              "Áno – glukóza-6-fosfatáza je enzým ER."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "test skuskovy.pdf",
+          "page": 19,
+          "questionNumber": 7,
+          "examLabel": "SK-T10 (21-22), otázka 7",
+          "textbookRefs": [
+            "Turecký I, s. 103, 115"
+          ],
+          "keyConfidence": "high"
+        },
+        "curriculum": {
+          "week": 5
+        }
+      },
+      {
+        "id": "bioS-019-008",
+        "question": "Enzýmy potrebné pre syntézu glukózy v procese glukoneogenézy sa nachádzajú:",
+        "answers": [
+          "v cytosole",
+          "v mitochondriách",
+          "v endoplazmatickom retikule",
+          "v lyzozómoch"
+        ],
+        "correct": [
+          0,
+          1,
+          2
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Enzýmy glukoneogenézy sú v mitochondriách (pyruvátkarboxyláza), v cytosole (väčšina reakcií) a na ER (glukóza-6-fosfatáza); v lyzozómoch nie (Turecký I, s. 102–104).",
+            "byAnswer": [
+              "Áno – väčšina reakcií prebieha v cytosole.",
+              "Áno – pyruvátkarboxyláza je mitochondriová.",
+              "Áno – glukóza-6-fosfatáza je na ER.",
+              "Nie – lyzozómy enzýmy glukoneogenézy neobsahujú."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "test skuskovy.pdf",
+          "page": 19,
+          "questionNumber": 8,
+          "examLabel": "SK-T10 (21-22), otázka 8",
+          "textbookRefs": [
+            "Turecký I, s. 102–104 (5.4)"
+          ],
+          "keyConfidence": "high"
+        },
+        "curriculum": {
+          "week": 5
+        }
+      },
+      {
+        "id": "bioS-020-001",
+        "question": "Pentózový cyklus prebieha intenzívne v:",
+        "answers": [
+          "pečeni",
+          "erytrocytoch",
+          "tukovom tkanive",
+          "svalovom tkanive"
+        ],
+        "correct": [
+          0,
+          1,
+          2
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Intenzívny pentózový cyklus je v pečeni, tukovom tkanive, laktujúcej mliečnej žľaze, kôre nadobličky, gonádach a erytrocytoch (Turecký I, s. 99).",
+            "byAnswer": [
+              "Áno – pre syntézu VKK a cholesterolu.",
+              "Áno – NADPH pre glutatiónreduktázu.",
+              "Áno – pre syntézu VKK.",
+              "Nie – sval medzi tkanivá s intenzívnym pentózovým cyklom nepatrí."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "test skuskovy.pdf",
+          "page": 20,
+          "questionNumber": 1,
+          "examLabel": "SK-T10 (21-22), otázka 9",
+          "textbookRefs": [
+            "Turecký I, s. 99 (5.3.3)"
+          ],
+          "keyConfidence": "high"
+        },
+        "curriculum": {
+          "week": 5
+        }
+      }
+    ]
+  }
+]

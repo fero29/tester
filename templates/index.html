@@ -54,6 +54,13 @@
             <h2>ℹ️ LFUK tester v{{ app_version }}</h2>
 
             <div class="help-section">
+                <h3>🆕 Novinky v1.18.0</h3>
+                <ul>
+                    <li>Nový filter v predmete: biochémia má po výbere predmetu riadok <strong>Týždeň</strong> (01.–12. týždeň a „Mimo týždňov“). Každý predmet si môže zaviesť vlastný filter.</li>
+                    <li>Biochémia: test „Na zaradenie“ je rozdelený – 75 otázok je v nových testoch „Ďalšie otázky“ pri svojich týždňoch, zvyšných 38 ostáva „Mimo týždňov“. Skúškové otázky sú rozdelené po týždňoch.</li>
+                </ul>
+            </div>
+            <div class="help-section">
                 <h3>🆕 Novinky v1.17.3</h3>
                 <ul>
                     <li>Biochémia: test <strong>Skúškové otázky (týždne 1–12)</strong> – 59 otázok z fotiek skúškových testov s kľúčom overeným v skriptách a vysvetleniami.</li>
@@ -568,6 +575,7 @@
                     <li>Najprv vyber <strong>1. ročník</strong> alebo <strong>2. ročník</strong>. Pod ním sa zobrazia predmety daného ročníka.</li>
                     <li>Klikni na predmet → uvidíš len jeho testy. <em>Všetky</em> zobrazí testy vybraného ročníka zoskupené podľa predmetov.</li>
                     <li>Výber ročníka a predmetu sa pamätá medzi návštevami. Pri zmene ročníka sa zobrazia všetky jeho predmety.</li>
+                    <li>Niektoré predmety majú po výbere ešte vlastný filter, napr. biochémia <strong>Týždeň</strong> (01.–12. týždeň a „Mimo týždňov“). Výber sa pamätá pre každý predmet zvlášť.</li>
                     <li>Čísla pri filtroch udávajú počet testov. Ročník bez testov zatiaľ nemá žiadne predmety.</li>
                     {% if is_admin %}
                     <li>Kategória sa určuje automaticky z názvu súboru. Ak chceš zaradiť test do inej kategórie, pridaj do JSON pole <code>"category": "Anatómia"</code> a daný názov sa objaví ako nový tab.</li>
@@ -948,6 +956,14 @@
                 <div class="suggestion-row">
                     <label for="editTestCategory">Predmet:</label>
                     <input id="editTestCategory" class="ai-input" oninput="markEditorDirty()" placeholder="Odvodiť z názvu testu">
+                </div>
+                <div class="suggestion-row">
+                    <label for="editTestSectionLabel">Filter v predmete:</label>
+                    <input id="editTestSectionLabel" class="ai-input" maxlength="60" oninput="markEditorDirty()" placeholder="napr. Týždeň (nepovinné)">
+                </div>
+                <div class="suggestion-row">
+                    <label for="editTestSection">Hodnota filtra:</label>
+                    <input id="editTestSection" class="ai-input" maxlength="60" oninput="markEditorDirty()" placeholder="napr. 07. týždeň alebo Mimo týždňov">
                 </div>
                 <p id="editorSaveStatus" role="status"></p>
                 <h3>Otázky / slovíčka</h3>

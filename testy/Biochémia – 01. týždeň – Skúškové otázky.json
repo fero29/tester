@@ -1,0 +1,57 @@
+[
+  {
+    "title": "Biochémia – 01. týždeň – Skúškové otázky",
+    "description": "Otázky z fotiek skúškových testov (T-8, SK-T10) a z rekonštrukcie testu č. 11. Kľúč je overený v skriptách; značky študenta na hárku nie sú kľúč.",
+    "year": 2,
+    "category": "Biochémia",
+    "sortOrder": 1.35,
+    "generator": "work/biochemia-moodle/build.py",
+    "sectionLabel": "Týždeň",
+    "section": "01. týždeň",
+    "studyMaterial": "biochemia-w01-citanie.html",
+    "questions": [
+      {
+        "id": "bioS-010-002",
+        "question": "Pre tvorbu ATP platí:",
+        "answers": [
+          "je potrebná tvorba gradientu protónov pre jeho vznik substrátovou fosforyláciou",
+          "oxidácia jedného acetyl-CoA umožní tvorbu 10 ATP v mitochondriách",
+          "substrátovou fosforyláciou vzniká v Krebsovom cykle 1 GTP",
+          "vo svale môže vznikať aj z kreatínfosfátu"
+        ],
+        "correct": [
+          1,
+          2,
+          3
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "ATP vzniká oxidačnou fosforyláciou (potrebný protónový gradient) a substrátovou fosforyláciou (v Krebsovom cykle 1 GTP); oxidáciou acetyl-CoA vzniká 10 ATP, vo svale sa ATP rýchlo obnovuje z kreatínfosfátu (Turecký I, s. 45, 144).",
+            "byAnswer": [
+              "Nie – protónový gradient je potrebný pre oxidačnú, nie substrátovú fosforyláciu.",
+              "Áno – podľa súčasnej bilancie (NADH 2,5; FADH₂ 1,5) dáva acetyl-CoA 10 ATP (staršie údaje 12).",
+              "Áno – sukcinyl-CoA-syntetáza tvorí substrátovou fosforyláciou 1 GTP.",
+              "Áno – kreatínkináza prenáša fosfát z kreatínfosfátu na ADP."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "test skuskovy.pdf",
+          "page": 10,
+          "questionNumber": 2,
+          "examLabel": "T-8, otázka 2",
+          "textbookRefs": [
+            "Turecký I, s. 144",
+            "Turecký I, s. 45 (kreatínfosfát)"
+          ],
+          "keyConfidence": "high"
+        },
+        "curriculum": {
+          "week": 1
+        }
+      }
+    ]
+  }
+]

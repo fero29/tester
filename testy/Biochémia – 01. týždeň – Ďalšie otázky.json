@@ -1,0 +1,210 @@
+[
+  {
+    "title": "Biochémia – 01. týždeň – Ďalšie otázky",
+    "description": "Otázky z pôvodného testu „Na zaradenie“, ktoré patria k tomuto týždňu.",
+    "year": 2,
+    "category": "Biochémia",
+    "sortOrder": 1.4,
+    "sectionLabel": "Týždeň",
+    "section": "01. týždeň",
+    "studyMaterial": "biochemia-w01-citanie.html",
+    "questions": [
+      {
+        "question": "Fosfoesterová väzba sa nachádza:",
+        "answers": [
+          "v glukóza-6-fosfáte",
+          "v 2,3-bisfosfoglyceráte",
+          "v ADP",
+          "vo fosfatidylcholíne"
+        ],
+        "correct": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "source": {
+          "file": "Biochémia 1 otázky.pdf",
+          "sequence": 61,
+          "questionNumber": 61,
+          "page": 9,
+          "endPage": 9,
+          "answerLabels": [
+            "a",
+            "b",
+            "c",
+            "d"
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "refs": [
+              "Turecký I, s. 46–47",
+              "Turecký I, s. 132"
+            ],
+            "confidence": "high"
+          },
+          "movedFrom": "Test – Na zaradenie.json"
+        },
+        "curriculum": {
+          "week": null,
+          "relatedWeeks": [],
+          "candidateWeeks": [
+            1,
+            8,
+            12
+          ],
+          "topicGroup": "nezaradene_chemicke_zaklady",
+          "reason": "Samostatná otázka zo štruktúrnej alebo organickej chémie; týždenný plán jej neurčuje jednoznačné miesto.",
+          "curriculumFile": "VL_-_Ty__z__denne___programy__ZS__2026-2027.pdf",
+          "curriculumPage": null,
+          "objectiveRefs": []
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Fosfoesterová väzba spája fosfát s alkoholovou skupinou; je v cukorných fosfátoch, 2,3-BPG, v nukleotidoch (fosfát–ribóza) aj vo fosfolipidoch (Turecký I, s. 46–47, 132).",
+            "byAnswer": [
+              "Áno – fosfát je esterovo viazaný na OH skupinu C-6 glukózy.",
+              "Áno – oba fosfáty sú esterovo viazané na OH skupiny glycerátu.",
+              "Áno – v ADP je fosfát viazaný na ribózu nemakroergickou fosfoesterovou väzbou.",
+              "Áno – fosfatidylcholín obsahuje fosfodiester (dve fosfoesterové väzby)."
+            ],
+            "sources": []
+          }
+        }
+      },
+      {
+        "question": "Naviazaním kyseliny fosforečnej na glycerol vzniká:",
+        "answers": [
+          "karboxyesterová väzba",
+          "acylfosfátová väzba",
+          "fosfoesterová väzba",
+          "glyceraldehydfosfát"
+        ],
+        "correct": [
+          2
+        ],
+        "source": {
+          "file": "Biochémia 1 otázky.pdf",
+          "sequence": 65,
+          "questionNumber": 65,
+          "page": 9,
+          "endPage": 9,
+          "answerLabels": [
+            "a",
+            "b",
+            "c",
+            "d"
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              2
+            ],
+            "refs": [
+              "Turecký I, s. 46–47",
+              "Turecký I, s. 132"
+            ],
+            "confidence": "high"
+          },
+          "movedFrom": "Test – Na zaradenie.json"
+        },
+        "curriculum": {
+          "week": null,
+          "relatedWeeks": [],
+          "candidateWeeks": [
+            1,
+            8,
+            12
+          ],
+          "topicGroup": "nezaradene_chemicke_zaklady",
+          "reason": "Samostatná otázka zo štruktúrnej alebo organickej chémie; týždenný plán jej neurčuje jednoznačné miesto.",
+          "curriculumFile": "VL_-_Ty__z__denne___programy__ZS__2026-2027.pdf",
+          "curriculumPage": null,
+          "objectiveRefs": []
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Esterifikáciou OH skupiny glycerolu kyselinou fosforečnou vzniká glycerol-3-fosfát s fosfoesterovou väzbou (Turecký I, s. 46–47, 132).",
+            "byAnswer": [
+              "Nie – karboxyesterová väzba vzniká s karboxylovou kyselinou.",
+              "Nie – acylfosfátová väzba vzniká medzi karboxylovou skupinou a fosfátom.",
+              "Áno – alkohol + kyselina fosforečná = fosfoester (glycerol-3-fosfát).",
+              "Nie – glyceraldehydfosfát je fosfát aldehydu, nie glycerolu."
+            ],
+            "sources": []
+          }
+        }
+      },
+      {
+        "question": "Hydrochinón:",
+        "answers": [
+          "patrí medzi fenoly",
+          "je aromatický alkohol",
+          "obsahuje dve -OH skupiny",
+          "redukciou sa mení benzochinón"
+        ],
+        "correct": [
+          0,
+          2
+        ],
+        "source": {
+          "file": "Biochémia 1 otázky.pdf",
+          "sequence": 66,
+          "questionNumber": 66,
+          "page": 9,
+          "endPage": 9,
+          "answerLabels": [
+            "a",
+            "b",
+            "c",
+            "d"
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              0,
+              2
+            ],
+            "refs": [
+              "Turecký I, s. 53"
+            ],
+            "confidence": "medium"
+          },
+          "movedFrom": "Test – Na zaradenie.json"
+        },
+        "curriculum": {
+          "week": null,
+          "relatedWeeks": [],
+          "candidateWeeks": [
+            1,
+            8,
+            12
+          ],
+          "topicGroup": "nezaradene_chemicke_zaklady",
+          "reason": "Samostatná otázka zo štruktúrnej alebo organickej chémie; týždenný plán jej neurčuje jednoznačné miesto.",
+          "curriculumFile": "VL_-_Ty__z__denne___programy__ZS__2026-2027.pdf",
+          "curriculumPage": null,
+          "objectiveRefs": []
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Hydrochinón (1,4-dihydroxybenzén) je dvojsýtny fenol; jeho oxidáciou vzniká benzochinón a naopak redukciou chinónu vzniká hydrochinón, ako pri koenzýme Q (Turecký I, s. 53).",
+            "byAnswer": [
+              "Áno – OH skupiny sú viazané priamo na benzénové jadro, ide o fenol.",
+              "Nie – aromatický alkohol má OH na bočnom reťazci (napr. benzylalkohol); hydrochinón je fenol.",
+              "Áno – obsahuje dve –OH skupiny.",
+              "Nie – benzochinón vzniká oxidáciou hydrochinónu; redukciou chinónu naopak vzniká hydrochinón."
+            ],
+            "sources": []
+          }
+        }
+      }
+    ]
+  }
+]

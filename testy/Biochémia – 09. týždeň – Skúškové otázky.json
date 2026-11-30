@@ -1,0 +1,176 @@
+[
+  {
+    "title": "Biochémia – 09. týždeň – Skúškové otázky",
+    "description": "Otázky z fotiek skúškových testov (T-8, SK-T10) a z rekonštrukcie testu č. 11. Kľúč je overený v skriptách; značky študenta na hárku nie sú kľúč.",
+    "year": 2,
+    "category": "Biochémia",
+    "sortOrder": 9.35,
+    "generator": "work/biochemia-moodle/build.py",
+    "sectionLabel": "Týždeň",
+    "section": "09. týždeň",
+    "studyMaterial": "biochemia-w09-citanie.html",
+    "questions": [
+      {
+        "id": "bioS-002-007",
+        "question": "Čo zabezpečuje esterifikáciu cholesterolu v krvi:",
+        "answers": [
+          "ACAT",
+          "LCAT",
+          "enzým, ktorý využíva na esterifikáciu VKK z lecitínu",
+          "cholesterolesteráza"
+        ],
+        "correct": [
+          1,
+          2
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Cholesterol sa v krvi esterifikuje na HDL enzýmom LCAT, ktorý prenáša acyl z lecitínu; ACAT esterifikuje cholesterol vnútri buniek (Turecký I, s. 199–201).",
+            "byAnswer": [
+              "Nie – ACAT pôsobí intracelulárne.",
+              "Áno – LCAT.",
+              "Áno – LCAT využíva acyl lecitínu.",
+              "Nie – cholesterolesteráza estery hydrolyzuje."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "test skuskovy.pdf",
+          "page": 2,
+          "questionNumber": 7,
+          "examLabel": "TEST č. 11 (rekonštrukcia z pamäti)",
+          "textbookRefs": [
+            "Turecký I, s. 199–201"
+          ],
+          "keyConfidence": "high"
+        },
+        "curriculum": {
+          "week": 9
+        }
+      },
+      {
+        "id": "bioS-009-003",
+        "question": "Pre syntézu HMG-CoA v rámci syntézy cholesterolu potrebujeme:",
+        "answers": [
+          "acetyl-CoA",
+          "HMG-CoA syntázu",
+          "NADP⁺",
+          "ATP"
+        ],
+        "correct": [
+          0,
+          1
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "HMG-CoA vzniká z acetoacetyl-CoA a acetyl-CoA účinkom HMG-CoA syntázy; NADPH sa spotrebuje až v reakcii HMG-CoA reduktázy a ATP až pri fosforyláciách mevalonátu (Turecký I, s. 179–181).",
+            "byAnswer": [
+              "Áno – acetyl-CoA je jediný substrát (cez acetoacetyl-CoA).",
+              "Áno – HMG-CoA syntáza katalyzuje vznik HMG-CoA.",
+              "Nie – NADPH (nie NADP⁺) potrebuje až HMG-CoA reduktáza.",
+              "Nie – ATP sa spotrebúva až pri fosforylácii mevalonátu."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "test skuskovy.pdf",
+          "page": 9,
+          "questionNumber": 3,
+          "examLabel": "T-8, otázka 11",
+          "textbookRefs": [
+            "Turecký I, s. 179–181 (6.5.1)"
+          ],
+          "keyConfidence": "high"
+        },
+        "curriculum": {
+          "week": 9
+        }
+      },
+      {
+        "id": "bioS-009-006",
+        "question": "Pre hyperlipoproteinémiu typu I neplatí:",
+        "answers": [
+          "má číre sérum",
+          "má zníženú hladinu triacylglycerolov v sére",
+          "je dôsledkom chýbania LPL",
+          "je riziková z hľadiska vzniku akútnej pankreatitídy"
+        ],
+        "correct": [
+          0,
+          1
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Typ I (hyperchylomikronémia) je dôsledkom deficitu LPL: TAG sú výrazne zvýšené (> 11,4 mmol/l), plazma je zakalená so smotanovitou vrstvou chylomikrónov a hrozí akútna pankreatitída (Ďurfinová I, s. 74–76). Poznámka: Možnosť a: po odstátí je pod smotanovitou vrstvou plazma číra; výrok „má číre sérum“ ako celok neplatí. Pankreatitída podľa všeobecných poznatkov.",
+            "byAnswer": [
+              "Áno (neplatí) – sérum je chylózne, so smotanovitou vrstvou na povrchu.",
+              "Áno (neplatí) – TAG sú výrazne zvýšené, nie znížené.",
+              "Nie (platí) – príčinou je chýbanie LPL alebo apoCII.",
+              "Nie (platí) – vysoké TAG zvyšujú riziko akútnej pankreatitídy."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "test skuskovy.pdf",
+          "page": 9,
+          "questionNumber": 6,
+          "examLabel": "T-8, otázka 14",
+          "textbookRefs": [
+            "Ďurfinová I, s. 74–76 (9.2.7)"
+          ],
+          "keyConfidence": "medium"
+        },
+        "curriculum": {
+          "week": 9
+        }
+      },
+      {
+        "id": "bioS-020-005",
+        "question": "Najvyšší podiel fosfolipidov je v:",
+        "answers": [
+          "chylomikrónoch",
+          "VLDL",
+          "lipoproteínoch, ktoré sprostredkujú reverzibilný transport cholesterolu",
+          "HDL"
+        ],
+        "correct": [
+          2,
+          3
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Najvyšší podiel fosfolipidov majú HDL, ktoré sprostredkujú reverzný transport cholesterolu do pečene; chylomikróny a VLDL obsahujú hlavne TAG (Turecký I, s. 195, 199; Ďurfinová I, s. 64–65).",
+            "byAnswer": [
+              "Nie – chylomikróny obsahujú hlavne TAG.",
+              "Nie – VLDL obsahujú hlavne endogénne TAG.",
+              "Áno – HDL sprostredkujú (reverzný) transport cholesterolu.",
+              "Áno – HDL majú najvyšší podiel fosfolipidov."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "test skuskovy.pdf",
+          "page": 20,
+          "questionNumber": 5,
+          "examLabel": "SK-T10 (21-22), otázka 13",
+          "textbookRefs": [
+            "Turecký I, s. 195, 199",
+            "Ďurfinová I, s. 64–65"
+          ],
+          "keyConfidence": "high"
+        },
+        "curriculum": {
+          "week": 9
+        }
+      }
+    ]
+  }
+]

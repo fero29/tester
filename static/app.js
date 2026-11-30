@@ -359,6 +359,23 @@ function setSelectedCategory(cat) {
     displayTestList();
 }
 
+// Tretí filter: každý predmet si ho môže zaviesť poľami testu `sectionLabel` (názov, napr. „Týždeň“)
+// a `section` (hodnota). Voľba sa pamätá pre každý predmet zvlášť.
+const NO_SECTION = 'Ostatné';
+
+function sectionKey(cat) {
+    return `selectedSection:${selectedYear}:${cat}`;
+}
+
+function getSelectedSection(cat) {
+    return localStorage.getItem(sectionKey(cat)) || ALL_CATEGORIES;
+}
+
+function setSelectedSection(cat, section) {
+    localStorage.setItem(sectionKey(cat), section);
+    displayTestList();
+}
+
 function displayTestList() {
     const testList = document.getElementById('testList');
 
@@ -427,6 +444,7 @@ function displayTestList() {
     ` : '';
 
     let body;
+    let sectionHtml = '';
     if (yearTests.length === 0) {
         body = `<p class="test-list-empty">V ${selectedYear}. ročníku zatiaľ nie sú žiadne testy.</p>`;
     } else if (selectedCategory === ALL_CATEGORIES) {
@@ -440,12 +458,49 @@ function displayTestList() {
             </section>
         `).join('');
     } else {
-        body = (groups[selectedCategory] || [])
+        let catTests = groups[selectedCategory] || [];
+        const labelled = catTests.find(({ test }) => test.sectionLabel);
+        if (labelled) {
+            // Poradie hodnôt podľa najmenšieho sortOrder testov v nich (týždne 1–12, potom „Mimo týždňov“).
+            const order = new Map();
+            catTests.forEach(({ test }, pos) => {
+                const name = test.section || NO_SECTION;
+                const key = Number.isFinite(test.sortOrder) ? test.sortOrder : Number.MAX_SAFE_INTEGER - catTests.length + pos;
+                if (!order.has(name) || key < order.get(name)) order.set(name, key);
+            });
+            const sections = [...order.keys()].sort((a, b) => order.get(a) - order.get(b));
+            let current = getSelectedSection(selectedCategory);
+            if (current !== ALL_CATEGORIES && !sections.includes(current)) current = ALL_CATEGORIES;
+            const count = name => catTests.filter(({ test }) => (test.section || NO_SECTION) === name).length;
+            sectionHtml = `
+                <div class="test-filter-label" id="sectionFilterLabel">${escHtml(labelled.test.sectionLabel)}</div>
+                <div class="category-tabs section-tabs" id="sectionTabs" role="group" aria-labelledby="sectionFilterLabel">
+                    ${[{ name: ALL_CATEGORIES, count: catTests.length }, ...sections.map(name => ({ name, count: count(name) }))].map(t => `
+                        <button type="button"
+                                class="category-tab ${current === t.name ? 'active' : ''}"
+                                data-section="${escHtml(t.name)}"
+                                aria-pressed="${current === t.name}">
+                            <span class="category-tab-name">${escHtml(t.name)}</span>
+                            <span class="category-tab-count">${t.count}</span>
+                        </button>
+                    `).join('')}
+                </div>`;
+            if (current !== ALL_CATEGORIES) catTests = catTests.filter(({ test }) => (test.section || NO_SECTION) === current);
+        }
+        body = catTests
             .map(({ test, index }) => renderTestListItem(test, index))
             .join('');
     }
 
-    testList.innerHTML = yearsHtml + tabsHtml + body;
+    testList.innerHTML = yearsHtml + tabsHtml + sectionHtml + body;
+
+    const sectionTabs = document.getElementById('sectionTabs');
+    if (sectionTabs) {
+        sectionTabs.addEventListener('click', (e) => {
+            const btn = e.target.closest('.category-tab');
+            if (btn) setSelectedSection(selectedCategory, btn.dataset.section);
+        });
+    }
 
     document.getElementById('yearTabs').addEventListener('click', (e) => {
         const btn = e.target.closest('.year-tab');
@@ -1940,6 +1995,8 @@ function showEditTestPage() {
     document.getElementById('editorSaveStatus').textContent = '';
     document.getElementById('editTestYear').value = getTestYear(testData);
     document.getElementById('editTestCategory').value = testData.category || '';
+    document.getElementById('editTestSectionLabel').value = testData.sectionLabel || '';
+    document.getElementById('editTestSection').value = testData.section || '';
     document.getElementById('addEditQuestionBtn').style.display = testData.testType === 'vocabulary' ? 'none' : '';
     displayEditQuestions();
 }
@@ -2169,6 +2226,10 @@ async function saveEditedTest() {
     testData.description = document.getElementById('editTestDesc').value.trim();
     testData.year = Number(document.getElementById('editTestYear').value);
     testData.category = document.getElementById('editTestCategory').value.trim();
+    for (const [field, id] of [['sectionLabel', 'editTestSectionLabel'], ['section', 'editTestSection']]) {
+        const value = document.getElementById(id).value.trim();
+        if (value) testData[field] = value; else delete testData[field];
+    }
     const savedChangeNumber = editorChangeNumber;
     editorSaving = true;
     try {

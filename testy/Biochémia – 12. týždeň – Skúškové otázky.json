@@ -1,0 +1,138 @@
+[
+  {
+    "title": "Biochémia – 12. týždeň – Skúškové otázky",
+    "description": "Otázky z fotiek skúškových testov (T-8, SK-T10) a z rekonštrukcie testu č. 11. Kľúč je overený v skriptách; značky študenta na hárku nie sú kľúč.",
+    "year": 2,
+    "category": "Biochémia",
+    "sortOrder": 12.35,
+    "generator": "work/biochemia-moodle/build.py",
+    "sectionLabel": "Týždeň",
+    "section": "12. týždeň",
+    "studyMaterial": "biochemia-w12-citanie.html",
+    "questions": [
+      {
+        "id": "bioS-022-005",
+        "question": "Vitamín C je potrebný pre:",
+        "answers": [
+          "syntézu kolagénu z prokolagénu",
+          "enzým prolínhydroxylázu",
+          "deamináciu aminokyselín",
+          "syntézu noradrenalínu"
+        ],
+        "correct": [
+          1,
+          3
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Vitamín C je kofaktorom prolyl- a lyzylhydroxylázy pri syntéze kolagénu a dopamín-β-hydroxylázy pri syntéze noradrenalínu; deaminácie AK nepotrebuje. ⚠ Na overenie u vyučujúceho: Možnosť a: formulácia „syntéza kolagénu z prokolagénu“ je nejednoznačná; v Ďurfinovej neoverené, kľúč podľa všeobecných poznatkov. Kľúč študenta v skúškovom teste sa líši pri možnosti a.",
+            "byAnswer": [
+              "Nie – hydroxylácia prebieha na pro-α reťazcoch pred vznikom prokolagénu; premenu prokolagénu na kolagén zabezpečujú peptidázy.",
+              "Áno – prolínhydroxyláza potrebuje askorbát.",
+              "Nie – deaminácie AK vitamín C nepotrebujú.",
+              "Áno – dopamín-β-hydroxyláza využíva askorbát."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "test skuskovy.pdf",
+          "page": 22,
+          "questionNumber": 5,
+          "examLabel": "SK-T10 (21-22), otázka 29",
+          "textbookRefs": [
+            "Ďurfinová II, kap. 13 (vitamín C)"
+          ],
+          "keyConfidence": "low",
+          "crossCheck": "Kľúč študenta v skúškovom teste sa líši pri možnosti a."
+        },
+        "curriculum": {
+          "week": 12
+        }
+      },
+      {
+        "id": "bioS-022-006",
+        "question": "„Metylfolátová pasca“:",
+        "answers": [
+          "vzniká pri nedostatku vitamínu B₆",
+          "môže zapríčiniť pernicióznu anémiu",
+          "je následkom zníženého prenosu metylovej skupiny na homocysteín",
+          "vedie k poklesu voľnej kyseliny tetrahydrolistovej"
+        ],
+        "correct": [
+          1,
+          2,
+          3
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Pri nedostatku vitamínu B₁₂ sa metylová skupina z N⁵-metyl-THF neprenesie na homocysteín, folát sa „zachytí“ ako metyl-THF, klesá voľný THF a vzniká megaloblastová (perniciózna) anémia. Poznámka: Strany v Ďurfinovej II neoverené; kľúč podľa všeobecných poznatkov.",
+            "byAnswer": [
+              "Nie – vzniká pri nedostatku B₁₂, nie B₆.",
+              "Áno – deficit B₁₂ vedie k pernicióznej anémii.",
+              "Áno – metionínsyntáza (B₁₂) neprenáša metyl na homocysteín.",
+              "Áno – klesá dostupný tetrahydrofolát."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "test skuskovy.pdf",
+          "page": 22,
+          "questionNumber": 6,
+          "examLabel": "SK-T10 (21-22), otázka 30",
+          "textbookRefs": [
+            "Ďurfinová II, kap. 13 (B₁₂, folát)"
+          ],
+          "keyConfidence": "medium"
+        },
+        "curriculum": {
+          "week": 12
+        }
+      },
+      {
+        "id": "bioS-022-007",
+        "question": "Vitamín K:",
+        "answers": [
+          "sa nezúčastňuje v procesoch zrážania krvi",
+          "je koenzýmom γ-glutamylkarboxylázy",
+          "stimuluje v pečeni tvorbu a sekréciu protrombínu",
+          "produkujú ho aj črevné baktérie"
+        ],
+        "correct": [
+          1,
+          2,
+          3
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Vitamín K je kofaktorom γ-glutamylkarboxylázy, ktorá v pečeni posttranslačne karboxyluje protrombín a ďalšie faktory zrážania; tvoria ho aj črevné baktérie (K₂). Poznámka: Možnosť c: vitamín K neindukuje syntézu protrombínu, ale umožňuje jeho karboxyláciu; výrok berieme ako pravdivý.",
+            "byAnswer": [
+              "Nie – je nevyhnutný pre zrážanie krvi.",
+              "Áno – γ-glutamylkarboxyláza.",
+              "Áno – je potrebný pre tvorbu funkčného protrombínu v pečeni.",
+              "Áno – menachinóny tvorí črevná flóra."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "test skuskovy.pdf",
+          "page": 22,
+          "questionNumber": 7,
+          "examLabel": "SK-T10 (21-22), otázka 31",
+          "textbookRefs": [
+            "Ďurfinová II, kap. 13 (vitamín K)"
+          ],
+          "keyConfidence": "medium"
+        },
+        "curriculum": {
+          "week": 12
+        }
+      }
+    ]
+  }
+]

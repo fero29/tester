@@ -310,6 +310,20 @@ const fixture = {
         await evaluate('startSelfCheck(selfCheck.test, selfCheck.missed, true); revealSelfCheck(); answerSelfCheck(true)');
         await check('Self-check retry is not counted again', "JSON.parse(localStorage.getItem('testResults')).length === 1");
         await evaluate('backToList(); tests.pop()');
+        // Filter v predmete: syntetické testy iba v pamäti stránky; všetko v jednom kroku, aby ich
+        // nenahradilo obnovenie katalógu zo servera.
+        const filterSetup = `tests.push(
+            {title: 'Filter A', year: 2, category: 'Filtrovaný predmet', sectionLabel: 'Týždeň', section: '01. týždeň', sortOrder: 1, questions: [{question: 'Q', answers: ['a', 'b'], correct: 0}]},
+            {title: 'Filter B', year: 2, category: 'Filtrovaný predmet', sectionLabel: 'Týždeň', section: 'Mimo týždňov', sortOrder: 13, questions: [{question: 'Q', answers: ['a', 'b'], correct: 0}]});
+            setSelectedYear(2); setSelectedCategory('Filtrovaný predmet');`;
+        const filterCleanup = "localStorage.removeItem(sectionKey('Filtrovaný predmet')); tests.splice(tests.findIndex(t => t.title === 'Filter A'), 2); setSelectedCategory('Všetky');";
+        await check('Subject filter shows its own label and values', `(() => { ${filterSetup}
+            const ok = document.getElementById('sectionFilterLabel').textContent === 'Týždeň' && [...document.querySelectorAll('#sectionTabs .category-tab-name')].map(e => e.textContent).join('|') === 'Všetky|01. týždeň|Mimo týždňov';
+            ${filterCleanup} return ok; })()`);
+        await check('Subject filter narrows the list', `(() => { ${filterSetup} setSelectedSection('Filtrovaný predmet', 'Mimo týždňov');
+            const text = document.getElementById('testList').textContent;
+            const ok = text.includes('Filter B') && !text.includes('Filter A');
+            ${filterCleanup} return ok; })()`);
         await check('Server catalog unchanged', `(async () => (await (await fetch('/api/tests')).json()).length === ${catalogSize})()`);
         assert.equal(errors.length, 0, JSON.stringify(errors));
         fs.writeFileSync(path.join(output, 'results.json'), JSON.stringify({checks, errors}, null, 2));

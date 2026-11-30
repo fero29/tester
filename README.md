@@ -150,6 +150,7 @@ archive/                   historické testy sledované Gitom
 - `year` určuje ročník (`1` alebo `2`). Ak chýba, test patrí do 1. ročníka — existujúce súbory netreba meniť. Platí aj pre slovíčkové testy.
 - `category` je názov predmetu. Nový názov sa automaticky zobrazí ako predmet iba v príslušnom ročníku. Ak chýba, predmet sa odvodí z názvu testu/súboru.
 - Pre nový predmet v 2. ročníku importujte test s `"year": 2` a napr. `"category": "Fyziológia"`. Ročník ostáva dostupný aj bez testov; počty a filter „Všetky“ sa vzťahujú na vybraný ročník.
+- Tretí filter si predmet zavedie sám: test s `"sectionLabel": "Týždeň"` a `"section": "07. týždeň"` (texty do 60 znakov) zobrazí po výbere predmetu riadok **Týždeň** s hodnotami zoradenými podľa `sortOrder`; testy bez `section` sú v hodnote „Ostatné“. Biochémia používa týždne 01–12 a „Mimo týždňov“. Obe polia sa dajú nastaviť aj v editore.
 - `correct` môže byť jedno číslo (jedna správna odpoveď) alebo pole čísel (viac správnych odpovedí)
 - Index začína od 0 (0 = prvá odpoveď, 1 = druhá, atď.)
 - Pri viacerých správnych odpovediach musia byť vybrané všetky správne odpovede
