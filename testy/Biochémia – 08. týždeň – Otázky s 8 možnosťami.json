@@ -88,7 +88,7 @@
         "learning": {
           "status": "reviewed",
           "explanation": {
-            "summary": "Ceramid je sfingozín s amidovo viazanou VKK; je spoločnou zložkou všetkých sfingolipidov (sfingomyelínov aj glykosfingolipidov) a syntetizuje sa zo serínu a palmitoyl-CoA (Turecký I, s. 133, 173–174).",
+            "summary": "Ceramid je sfingozín s amidovo viazanou VKK; je spoločnou zložkou všetkých sfingolipidov (sfingomyelínov aj glykosfingolipidov) a syntetizuje sa zo serínu a palmitoyl-CoA (Turecký I, s. 133, 173–174). Poznámka: Kľúč autorov zbierky „Cvičné otázky“ sa líši pri možnosti g.",
             "byAnswer": [
               "Nie – ceramid neobsahuje kyselinu fosforečnú; fosfolipidom je až sfingomyelín.",
               "Nie – neutrálny tuk (TAG) tvorí glycerol a tri VKK.",
@@ -120,7 +120,8 @@
             "Turecký I, s. 133 (6.1.4.2)",
             "Turecký I, s. 173–174 (6.4.2.1, obr. 6.32, 6.33)"
           ],
-          "keyConfidence": "high"
+          "keyConfidence": "medium",
+          "crossCheck": "Kľúč autorov zbierky „Cvičné otázky“ sa líši pri možnosti g."
         },
         "curriculum": {
           "week": 8
@@ -147,7 +148,7 @@
         "learning": {
           "status": "reviewed",
           "explanation": {
-            "summary": "Živočíšne glykolipidy sú glykosfingolipidy – obsahujú ceramid (sfingozín ako v sfingomyelínoch), sacharid viazaný glykozidovou väzbou a pri syntéze sa využívajú UDP-hexózy (Turecký I, s. 134, 173–176). ⚠ Na overenie u vyučujúceho: e) „peptidovou väzbou“: chemicky ide o amidovú väzbu (–CO–NH–) ako v peptidoch; kľúč ju berie ako nesprávnu, lebo nejde o väzbu medzi aminokyselinami – v otázke 227 g sa však rovnaký typ väzby ako v glukagóne berie ako správny; overiť zámer. g) formulácia „vo všetkých viazaný monosacharid“ je nejasná (aj oligosacharid gangliozidov je z monosacharidov); kľúč ju berie ako nesprávnu (cerebrozid = monosacharid, gangliozid = oligosacharid). h) UTP – textbook uvádza UDP-hexózy, potrebu UTP na ich tvorbu dopĺňa všeobecná znalosť.",
+            "summary": "Živočíšne glykolipidy sú glykosfingolipidy – obsahujú ceramid (sfingozín ako v sfingomyelínoch), sacharid viazaný glykozidovou väzbou a pri syntéze sa využívajú UDP-hexózy (Turecký I, s. 134, 173–176). ⚠ Na overenie u vyučujúceho: e) „peptidovou väzbou“: chemicky ide o amidovú väzbu (–CO–NH–) ako v peptidoch; kľúč ju berie ako nesprávnu, lebo nejde o väzbu medzi aminokyselinami – v otázke 227 g sa však rovnaký typ väzby ako v glukagóne berie ako správny; overiť zámer. g) formulácia „vo všetkých viazaný monosacharid“ je nejasná (aj oligosacharid gangliozidov je z monosacharidov); kľúč ju berie ako nesprávnu (cerebrozid = monosacharid, gangliozid = oligosacharid). h) UTP – textbook uvádza UDP-hexózy, potrebu UTP na ich tvorbu dopĺňa všeobecná znalosť. Nezávislá kontrola (Codex) hodnotí inak možnosť g.",
             "byAnswer": [
               "Nie – glykolipidy neobsahujú kyselinu fosforečnú.",
               "Áno – glykosfingolipidy vznikajú z ceramidu.",
@@ -180,7 +181,8 @@
             "Turecký I, s. 173–176 (6.4.2.1)"
           ],
           "keyConfidence": "low",
-          "reviewNote": "e) „peptidovou väzbou“: chemicky ide o amidovú väzbu (–CO–NH–) ako v peptidoch; kľúč ju berie ako nesprávnu, lebo nejde o väzbu medzi aminokyselinami – v otázke 227 g sa však rovnaký typ väzby ako v glukagóne berie ako správny; overiť zámer. g) formulácia „vo všetkých viazaný monosacharid“ je nejasná (aj oligosacharid gangliozidov je z monosacharidov); kľúč ju berie ako nesprávnu (cerebrozid = monosacharid, gangliozid = oligosacharid). h) UTP – textbook uvádza UDP-hexózy, potrebu UTP na ich tvorbu dopĺňa všeobecná znalosť."
+          "reviewNote": "e) „peptidovou väzbou“: chemicky ide o amidovú väzbu (–CO–NH–) ako v peptidoch; kľúč ju berie ako nesprávnu, lebo nejde o väzbu medzi aminokyselinami – v otázke 227 g sa však rovnaký typ väzby ako v glukagóne berie ako správny; overiť zámer. g) formulácia „vo všetkých viazaný monosacharid“ je nejasná (aj oligosacharid gangliozidov je z monosacharidov); kľúč ju berie ako nesprávnu (cerebrozid = monosacharid, gangliozid = oligosacharid). h) UTP – textbook uvádza UDP-hexózy, potrebu UTP na ich tvorbu dopĺňa všeobecná znalosť.",
+          "crossCheck": "Nezávislá kontrola (Codex) hodnotí inak možnosť g."
         },
         "curriculum": {
           "week": 8
@@ -267,7 +269,7 @@
         "learning": {
           "status": "reviewed",
           "explanation": {
-            "summary": "Sfingomyelín je ceramid (VKK amidovo na NH₂ sfingozínu), na ktorého primárnu OH skupinu je fosfoesterovo viazaný fosforylcholín; sfingozínová kostra vzniká zo serínu (neesenciálna AK) a palmitoyl-CoA. Vo väčšom množstve je v nervovom tkanive (Turecký I, s. 133, 173–174). ⚠ Na overenie u vyučujúceho: h) sfingolipidy tvoria 10–20 % lipidov všetkých bunkových membrán (Turecký I, s. 173), takže v membránach adipocytov sú tiež; kľúč berie možnosť ako nesprávnu v zmysle „nie sú typickou zložkou tukového tkaniva“ – overiť. d) serín ako neesenciálna AK – všeobecná znalosť.",
+            "summary": "Sfingomyelín je ceramid (VKK amidovo na NH₂ sfingozínu), na ktorého primárnu OH skupinu je fosfoesterovo viazaný fosforylcholín; sfingozínová kostra vzniká zo serínu (neesenciálna AK) a palmitoyl-CoA. Vo väčšom množstve je v nervovom tkanive (Turecký I, s. 133, 173–174). ⚠ Na overenie u vyučujúceho: h) sfingolipidy tvoria 10–20 % lipidov všetkých bunkových membrán (Turecký I, s. 173), takže v membránach adipocytov sú tiež; kľúč berie možnosť ako nesprávnu v zmysle „nie sú typickou zložkou tukového tkaniva“ – overiť. d) serín ako neesenciálna AK – všeobecná znalosť. Nezávislá kontrola (Codex) hodnotí inak možnosť h.",
             "byAnswer": [
               "Nie – sfingomyelín obsahuje len jednu VKK, viazanú amidovo na NH₂ skupinu.",
               "Áno – VKK je viazaná na NH₂ skupinu sfingozínu amidovou väzbou.",
@@ -300,7 +302,8 @@
             "Turecký I, s. 173–174 (6.4.2.1)"
           ],
           "keyConfidence": "low",
-          "reviewNote": "h) sfingolipidy tvoria 10–20 % lipidov všetkých bunkových membrán (Turecký I, s. 173), takže v membránach adipocytov sú tiež; kľúč berie možnosť ako nesprávnu v zmysle „nie sú typickou zložkou tukového tkaniva“ – overiť. d) serín ako neesenciálna AK – všeobecná znalosť."
+          "reviewNote": "h) sfingolipidy tvoria 10–20 % lipidov všetkých bunkových membrán (Turecký I, s. 173), takže v membránach adipocytov sú tiež; kľúč berie možnosť ako nesprávnu v zmysle „nie sú typickou zložkou tukového tkaniva“ – overiť. d) serín ako neesenciálna AK – všeobecná znalosť.",
+          "crossCheck": "Nezávislá kontrola (Codex) hodnotí inak možnosť h."
         },
         "curriculum": {
           "week": 8
@@ -328,7 +331,7 @@
         "learning": {
           "status": "reviewed",
           "explanation": {
-            "summary": "Alkoholom gangliozidov je sfingozín – rovnaký ako v sfingomyelínoch a cerebrozidoch; VKK sa naň viaže amidovou väzbou, sacharid na primárnu OH skupinu a syntetizuje sa zo serínu a palmitoyl-CoA s redukciou oxoskupiny (Turecký I, s. 173–176; Seminárna, staršie vyd., s. 15). ⚠ Na overenie u vyučujúceho: h) Kľúč podľa Tureckého I (s. 173): NADH + H⁺, preto h nesprávna. Staršia Seminárna časť (s. 15) a zahraničné učebnice uvádzajú NADPH + H⁺ – overiť s vyučujúcim.",
+            "summary": "Alkoholom gangliozidov je sfingozín – rovnaký ako v sfingomyelínoch a cerebrozidoch; VKK sa naň viaže amidovou väzbou, sacharid na primárnu OH skupinu a syntetizuje sa zo serínu a palmitoyl-CoA s redukciou oxoskupiny (Turecký I, s. 173–176; Seminárna, staršie vyd., s. 15). ⚠ Na overenie u vyučujúceho: h) Kľúč podľa Tureckého I (s. 173): NADH + H⁺, preto h nesprávna. Staršia Seminárna časť (s. 15) a zahraničné učebnice uvádzajú NADPH + H⁺ – overiť s vyučujúcim. Kľúč autorov zbierky „Cvičné otázky“ sa líši pri možnosti h.",
             "byAnswer": [
               "Áno – sfingozín je alkoholovou zložkou sfingomyelínov.",
               "Áno – aj cerebrozidy obsahujú sfingozín.",
@@ -361,7 +364,8 @@
             "Seminárna časť (staršie vyd.), s. 15 – NADPH pri syntéze sfingozínu"
           ],
           "keyConfidence": "low",
-          "reviewNote": "h) Kľúč podľa Tureckého I (s. 173): NADH + H⁺, preto h nesprávna. Staršia Seminárna časť (s. 15) a zahraničné učebnice uvádzajú NADPH + H⁺ – overiť s vyučujúcim."
+          "reviewNote": "h) Kľúč podľa Tureckého I (s. 173): NADH + H⁺, preto h nesprávna. Staršia Seminárna časť (s. 15) a zahraničné učebnice uvádzajú NADPH + H⁺ – overiť s vyučujúcim.",
+          "crossCheck": "Kľúč autorov zbierky „Cvičné otázky“ sa líši pri možnosti h."
         },
         "curriculum": {
           "week": 8
@@ -755,7 +759,7 @@
         "learning": {
           "status": "reviewed",
           "explanation": {
-            "summary": "Fosfolipidy potravy hydrolyzuje v tenkom čreve pankreatická fosfolipáza A₂, ktorá odštiepi VKK z C2 a vzniká lyzolecitín; fosfoesterová väzba sa pri trávení neštiepi a ATP nie je potrebné (Turecký I, s. 172–173, 193). Poznámka: a) pankreatická lipáza in vivo má aj slabú aktivitu fosfolipázy A₁ (všeobecná znalosť); textbook ju pri lecitínoch neuvádza, kľúč berie a ako nesprávnu. d) vyplýva z toho, že textbook uvádza pri trávení iba fosfolipázu A₂.",
+            "summary": "Fosfolipidy potravy hydrolyzuje v tenkom čreve pankreatická fosfolipáza A₂, ktorá odštiepi VKK z C2 a vzniká lyzolecitín; fosfoesterová väzba sa pri trávení neštiepi a ATP nie je potrebné (Turecký I, s. 172–173, 193). Poznámka: a) pankreatická lipáza in vivo má aj slabú aktivitu fosfolipázy A₁ (všeobecná znalosť); textbook ju pri lecitínoch neuvádza, kľúč berie a ako nesprávnu. d) vyplýva z toho, že textbook uvádza pri trávení iba fosfolipázu A₂. Kľúč autorov zbierky „Cvičné otázky“ sa líši pri možnosti d.",
             "byAnswer": [
               "Nie – pankreatická lipáza štiepi triacylglyceroly; lecitíny štiepi fosfolipáza A₂.",
               "Nie – fosfolipázy sú hydrolázy, cholín pri trávení neodštepujú fosforolyticky.",
@@ -788,7 +792,8 @@
             "Turecký I, s. 172–173 (6.4.1.2, fosfolipázy)"
           ],
           "keyConfidence": "medium",
-          "reviewNote": "a) pankreatická lipáza in vivo má aj slabú aktivitu fosfolipázy A₁ (všeobecná znalosť); textbook ju pri lecitínoch neuvádza, kľúč berie a ako nesprávnu. d) vyplýva z toho, že textbook uvádza pri trávení iba fosfolipázu A₂."
+          "reviewNote": "a) pankreatická lipáza in vivo má aj slabú aktivitu fosfolipázy A₁ (všeobecná znalosť); textbook ju pri lecitínoch neuvádza, kľúč berie a ako nesprávnu. d) vyplýva z toho, že textbook uvádza pri trávení iba fosfolipázu A₂.",
+          "crossCheck": "Kľúč autorov zbierky „Cvičné otázky“ sa líši pri možnosti d."
         },
         "curriculum": {
           "week": 8
@@ -815,7 +820,7 @@
         "learning": {
           "status": "reviewed",
           "explanation": {
-            "summary": "Acetyl-CoA pre syntézu VKK vzniká v cytosole z citrátu (trikarboxylová hydroxykyselina) vytvoreného v mitochondriách citrátsyntázou; v cytosole ho štiepi ATP-citrátlyáza za spotreby ATP (Turecký I, s. 149). Poznámka: c) „hydroxybutántriová kyselina“ nie je správny systematický názov citrátu (2-hydroxypropán-1,2,3-trikarboxylová) – kľúč berie ako nesprávnu, overiť, či nejde o tlačovú chybu. f) charakter transportu citrátu (antiport) – všeobecná znalosť.",
+            "summary": "Acetyl-CoA pre syntézu VKK vzniká v cytosole z citrátu (trikarboxylová hydroxykyselina) vytvoreného v mitochondriách citrátsyntázou; v cytosole ho štiepi ATP-citrátlyáza za spotreby ATP (Turecký I, s. 149). Poznámka: c) „hydroxybutántriová kyselina“ nie je správny systematický názov citrátu (2-hydroxypropán-1,2,3-trikarboxylová) – kľúč berie ako nesprávnu, overiť, či nejde o tlačovú chybu. f) charakter transportu citrátu (antiport) – všeobecná znalosť. Nezávislá kontrola (Codex) hodnotí inak možnosť a, f.",
             "byAnswer": [
               "Nie – acylkarnitín slúži na prenos acylov do mitochondrie.",
               "Áno – citrát je trikarboxylová hydroxykyselina.",
@@ -847,7 +852,8 @@
             "Turecký I, s. 149 (6.2.2.1, obr. 6.14)"
           ],
           "keyConfidence": "medium",
-          "reviewNote": "c) „hydroxybutántriová kyselina“ nie je správny systematický názov citrátu (2-hydroxypropán-1,2,3-trikarboxylová) – kľúč berie ako nesprávnu, overiť, či nejde o tlačovú chybu. f) charakter transportu citrátu (antiport) – všeobecná znalosť."
+          "reviewNote": "c) „hydroxybutántriová kyselina“ nie je správny systematický názov citrátu (2-hydroxypropán-1,2,3-trikarboxylová) – kľúč berie ako nesprávnu, overiť, či nejde o tlačovú chybu. f) charakter transportu citrátu (antiport) – všeobecná znalosť.",
+          "crossCheck": "Nezávislá kontrola (Codex) hodnotí inak možnosť a, f."
         },
         "curriculum": {
           "week": 8
@@ -874,7 +880,7 @@
         "learning": {
           "status": "reviewed",
           "explanation": {
-            "summary": "Malonyl-CoA vzniká v cytosole z acetyl-CoA, HCO₃⁻ a ATP účinkom acetyl-CoA-karboxylázy s koenzýmom biotínom; je to hlavné regulačné miesto syntézy VKK, enzým aktivuje citrát a inzulín, inhibuje glukagón (Turecký I, s. 150–151, 158). ⚠ Na overenie u vyučujúceho: a) biotín ako „substrát“ – kľúč berie a ako nesprávnu, lebo biotín je koenzým a chýba HCO₃⁻; ak autor myslel „vyžaduje acetyl-CoA, ATP a biotín“ voľne, bola by správna. d) malonyl-CoA inhibuje CAT I (Turecký I, s. 145), takže jeho syntéza nepriamo reguluje aj β-oxidáciu; kľúč berie d ako nesprávnu. Overiť.",
+            "summary": "Malonyl-CoA vzniká v cytosole z acetyl-CoA, HCO₃⁻ a ATP účinkom acetyl-CoA-karboxylázy s koenzýmom biotínom; je to hlavné regulačné miesto syntézy VKK, enzým aktivuje citrát a inzulín, inhibuje glukagón (Turecký I, s. 150–151, 158). ⚠ Na overenie u vyučujúceho: a) biotín ako „substrát“ – kľúč berie a ako nesprávnu, lebo biotín je koenzým a chýba HCO₃⁻; ak autor myslel „vyžaduje acetyl-CoA, ATP a biotín“ voľne, bola by správna. d) malonyl-CoA inhibuje CAT I (Turecký I, s. 145), takže jeho syntéza nepriamo reguluje aj β-oxidáciu; kľúč berie d ako nesprávnu. Overiť. Kľúč autorov zbierky „Cvičné otázky“ sa líši pri možnosti a. Nezávislá kontrola (Codex) hodnotí inak možnosť d.",
             "byAnswer": [
               "Nie – biotín je koenzým (kovalentne viazaný na enzým), nie substrát; substrátom je aj HCO₃⁻.",
               "Nie – syntéza VKK prebieha v cytosole.",
@@ -908,7 +914,8 @@
             "Turecký I, s. 145 (malonyl-CoA a CAT I)"
           ],
           "keyConfidence": "low",
-          "reviewNote": "a) biotín ako „substrát“ – kľúč berie a ako nesprávnu, lebo biotín je koenzým a chýba HCO₃⁻; ak autor myslel „vyžaduje acetyl-CoA, ATP a biotín“ voľne, bola by správna. d) malonyl-CoA inhibuje CAT I (Turecký I, s. 145), takže jeho syntéza nepriamo reguluje aj β-oxidáciu; kľúč berie d ako nesprávnu. Overiť."
+          "reviewNote": "a) biotín ako „substrát“ – kľúč berie a ako nesprávnu, lebo biotín je koenzým a chýba HCO₃⁻; ak autor myslel „vyžaduje acetyl-CoA, ATP a biotín“ voľne, bola by správna. d) malonyl-CoA inhibuje CAT I (Turecký I, s. 145), takže jeho syntéza nepriamo reguluje aj β-oxidáciu; kľúč berie d ako nesprávnu. Overiť.",
+          "crossCheck": "Kľúč autorov zbierky „Cvičné otázky“ sa líši pri možnosti a. Nezávislá kontrola (Codex) hodnotí inak možnosť d."
         },
         "curriculum": {
           "week": 8
@@ -1112,7 +1119,7 @@
         "learning": {
           "status": "reviewed",
           "explanation": {
-            "summary": "Syntéza VKK de novo prebieha v cytosole, predovšetkým v pečeni, tukovom tkanive a laktujúcej mliečnej žľaze; β-oxidácia je v mitochondriách. Prvý krok (acetyl-CoA-karboxyláza) vyžaduje biotín, redukcie NADPH z pentózového cyklu, jablčného enzýmu a cytosólovej izocitrátdehydrogenázy (Turecký I, s. 148–151) ⚠ Na overenie u vyučujúceho: Možnosť e: Turecký I (s. 148) uvádza, že syntéza VKK je dôležitá aj v bunkách mozgu (VKK neprechádzajú hematoencefalickou bariérou). Vyhodnotené ako nesprávne, lebo za typické miesta učebnica uvádza pečeň a tukové tkanivo, ale formulácia „je typická“ je nejednoznačná – overiť zámer autora.",
+            "summary": "Syntéza VKK de novo prebieha v cytosole, predovšetkým v pečeni, tukovom tkanive a laktujúcej mliečnej žľaze; β-oxidácia je v mitochondriách. Prvý krok (acetyl-CoA-karboxyláza) vyžaduje biotín, redukcie NADPH z pentózového cyklu, jablčného enzýmu a cytosólovej izocitrátdehydrogenázy (Turecký I, s. 148–151) ⚠ Na overenie u vyučujúceho: Možnosť e: Turecký I (s. 148) uvádza, že syntéza VKK je dôležitá aj v bunkách mozgu (VKK neprechádzajú hematoencefalickou bariérou). Vyhodnotené ako nesprávne, lebo za typické miesta učebnica uvádza pečeň a tukové tkanivo, ale formulácia „je typická“ je nejednoznačná – overiť zámer autora. Nezávislá kontrola (Codex) hodnotí inak možnosť e.",
             "byAnswer": [
               "Nie – de novo syntéza prebieha v cytosole.",
               "Áno – syntáza VKK je cytosólový multienzýmový komplex.",
@@ -1145,7 +1152,8 @@
             "Turecký I, s. 149–151 (tab. 6.3, 6.2.2.2–3)"
           ],
           "keyConfidence": "low",
-          "reviewNote": "Možnosť e: Turecký I (s. 148) uvádza, že syntéza VKK je dôležitá aj v bunkách mozgu (VKK neprechádzajú hematoencefalickou bariérou). Vyhodnotené ako nesprávne, lebo za typické miesta učebnica uvádza pečeň a tukové tkanivo, ale formulácia „je typická“ je nejednoznačná – overiť zámer autora."
+          "reviewNote": "Možnosť e: Turecký I (s. 148) uvádza, že syntéza VKK je dôležitá aj v bunkách mozgu (VKK neprechádzajú hematoencefalickou bariérou). Vyhodnotené ako nesprávne, lebo za typické miesta učebnica uvádza pečeň a tukové tkanivo, ale formulácia „je typická“ je nejednoznačná – overiť zámer autora.",
+          "crossCheck": "Nezávislá kontrola (Codex) hodnotí inak možnosť e."
         },
         "curriculum": {
           "week": 8
@@ -1898,7 +1906,7 @@
         "learning": {
           "status": "reviewed",
           "explanation": {
-            "summary": "Desaturázový systém hladkého ER (NADPH-cytochróm b₅-reduktáza, cytochróm b₅, desaturáza) mení stearoyl-CoA na oleyl-CoA, potrebuje O₂ a NADPH (ten sa využíva aj pri syntéze cholesterolu); kyselinu linolovú ani iné esenciálne VKK vytvoriť nevie (Turecký I, s. 156–157) Poznámka: Možnosť d sa opiera o obr. 6.21 (palmitát → kyselina palmitoolejová), text uvádza len stearoyl-CoA. Možnosť f: cytochróm b₅ je skôr zložka (prenášač elektrónov) než „koenzým“ – hodnotené ako správne.",
+            "summary": "Desaturázový systém hladkého ER (NADPH-cytochróm b₅-reduktáza, cytochróm b₅, desaturáza) mení stearoyl-CoA na oleyl-CoA, potrebuje O₂ a NADPH (ten sa využíva aj pri syntéze cholesterolu); kyselinu linolovú ani iné esenciálne VKK vytvoriť nevie (Turecký I, s. 156–157) Poznámka: Možnosť d sa opiera o obr. 6.21 (palmitát → kyselina palmitoolejová), text uvádza len stearoyl-CoA. Možnosť f: cytochróm b₅ je skôr zložka (prenášač elektrónov) než „koenzým“ – hodnotené ako správne. Kľúč autorov zbierky „Cvičné otázky“ sa líši pri možnosti d.",
             "byAnswer": [
               "Áno – zo stearátu tvorí oleát.",
               "Nie – kyselina linolová je esenciálna, systém nevie zaviesť väzbu za Δ⁹.",
@@ -1931,7 +1939,8 @@
             "Turecký I, s. 179–180"
           ],
           "keyConfidence": "medium",
-          "reviewNote": "Možnosť d sa opiera o obr. 6.21 (palmitát → kyselina palmitoolejová), text uvádza len stearoyl-CoA. Možnosť f: cytochróm b₅ je skôr zložka (prenášač elektrónov) než „koenzým“ – hodnotené ako správne."
+          "reviewNote": "Možnosť d sa opiera o obr. 6.21 (palmitát → kyselina palmitoolejová), text uvádza len stearoyl-CoA. Možnosť f: cytochróm b₅ je skôr zložka (prenášač elektrónov) než „koenzým“ – hodnotené ako správne.",
+          "crossCheck": "Kľúč autorov zbierky „Cvičné otázky“ sa líši pri možnosti d."
         },
         "curriculum": {
           "week": 8
@@ -2255,7 +2264,7 @@
         "learning": {
           "status": "reviewed",
           "explanation": {
-            "summary": "LPL je hydroláza viazaná na endotel kapilár tukového tkaniva a svalov, aktivovaná apoC-II, štiepi TAG chylomikrónov a VLDL na VKK a glycerol; jej nedostatok spôsobuje hyperchylomikronémiu (typ I) (Turecký I, s. 196; Ďurfinová I, s. 64, 66, 76) Poznámka: Možnosť b: učebnice uvádzajú LPL na endoteli kapilár tukového tkaniva; že ju syntetizujú adipocyty, je zo všeobecnej znalosti.",
+            "summary": "LPL je hydroláza viazaná na endotel kapilár tukového tkaniva a svalov, aktivovaná apoC-II, štiepi TAG chylomikrónov a VLDL na VKK a glycerol; jej nedostatok spôsobuje hyperchylomikronémiu (typ I) (Turecký I, s. 196; Ďurfinová I, s. 64, 66, 76) Poznámka: Možnosť b: učebnice uvádzajú LPL na endoteli kapilár tukového tkaniva; že ju syntetizujú adipocyty, je zo všeobecnej znalosti. Kľúč autorov zbierky „Cvičné otázky“ sa líši pri možnosti b.",
             "byAnswer": [
               "Nie – v pečeni pôsobí hepatálna lipáza, nie LPL.",
               "Áno – LPL tvoria adipocyty (a svalové bunky) a exportujú ju na endotel kapilár.",
@@ -2288,7 +2297,8 @@
             "Ďurfinová I, s. 64, 66, 76"
           ],
           "keyConfidence": "medium",
-          "reviewNote": "Možnosť b: učebnice uvádzajú LPL na endoteli kapilár tukového tkaniva; že ju syntetizujú adipocyty, je zo všeobecnej znalosti."
+          "reviewNote": "Možnosť b: učebnice uvádzajú LPL na endoteli kapilár tukového tkaniva; že ju syntetizujú adipocyty, je zo všeobecnej znalosti.",
+          "crossCheck": "Kľúč autorov zbierky „Cvičné otázky“ sa líši pri možnosti b."
         },
         "curriculum": {
           "week": 8
@@ -2310,17 +2320,18 @@
         "correct": [
           1,
           2,
+          3,
           4
         ],
         "learning": {
           "status": "reviewed",
           "explanation": {
-            "summary": "LPL je viazaná na endotel kapilár tukového tkaniva a svalov (kostrový sval, myokard), aktivuje ju apoC-II; v tukovom tkanive jej aktivitu zvyšuje inzulín, nie adrenalín, a neaktivuje sa fosforyláciou (Turecký I, s. 196; Ďurfinová I, s. 64, 66) ⚠ Na overenie u vyučujúceho: Učebnice uvádzajú len lokalizáciu LPL v kapilárach tukového tkaniva a svalov a aktiváciu apoC-II. Možnosti b, c, d, f, g, h sú hodnotené podľa všeobecnej znalosti (tkanivovo-špecifická regulácia LPL) – otázku dať na kontrolu vyučujúcemu.",
+            "summary": "LPL je viazaná na endotel kapilár tukového tkaniva a svalov (kostrový sval, myokard), aktivuje ju apoC-II; v tukovom tkanive jej aktivitu zvyšuje inzulín, nie adrenalín, a neaktivuje sa fosforyláciou (Turecký I, s. 196; Ďurfinová I, s. 64, 66) ⚠ Na overenie u vyučujúceho: Učebnice uvádzajú len lokalizáciu LPL v kapilárach tukového tkaniva a svalov a aktiváciu apoC-II. Možnosti b, c, d, f, g, h sú hodnotené podľa všeobecnej znalosti (tkanivovo-špecifická regulácia LPL) – otázku dať na kontrolu vyučujúcemu. d) Kľúč zmenený na správnu podľa kľúča autorov a kontroly Codexom; v skriptách nie je.",
             "byAnswer": [
               "Nie – v pečeni pôsobí hepatálna lipáza; LPL je hlavne v tukovom tkanive a svaloch.",
               "Áno – myokard má veľmi vysokú aktivitu LPL (všeobecná znalosť).",
               "Áno – v myokarde (na rozdiel od tukového tkaniva) sa aktivita LPL pri stresovej/hladovej situácii zvyšuje (všeobecná znalosť).",
-              "Nie – tyroxín nie je uvádzaný ako aktivátor LPL.",
+              "Áno – tyroxín zvyšuje aktivitu LPL (skriptá to výslovne neuvádzajú; kľúč autorov zbierky aj nezávislá kontrola ju uvádzajú ako správnu).",
               "Áno – LPL je aj v kapilárach kostrového svalu.",
               "Nie – v tukovom tkanive LPL aktivuje inzulín, adrenalín jej aktivitu znižuje.",
               "Nie – LPL nie je regulovaná fosforyláciou (to platí pre HSL).",
@@ -2348,7 +2359,7 @@
             "Ďurfinová I, s. 64, 66 (obr. 9.4)"
           ],
           "keyConfidence": "low",
-          "reviewNote": "Učebnice uvádzajú len lokalizáciu LPL v kapilárach tukového tkaniva a svalov a aktiváciu apoC-II. Možnosti b, c, d, f, g, h sú hodnotené podľa všeobecnej znalosti (tkanivovo-špecifická regulácia LPL) – otázku dať na kontrolu vyučujúcemu."
+          "reviewNote": "Učebnice uvádzajú len lokalizáciu LPL v kapilárach tukového tkaniva a svalov a aktiváciu apoC-II. Možnosti b, c, d, f, g, h sú hodnotené podľa všeobecnej znalosti (tkanivovo-špecifická regulácia LPL) – otázku dať na kontrolu vyučujúcemu. d) Kľúč zmenený na správnu podľa kľúča autorov a kontroly Codexom; v skriptách nie je."
         },
         "curriculum": {
           "week": 8
@@ -2559,7 +2570,7 @@
         "learning": {
           "status": "reviewed",
           "explanation": {
-            "summary": "Citrát aktivuje a palmitoyl-CoA inhibuje acetyl-CoA-karboxylázu; palmitoyl-CoA blokuje aj transport citrátu z mitochondrie a glukóza-6-fosfátdehydrogenázu. Inzulín aktivuje acetyl-CoA-karboxylázu a ATP-citrátlyázu, glukagón a adrenalín syntézu VKK tlmia (Turecký I, s. 158–159)",
+            "summary": "Citrát aktivuje a palmitoyl-CoA inhibuje acetyl-CoA-karboxylázu; palmitoyl-CoA blokuje aj transport citrátu z mitochondrie a glukóza-6-fosfátdehydrogenázu. Inzulín aktivuje acetyl-CoA-karboxylázu a ATP-citrátlyázu, glukagón a adrenalín syntézu VKK tlmia (Turecký I, s. 158–159) Poznámka: Kľúč autorov zbierky „Cvičné otázky“ sa líši pri možnosti e.",
             "byAnswer": [
               "Nie – palmitoyl-CoA acetyl-CoA-karboxylázu inhibuje.",
               "Áno – prechodom na defosforylovanú formu.",
@@ -2590,7 +2601,8 @@
           "textbookRefs": [
             "Turecký I, s. 158–159 (6.2.2.7)"
           ],
-          "keyConfidence": "high"
+          "keyConfidence": "medium",
+          "crossCheck": "Kľúč autorov zbierky „Cvičné otázky“ sa líši pri možnosti e."
         },
         "curriculum": {
           "week": 8
@@ -2621,7 +2633,7 @@
         "learning": {
           "status": "reviewed",
           "explanation": {
-            "summary": "Kyselina olejová vzniká z palmitátu (syntáza VKK s ACP) predĺžením na stearát (elongácia s malonyl-CoA a CoA) a desaturáciou stearoyl-CoA systémom ER (NADPH-cytochróm b₅-reduktáza s FAD, cytochróm b₅, desaturáza, NADPH) (Turecký I, s. 152–157) ⚠ Na overenie u vyučujúceho: Kľúč predpokladá syntézu de novo (aj zo stravy prijatý stearát by syntázu a ACP nevyžadoval). Možnosť f: FAD je prostetická skupina cytochróm b₅-reduktázy (obr. 6.20), nie voľný koenzým – overiť, či ju autor považoval za správnu.",
+            "summary": "Kyselina olejová vzniká z palmitátu (syntáza VKK s ACP) predĺžením na stearát (elongácia s malonyl-CoA a CoA) a desaturáciou stearoyl-CoA systémom ER (NADPH-cytochróm b₅-reduktáza s FAD, cytochróm b₅, desaturáza, NADPH) (Turecký I, s. 152–157) ⚠ Na overenie u vyučujúceho: Kľúč predpokladá syntézu de novo (aj zo stravy prijatý stearát by syntázu a ACP nevyžadoval). Možnosť f: FAD je prostetická skupina cytochróm b₅-reduktázy (obr. 6.20), nie voľný koenzým – overiť, či ju autor považoval za správnu. Kľúč autorov zbierky „Cvičné otázky“ sa líši pri možnosti f.",
             "byAnswer": [
               "Áno – de novo vzniká najprv palmitát na syntáze VKK.",
               "Áno – palmitát sa musí predĺžiť na stearát.",
@@ -2653,7 +2665,8 @@
             "Turecký I, s. 152–157 (6.2.2.4–6.2.2.6, obr. 6.20)"
           ],
           "keyConfidence": "low",
-          "reviewNote": "Kľúč predpokladá syntézu de novo (aj zo stravy prijatý stearát by syntázu a ACP nevyžadoval). Možnosť f: FAD je prostetická skupina cytochróm b₅-reduktázy (obr. 6.20), nie voľný koenzým – overiť, či ju autor považoval za správnu."
+          "reviewNote": "Kľúč predpokladá syntézu de novo (aj zo stravy prijatý stearát by syntázu a ACP nevyžadoval). Možnosť f: FAD je prostetická skupina cytochróm b₅-reduktázy (obr. 6.20), nie voľný koenzým – overiť, či ju autor považoval za správnu.",
+          "crossCheck": "Kľúč autorov zbierky „Cvičné otázky“ sa líši pri možnosti f."
         },
         "curriculum": {
           "week": 8
@@ -2675,13 +2688,12 @@
         "correct": [
           1,
           4,
-          5,
-          7
+          5
         ],
         "learning": {
           "status": "reviewed",
           "explanation": {
-            "summary": "Mikrozómová elongácia v hladkom ER predlžuje VKK (aspoň C10–C14) pomocou malonyl-CoA reakciami ako pri syntéze VKK (redukcia oxoskupiny NADPH, dehydratácia, redukcia dvojitej väzby NADPH), nosičom acylu je CoA namiesto ACP (Turecký I, s. 154) Poznámka: Možnosť c: ATP-citrátlyáza nepriamo dodáva acetyl-CoA pre malonyl-CoA, ale súčasťou elongácie nie je – hodnotené ako nesprávne.",
+            "summary": "Mikrozómová elongácia v hladkom ER predlžuje VKK (aspoň C10–C14) pomocou malonyl-CoA reakciami ako pri syntéze VKK (redukcia oxoskupiny NADPH, dehydratácia, redukcia dvojitej väzby NADPH), nosičom acylu je CoA namiesto ACP (Turecký I, s. 154) ⚠ Na overenie u vyučujúceho: Možnosť c: ATP-citrátlyáza nepriamo dodáva acetyl-CoA pre malonyl-CoA, ale súčasťou elongácie nie je – hodnotené ako nesprávne. h) Kľúč zmenený na nesprávnu: „2-oxoacyl“ je chybný názov (správne 3-oxoacyl); tak aj kľúč autorov a Codex.",
             "byAnswer": [
               "Nie – mikrozómy využívajú malonyl-CoA; acetyl-CoA využíva mitochondriová elongácia.",
               "Áno – donorom dvojuhlíkových jednotiek je malonyl-CoA.",
@@ -2690,7 +2702,7 @@
               "Áno – nosičom acylu je koenzým A.",
               "Áno – obe redukcie sú NADPH-dependentné.",
               "Nie – namiesto ACP sa využíva CoA.",
-              "Áno – oxoskupina sa redukuje (3-oxoacylreduktáza) pomocou NADPH."
+              "Nie – pri elongácii sa redukuje 3-oxoacyl (β-ketoacyl) 3-oxoacylreduktázou; názov „2-oxoacylreduktáza“ je nesprávny (Turecký I, s. 154)."
             ],
             "sources": []
           }
@@ -2712,8 +2724,8 @@
           "textbookRefs": [
             "Turecký I, s. 154 (6.2.2.5)"
           ],
-          "keyConfidence": "medium",
-          "reviewNote": "Možnosť c: ATP-citrátlyáza nepriamo dodáva acetyl-CoA pre malonyl-CoA, ale súčasťou elongácie nie je – hodnotené ako nesprávne."
+          "keyConfidence": "low",
+          "reviewNote": "Možnosť c: ATP-citrátlyáza nepriamo dodáva acetyl-CoA pre malonyl-CoA, ale súčasťou elongácie nie je – hodnotené ako nesprávne. h) Kľúč zmenený na nesprávnu: „2-oxoacyl“ je chybný názov (správne 3-oxoacyl); tak aj kľúč autorov a Codex."
         },
         "curriculum": {
           "week": 8
@@ -2798,7 +2810,7 @@
         "learning": {
           "status": "reviewed",
           "explanation": {
-            "summary": "Sfingozínová kostra vzniká kondenzáciou palmitoyl-CoA so serínom (PLP), energiu dodá tioesterová väzba a dekarboxylácia serínu; 3-ketosfinganín sa redukuje NAD(P)H a dvojitá väzba vzniká FAD-dependentnou dihydroceramid-dehydrogenázou (Turecký I, s. 173–174) ⚠ Na overenie u vyučujúceho: Možnosť e: priamo ATP nie je potrebné, ale aktivácia palmitátu na palmitoyl-CoA ATP spotrebúva – ak to autor zahŕňal, e by bola správna; overiť.",
+            "summary": "Sfingozínová kostra vzniká kondenzáciou palmitoyl-CoA so serínom (PLP), energiu dodá tioesterová väzba a dekarboxylácia serínu; 3-ketosfinganín sa redukuje NAD(P)H a dvojitá väzba vzniká FAD-dependentnou dihydroceramid-dehydrogenázou (Turecký I, s. 173–174) ⚠ Na overenie u vyučujúceho: Možnosť e: priamo ATP nie je potrebné, ale aktivácia palmitátu na palmitoyl-CoA ATP spotrebúva – ak to autor zahŕňal, e by bola správna; overiť. Nezávislá kontrola (Codex) hodnotí inak možnosť e.",
             "byAnswer": [
               "Nie – kostra vzniká z palmitoyl-CoA a serínu.",
               "Nie – aminoskupina pochádza zo serínu.",
@@ -2830,7 +2842,8 @@
             "Turecký I, s. 173–174 (6.4.2.1, obr. 6.32)"
           ],
           "keyConfidence": "low",
-          "reviewNote": "Možnosť e: priamo ATP nie je potrebné, ale aktivácia palmitátu na palmitoyl-CoA ATP spotrebúva – ak to autor zahŕňal, e by bola správna; overiť."
+          "reviewNote": "Možnosť e: priamo ATP nie je potrebné, ale aktivácia palmitátu na palmitoyl-CoA ATP spotrebúva – ak to autor zahŕňal, e by bola správna; overiť.",
+          "crossCheck": "Nezávislá kontrola (Codex) hodnotí inak možnosť e."
         },
         "curriculum": {
           "week": 8
@@ -2984,7 +2997,7 @@
         "learning": {
           "status": "reviewed",
           "explanation": {
-            "summary": "Perivenózne prebieha lipogenéza de novo (ATP-citrátlyáza, acetyl-CoA-karboxyláza, syntáza VKK), syntéza TAG, pravdepodobne aj sekrécia VLDL a ketogenéza. β-oxidácia, syntéza cholesterolu a tvorba žlče sú periportálne. (Turecký II, s. 93) Poznámka: Možnosť e: Turecký II uvádza, že zonálna distribúcia sekrécie VLDL „nie je presne známa“, ale predpokladá sa hlavne perivenózne. Hodnotené ako správne.",
+            "summary": "Perivenózne prebieha lipogenéza de novo (ATP-citrátlyáza, acetyl-CoA-karboxyláza, syntáza VKK), syntéza TAG, pravdepodobne aj sekrécia VLDL a ketogenéza. β-oxidácia, syntéza cholesterolu a tvorba žlče sú periportálne. (Turecký II, s. 93) Poznámka: Možnosť e: Turecký II uvádza, že zonálna distribúcia sekrécie VLDL „nie je presne známa“, ale predpokladá sa hlavne perivenózne. Hodnotené ako správne. Nezávislá kontrola (Codex) hodnotí inak možnosť e, h.",
             "byAnswer": [
               "Nie – β-oxidácia je na rozdiel od ketogenézy periportálna.",
               "Áno – syntéza VKK de novo je perivenózna.",
@@ -3016,7 +3029,8 @@
             "Turecký II, s. 93 (2.7.1)"
           ],
           "keyConfidence": "medium",
-          "reviewNote": "Možnosť e: Turecký II uvádza, že zonálna distribúcia sekrécie VLDL „nie je presne známa“, ale predpokladá sa hlavne perivenózne. Hodnotené ako správne."
+          "reviewNote": "Možnosť e: Turecký II uvádza, že zonálna distribúcia sekrécie VLDL „nie je presne známa“, ale predpokladá sa hlavne perivenózne. Hodnotené ako správne.",
+          "crossCheck": "Nezávislá kontrola (Codex) hodnotí inak možnosť e, h."
         },
         "curriculum": {
           "week": 8

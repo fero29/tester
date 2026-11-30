@@ -29,7 +29,7 @@
         "learning": {
           "status": "reviewed",
           "explanation": {
-            "summary": "Hlavným mechanizmom zapojenia AK do glukoneogenézy je transaminácia (PLP) s 2-oxoglutarátom, pri ktorej AK stráca α-aminoskupinu a vzniká príslušná oxokyselina; glutamát sa následne oxidačne deaminuje glutamátdehydrogenázou (nepriama deaminácia) (Turecký I, s. 226, 236–237) ⚠ Na overenie u vyučujúceho: Viaceré možnosti sú formulačne nejednoznačné: f – Turecký I (s. 226) uvádza pyruvát ako možný akceptor aminoskupiny, hodnotené ako nesprávne v kontexte glukoneogenézy; g – „spojená“ s deamináciou glutamátu chápané ako nepriama deaminácia; overiť zámer autora.",
+            "summary": "Hlavným mechanizmom zapojenia AK do glukoneogenézy je transaminácia (PLP) s 2-oxoglutarátom, pri ktorej AK stráca α-aminoskupinu a vzniká príslušná oxokyselina; glutamát sa následne oxidačne deaminuje glutamátdehydrogenázou (nepriama deaminácia) (Turecký I, s. 226, 236–237) ⚠ Na overenie u vyučujúceho: Viaceré možnosti sú formulačne nejednoznačné: f – Turecký I (s. 226) uvádza pyruvát ako možný akceptor aminoskupiny, hodnotené ako nesprávne v kontexte glukoneogenézy; g – „spojená“ s deamináciou glutamátu chápané ako nepriama deaminácia; overiť zámer autora. Nezávislá kontrola (Codex) hodnotí inak možnosť f.",
             "byAnswer": [
               "Nie – koenzýmom transamináz je pyridoxalfosfát.",
               "Áno – transaminácia s PLP je hlavný vstupný krok.",
@@ -62,7 +62,8 @@
             "Turecký I, s. 236–237 (8.2.2)"
           ],
           "keyConfidence": "low",
-          "reviewNote": "Viaceré možnosti sú formulačne nejednoznačné: f – Turecký I (s. 226) uvádza pyruvát ako možný akceptor aminoskupiny, hodnotené ako nesprávne v kontexte glukoneogenézy; g – „spojená“ s deamináciou glutamátu chápané ako nepriama deaminácia; overiť zámer autora."
+          "reviewNote": "Viaceré možnosti sú formulačne nejednoznačné: f – Turecký I (s. 226) uvádza pyruvát ako možný akceptor aminoskupiny, hodnotené ako nesprávne v kontexte glukoneogenézy; g – „spojená“ s deamináciou glutamátu chápané ako nepriama deaminácia; overiť zámer autora.",
+          "crossCheck": "Nezávislá kontrola (Codex) hodnotí inak možnosť f."
         },
         "curriculum": {
           "week": 10
@@ -146,20 +147,19 @@
           0,
           2,
           3,
-          4,
           5,
           6
         ],
         "learning": {
           "status": "reviewed",
           "explanation": {
-            "summary": "Glukogénne AK poskytujú pyruvát alebo medziprodukty Krebsovho cyklu: alanín (pyruvát), glutamát (2-oxoglutarát), serín, cysteín, glycín; leucín je čisto ketogénny. Serín vzniká z glycínu prenosom C₁ (hydroxymetyl) zvyšku a jeho –OH skupina sa fosforyluje pri regulácii enzýmov (Turecký I, s. 224, 236–237, 243–247) ⚠ Na overenie u vyučujúceho: Možnosť e je nejasne formulovaná (C₁ zvyšok pochádza z THF, nie z treonínu; treonín sa štiepi na glycín) – pri oboch výkladoch (serín alebo glycín) ide o glukogénnu AK, preto hodnotená ako správna. Možnosť f: glycín dáva C4, C5 a N7 purínu – „veľkú časť“ je prehnané; možnosť g môže znamenať aj treonín/tyrozín (tiež aspoň čiastočne glukogénne). Overiť.",
+            "summary": "Glukogénne AK poskytujú pyruvát alebo medziprodukty Krebsovho cyklu: alanín (pyruvát), glutamát (2-oxoglutarát), serín, cysteín, glycín; leucín je čisto ketogénny. Serín vzniká z glycínu prenosom C₁ (hydroxymetyl) zvyšku a jeho –OH skupina sa fosforyluje pri regulácii enzýmov (Turecký I, s. 224, 236–237, 243–247) ⚠ Na overenie u vyučujúceho: Možnosť e je nejasne formulovaná (C₁ zvyšok pochádza z THF, nie z treonínu; treonín sa štiepi na glycín) – pri oboch výkladoch (serín alebo glycín) ide o glukogénnu AK, preto hodnotená ako správna. Možnosť f: glycín dáva C4, C5 a N7 purínu – „veľkú časť“ je prehnané; možnosť g môže znamenať aj treonín/tyrozín (tiež aspoň čiastočne glukogénne). Overiť. e) Kľúč zmenený na nesprávnu: C₁ zvyšok pochádza z THF, nie z treonínu; tak aj kľúč autorov a Codex.",
             "byAnswer": [
               "Áno – všetky tri poskytujú pyruvát.",
               "Nie – leucín je ketogénny.",
               "Áno – alanín (z pyruvátu) je glukogénny.",
               "Áno – glutamát (z 2-oxoglutarátu) je glukogénny.",
-              "Áno – serín (glycín + C₁ zvyšok) je glukogénny.",
+              "Nie – serín vzniká z glycínu a C₁ zvyšku z tetrahydrofolátu, nie z treonínu (Turecký I, s. 246–247).",
               "Áno – glycín (C4, C5, N7 purínu) je glukogénny.",
               "Áno – serín (fosforylácia –OH skupiny reguluje enzýmy) je glukogénny.",
               "Nie – aspartát vzniká transamináciou oxalacetátu, nie acetoacetátu."
@@ -186,7 +186,7 @@
             "Turecký I, s. 243–247 (glycín, alanín, serín)"
           ],
           "keyConfidence": "low",
-          "reviewNote": "Možnosť e je nejasne formulovaná (C₁ zvyšok pochádza z THF, nie z treonínu; treonín sa štiepi na glycín) – pri oboch výkladoch (serín alebo glycín) ide o glukogénnu AK, preto hodnotená ako správna. Možnosť f: glycín dáva C4, C5 a N7 purínu – „veľkú časť“ je prehnané; možnosť g môže znamenať aj treonín/tyrozín (tiež aspoň čiastočne glukogénne). Overiť."
+          "reviewNote": "Možnosť e je nejasne formulovaná (C₁ zvyšok pochádza z THF, nie z treonínu; treonín sa štiepi na glycín) – pri oboch výkladoch (serín alebo glycín) ide o glukogénnu AK, preto hodnotená ako správna. Možnosť f: glycín dáva C4, C5 a N7 purínu – „veľkú časť“ je prehnané; možnosť g môže znamenať aj treonín/tyrozín (tiež aspoň čiastočne glukogénne). Overiť. e) Kľúč zmenený na nesprávnu: C₁ zvyšok pochádza z THF, nie z treonínu; tak aj kľúč autorov a Codex."
         },
         "curriculum": {
           "week": 10
@@ -642,7 +642,7 @@
         "learning": {
           "status": "reviewed",
           "explanation": {
-            "summary": "Ide o oxalacetát: vzniká v mitochondriách karboxyláciou pyruvátu pyruvátkarboxylázou alebo transamináciou aspartátu a fosfoenolpyruvátkarboxykináza z neho tvorí fosfoenolpyruvát. Oxalacetát kondenzuje s acetyl-CoA na citrát Pri hladovaní je oxalacetátu v tkanivách nedostatok (odčerpáva sa do glukoneogenézy) (Turecký I, s. 214, 235–237). ⚠ Na overenie u vyučujúceho: Možnosť g (zvýšená tvorba oxalacetátu pri hladovaní) je odvodená zo všeobecnej aktivácie glukoneogenézy pri hladovaní; učebnica to pre oxalacetát výslovne neuvádza. g) Kľúč podľa Tureckého I s. 214 (nedostatok OAA v tkanivách pri hladovaní) – správna; v pečeni sa však tvorba OAA pyruvátkarboxylázou zvyšuje, overiť zámer.",
+            "summary": "Ide o oxalacetát: vzniká v mitochondriách karboxyláciou pyruvátu pyruvátkarboxylázou alebo transamináciou aspartátu a fosfoenolpyruvátkarboxykináza z neho tvorí fosfoenolpyruvát. Oxalacetát kondenzuje s acetyl-CoA na citrát Pri hladovaní je oxalacetátu v tkanivách nedostatok (odčerpáva sa do glukoneogenézy) (Turecký I, s. 214, 235–237). ⚠ Na overenie u vyučujúceho: Možnosť g (zvýšená tvorba oxalacetátu pri hladovaní) je odvodená zo všeobecnej aktivácie glukoneogenézy pri hladovaní; učebnica to pre oxalacetát výslovne neuvádza. g) Kľúč podľa Tureckého I s. 214 (nedostatok OAA v tkanivách pri hladovaní) – správna; v pečeni sa však tvorba OAA pyruvátkarboxylázou zvyšuje, overiť zámer. Nezávislá kontrola (Codex) hodnotí inak možnosť g.",
             "byAnswer": [
               "Nie – acetoacetát je ketolátka, nie medziprodukt glukoneogenézy.",
               "Áno – oxalacetát je medziprodukt premeny pyruvátu na fosfoenolpyruvát.",
@@ -675,7 +675,8 @@
             "Turecký I, s. 251 (aspartát)"
           ],
           "keyConfidence": "low",
-          "reviewNote": "Možnosť g (zvýšená tvorba oxalacetátu pri hladovaní) je odvodená zo všeobecnej aktivácie glukoneogenézy pri hladovaní; učebnica to pre oxalacetát výslovne neuvádza. g) Kľúč podľa Tureckého I s. 214 (nedostatok OAA v tkanivách pri hladovaní) – správna; v pečeni sa však tvorba OAA pyruvátkarboxylázou zvyšuje, overiť zámer."
+          "reviewNote": "Možnosť g (zvýšená tvorba oxalacetátu pri hladovaní) je odvodená zo všeobecnej aktivácie glukoneogenézy pri hladovaní; učebnica to pre oxalacetát výslovne neuvádza. g) Kľúč podľa Tureckého I s. 214 (nedostatok OAA v tkanivách pri hladovaní) – správna; v pečeni sa však tvorba OAA pyruvátkarboxylázou zvyšuje, overiť zámer.",
+          "crossCheck": "Nezávislá kontrola (Codex) hodnotí inak možnosť g."
         },
         "curriculum": {
           "week": 10
@@ -764,7 +765,7 @@
         "learning": {
           "status": "reviewed",
           "explanation": {
-            "summary": "Gluko- a ketogénne sú izoleucín, fenylalanín, tyrozín a tryptofán: časť kostry dáva medziprodukt glukoneogenézy, časť acetyl-CoA/acetoacetyl-CoA. Propionyl-CoA z izoleucínu sa karboxyluje (biotín) a cez metylmalonyl-CoA (B₁₂) mení na sukcinyl-CoA (Turecký I, s. 238, 257).",
+            "summary": "Gluko- a ketogénne sú izoleucín, fenylalanín, tyrozín a tryptofán: časť kostry dáva medziprodukt glukoneogenézy, časť acetyl-CoA/acetoacetyl-CoA. Propionyl-CoA z izoleucínu sa karboxyluje (biotín) a cez metylmalonyl-CoA (B₁₂) mení na sukcinyl-CoA (Turecký I, s. 238, 257). Poznámka: Kľúč autorov zbierky „Cvičné otázky“ sa líši pri možnosti b.",
             "byAnswer": [
               "Nie – valín je glukogénny a leucín ketogénny.",
               "Nie – lyzín je čisto ketogénny.",
@@ -797,7 +798,8 @@
             "Turecký I, s. 257 (8.4.6)",
             "Ďurfinová II, s. 105, 107 (biotín, B₁₂)"
           ],
-          "keyConfidence": "high"
+          "keyConfidence": "medium",
+          "crossCheck": "Kľúč autorov zbierky „Cvičné otázky“ sa líši pri možnosti b."
         },
         "curriculum": {
           "week": 10
@@ -825,7 +827,7 @@
         "learning": {
           "status": "reviewed",
           "explanation": {
-            "summary": "Glukogénne AK (alanín, serín, cysteín cez pyruvát) poskytujú glukózu; z ketogénneho leucínu glukóza nevznikne, lebo oxidačná dekarboxylácia pyruvátu je nevratná. Izoleucín dáva acetyl-CoA aj sukcinyl-CoA (Turecký I, s. 224, 230–231, 237). ⚠ Na overenie u vyučujúceho: Možnosť g: učebnica uvádza alanín a glutamín ako hlavné transportné AK (80 %) a glukózo-alanínový cyklus, ale výraz „najdôležitejší substrát pre glukoneogenézu“ výslovne nepoužíva (laktát/glycerol sú tiež substráty). Overiť zámer autora.",
+            "summary": "Glukogénne AK (alanín, serín, cysteín cez pyruvát) poskytujú glukózu; z ketogénneho leucínu glukóza nevznikne, lebo oxidačná dekarboxylácia pyruvátu je nevratná. Izoleucín dáva acetyl-CoA aj sukcinyl-CoA (Turecký I, s. 224, 230–231, 237). ⚠ Na overenie u vyučujúceho: Možnosť g: učebnica uvádza alanín a glutamín ako hlavné transportné AK (80 %) a glukózo-alanínový cyklus, ale výraz „najdôležitejší substrát pre glukoneogenézu“ výslovne nepoužíva (laktát/glycerol sú tiež substráty). Overiť zámer autora. Kľúč autorov zbierky „Cvičné otázky“ sa líši pri možnosti h.",
             "byAnswer": [
               "Nie – leucín je čisto ketogénny.",
               "Nie – erytrocyty nemajú mitochondrie a ketolátky nevyužívajú.",
@@ -860,7 +862,8 @@
             "Turecký I, s. 211 (ketogenéza)"
           ],
           "keyConfidence": "low",
-          "reviewNote": "Možnosť g: učebnica uvádza alanín a glutamín ako hlavné transportné AK (80 %) a glukózo-alanínový cyklus, ale výraz „najdôležitejší substrát pre glukoneogenézu“ výslovne nepoužíva (laktát/glycerol sú tiež substráty). Overiť zámer autora."
+          "reviewNote": "Možnosť g: učebnica uvádza alanín a glutamín ako hlavné transportné AK (80 %) a glukózo-alanínový cyklus, ale výraz „najdôležitejší substrát pre glukoneogenézu“ výslovne nepoužíva (laktát/glycerol sú tiež substráty). Overiť zámer autora.",
+          "crossCheck": "Kľúč autorov zbierky „Cvičné otázky“ sa líši pri možnosti h."
         },
         "curriculum": {
           "week": 10
@@ -1193,7 +1196,7 @@
         "learning": {
           "status": "reviewed",
           "explanation": {
-            "summary": "Glutamátdehydrogenáza je mitochondriový enzým katalyzujúci vratnú reakciu; smer určujú koncentrácie substrátov a produktov a energetický stav (ADP/GDP aktivujú, ATP/GTP inhibujú). Redukčná aminácia 2-oxoglutarátu je kľúčová pre syntézu neesenciálnych AK. NADH dáva podľa skrípt 2,5 ATP; podľa staršieho prepočtu (NADH = 3 ATP) by platila aj možnosť c (Turecký I, s. 144, 235, 239). Poznámka: Počet ATP: kľúč je podľa skrípt (Turecký I, s. 144: NADH = 2,5 ATP, FADH₂ = 1,5 ATP). Zadanie zrejme vychádza zo staršieho prepočtu (NADH = 3 ATP, FADH₂ = 2 ATP), podľa ktorého by boli niektoré možnosti správne – overiť s vyučujúcim.",
+            "summary": "Glutamátdehydrogenáza je mitochondriový enzým katalyzujúci vratnú reakciu; smer určujú koncentrácie substrátov a produktov a energetický stav (ADP/GDP aktivujú, ATP/GTP inhibujú). Redukčná aminácia 2-oxoglutarátu je kľúčová pre syntézu neesenciálnych AK. NADH dáva podľa skrípt 2,5 ATP; podľa staršieho prepočtu (NADH = 3 ATP) by platila aj možnosť c (Turecký I, s. 144, 235, 239). Poznámka: Počet ATP: kľúč je podľa skrípt (Turecký I, s. 144: NADH = 2,5 ATP, FADH₂ = 1,5 ATP). Zadanie zrejme vychádza zo staršieho prepočtu (NADH = 3 ATP, FADH₂ = 2 ATP), podľa ktorého by boli niektoré možnosti správne – overiť s vyučujúcim. Kľúč autorov zbierky „Cvičné otázky“ sa líši pri možnosti c.",
             "byAnswer": [
               "Nie – je to mitochondriový enzým.",
               "Nie – reakcia je vratná.",
@@ -1227,7 +1230,8 @@
             "Turecký I, s. 144 (bilancia ATP)"
           ],
           "keyConfidence": "medium",
-          "reviewNote": "Počet ATP: kľúč je podľa skrípt (Turecký I, s. 144: NADH = 2,5 ATP, FADH₂ = 1,5 ATP). Zadanie zrejme vychádza zo staršieho prepočtu (NADH = 3 ATP, FADH₂ = 2 ATP), podľa ktorého by boli niektoré možnosti správne – overiť s vyučujúcim."
+          "reviewNote": "Počet ATP: kľúč je podľa skrípt (Turecký I, s. 144: NADH = 2,5 ATP, FADH₂ = 1,5 ATP). Zadanie zrejme vychádza zo staršieho prepočtu (NADH = 3 ATP, FADH₂ = 2 ATP), podľa ktorého by boli niektoré možnosti správne – overiť s vyučujúcim.",
+          "crossCheck": "Kľúč autorov zbierky „Cvičné otázky“ sa líši pri možnosti c."
         },
         "curriculum": {
           "week": 10
@@ -1254,7 +1258,7 @@
         "learning": {
           "status": "reviewed",
           "explanation": {
-            "summary": "ALT a AST sú bunkové (nie plazmatické) enzýmy, ich aktivita v sére stúpa pri poškodení buniek. ALT je len cytosólová a prevažne pečeňová, AST je z ~80 % mitochondriová a je aj v myokarde a svale (Ďurfinová I, s. 82–83). Poznámka: Možnosť g: Ďurfinová (s. 82) uvádza AST „najmä“ pri poškodení svalu a myokardu, zároveň však (s. 83) zvýšenú AST pri väčšine pečeňových ochorení a jej využitie pri infarkte ako historické.",
+            "summary": "ALT a AST sú bunkové (nie plazmatické) enzýmy, ich aktivita v sére stúpa pri poškodení buniek. ALT je len cytosólová a prevažne pečeňová, AST je z ~80 % mitochondriová a je aj v myokarde a svale (Ďurfinová I, s. 82–83). Poznámka: Možnosť g: Ďurfinová (s. 82) uvádza AST „najmä“ pri poškodení svalu a myokardu, zároveň však (s. 83) zvýšenú AST pri väčšine pečeňových ochorení a jej využitie pri infarkte ako historické. Nezávislá kontrola (Codex) hodnotí inak možnosť c.",
             "byAnswer": [
               "Nie – glutamátdehydrogenáza nie je transamináza a je mitochondriová.",
               "Nie – AST je ~80 % mitochondriová a ~20 % cytosólová.",
@@ -1287,7 +1291,8 @@
             "Turecký I, s. 227 (PLP)"
           ],
           "keyConfidence": "medium",
-          "reviewNote": "Možnosť g: Ďurfinová (s. 82) uvádza AST „najmä“ pri poškodení svalu a myokardu, zároveň však (s. 83) zvýšenú AST pri väčšine pečeňových ochorení a jej využitie pri infarkte ako historické."
+          "reviewNote": "Možnosť g: Ďurfinová (s. 82) uvádza AST „najmä“ pri poškodení svalu a myokardu, zároveň však (s. 83) zvýšenú AST pri väčšine pečeňových ochorení a jej využitie pri infarkte ako historické.",
+          "crossCheck": "Nezávislá kontrola (Codex) hodnotí inak možnosť c."
         },
         "curriculum": {
           "week": 10
@@ -1317,7 +1322,7 @@
         "learning": {
           "status": "reviewed",
           "explanation": {
-            "summary": "Glutamátdehydrogenáza viaže NH₃ na 2-oxoglutarát (medziprodukt Krebsovho cyklu) a vzniknutý iminoglutarát redukuje pomocou NADH + H⁺ alebo NADPH + H⁺; nikotínamidový koenzým obsahuje adenín a nikotínamid (Turecký I, s. 239, 252; Ďurfinová I, s. 102). ⚠ Na overenie u vyučujúceho: Možnosť f: „akceptor vodíkov z NAD“ – vodíky pochádzajú z NADH + H⁺; označené ako správne podľa zámeru. Možnosť h opisuje NAD⁺ všeobecne (pri redukčnej aminácii sa koenzým oxiduje); označené ako správne. Overiť s vyučujúcim.",
+            "summary": "Glutamátdehydrogenáza viaže NH₃ na 2-oxoglutarát (medziprodukt Krebsovho cyklu) a vzniknutý iminoglutarát redukuje pomocou NADH + H⁺ alebo NADPH + H⁺; nikotínamidový koenzým obsahuje adenín a nikotínamid (Turecký I, s. 239, 252; Ďurfinová I, s. 102). ⚠ Na overenie u vyučujúceho: Možnosť f: „akceptor vodíkov z NAD“ – vodíky pochádzajú z NADH + H⁺; označené ako správne podľa zámeru. Možnosť h opisuje NAD⁺ všeobecne (pri redukčnej aminácii sa koenzým oxiduje); označené ako správne. Overiť s vyučujúcim. Kľúč autorov zbierky „Cvičné otázky“ sa líši pri možnosti c, f. Nezávislá kontrola (Codex) hodnotí inak možnosť f.",
             "byAnswer": [
               "Nie – PLP je koenzým transamináz, nie redukčnej aminácie.",
               "Nie – potrebná je redukovaná forma NADH + H⁺ a NH₃.",
@@ -1351,7 +1356,8 @@
             "Ďurfinová I, s. 102 (vit. B₃)"
           ],
           "keyConfidence": "low",
-          "reviewNote": "Možnosť f: „akceptor vodíkov z NAD“ – vodíky pochádzajú z NADH + H⁺; označené ako správne podľa zámeru. Možnosť h opisuje NAD⁺ všeobecne (pri redukčnej aminácii sa koenzým oxiduje); označené ako správne. Overiť s vyučujúcim."
+          "reviewNote": "Možnosť f: „akceptor vodíkov z NAD“ – vodíky pochádzajú z NADH + H⁺; označené ako správne podľa zámeru. Možnosť h opisuje NAD⁺ všeobecne (pri redukčnej aminácii sa koenzým oxiduje); označené ako správne. Overiť s vyučujúcim.",
+          "crossCheck": "Kľúč autorov zbierky „Cvičné otázky“ sa líši pri možnosti c, f. Nezávislá kontrola (Codex) hodnotí inak možnosť f."
         },
         "curriculum": {
           "week": 10
@@ -1438,7 +1444,7 @@
         "learning": {
           "status": "reviewed",
           "explanation": {
-            "summary": "Aminoskupiny sa transamináciou prenášajú na 2-oxoglutarát (C₅ dikarboxylová oxokyselina Krebsovho cyklu, z ktorej oxidačnou dekarboxyláciou vzniká sukcinyl-CoA) a sústreďujú sa v glutamáte (Turecký I, s. 226). ⚠ Na overenie u vyučujúceho: Presne vzaté sa aminoskupiny sústreďujú v glutamáte, ktorý vzniká z akceptora 2-oxoglutarátu; žiadna možnosť glutamát neuvádza. Kľúč predpokladá, že autor myslí akceptor 2-oxoglutarát (b, d, e, h). Overiť.",
+            "summary": "Aminoskupiny sa transamináciou prenášajú na 2-oxoglutarát (C₅ dikarboxylová oxokyselina Krebsovho cyklu, z ktorej oxidačnou dekarboxyláciou vzniká sukcinyl-CoA) a sústreďujú sa v glutamáte (Turecký I, s. 226). ⚠ Na overenie u vyučujúceho: Presne vzaté sa aminoskupiny sústreďujú v glutamáte, ktorý vzniká z akceptora 2-oxoglutarátu; žiadna možnosť glutamát neuvádza. Kľúč predpokladá, že autor myslí akceptor 2-oxoglutarát (b, d, e, h). Overiť. Nezávislá kontrola (Codex) hodnotí inak možnosť b, d, e, h.",
             "byAnswer": [
               "Nie – pyruvát nie je univerzálny akceptor.",
               "Áno – 2-oxoglutarát je medziprodukt Krebsovho cyklu.",
@@ -1471,7 +1477,8 @@
             "Ďurfinová I, s. 79"
           ],
           "keyConfidence": "low",
-          "reviewNote": "Presne vzaté sa aminoskupiny sústreďujú v glutamáte, ktorý vzniká z akceptora 2-oxoglutarátu; žiadna možnosť glutamát neuvádza. Kľúč predpokladá, že autor myslí akceptor 2-oxoglutarát (b, d, e, h). Overiť."
+          "reviewNote": "Presne vzaté sa aminoskupiny sústreďujú v glutamáte, ktorý vzniká z akceptora 2-oxoglutarátu; žiadna možnosť glutamát neuvádza. Kľúč predpokladá, že autor myslí akceptor 2-oxoglutarát (b, d, e, h). Overiť.",
+          "crossCheck": "Nezávislá kontrola (Codex) hodnotí inak možnosť b, d, e, h."
         },
         "curriculum": {
           "week": 10
@@ -1560,7 +1567,7 @@
         "learning": {
           "status": "reviewed",
           "explanation": {
-            "summary": "D-aminokyseliny deaminujú D-oxidázy s FAD v peroxizómoch pečene a obličky za vzniku oxokyseliny, NH₃ a FADH₂, ktorý sa reoxiduje kyslíkom na H₂O₂ (Turecký I, s. 225; Ďurfinová I, s. 80). ⚠ Na overenie u vyučujúceho: Podľa učebníc je koenzýmom D-oxidáz FAD (FMN majú L-oxidázy). Možnosť b („FMN, resp. FAD“) je označená ako správna, f (konkrétne FMN) ako nesprávna; ak autor flavíny nerozlišuje, môže považovať za správnu aj f. Overiť.",
+            "summary": "D-aminokyseliny deaminujú D-oxidázy s FAD v peroxizómoch pečene a obličky za vzniku oxokyseliny, NH₃ a FADH₂, ktorý sa reoxiduje kyslíkom na H₂O₂ (Turecký I, s. 225; Ďurfinová I, s. 80). ⚠ Na overenie u vyučujúceho: Podľa učebníc je koenzýmom D-oxidáz FAD (FMN majú L-oxidázy). Možnosť b („FMN, resp. FAD“) je označená ako správna, f (konkrétne FMN) ako nesprávna; ak autor flavíny nerozlišuje, môže považovať za správnu aj f. Overiť. Nezávislá kontrola (Codex) hodnotí inak možnosť f.",
             "byAnswer": [
               "Nie – oxidázy AK majú flavínové, nie nikotínamidové koenzýmy.",
               "Áno – flavínový koenzým (pre D-oxidázy FAD).",
@@ -1593,7 +1600,8 @@
             "Ďurfinová I, s. 80 (obr. 10.2)"
           ],
           "keyConfidence": "low",
-          "reviewNote": "Podľa učebníc je koenzýmom D-oxidáz FAD (FMN majú L-oxidázy). Možnosť b („FMN, resp. FAD“) je označená ako správna, f (konkrétne FMN) ako nesprávna; ak autor flavíny nerozlišuje, môže považovať za správnu aj f. Overiť."
+          "reviewNote": "Podľa učebníc je koenzýmom D-oxidáz FAD (FMN majú L-oxidázy). Možnosť b („FMN, resp. FAD“) je označená ako správna, f (konkrétne FMN) ako nesprávna; ak autor flavíny nerozlišuje, môže považovať za správnu aj f. Overiť.",
+          "crossCheck": "Nezávislá kontrola (Codex) hodnotí inak možnosť f."
         },
         "curriculum": {
           "week": 10
@@ -1801,7 +1809,7 @@
         "learning": {
           "status": "reviewed",
           "explanation": {
-            "summary": "Desaturačnou deamináciou sa deaminuje histidín (AK s imidazolovým kruhom) histidázou za vzniku kyseliny urokánovej (Turecký I, s. 226, 255). Poznámka: Možnosť g (zloženie histónov – lyzín, arginín) je posúdená podľa všeobecných znalostí.",
+            "summary": "Desaturačnou deamináciou sa deaminuje histidín (AK s imidazolovým kruhom) histidázou za vzniku kyseliny urokánovej (Turecký I, s. 226, 255). Poznámka: Možnosť g (zloženie histónov – lyzín, arginín) je posúdená podľa všeobecných znalostí. Kľúč autorov zbierky „Cvičné otázky“ sa líši pri možnosti g.",
             "byAnswer": [
               "Nie – tryptofán sa odbúra tryptofán-2,3-dioxygenázou.",
               "Áno – histidín obsahuje imidazolový kruh.",
@@ -1834,7 +1842,8 @@
             "Turecký I, s. 255 (histidín)"
           ],
           "keyConfidence": "medium",
-          "reviewNote": "Možnosť g (zloženie histónov – lyzín, arginín) je posúdená podľa všeobecných znalostí."
+          "reviewNote": "Možnosť g (zloženie histónov – lyzín, arginín) je posúdená podľa všeobecných znalostí.",
+          "crossCheck": "Kľúč autorov zbierky „Cvičné otázky“ sa líši pri možnosti g."
         },
         "curriculum": {
           "week": 10
@@ -1926,7 +1935,7 @@
         "learning": {
           "status": "reviewed",
           "explanation": {
-            "summary": "Dekarboxyláciou serínu (PLP) vzniká etanolamín – zložka fosfatidyletanolamínov (kefalínov); jeho trojnásobnou metyláciou (SAM) vzniká cholín pre fosfatidylcholíny (lecitíny) a acetylcholín (Turecký I, s. 228, 246). ⚠ Na overenie u vyučujúceho: Možnosť e: etanolamín je pre lecitíny potrebný len nepriamo (cez cholín). Označené ako správne analogicky s g; ak autor myslí len priamu zložku, e je nesprávna. Overiť.",
+            "summary": "Dekarboxyláciou serínu (PLP) vzniká etanolamín – zložka fosfatidyletanolamínov (kefalínov); jeho trojnásobnou metyláciou (SAM) vzniká cholín pre fosfatidylcholíny (lecitíny) a acetylcholín (Turecký I, s. 228, 246). ⚠ Na overenie u vyučujúceho: Možnosť e: etanolamín je pre lecitíny potrebný len nepriamo (cez cholín). Označené ako správne analogicky s g; ak autor myslí len priamu zložku, e je nesprávna. Overiť. Kľúč autorov zbierky „Cvičné otázky“ sa líši pri možnosti e.",
             "byAnswer": [
               "Nie – β-alanín vzniká z kyseliny asparágovej.",
               "Nie – etanolamín je primárny amín.",
@@ -1959,7 +1968,8 @@
             "Turecký I, s. 246 (serín)"
           ],
           "keyConfidence": "low",
-          "reviewNote": "Možnosť e: etanolamín je pre lecitíny potrebný len nepriamo (cez cholín). Označené ako správne analogicky s g; ak autor myslí len priamu zložku, e je nesprávna. Overiť."
+          "reviewNote": "Možnosť e: etanolamín je pre lecitíny potrebný len nepriamo (cez cholín). Označené ako správne analogicky s g; ak autor myslí len priamu zložku, e je nesprávna. Overiť.",
+          "crossCheck": "Kľúč autorov zbierky „Cvičné otázky“ sa líši pri možnosti e."
         },
         "curriculum": {
           "week": 10
@@ -2107,7 +2117,7 @@
         "learning": {
           "status": "reviewed",
           "explanation": {
-            "summary": "Dekarboxyláciou histidínu vzniká histamín – primárny amín s imidazolovým (aromatickým heterocyklickým) kruhom, ktorý stimuluje sekréciu HCl, ovplyvňuje krvný tlak a je mediátorom alergie (Turecký I, s. 229, 255). ⚠ Na overenie u vyučujúceho: Možnosť h: označenie histamínu ako „aromatický amín“ je diskutabilné (imidazol je aromatický heterocyklus, ale amín nie je viazaný na aromatické jadro). Označené ako správne, overiť zámer autora.",
+            "summary": "Dekarboxyláciou histidínu vzniká histamín – primárny amín s imidazolovým (aromatickým heterocyklickým) kruhom, ktorý stimuluje sekréciu HCl, ovplyvňuje krvný tlak a je mediátorom alergie (Turecký I, s. 229, 255). ⚠ Na overenie u vyučujúceho: Možnosť h: označenie histamínu ako „aromatický amín“ je diskutabilné (imidazol je aromatický heterocyklus, ale amín nie je viazaný na aromatické jadro). Označené ako správne, overiť zámer autora. Nezávislá kontrola (Codex) hodnotí inak možnosť h.",
             "byAnswer": [
               "Nie – histamín je primárny amín.",
               "Áno – histamín je primárny amín s imidazolovým kruhom.",
@@ -2140,7 +2150,8 @@
             "Turecký I, s. 255 (histidín)"
           ],
           "keyConfidence": "low",
-          "reviewNote": "Možnosť h: označenie histamínu ako „aromatický amín“ je diskutabilné (imidazol je aromatický heterocyklus, ale amín nie je viazaný na aromatické jadro). Označené ako správne, overiť zámer autora."
+          "reviewNote": "Možnosť h: označenie histamínu ako „aromatický amín“ je diskutabilné (imidazol je aromatický heterocyklus, ale amín nie je viazaný na aromatické jadro). Označené ako správne, overiť zámer autora.",
+          "crossCheck": "Nezávislá kontrola (Codex) hodnotí inak možnosť h."
         },
         "curriculum": {
           "week": 10
@@ -2230,7 +2241,7 @@
         "learning": {
           "status": "reviewed",
           "explanation": {
-            "summary": "DOPA vzniká hydroxyláciou tyrozínu (neesenciálnej AK) tyrozínhydroxylázou s tetrahydrobiopterínom; dekarboxyláciou z nej vzniká dopamín, z ktorého ďalej vzniká noradrenalín a adrenalín (Turecký I, s. 228, 248). ⚠ Na overenie u vyučujúceho: Možnosť d: tab. 8.2 v Tureckom uvádza pri DOPA „dopamín – adrenalín – hormón, mediátor sympatiku“, takže autor môže považovať d za správnu. Priamy dekarboxylačný produkt je dopamín. Overiť.",
+            "summary": "DOPA vzniká hydroxyláciou tyrozínu (neesenciálnej AK) tyrozínhydroxylázou s tetrahydrobiopterínom; dekarboxyláciou z nej vzniká dopamín, z ktorého ďalej vzniká noradrenalín a adrenalín (Turecký I, s. 228, 248). ⚠ Na overenie u vyučujúceho: Možnosť d: tab. 8.2 v Tureckom uvádza pri DOPA „dopamín – adrenalín – hormón, mediátor sympatiku“, takže autor môže považovať d za správnu. Priamy dekarboxylačný produkt je dopamín. Overiť. Kľúč autorov zbierky „Cvičné otázky“ sa líši pri možnosti d.",
             "byAnswer": [
               "Áno – vzniká hydroxyláciou tyrozínu.",
               "Nie – DOPA je samotný dihydroxyfenylalanín; transamináciou DOPA nevzniká.",
@@ -2263,7 +2274,8 @@
             "Turecký I, s. 228 (tab. 8.2)"
           ],
           "keyConfidence": "low",
-          "reviewNote": "Možnosť d: tab. 8.2 v Tureckom uvádza pri DOPA „dopamín – adrenalín – hormón, mediátor sympatiku“, takže autor môže považovať d za správnu. Priamy dekarboxylačný produkt je dopamín. Overiť."
+          "reviewNote": "Možnosť d: tab. 8.2 v Tureckom uvádza pri DOPA „dopamín – adrenalín – hormón, mediátor sympatiku“, takže autor môže považovať d za správnu. Priamy dekarboxylačný produkt je dopamín. Overiť.",
+          "crossCheck": "Kľúč autorov zbierky „Cvičné otázky“ sa líši pri možnosti d."
         },
         "curriculum": {
           "week": 10
@@ -2417,7 +2429,7 @@
         "learning": {
           "status": "reviewed",
           "explanation": {
-            "summary": "Histidín je esenciálna glukogénna AK (kyselina 2-amino-3-imidazolylpropiónová); dekarboxyláciou z neho vzniká histamín, desaturačnou deamináciou histidázou kyselina urokánová. Transaminácia (na imidazolpyruvát) je vedľajšia cesta (Turecký I, s. 255–256). ⚠ Na overenie u vyučujúceho: Možnosť f: transaminácia histidínu je v učebnici spomenutá len pri histidinémii (s. 256). Možnosť h: enzým histidáza je lyáza (desaturačná deaminácia), výraz „desaturáza“ je nepresný. Možnosť b: niektoré zdroje považujú histidín za esenciálny len v detstve. V zdroji „pyridpxal“ – opravené.",
+            "summary": "Histidín je esenciálna glukogénna AK (kyselina 2-amino-3-imidazolylpropiónová); dekarboxyláciou z neho vzniká histamín, desaturačnou deamináciou histidázou kyselina urokánová. Transaminácia (na imidazolpyruvát) je vedľajšia cesta (Turecký I, s. 255–256). ⚠ Na overenie u vyučujúceho: Možnosť f: transaminácia histidínu je v učebnici spomenutá len pri histidinémii (s. 256). Možnosť h: enzým histidáza je lyáza (desaturačná deaminácia), výraz „desaturáza“ je nepresný. Možnosť b: niektoré zdroje považujú histidín za esenciálny len v detstve. V zdroji „pyridpxal“ – opravené. Kľúč autorov zbierky „Cvičné otázky“ sa líši pri možnosti f.",
             "byAnswer": [
               "Nie – histamín je amín, nie aminokyselina.",
               "Nie – histidín je podľa učebnice esenciálny.",
@@ -2450,7 +2462,8 @@
             "Turecký I, s. 221 (tab. 8.1)"
           ],
           "keyConfidence": "low",
-          "reviewNote": "Možnosť f: transaminácia histidínu je v učebnici spomenutá len pri histidinémii (s. 256). Možnosť h: enzým histidáza je lyáza (desaturačná deaminácia), výraz „desaturáza“ je nepresný. Možnosť b: niektoré zdroje považujú histidín za esenciálny len v detstve. V zdroji „pyridpxal“ – opravené."
+          "reviewNote": "Možnosť f: transaminácia histidínu je v učebnici spomenutá len pri histidinémii (s. 256). Možnosť h: enzým histidáza je lyáza (desaturačná deaminácia), výraz „desaturáza“ je nepresný. Možnosť b: niektoré zdroje považujú histidín za esenciálny len v detstve. V zdroji „pyridpxal“ – opravené.",
+          "crossCheck": "Kľúč autorov zbierky „Cvičné otázky“ sa líši pri možnosti f."
         },
         "curriculum": {
           "week": 10
@@ -2790,7 +2803,7 @@
         "learning": {
           "status": "reviewed",
           "explanation": {
-            "summary": "Izoleucín je rozvetvená gluko- aj ketogénna AK: dáva acetyl-CoA a propionyl-CoA, ktorý sa karboxyluje (biotín) a cez metylmalonyl-CoA (B₁₂) mení na sukcinyl-CoA. Metabolizuje sa hlavne vo svale; porucha (choroba javorového sirupu) poškodzuje mozog (Turecký I, s. 256–258; Ďurfinová II, s. 105, 124). Poznámka: Možnosti a, b: izoleucín je gluko- aj ketogénny, preto obe označené ako správne (bez slova „len“). V zdroji „metylmalonovej“ a „vitamúnu“ – opravené na metylmalónovej a vitamínu.",
+            "summary": "Izoleucín je rozvetvená gluko- aj ketogénna AK: dáva acetyl-CoA a propionyl-CoA, ktorý sa karboxyluje (biotín) a cez metylmalonyl-CoA (B₁₂) mení na sukcinyl-CoA. Metabolizuje sa hlavne vo svale; porucha (choroba javorového sirupu) poškodzuje mozog (Turecký I, s. 256–258; Ďurfinová II, s. 105, 124). Poznámka: Možnosti a, b: izoleucín je gluko- aj ketogénny, preto obe označené ako správne (bez slova „len“). V zdroji „metylmalonovej“ a „vitamúnu“ – opravené na metylmalónovej a vitamínu. Kľúč autorov zbierky „Cvičné otázky“ sa líši pri možnosti a, b.",
             "byAnswer": [
               "Áno – izoleucín je (aj) glukogénny.",
               "Áno – izoleucín je (aj) ketogénny.",
@@ -2824,7 +2837,8 @@
             "Ďurfinová II, s. 124 (kys. metylmalónová)"
           ],
           "keyConfidence": "medium",
-          "reviewNote": "Možnosti a, b: izoleucín je gluko- aj ketogénny, preto obe označené ako správne (bez slova „len“). V zdroji „metylmalonovej“ a „vitamúnu“ – opravené na metylmalónovej a vitamínu."
+          "reviewNote": "Možnosti a, b: izoleucín je gluko- aj ketogénny, preto obe označené ako správne (bez slova „len“). V zdroji „metylmalonovej“ a „vitamúnu“ – opravené na metylmalónovej a vitamínu.",
+          "crossCheck": "Kľúč autorov zbierky „Cvičné otázky“ sa líši pri možnosti a, b."
         },
         "curriculum": {
           "week": 10
@@ -2851,7 +2865,7 @@
         "learning": {
           "status": "reviewed",
           "explanation": {
-            "summary": "Lyzín je esenciálna bázická ketogénna AK (C₆), ktorá nedáva transaminačnú reakciu a je málo zastúpená v obilninách. Spolu s metionínom (SAM) je prekurzorom karnitínu, prenášača VKK do mitochondrie (Turecký I, s. 256).",
+            "summary": "Lyzín je esenciálna bázická ketogénna AK (C₆), ktorá nedáva transaminačnú reakciu a je málo zastúpená v obilninách. Spolu s metionínom (SAM) je prekurzorom karnitínu, prenášača VKK do mitochondrie (Turecký I, s. 256). Poznámka: Kľúč autorov zbierky „Cvičné otázky“ sa líši pri možnosti c.",
             "byAnswer": [
               "Nie – lyzín je esenciálny.",
               "Áno – bázická AK so 6 uhlíkmi.",
@@ -2884,7 +2898,8 @@
             "Turecký I, s. 238 (8.2.3)",
             "Turecký I, s. 246–247 (sfingozín zo serínu)"
           ],
-          "keyConfidence": "high"
+          "keyConfidence": "medium",
+          "crossCheck": "Kľúč autorov zbierky „Cvičné otázky“ sa líši pri možnosti c."
         },
         "curriculum": {
           "week": 10
@@ -3286,7 +3301,7 @@
         "learning": {
           "status": "reviewed",
           "explanation": {
-            "summary": "Arginín (6 uhlíkov) je glukogénna AK esenciálna v období rastu; poskytuje guanidínovú skupinu na syntézu guanidínacetátu a kreatínu (kreatínfosfát, kreatinín), cez glutamát vstupuje do metabolizmu a aktivuje N-acetylglutamátsyntázu (Turecký I, s. 234, 254–255). ⚠ Na overenie u vyučujúceho: a) Arginín má 6 atómov uhlíka, preto je hodnotené ako nesprávne; ak autor myslel 5-uhlíkový reťazec bez uhlíka guanidínovej skupiny, kľúč by sa zmenil. f) V tlači je „guanínovej skupiny“ – hodnotené ako preklep za „guanidínovej“ (inak by bolo nesprávne). f) V zdroji „guanínovej“ – opravené na „guanidínovej“ (zjavná tlačová chyba).",
+            "summary": "Arginín (6 uhlíkov) je glukogénna AK esenciálna v období rastu; poskytuje guanidínovú skupinu na syntézu guanidínacetátu a kreatínu (kreatínfosfát, kreatinín), cez glutamát vstupuje do metabolizmu a aktivuje N-acetylglutamátsyntázu (Turecký I, s. 234, 254–255). ⚠ Na overenie u vyučujúceho: a) Arginín má 6 atómov uhlíka, preto je hodnotené ako nesprávne; ak autor myslel 5-uhlíkový reťazec bez uhlíka guanidínovej skupiny, kľúč by sa zmenil. f) V tlači je „guanínovej skupiny“ – hodnotené ako preklep za „guanidínovej“ (inak by bolo nesprávne). f) V zdroji „guanínovej“ – opravené na „guanidínovej“ (zjavná tlačová chyba). Kľúč autorov zbierky „Cvičné otázky“ sa líši pri možnosti f.",
             "byAnswer": [
               "Nie – arginín má 6 uhlíkov (5-uhlíkový reťazec + uhlík guanidínovej skupiny).",
               "Áno – v období rastu je arginín esenciálny.",
@@ -3320,7 +3335,8 @@
             "Turecký I, s. 254–255"
           ],
           "keyConfidence": "low",
-          "reviewNote": "a) Arginín má 6 atómov uhlíka, preto je hodnotené ako nesprávne; ak autor myslel 5-uhlíkový reťazec bez uhlíka guanidínovej skupiny, kľúč by sa zmenil. f) V tlači je „guanínovej skupiny“ – hodnotené ako preklep za „guanidínovej“ (inak by bolo nesprávne). f) V zdroji „guanínovej“ – opravené na „guanidínovej“ (zjavná tlačová chyba)."
+          "reviewNote": "a) Arginín má 6 atómov uhlíka, preto je hodnotené ako nesprávne; ak autor myslel 5-uhlíkový reťazec bez uhlíka guanidínovej skupiny, kľúč by sa zmenil. f) V tlači je „guanínovej skupiny“ – hodnotené ako preklep za „guanidínovej“ (inak by bolo nesprávne). f) V zdroji „guanínovej“ – opravené na „guanidínovej“ (zjavná tlačová chyba).",
+          "crossCheck": "Kľúč autorov zbierky „Cvičné otázky“ sa líši pri možnosti f."
         },
         "curriculum": {
           "week": 10
@@ -3596,7 +3612,7 @@
         "learning": {
           "status": "reviewed",
           "explanation": {
-            "summary": "Kyselina aminooctová je glycín – neesenciálna glukogénna AK bez chirálneho uhlíka; deaminuje sa oxidázou D-aminokyselín na glyoxylát, s glyoxylátom je spojený vratnou transamináciou (glycíntransamináza) a je súčasťou glutatiónu (Turecký I, s. 225, 243–244). ⚠ Na overenie u vyučujúceho: c) Učebnica opisuje vznik glycínu transamináciou glyoxylátu, opačný smer neuvádza – hodnotené ako správne pre vratnosť transaminácie. g) Alanín/glyoxylát-aminotransferáza môže preniesť aminoskupinu alanínu na glyoxylát (Turecký I, s. 23), čo by mohlo byť chápané ako „vznik z alanínu“ – hodnotené ako nesprávne, overiť. h) Glycínúria overená len všeobecnými znalosťami.",
+            "summary": "Kyselina aminooctová je glycín – neesenciálna glukogénna AK bez chirálneho uhlíka; deaminuje sa oxidázou D-aminokyselín na glyoxylát, s glyoxylátom je spojený vratnou transamináciou (glycíntransamináza) a je súčasťou glutatiónu (Turecký I, s. 225, 243–244). ⚠ Na overenie u vyučujúceho: c) Učebnica opisuje vznik glycínu transamináciou glyoxylátu, opačný smer neuvádza – hodnotené ako správne pre vratnosť transaminácie. g) Alanín/glyoxylát-aminotransferáza môže preniesť aminoskupinu alanínu na glyoxylát (Turecký I, s. 23), čo by mohlo byť chápané ako „vznik z alanínu“ – hodnotené ako nesprávne, overiť. h) Glycínúria overená len všeobecnými znalosťami. Nezávislá kontrola (Codex) hodnotí inak možnosť g.",
             "byAnswer": [
               "Nie – glycín nemá chirálny uhlík.",
               "Áno – kyselina aminooctová je glycín.",
@@ -3629,7 +3645,8 @@
             "Turecký I, s. 243–244 (glycín)"
           ],
           "keyConfidence": "low",
-          "reviewNote": "c) Učebnica opisuje vznik glycínu transamináciou glyoxylátu, opačný smer neuvádza – hodnotené ako správne pre vratnosť transaminácie. g) Alanín/glyoxylát-aminotransferáza môže preniesť aminoskupinu alanínu na glyoxylát (Turecký I, s. 23), čo by mohlo byť chápané ako „vznik z alanínu“ – hodnotené ako nesprávne, overiť. h) Glycínúria overená len všeobecnými znalosťami."
+          "reviewNote": "c) Učebnica opisuje vznik glycínu transamináciou glyoxylátu, opačný smer neuvádza – hodnotené ako správne pre vratnosť transaminácie. g) Alanín/glyoxylát-aminotransferáza môže preniesť aminoskupinu alanínu na glyoxylát (Turecký I, s. 23), čo by mohlo byť chápané ako „vznik z alanínu“ – hodnotené ako nesprávne, overiť. h) Glycínúria overená len všeobecnými znalosťami.",
+          "crossCheck": "Nezávislá kontrola (Codex) hodnotí inak možnosť g."
         },
         "curriculum": {
           "week": 10
@@ -3779,7 +3796,7 @@
         "learning": {
           "status": "reviewed",
           "explanation": {
-            "summary": "Imidazolový kruh má histidín; deaminuje sa desaturačne histidázou na kyselinu urokánovú, poskytuje formimínový zvyšok, dekarboxyláciou (PLP) vzniká histamín stimulujúci sekréciu žalúdočnej šťavy a deficit histidázy spôsobuje histidinémiu (Turecký I, s. 226, 255–256). Poznámka: c) a e) overené len všeobecnými znalosťami (zloženie histónov, PLP histidíndekarboxylázy).",
+            "summary": "Imidazolový kruh má histidín; deaminuje sa desaturačne histidázou na kyselinu urokánovú, poskytuje formimínový zvyšok, dekarboxyláciou (PLP) vzniká histamín stimulujúci sekréciu žalúdočnej šťavy a deficit histidázy spôsobuje histidinémiu (Turecký I, s. 226, 255–256). Poznámka: c) a e) overené len všeobecnými znalosťami (zloženie histónov, PLP histidíndekarboxylázy). Kľúč autorov zbierky „Cvičné otázky“ sa líši pri možnosti c, e.",
             "byAnswer": [
               "Nie – α-amino-β-fenylpropiónová kyselina je fenylalanín.",
               "Áno – histidáza deaminuje histidín desaturačne na kyselinu urokánovú.",
@@ -3812,7 +3829,8 @@
             "Turecký I, s. 255–256"
           ],
           "keyConfidence": "medium",
-          "reviewNote": "c) a e) overené len všeobecnými znalosťami (zloženie histónov, PLP histidíndekarboxylázy)."
+          "reviewNote": "c) a e) overené len všeobecnými znalosťami (zloženie histónov, PLP histidíndekarboxylázy).",
+          "crossCheck": "Kľúč autorov zbierky „Cvičné otázky“ sa líši pri možnosti c, e."
         },
         "curriculum": {
           "week": 10
@@ -3836,13 +3854,12 @@
           3,
           4,
           5,
-          6,
           7
         ],
         "learning": {
           "status": "reviewed",
           "explanation": {
-            "summary": "Histidín je bázická glukogénna AK s imidazolovým kruhom; histidáza (lyáza) ho desaturačne deaminuje, degradácia cez FIGLU vedie ku glutamátu, dekarboxyláciou vzniká histamín, s β-alanínom tvorí karnozín a histidinémia môže viesť k mentálnej retardácii (Turecký I, s. 226, 255–256). ⚠ Na overenie u vyučujúceho: g) Karnozín obsahuje β-alanín; v otázke je iba „alanín“ – hodnotené ako správne, overiť zámer autora. c) Nezávislosť histidázy od PLP a f) úloha v zápale sú overené všeobecnými znalosťami.",
+            "summary": "Histidín je bázická glukogénna AK s imidazolovým kruhom; histidáza (lyáza) ho desaturačne deaminuje, degradácia cez FIGLU vedie ku glutamátu, dekarboxyláciou vzniká histamín, s β-alanínom tvorí karnozín a histidinémia môže viesť k mentálnej retardácii (Turecký I, s. 226, 255–256). ⚠ Na overenie u vyučujúceho: g) Karnozín obsahuje β-alanín; v otázke je iba „alanín“ – hodnotené ako správne, overiť zámer autora. c) Nezávislosť histidázy od PLP a f) úloha v zápale sú overené všeobecnými znalosťami. g) Kľúč zmenený na nesprávnu: v karnozíne je β-alanín; tak aj kľúč autorov a Codex.",
             "byAnswer": [
               "Nie – histidín má imidazolový, nie pyrazolový kruh.",
               "Áno – histidín je glukogénny.",
@@ -3850,7 +3867,7 @@
               "Áno – degradácia cez FIGLU končí kyselinou glutámovou.",
               "Áno – histamín je dôležitý biogénny amín.",
               "Áno – histamín ovplyvňuje tlak, sekréciu žalúdočnej šťavy a je mediátorom zápalu.",
-              "Áno – karnozín je dipeptid β-alanínu a histidínu.",
+              "Nie – karnozín je dipeptid β-alanínu a histidínu; „alanín“ (α-alanín) v ňom nie je (Turecký I, s. 245, 255).",
               "Áno – histidinémia môže viesť k mentálnej retardácii so spomaleným vývojom reči."
             ],
             "sources": []
@@ -3876,7 +3893,7 @@
             "Turecký I, s. 255–256"
           ],
           "keyConfidence": "low",
-          "reviewNote": "g) Karnozín obsahuje β-alanín; v otázke je iba „alanín“ – hodnotené ako správne, overiť zámer autora. c) Nezávislosť histidázy od PLP a f) úloha v zápale sú overené všeobecnými znalosťami."
+          "reviewNote": "g) Karnozín obsahuje β-alanín; v otázke je iba „alanín“ – hodnotené ako správne, overiť zámer autora. c) Nezávislosť histidázy od PLP a f) úloha v zápale sú overené všeobecnými znalosťami. g) Kľúč zmenený na nesprávnu: v karnozíne je β-alanín; tak aj kľúč autorov a Codex."
         },
         "curriculum": {
           "week": 10
@@ -4143,6 +4160,7 @@
         ],
         "correct": [
           1,
+          2,
           4,
           5,
           7
@@ -4150,11 +4168,11 @@
         "learning": {
           "status": "reviewed",
           "explanation": {
-            "summary": "Kyselina α-aminoglutárová je glutamát – kyslá neesenciálna AK vznikajúca aj z arginínu, prolínu a histidínu; je donorom aminoskupiny pre neesenciálne AK, substrátom glutamínsyntetázy (ATP) a súčasťou glutatiónu; ústrednú úlohu má preto, že sa do neho sústreďujú aminoskupiny transamináciou (Turecký I, s. 226, 252–253). ⚠ Na overenie u vyučujúceho: c) Tvrdenie o NADH z GDH je fakticky pravdivé, ale ako zdôvodnenie „ústrednej“ úlohy glutamátu je nesprávne – hodnotené ako nesprávne, overiť zámer autora. d) Učebnica uvádza oxidázy L-AK s neznámym fyziologickým významom; hodnotené ako nesprávne.",
+            "summary": "Kyselina α-aminoglutárová je glutamát – kyslá neesenciálna AK vznikajúca aj z arginínu, prolínu a histidínu; je donorom aminoskupiny pre neesenciálne AK, substrátom glutamínsyntetázy (ATP) a súčasťou glutatiónu; ústrednú úlohu má preto, že sa do neho sústreďujú aminoskupiny transamináciou (Turecký I, s. 226, 252–253). ⚠ Na overenie u vyučujúceho: c) Tvrdenie o NADH z GDH je fakticky pravdivé, ale ako zdôvodnenie „ústrednej“ úlohy glutamátu je nesprávne – hodnotené ako nesprávne, overiť zámer autora. d) Učebnica uvádza oxidázy L-AK s neznámym fyziologickým významom; hodnotené ako nesprávne. c) Kľúč zmenený na správnu podľa kľúča autorov a Codexu.",
             "byAnswer": [
               "Nie – glutamát je kyslá aminokyselina.",
               "Áno – glutamát vzniká pri metabolizme arginínu, prolínu a histidínu.",
-              "Nie – ústredné postavenie má preto, že sa doň transamináciou sústreďujú aminoskupiny (nepriama deaminácia), nie kvôli NADH.",
+              "Áno – glutamát je ústredný v transdeaminácii a pri jeho oxidačnej deaminácii vzniká NADH využiteľný v terminálnej oxidácii (Turecký I, s. 225–227).",
               "Nie – glutamát sa oxidačne deaminuje glutamátdehydrogenázou, nie oxidázami aminokyselín.",
               "Áno – glutamát a 2-oxokyseliny sa v pečeni využívajú na syntézu neesenciálnych AK.",
               "Áno – glutamínsyntetáza tvorí glutamín za spotreby ATP.",
@@ -4183,7 +4201,7 @@
             "Turecký I, s. 252–253"
           ],
           "keyConfidence": "low",
-          "reviewNote": "c) Tvrdenie o NADH z GDH je fakticky pravdivé, ale ako zdôvodnenie „ústrednej“ úlohy glutamátu je nesprávne – hodnotené ako nesprávne, overiť zámer autora. d) Učebnica uvádza oxidázy L-AK s neznámym fyziologickým významom; hodnotené ako nesprávne."
+          "reviewNote": "c) Tvrdenie o NADH z GDH je fakticky pravdivé, ale ako zdôvodnenie „ústrednej“ úlohy glutamátu je nesprávne – hodnotené ako nesprávne, overiť zámer autora. d) Učebnica uvádza oxidázy L-AK s neznámym fyziologickým významom; hodnotené ako nesprávne. c) Kľúč zmenený na správnu podľa kľúča autorov a Codexu."
         },
         "curriculum": {
           "week": 10
@@ -4641,7 +4659,7 @@
         "learning": {
           "status": "reviewed",
           "explanation": {
-            "summary": "Ide o valín – esenciálnu glukogénnu rozvetvenú AK, ktorá sa transaminuje a oxidačne dekarboxyluje na sukcinyl-CoA (metylmalonyl-CoA mutáza s B₁₂); deficit dehydrogenázy rozvetvených 2-oxokyselín spôsobuje chorobu javorového sirupu s poškodením mozgu, deficit transaminácie valínu hypervalinémiu (Turecký I, s. 256–258). Poznámka: f) Metylmalonová acidúria pri deficite B₁₂ overená všeobecnými znalosťami a kapitolou o stanovení kyseliny metylmalonovej v Ďurfinovej II (s. 124), ktorú som podrobne nečítal.",
+            "summary": "Ide o valín – esenciálnu glukogénnu rozvetvenú AK, ktorá sa transaminuje a oxidačne dekarboxyluje na sukcinyl-CoA (metylmalonyl-CoA mutáza s B₁₂); deficit dehydrogenázy rozvetvených 2-oxokyselín spôsobuje chorobu javorového sirupu s poškodením mozgu, deficit transaminácie valínu hypervalinémiu (Turecký I, s. 256–258). Poznámka: f) Metylmalonová acidúria pri deficite B₁₂ overená všeobecnými znalosťami a kapitolou o stanovení kyseliny metylmalonovej v Ďurfinovej II (s. 124), ktorú som podrobne nečítal. Nezávislá kontrola (Codex) hodnotí inak možnosť d.",
             "byAnswer": [
               "Áno – valín sa transaminuje a potom oxidačne dekarboxyluje.",
               "Áno – valín je esenciálny a glukogénny.",
@@ -4674,7 +4692,8 @@
             "Ďurfinová II, s. 124 (kyselina metylmalonová)"
           ],
           "keyConfidence": "medium",
-          "reviewNote": "f) Metylmalonová acidúria pri deficite B₁₂ overená všeobecnými znalosťami a kapitolou o stanovení kyseliny metylmalonovej v Ďurfinovej II (s. 124), ktorú som podrobne nečítal."
+          "reviewNote": "f) Metylmalonová acidúria pri deficite B₁₂ overená všeobecnými znalosťami a kapitolou o stanovení kyseliny metylmalonovej v Ďurfinovej II (s. 124), ktorú som podrobne nečítal.",
+          "crossCheck": "Nezávislá kontrola (Codex) hodnotí inak možnosť d."
         },
         "curriculum": {
           "week": 10
@@ -4761,7 +4780,7 @@
         "learning": {
           "status": "reviewed",
           "explanation": {
-            "summary": "Gluko- a ketogénne sú 4 aminokyseliny – izoleucín, tryptofán, fenylalanín a tyrozín; časť ich uhlíkovej kostry dáva substrát glukoneogenézy a časť acetyl-CoA/acetoacetyl-CoA. Leucín a lyzín sú čisto ketogénne (Turecký I, s. 221, 237–238).",
+            "summary": "Gluko- a ketogénne sú 4 aminokyseliny – izoleucín, tryptofán, fenylalanín a tyrozín; časť ich uhlíkovej kostry dáva substrát glukoneogenézy a časť acetyl-CoA/acetoacetyl-CoA. Leucín a lyzín sú čisto ketogénne (Turecký I, s. 221, 237–238). Poznámka: h) Niektoré zdroje radia medzi gluko- a ketogénne aj treonín (spolu 5); Turecký I uvádza 4. Kľúč autorov zbierky „Cvičné otázky“ sa líši pri možnosti b, h.",
             "byAnswer": [
               "Nie – leucín je čisto ketogénny.",
               "Nie – lyzín je čisto ketogénny.",
@@ -4793,8 +4812,9 @@
             "Turecký I, s. 221 (tab. 8.1)",
             "Turecký I, s. 237–238"
           ],
-          "keyConfidence": "high",
-          "reviewNote": "h) Niektoré zdroje radia medzi gluko- a ketogénne aj treonín (spolu 5); Turecký I uvádza 4."
+          "keyConfidence": "medium",
+          "reviewNote": "h) Niektoré zdroje radia medzi gluko- a ketogénne aj treonín (spolu 5); Turecký I uvádza 4.",
+          "crossCheck": "Kľúč autorov zbierky „Cvičné otázky“ sa líši pri možnosti b, h."
         },
         "curriculum": {
           "week": 10
@@ -4883,7 +4903,7 @@
         "learning": {
           "status": "reviewed",
           "explanation": {
-            "summary": "Lyzín je bázická esenciálna, čisto ketogénna AK, ktorá nedáva transaminačnú reakciu; je limitnou AK (málo v obilninách), dekarboxyláciou dáva kadaverín a spolu s metionínom (SAM) je substrátom syntézy karnitínu (Turecký I, s. 226, 256). Poznámka: g) Učebnica uvádza proteínovú podvýživu pri nedostatku lyzínu; poruchu rastu dopĺňam zo všeobecných znalostí. e) Hodnotené ako nesprávne, keďže lyzín sa netransaminuje (tvrdenie o neexistujúcom enzýme).",
+            "summary": "Lyzín je bázická esenciálna, čisto ketogénna AK, ktorá nedáva transaminačnú reakciu; je limitnou AK (málo v obilninách), dekarboxyláciou dáva kadaverín a spolu s metionínom (SAM) je substrátom syntézy karnitínu (Turecký I, s. 226, 256). Poznámka: g) Učebnica uvádza proteínovú podvýživu pri nedostatku lyzínu; poruchu rastu dopĺňam zo všeobecných znalostí. e) Hodnotené ako nesprávne, keďže lyzín sa netransaminuje (tvrdenie o neexistujúcom enzýme). Kľúč autorov zbierky „Cvičné otázky“ sa líši pri možnosti b.",
             "byAnswer": [
               "Nie – lyzín je esenciálny.",
               "Nie – lyzín je čisto ketogénny.",
@@ -4917,7 +4937,8 @@
             "Turecký I, s. 254–256"
           ],
           "keyConfidence": "medium",
-          "reviewNote": "g) Učebnica uvádza proteínovú podvýživu pri nedostatku lyzínu; poruchu rastu dopĺňam zo všeobecných znalostí. e) Hodnotené ako nesprávne, keďže lyzín sa netransaminuje (tvrdenie o neexistujúcom enzýme)."
+          "reviewNote": "g) Učebnica uvádza proteínovú podvýživu pri nedostatku lyzínu; poruchu rastu dopĺňam zo všeobecných znalostí. e) Hodnotené ako nesprávne, keďže lyzín sa netransaminuje (tvrdenie o neexistujúcom enzýme).",
+          "crossCheck": "Kľúč autorov zbierky „Cvičné otázky“ sa líši pri možnosti b."
         },
         "curriculum": {
           "week": 10
@@ -5199,7 +5220,7 @@
         "learning": {
           "status": "reviewed",
           "explanation": {
-            "summary": "Tryptofán (indolové jadro) je esenciálna gluko- aj ketogénna AK; hlavná cesta cez kynurenín vedie k acetoacetyl-CoA, vedľajšie produkty sú kyselina nikotínová (nedostatočné množstvo) a cez 5-hydroxytryptofán serotonín; serotonín a melatonín sa vylučujú ako indolové deriváty konjugované hlavne s kyselinou sírovou (Turecký I, s. 258–259). ⚠ Na overenie u vyučujúceho: f) „Medziprodukty metabolizmu tukov“ chápané ako acetoacetyl-CoA/acetyl-CoA – nejednoznačné. g) Učebnica uvádza serotonín v mozgu len ako „neuromediátor“; prívlastok „stimulačný“ nie je overený. Overiť f) a g).",
+            "summary": "Tryptofán (indolové jadro) je esenciálna gluko- aj ketogénna AK; hlavná cesta cez kynurenín vedie k acetoacetyl-CoA, vedľajšie produkty sú kyselina nikotínová (nedostatočné množstvo) a cez 5-hydroxytryptofán serotonín; serotonín a melatonín sa vylučujú ako indolové deriváty konjugované hlavne s kyselinou sírovou (Turecký I, s. 258–259). ⚠ Na overenie u vyučujúceho: f) „Medziprodukty metabolizmu tukov“ chápané ako acetoacetyl-CoA/acetyl-CoA – nejednoznačné. g) Učebnica uvádza serotonín v mozgu len ako „neuromediátor“; prívlastok „stimulačný“ nie je overený. Overiť f) a g). Kľúč autorov zbierky „Cvičné otázky“ sa líši pri možnosti f.",
             "byAnswer": [
               "Nie – histamín je amín, nie aminokyselina.",
               "Áno – tryptofán je esenciálny, gluko- aj ketogénny.",
@@ -5232,7 +5253,8 @@
             "Turecký I, s. 258–259 (tryptofán)"
           ],
           "keyConfidence": "low",
-          "reviewNote": "f) „Medziprodukty metabolizmu tukov“ chápané ako acetoacetyl-CoA/acetyl-CoA – nejednoznačné. g) Učebnica uvádza serotonín v mozgu len ako „neuromediátor“; prívlastok „stimulačný“ nie je overený. Overiť f) a g)."
+          "reviewNote": "f) „Medziprodukty metabolizmu tukov“ chápané ako acetoacetyl-CoA/acetyl-CoA – nejednoznačné. g) Učebnica uvádza serotonín v mozgu len ako „neuromediátor“; prívlastok „stimulačný“ nie je overený. Overiť f) a g).",
+          "crossCheck": "Kľúč autorov zbierky „Cvičné otázky“ sa líši pri možnosti f."
         },
         "curriculum": {
           "week": 10
@@ -5439,7 +5461,7 @@
         "learning": {
           "status": "reviewed",
           "explanation": {
-            "summary": "GABA vzniká PLP-dependentnou dekarboxyláciou glutamátu (neesenciálnej aminokyseliny) a cez semialdehyd sukcinátu sa mení na sukcinát. Ako inhibičný mediátor otvára chloridové kanály a hyperpolarizuje membránu. (Turecký I, s. 228, 252–253) Poznámka: Možnosť e (chloridové kanály) je hodnotená podľa všeobecných znalostí fyziológie; Turecký I mechanizmus na receptore neuvádza.",
+            "summary": "GABA vzniká PLP-dependentnou dekarboxyláciou glutamátu (neesenciálnej aminokyseliny) a cez semialdehyd sukcinátu sa mení na sukcinát. Ako inhibičný mediátor otvára chloridové kanály a hyperpolarizuje membránu. (Turecký I, s. 228, 252–253) Poznámka: Možnosť e (chloridové kanály) je hodnotená podľa všeobecných znalostí fyziológie; Turecký I mechanizmus na receptore neuvádza. Nezávislá kontrola (Codex) hodnotí inak možnosť d, f.",
             "byAnswer": [
               "Áno – vzniká dekarboxyláciou glutamátu, ktorý je neesenciálny.",
               "Nie – guanidínfosfátovú väzbu má kreatínfosfát, nie GABA.",
@@ -5472,7 +5494,8 @@
             "Turecký I, s. 252–253 (8.4.4)"
           ],
           "keyConfidence": "medium",
-          "reviewNote": "Možnosť e (chloridové kanály) je hodnotená podľa všeobecných znalostí fyziológie; Turecký I mechanizmus na receptore neuvádza."
+          "reviewNote": "Možnosť e (chloridové kanály) je hodnotená podľa všeobecných znalostí fyziológie; Turecký I mechanizmus na receptore neuvádza.",
+          "crossCheck": "Nezávislá kontrola (Codex) hodnotí inak možnosť d, f."
         },
         "curriculum": {
           "week": 10
@@ -5500,7 +5523,7 @@
         "learning": {
           "status": "reviewed",
           "explanation": {
-            "summary": "ALT je transferáza (II. trieda) s koenzýmom PLP a vo svale tvorí alanín v glukózo-alanínovom cykle, ktorý podporuje glukoneogenézu. Kortizol indukuje transaminázy; v sére je ALT typickým markerom poškodenia pečene. (Turecký I, s. 210, 230–231) Poznámka: Možnosti a, e a f podľa všeobecných znalostí (klasifikácia enzýmov, sérová diagnostika); Ďurfinová I, kap. 10.2.1 (stanovenie ALT, AST) som neotváral.",
+            "summary": "ALT je transferáza (II. trieda) s koenzýmom PLP a vo svale tvorí alanín v glukózo-alanínovom cykle, ktorý podporuje glukoneogenézu. Kortizol indukuje transaminázy; v sére je ALT typickým markerom poškodenia pečene. (Turecký I, s. 210, 230–231) Poznámka: Možnosti a, e a f podľa všeobecných znalostí (klasifikácia enzýmov, sérová diagnostika); Ďurfinová I, kap. 10.2.1 (stanovenie ALT, AST) som neotváral. Nezávislá kontrola (Codex) hodnotí inak možnosť e.",
             "byAnswer": [
               "Nie – aminotransferázy patria do II. triedy (transferázy); III. trieda sú hydrolázy.",
               "Nie – koenzýmom transamináz je PLP, nie TPP.",
@@ -5533,7 +5556,8 @@
             "Turecký I, s. 230–231 (8.2.1.2)"
           ],
           "keyConfidence": "medium",
-          "reviewNote": "Možnosti a, e a f podľa všeobecných znalostí (klasifikácia enzýmov, sérová diagnostika); Ďurfinová I, kap. 10.2.1 (stanovenie ALT, AST) som neotváral."
+          "reviewNote": "Možnosti a, e a f podľa všeobecných znalostí (klasifikácia enzýmov, sérová diagnostika); Ďurfinová I, kap. 10.2.1 (stanovenie ALT, AST) som neotváral.",
+          "crossCheck": "Nezávislá kontrola (Codex) hodnotí inak možnosť e."
         },
         "curriculum": {
           "week": 10

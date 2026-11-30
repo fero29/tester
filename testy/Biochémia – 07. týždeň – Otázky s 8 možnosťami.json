@@ -149,7 +149,7 @@
         "learning": {
           "status": "reviewed",
           "explanation": {
-            "summary": "Aktiváciu katalyzujú acetyl-CoA-syntáza (C2–C3), oktanoyl-CoA-syntáza (C4–C12) a dodekanoyl-CoA-syntáza (C10–C20) za spotreby ATP; kyseliny s krátkym reťazcom môže aktivovať aj CoA-transferáza (sukcinyl-CoA) (Turecký I, s. 139). ⚠ Na overenie u vyučujúceho: a) „acyl-CoA transferáza“ nie je názov z textbooku (ten uvádza CoA-transferázu); kľúč berie a ako nesprávnu. b) Turecký I neuvádza lokalizáciu jednotlivých syntáz, aktiváciu kladie na vonkajšiu mitochondriovú membránu/ER; mitochondriová lokalizácia syntázy stredne dlhých KK je všeobecná znalosť – overiť.",
+            "summary": "Aktiváciu katalyzujú acetyl-CoA-syntáza (C2–C3), oktanoyl-CoA-syntáza (C4–C12) a dodekanoyl-CoA-syntáza (C10–C20) za spotreby ATP; kyseliny s krátkym reťazcom môže aktivovať aj CoA-transferáza (sukcinyl-CoA) (Turecký I, s. 139). ⚠ Na overenie u vyučujúceho: a) „acyl-CoA transferáza“ nie je názov z textbooku (ten uvádza CoA-transferázu); kľúč berie a ako nesprávnu. b) Turecký I neuvádza lokalizáciu jednotlivých syntáz, aktiváciu kladie na vonkajšiu mitochondriovú membránu/ER; mitochondriová lokalizácia syntázy stredne dlhých KK je všeobecná znalosť – overiť. Kľúč autorov zbierky „Cvičné otázky“ sa líši pri možnosti b.",
             "byAnswer": [
               "Nie – textbook uvádza CoA-transferázu (sukcinyl-CoA), nie „acyl-CoA transferázu“.",
               "Áno – oktanoyl-CoA-syntáza aktivuje KK so stredne dlhým reťazcom a je mitochondriová.",
@@ -181,7 +181,8 @@
             "Turecký I, s. 139 (aktivácia VKK)"
           ],
           "keyConfidence": "low",
-          "reviewNote": "a) „acyl-CoA transferáza“ nie je názov z textbooku (ten uvádza CoA-transferázu); kľúč berie a ako nesprávnu. b) Turecký I neuvádza lokalizáciu jednotlivých syntáz, aktiváciu kladie na vonkajšiu mitochondriovú membránu/ER; mitochondriová lokalizácia syntázy stredne dlhých KK je všeobecná znalosť – overiť."
+          "reviewNote": "a) „acyl-CoA transferáza“ nie je názov z textbooku (ten uvádza CoA-transferázu); kľúč berie a ako nesprávnu. b) Turecký I neuvádza lokalizáciu jednotlivých syntáz, aktiváciu kladie na vonkajšiu mitochondriovú membránu/ER; mitochondriová lokalizácia syntázy stredne dlhých KK je všeobecná znalosť – overiť.",
+          "crossCheck": "Kľúč autorov zbierky „Cvičné otázky“ sa líši pri možnosti b."
         },
         "curriculum": {
           "week": 7
@@ -210,7 +211,7 @@
         "learning": {
           "status": "reviewed",
           "explanation": {
-            "summary": "Pri aktivácii vzniká medziprodukt acyladenylát (acylfosfátová väzba) a konečný produkt acyl-CoA s tioesterovou väzbou ako v acetyl-CoA; ATP sa mení na AMP + PPi (2 makroergické väzby). Enzým je na vonkajšej mitochondriovej membráne (Turecký I, s. 139–140). ⚠ Na overenie u vyučujúceho: h) Turecký I: aktivácia „na vonkajšej mitochondriovej membráne, resp. membránach ER“ – či ide o „mitochondriový enzým“, závisí od výkladu; kľúč berie h ako správnu (porovnaj 235 b). Overiť.",
+            "summary": "Pri aktivácii vzniká medziprodukt acyladenylát (acylfosfátová väzba) a konečný produkt acyl-CoA s tioesterovou väzbou ako v acetyl-CoA; ATP sa mení na AMP + PPi (2 makroergické väzby). Enzým je na vonkajšej mitochondriovej membráne (Turecký I, s. 139–140). ⚠ Na overenie u vyučujúceho: h) Turecký I: aktivácia „na vonkajšej mitochondriovej membráne, resp. membránach ER“ – či ide o „mitochondriový enzým“, závisí od výkladu; kľúč berie h ako správnu (porovnaj 235 b). Overiť. Kľúč autorov zbierky „Cvičné otázky“ sa líši pri možnosti h.",
             "byAnswer": [
               "Nie – acyl-CoA je konečný produkt, nie medziprodukt.",
               "Áno – medziproduktom je enzým-acyladenylát.",
@@ -243,7 +244,8 @@
             "Seminárna časť (staršie vyd.), s. 21–22 (typy makroergických väzieb)"
           ],
           "keyConfidence": "low",
-          "reviewNote": "h) Turecký I: aktivácia „na vonkajšej mitochondriovej membráne, resp. membránach ER“ – či ide o „mitochondriový enzým“, závisí od výkladu; kľúč berie h ako správnu (porovnaj 235 b). Overiť."
+          "reviewNote": "h) Turecký I: aktivácia „na vonkajšej mitochondriovej membráne, resp. membránach ER“ – či ide o „mitochondriový enzým“, závisí od výkladu; kľúč berie h ako správnu (porovnaj 235 b). Overiť.",
+          "crossCheck": "Kľúč autorov zbierky „Cvičné otázky“ sa líši pri možnosti h."
         },
         "curriculum": {
           "week": 7
@@ -389,7 +391,7 @@
         "learning": {
           "status": "reviewed",
           "explanation": {
-            "summary": "CAT I prenáša acyl z acyl-CoA na OH skupinu karnitínu (acylkarnitín) a je inhibovaná malonyl-CoA; CAT II na vnútornej strane vnútornej membrány vracia acyl na CoA. Transport cez membránu zabezpečuje translokáza (Turecký I, s. 141, 145). Poznámka: h) Turecký I (s. 141) opisuje CAT I ako súčasť vonkajšej mitochondriovej membrány, otázka ju umiestňuje na vonkajšiu stranu vnútornej membrány (staršie poňatie); kľúč berie h ako správnu podľa inhibície malonyl-CoA. d) väzba na OH – všeobecná znalosť.",
+            "summary": "CAT I prenáša acyl z acyl-CoA na OH skupinu karnitínu (acylkarnitín) a je inhibovaná malonyl-CoA; CAT II na vnútornej strane vnútornej membrány vracia acyl na CoA. Transport cez membránu zabezpečuje translokáza (Turecký I, s. 141, 145). Poznámka: h) Turecký I (s. 141) opisuje CAT I ako súčasť vonkajšej mitochondriovej membrány, otázka ju umiestňuje na vonkajšiu stranu vnútornej membrány (staršie poňatie); kľúč berie h ako správnu podľa inhibície malonyl-CoA. d) väzba na OH – všeobecná znalosť. Nezávislá kontrola (Codex) hodnotí inak možnosť h.",
             "byAnswer": [
               "Nie – substrátom je aktivovaná KK (acyl-CoA), nie voľná KK.",
               "Áno – CAT prenáša acyl z acyl-CoA na karnitín.",
@@ -422,7 +424,8 @@
             "Turecký I, s. 145 (regulácia CAT I)"
           ],
           "keyConfidence": "medium",
-          "reviewNote": "h) Turecký I (s. 141) opisuje CAT I ako súčasť vonkajšej mitochondriovej membrány, otázka ju umiestňuje na vonkajšiu stranu vnútornej membrány (staršie poňatie); kľúč berie h ako správnu podľa inhibície malonyl-CoA. d) väzba na OH – všeobecná znalosť."
+          "reviewNote": "h) Turecký I (s. 141) opisuje CAT I ako súčasť vonkajšej mitochondriovej membrány, otázka ju umiestňuje na vonkajšiu stranu vnútornej membrány (staršie poňatie); kľúč berie h ako správnu podľa inhibície malonyl-CoA. d) väzba na OH – všeobecná znalosť.",
+          "crossCheck": "Nezávislá kontrola (Codex) hodnotí inak možnosť h."
         },
         "curriculum": {
           "week": 7
@@ -448,7 +451,7 @@
         "learning": {
           "status": "reviewed",
           "explanation": {
-            "summary": "Acyl-CoA neprejde vnútornou mitochondriovou membránou; prenáša sa ako acylkarnitín – karnitín (z lyzínu), CAT I na vonkajšej strane, translokáza a CAT II na vnútornej strane (Turecký I, s. 140–141). ⚠ Na overenie u vyučujúceho: g) Turecký I uvádza CAT I ako integrálnu súčasť vonkajšej mitochondriovej membrány, nie „vonkajšej strany vnútornej membrány“; kľúč berie g ako správnu oproti f (zámer otázky: CAT I je na vonkajšej strane). c) „aktívny transport“ – translokáza je antiport bez spotreby ATP (všeobecná znalosť), kľúč berie c ako nesprávnu.",
+            "summary": "Acyl-CoA neprejde vnútornou mitochondriovou membránou; prenáša sa ako acylkarnitín – karnitín (z lyzínu), CAT I na vonkajšej strane, translokáza a CAT II na vnútornej strane (Turecký I, s. 140–141). ⚠ Na overenie u vyučujúceho: g) Turecký I uvádza CAT I ako integrálnu súčasť vonkajšej mitochondriovej membrány, nie „vonkajšej strany vnútornej membrány“; kľúč berie g ako správnu oproti f (zámer otázky: CAT I je na vonkajšej strane). c) „aktívny transport“ – translokáza je antiport bez spotreby ATP (všeobecná znalosť), kľúč berie c ako nesprávnu. Nezávislá kontrola (Codex) hodnotí inak možnosť c, g.",
             "byAnswer": [
               "Nie – aktivácia prebieha mimo matrix a je nevyhnutná.",
               "Nie – acyl-CoA neprechádza vnútornou membránou difúziou.",
@@ -480,7 +483,8 @@
             "Turecký I, s. 140–141 (obr. 6.8)"
           ],
           "keyConfidence": "low",
-          "reviewNote": "g) Turecký I uvádza CAT I ako integrálnu súčasť vonkajšej mitochondriovej membrány, nie „vonkajšej strany vnútornej membrány“; kľúč berie g ako správnu oproti f (zámer otázky: CAT I je na vonkajšej strane). c) „aktívny transport“ – translokáza je antiport bez spotreby ATP (všeobecná znalosť), kľúč berie c ako nesprávnu."
+          "reviewNote": "g) Turecký I uvádza CAT I ako integrálnu súčasť vonkajšej mitochondriovej membrány, nie „vonkajšej strany vnútornej membrány“; kľúč berie g ako správnu oproti f (zámer otázky: CAT I je na vonkajšej strane). c) „aktívny transport“ – translokáza je antiport bez spotreby ATP (všeobecná znalosť), kľúč berie c ako nesprávnu.",
+          "crossCheck": "Nezávislá kontrola (Codex) hodnotí inak možnosť c, g."
         },
         "curriculum": {
           "week": 7
@@ -507,7 +511,7 @@
         "learning": {
           "status": "reviewed",
           "explanation": {
-            "summary": "Zadanie opisuje FAD-dependentnú dehydrogenáciu: acyl-CoA-dehydrogenáza s FAD mení acyl-CoA na trans-2-enoyl-CoA. Podľa skrípt dáva FADH₂ 1,5 ATP; „2 ATP“ v zadaní je starší prepočet (Turecký I, s. 142, 144). Poznámka: Konvencia ATP: kľúč podľa Tureckého I (s. 144): NADH+H⁺ = 2,5 ATP, FADH₂ = 1,5 ATP, acetyl-CoA = 10 ATP, kyselina palmitová čistý zisk 106 ATP. Zbierka otázok počíta so starším prepočtom 3 / 2 / 12 ATP (palmitát 129 ATP); možnosti správne iba podľa staršieho prepočtu sú kľúčované ako nesprávne. Ďurfinová (2025, 1. časť) v kapitolách 6, 8 a 9 konkrétne hodnoty ATP na NADH/FADH₂ neuvádza; staršia Seminárna časť (s. 15) používa staršie hodnoty (36–38 ATP z glukózy). Stem „vznik dvoch molekúl ATP“ platí len podľa staršieho prepočtu (FADH₂ = 2); reakcia je napriek tomu jednoznačne identifikovaná, kľúč sa nemení.",
+            "summary": "Zadanie opisuje FAD-dependentnú dehydrogenáciu: acyl-CoA-dehydrogenáza s FAD mení acyl-CoA na trans-2-enoyl-CoA. Podľa skrípt dáva FADH₂ 1,5 ATP; „2 ATP“ v zadaní je starší prepočet (Turecký I, s. 142, 144). Poznámka: Konvencia ATP: kľúč podľa Tureckého I (s. 144): NADH+H⁺ = 2,5 ATP, FADH₂ = 1,5 ATP, acetyl-CoA = 10 ATP, kyselina palmitová čistý zisk 106 ATP. Zbierka otázok počíta so starším prepočtom 3 / 2 / 12 ATP (palmitát 129 ATP); možnosti správne iba podľa staršieho prepočtu sú kľúčované ako nesprávne. Ďurfinová (2025, 1. časť) v kapitolách 6, 8 a 9 konkrétne hodnoty ATP na NADH/FADH₂ neuvádza; staršia Seminárna časť (s. 15) používa staršie hodnoty (36–38 ATP z glukózy). Stem „vznik dvoch molekúl ATP“ platí len podľa staršieho prepočtu (FADH₂ = 2); reakcia je napriek tomu jednoznačne identifikovaná, kľúč sa nemení. Nezávislá kontrola (Codex) hodnotí inak možnosť a, d, g.",
             "byAnswer": [
               "Áno – FAD-dependentná acyl-CoA-dehydrogenáza.",
               "Nie – taký enzým v β-oxidácii nie je.",
@@ -540,7 +544,8 @@
             "Turecký I, s. 144 (energetická bilancia)"
           ],
           "keyConfidence": "medium",
-          "reviewNote": "Konvencia ATP: kľúč podľa Tureckého I (s. 144): NADH+H⁺ = 2,5 ATP, FADH₂ = 1,5 ATP, acetyl-CoA = 10 ATP, kyselina palmitová čistý zisk 106 ATP. Zbierka otázok počíta so starším prepočtom 3 / 2 / 12 ATP (palmitát 129 ATP); možnosti správne iba podľa staršieho prepočtu sú kľúčované ako nesprávne. Ďurfinová (2025, 1. časť) v kapitolách 6, 8 a 9 konkrétne hodnoty ATP na NADH/FADH₂ neuvádza; staršia Seminárna časť (s. 15) používa staršie hodnoty (36–38 ATP z glukózy). Stem „vznik dvoch molekúl ATP“ platí len podľa staršieho prepočtu (FADH₂ = 2); reakcia je napriek tomu jednoznačne identifikovaná, kľúč sa nemení."
+          "reviewNote": "Konvencia ATP: kľúč podľa Tureckého I (s. 144): NADH+H⁺ = 2,5 ATP, FADH₂ = 1,5 ATP, acetyl-CoA = 10 ATP, kyselina palmitová čistý zisk 106 ATP. Zbierka otázok počíta so starším prepočtom 3 / 2 / 12 ATP (palmitát 129 ATP); možnosti správne iba podľa staršieho prepočtu sú kľúčované ako nesprávne. Ďurfinová (2025, 1. časť) v kapitolách 6, 8 a 9 konkrétne hodnoty ATP na NADH/FADH₂ neuvádza; staršia Seminárna časť (s. 15) používa staršie hodnoty (36–38 ATP z glukózy). Stem „vznik dvoch molekúl ATP“ platí len podľa staršieho prepočtu (FADH₂ = 2); reakcia je napriek tomu jednoznačne identifikovaná, kľúč sa nemení.",
+          "crossCheck": "Nezávislá kontrola (Codex) hodnotí inak možnosť a, d, g."
         },
         "curriculum": {
           "week": 7
@@ -624,7 +629,7 @@
         "learning": {
           "status": "reviewed",
           "explanation": {
-            "summary": "Zadanie opisuje NAD⁺-dependentnú dehydrogenáciu: L-3-hydroxyacyl-CoA-dehydrogenáza mení L-3-hydroxyacyl-CoA na β-ketoacyl-CoA. Podľa skrípt dáva NADH+H⁺ 2,5 ATP; „3 ATP“ v zadaní je starší prepočet. β-oxidácia neprebieha v erytrocytoch ani v mozgu (Turecký I, s. 142, 144). Poznámka: Konvencia ATP: kľúč podľa Tureckého I (s. 144): NADH+H⁺ = 2,5 ATP, FADH₂ = 1,5 ATP, acetyl-CoA = 10 ATP, kyselina palmitová čistý zisk 106 ATP. Zbierka otázok počíta so starším prepočtom 3 / 2 / 12 ATP (palmitát 129 ATP); možnosti správne iba podľa staršieho prepočtu sú kľúčované ako nesprávne. Ďurfinová (2025, 1. časť) v kapitolách 6, 8 a 9 konkrétne hodnoty ATP na NADH/FADH₂ neuvádza; staršia Seminárna časť (s. 15) používa staršie hodnoty (36–38 ATP z glukózy). Stem „vznik troch molekúl ATP“ platí len podľa staršieho prepočtu (NADH = 3); reakcia je napriek tomu jednoznačne identifikovaná, kľúč sa nemení.",
+            "summary": "Zadanie opisuje NAD⁺-dependentnú dehydrogenáciu: L-3-hydroxyacyl-CoA-dehydrogenáza mení L-3-hydroxyacyl-CoA na β-ketoacyl-CoA. Podľa skrípt dáva NADH+H⁺ 2,5 ATP; „3 ATP“ v zadaní je starší prepočet. β-oxidácia neprebieha v erytrocytoch ani v mozgu (Turecký I, s. 142, 144). Poznámka: Konvencia ATP: kľúč podľa Tureckého I (s. 144): NADH+H⁺ = 2,5 ATP, FADH₂ = 1,5 ATP, acetyl-CoA = 10 ATP, kyselina palmitová čistý zisk 106 ATP. Zbierka otázok počíta so starším prepočtom 3 / 2 / 12 ATP (palmitát 129 ATP); možnosti správne iba podľa staršieho prepočtu sú kľúčované ako nesprávne. Ďurfinová (2025, 1. časť) v kapitolách 6, 8 a 9 konkrétne hodnoty ATP na NADH/FADH₂ neuvádza; staršia Seminárna časť (s. 15) používa staršie hodnoty (36–38 ATP z glukózy). Stem „vznik troch molekúl ATP“ platí len podľa staršieho prepočtu (NADH = 3); reakcia je napriek tomu jednoznačne identifikovaná, kľúč sa nemení. Nezávislá kontrola (Codex) hodnotí inak možnosť d, e.",
             "byAnswer": [
               "Nie – enoyl-CoA je substrátom hydratácie.",
               "Nie – acyl-CoA je substrátom FAD-dependentnej dehydrogenácie.",
@@ -657,7 +662,8 @@
             "Turecký I, s. 144 (lokalizácia β-oxidácie)"
           ],
           "keyConfidence": "medium",
-          "reviewNote": "Konvencia ATP: kľúč podľa Tureckého I (s. 144): NADH+H⁺ = 2,5 ATP, FADH₂ = 1,5 ATP, acetyl-CoA = 10 ATP, kyselina palmitová čistý zisk 106 ATP. Zbierka otázok počíta so starším prepočtom 3 / 2 / 12 ATP (palmitát 129 ATP); možnosti správne iba podľa staršieho prepočtu sú kľúčované ako nesprávne. Ďurfinová (2025, 1. časť) v kapitolách 6, 8 a 9 konkrétne hodnoty ATP na NADH/FADH₂ neuvádza; staršia Seminárna časť (s. 15) používa staršie hodnoty (36–38 ATP z glukózy). Stem „vznik troch molekúl ATP“ platí len podľa staršieho prepočtu (NADH = 3); reakcia je napriek tomu jednoznačne identifikovaná, kľúč sa nemení."
+          "reviewNote": "Konvencia ATP: kľúč podľa Tureckého I (s. 144): NADH+H⁺ = 2,5 ATP, FADH₂ = 1,5 ATP, acetyl-CoA = 10 ATP, kyselina palmitová čistý zisk 106 ATP. Zbierka otázok počíta so starším prepočtom 3 / 2 / 12 ATP (palmitát 129 ATP); možnosti správne iba podľa staršieho prepočtu sú kľúčované ako nesprávne. Ďurfinová (2025, 1. časť) v kapitolách 6, 8 a 9 konkrétne hodnoty ATP na NADH/FADH₂ neuvádza; staršia Seminárna časť (s. 15) používa staršie hodnoty (36–38 ATP z glukózy). Stem „vznik troch molekúl ATP“ platí len podľa staršieho prepočtu (NADH = 3); reakcia je napriek tomu jednoznačne identifikovaná, kľúč sa nemení.",
+          "crossCheck": "Nezávislá kontrola (Codex) hodnotí inak možnosť d, e."
         },
         "curriculum": {
           "week": 7
@@ -685,7 +691,7 @@
         "learning": {
           "status": "reviewed",
           "explanation": {
-            "summary": "Acyl-CoA-dehydrogenáza využíva FAD (elektróny idú na koenzým Q), β-hydroxyacyl-CoA-dehydrogenáza NAD⁺; oba koenzýmy sú aj v Krebsovom cykle. NADH+H⁺ dáva podľa skrípt 2,5 ATP (podľa staršieho prepočtu 3 ATP) (Turecký I, s. 142, 144). Poznámka: Konvencia ATP: kľúč podľa Tureckého I (s. 144): NADH+H⁺ = 2,5 ATP, FADH₂ = 1,5 ATP, acetyl-CoA = 10 ATP, kyselina palmitová čistý zisk 106 ATP. Zbierka otázok počíta so starším prepočtom 3 / 2 / 12 ATP (palmitát 129 ATP); možnosti správne iba podľa staršieho prepočtu sú kľúčované ako nesprávne. Ďurfinová (2025, 1. časť) v kapitolách 6, 8 a 9 konkrétne hodnoty ATP na NADH/FADH₂ neuvádza; staršia Seminárna časť (s. 15) používa staršie hodnoty (36–38 ATP z glukózy). f/g) vstup elektrónov z FADH₂ na koenzým Q (cez ETF) a z NADH na FMN – všeobecná znalosť.",
+            "summary": "Acyl-CoA-dehydrogenáza využíva FAD (elektróny idú na koenzým Q), β-hydroxyacyl-CoA-dehydrogenáza NAD⁺; oba koenzýmy sú aj v Krebsovom cykle. NADH+H⁺ dáva podľa skrípt 2,5 ATP (podľa staršieho prepočtu 3 ATP) (Turecký I, s. 142, 144). Poznámka: Konvencia ATP: kľúč podľa Tureckého I (s. 144): NADH+H⁺ = 2,5 ATP, FADH₂ = 1,5 ATP, acetyl-CoA = 10 ATP, kyselina palmitová čistý zisk 106 ATP. Zbierka otázok počíta so starším prepočtom 3 / 2 / 12 ATP (palmitát 129 ATP); možnosti správne iba podľa staršieho prepočtu sú kľúčované ako nesprávne. Ďurfinová (2025, 1. časť) v kapitolách 6, 8 a 9 konkrétne hodnoty ATP na NADH/FADH₂ neuvádza; staršia Seminárna časť (s. 15) používa staršie hodnoty (36–38 ATP z glukózy). f/g) vstup elektrónov z FADH₂ na koenzým Q (cez ETF) a z NADH na FMN – všeobecná znalosť. Kľúč autorov zbierky „Cvičné otázky“ sa líši pri možnosti e.",
             "byAnswer": [
               "Áno – FAD je prostetickou skupinou acyl-CoA-dehydrogenázy.",
               "Nie – acyl-CoA-dehydrogenáza je flavoproteín.",
@@ -717,7 +723,8 @@
             "Turecký I, s. 142, 144"
           ],
           "keyConfidence": "medium",
-          "reviewNote": "Konvencia ATP: kľúč podľa Tureckého I (s. 144): NADH+H⁺ = 2,5 ATP, FADH₂ = 1,5 ATP, acetyl-CoA = 10 ATP, kyselina palmitová čistý zisk 106 ATP. Zbierka otázok počíta so starším prepočtom 3 / 2 / 12 ATP (palmitát 129 ATP); možnosti správne iba podľa staršieho prepočtu sú kľúčované ako nesprávne. Ďurfinová (2025, 1. časť) v kapitolách 6, 8 a 9 konkrétne hodnoty ATP na NADH/FADH₂ neuvádza; staršia Seminárna časť (s. 15) používa staršie hodnoty (36–38 ATP z glukózy). f/g) vstup elektrónov z FADH₂ na koenzým Q (cez ETF) a z NADH na FMN – všeobecná znalosť."
+          "reviewNote": "Konvencia ATP: kľúč podľa Tureckého I (s. 144): NADH+H⁺ = 2,5 ATP, FADH₂ = 1,5 ATP, acetyl-CoA = 10 ATP, kyselina palmitová čistý zisk 106 ATP. Zbierka otázok počíta so starším prepočtom 3 / 2 / 12 ATP (palmitát 129 ATP); možnosti správne iba podľa staršieho prepočtu sú kľúčované ako nesprávne. Ďurfinová (2025, 1. časť) v kapitolách 6, 8 a 9 konkrétne hodnoty ATP na NADH/FADH₂ neuvádza; staršia Seminárna časť (s. 15) používa staršie hodnoty (36–38 ATP z glukózy). f/g) vstup elektrónov z FADH₂ na koenzým Q (cez ETF) a z NADH na FMN – všeobecná znalosť.",
+          "crossCheck": "Kľúč autorov zbierky „Cvičné otázky“ sa líši pri možnosti e."
         },
         "curriculum": {
           "week": 7
@@ -742,7 +749,7 @@
         "learning": {
           "status": "reviewed",
           "explanation": {
-            "summary": "Palmitát (C16) prejde 7 cyklami β-oxidácie: 8 acetyl-CoA, 7 FADH₂ a 7 NADH+H⁺. Redukované koenzýmy β-oxidácie dávajú 28 ATP a čistý zisk úplnej oxidácie je 106 ATP. Podľa staršieho prepočtu (NADH = 3, FADH₂ = 2) by to bolo 35 a 129 ATP; skriptá uvádzajú 28 a 106 ATP (Turecký I, s. 144). Poznámka: Konvencia ATP: kľúč podľa Tureckého I (s. 144): NADH+H⁺ = 2,5 ATP, FADH₂ = 1,5 ATP, acetyl-CoA = 10 ATP, kyselina palmitová čistý zisk 106 ATP. Zbierka otázok počíta so starším prepočtom 3 / 2 / 12 ATP (palmitát 129 ATP); možnosti správne iba podľa staršieho prepočtu sú kľúčované ako nesprávne. Ďurfinová (2025, 1. časť) v kapitolách 6, 8 a 9 konkrétne hodnoty ATP na NADH/FADH₂ neuvádza; staršia Seminárna časť (s. 15) používa staršie hodnoty (36–38 ATP z glukózy).",
+            "summary": "Palmitát (C16) prejde 7 cyklami β-oxidácie: 8 acetyl-CoA, 7 FADH₂ a 7 NADH+H⁺. Redukované koenzýmy β-oxidácie dávajú 28 ATP a čistý zisk úplnej oxidácie je 106 ATP. Podľa staršieho prepočtu (NADH = 3, FADH₂ = 2) by to bolo 35 a 129 ATP; skriptá uvádzajú 28 a 106 ATP (Turecký I, s. 144). Poznámka: Konvencia ATP: kľúč podľa Tureckého I (s. 144): NADH+H⁺ = 2,5 ATP, FADH₂ = 1,5 ATP, acetyl-CoA = 10 ATP, kyselina palmitová čistý zisk 106 ATP. Zbierka otázok počíta so starším prepočtom 3 / 2 / 12 ATP (palmitát 129 ATP); možnosti správne iba podľa staršieho prepočtu sú kľúčované ako nesprávne. Ďurfinová (2025, 1. časť) v kapitolách 6, 8 a 9 konkrétne hodnoty ATP na NADH/FADH₂ neuvádza; staršia Seminárna časť (s. 15) používa staršie hodnoty (36–38 ATP z glukózy). Kľúč autorov zbierky „Cvičné otázky“ sa líši pri možnosti d.",
             "byAnswer": [
               "Nie – vzniká 7 NADH, 7 FADH₂, ale 8 acetyl-CoA.",
               "Áno – 7 cyklov dáva 7 NADH+H⁺, 7 FADH₂ a 8 acetyl-CoA.",
@@ -774,7 +781,8 @@
             "Turecký I, s. 144 (energetická bilancia β-oxidácie)"
           ],
           "keyConfidence": "medium",
-          "reviewNote": "Konvencia ATP: kľúč podľa Tureckého I (s. 144): NADH+H⁺ = 2,5 ATP, FADH₂ = 1,5 ATP, acetyl-CoA = 10 ATP, kyselina palmitová čistý zisk 106 ATP. Zbierka otázok počíta so starším prepočtom 3 / 2 / 12 ATP (palmitát 129 ATP); možnosti správne iba podľa staršieho prepočtu sú kľúčované ako nesprávne. Ďurfinová (2025, 1. časť) v kapitolách 6, 8 a 9 konkrétne hodnoty ATP na NADH/FADH₂ neuvádza; staršia Seminárna časť (s. 15) používa staršie hodnoty (36–38 ATP z glukózy)."
+          "reviewNote": "Konvencia ATP: kľúč podľa Tureckého I (s. 144): NADH+H⁺ = 2,5 ATP, FADH₂ = 1,5 ATP, acetyl-CoA = 10 ATP, kyselina palmitová čistý zisk 106 ATP. Zbierka otázok počíta so starším prepočtom 3 / 2 / 12 ATP (palmitát 129 ATP); možnosti správne iba podľa staršieho prepočtu sú kľúčované ako nesprávne. Ďurfinová (2025, 1. časť) v kapitolách 6, 8 a 9 konkrétne hodnoty ATP na NADH/FADH₂ neuvádza; staršia Seminárna časť (s. 15) používa staršie hodnoty (36–38 ATP z glukózy).",
+          "crossCheck": "Kľúč autorov zbierky „Cvičné otázky“ sa líši pri možnosti d."
         },
         "curriculum": {
           "week": 7
@@ -801,7 +809,7 @@
         "learning": {
           "status": "reviewed",
           "explanation": {
-            "summary": "Z palmitoyl-CoA vznikne 8 acetyl-CoA, 7 FADH₂ a 7 NADH+H⁺: podľa skrípt 28 ATP z koenzýmov β-oxidácie a 80 ATP z acetyl-CoA (108 ATP; čistý zisk z kyseliny palmitovej 106 ATP). Podľa staršieho prepočtu by to bolo 35 + 96 = 131 ATP (čistý 129). V Krebsovom cykle vzniká aj GTP substrátovou fosforyláciou; aktivácia stojí 2 makroergické väzby (Turecký I, s. 139, 144). Poznámka: Konvencia ATP: kľúč podľa Tureckého I (s. 144): NADH+H⁺ = 2,5 ATP, FADH₂ = 1,5 ATP, acetyl-CoA = 10 ATP, kyselina palmitová čistý zisk 106 ATP. Zbierka otázok počíta so starším prepočtom 3 / 2 / 12 ATP (palmitát 129 ATP); možnosti správne iba podľa staršieho prepočtu sú kľúčované ako nesprávne. Ďurfinová (2025, 1. časť) v kapitolách 6, 8 a 9 konkrétne hodnoty ATP na NADH/FADH₂ neuvádza; staršia Seminárna časť (s. 15) používa staršie hodnoty (36–38 ATP z glukózy). c) hovorí o aktivácii všeobecne, hoci stem začína palmitoyl-CoA. h) substrátová fosforylácia v Krebsovom cykle – všeobecná znalosť.",
+            "summary": "Z palmitoyl-CoA vznikne 8 acetyl-CoA, 7 FADH₂ a 7 NADH+H⁺: podľa skrípt 28 ATP z koenzýmov β-oxidácie a 80 ATP z acetyl-CoA (108 ATP; čistý zisk z kyseliny palmitovej 106 ATP). Podľa staršieho prepočtu by to bolo 35 + 96 = 131 ATP (čistý 129). V Krebsovom cykle vzniká aj GTP substrátovou fosforyláciou; aktivácia stojí 2 makroergické väzby (Turecký I, s. 139, 144). Poznámka: Konvencia ATP: kľúč podľa Tureckého I (s. 144): NADH+H⁺ = 2,5 ATP, FADH₂ = 1,5 ATP, acetyl-CoA = 10 ATP, kyselina palmitová čistý zisk 106 ATP. Zbierka otázok počíta so starším prepočtom 3 / 2 / 12 ATP (palmitát 129 ATP); možnosti správne iba podľa staršieho prepočtu sú kľúčované ako nesprávne. Ďurfinová (2025, 1. časť) v kapitolách 6, 8 a 9 konkrétne hodnoty ATP na NADH/FADH₂ neuvádza; staršia Seminárna časť (s. 15) používa staršie hodnoty (36–38 ATP z glukózy). c) hovorí o aktivácii všeobecne, hoci stem začína palmitoyl-CoA. h) substrátová fosforylácia v Krebsovom cykle – všeobecná znalosť. Kľúč autorov zbierky „Cvičné otázky“ sa líši pri možnosti e, h.",
             "byAnswer": [
               "Nie – väčšina ATP vzniká v dýchacom reťazci, nie v Krebsovom cykle.",
               "Nie – podľa skrípt je čistý zisk z palmitátu 106 ATP (129 je starší prepočet) a samotná β-oxidácia dáva 28 ATP.",
@@ -833,7 +841,8 @@
             "Turecký I, s. 139, 144"
           ],
           "keyConfidence": "medium",
-          "reviewNote": "Konvencia ATP: kľúč podľa Tureckého I (s. 144): NADH+H⁺ = 2,5 ATP, FADH₂ = 1,5 ATP, acetyl-CoA = 10 ATP, kyselina palmitová čistý zisk 106 ATP. Zbierka otázok počíta so starším prepočtom 3 / 2 / 12 ATP (palmitát 129 ATP); možnosti správne iba podľa staršieho prepočtu sú kľúčované ako nesprávne. Ďurfinová (2025, 1. časť) v kapitolách 6, 8 a 9 konkrétne hodnoty ATP na NADH/FADH₂ neuvádza; staršia Seminárna časť (s. 15) používa staršie hodnoty (36–38 ATP z glukózy). c) hovorí o aktivácii všeobecne, hoci stem začína palmitoyl-CoA. h) substrátová fosforylácia v Krebsovom cykle – všeobecná znalosť."
+          "reviewNote": "Konvencia ATP: kľúč podľa Tureckého I (s. 144): NADH+H⁺ = 2,5 ATP, FADH₂ = 1,5 ATP, acetyl-CoA = 10 ATP, kyselina palmitová čistý zisk 106 ATP. Zbierka otázok počíta so starším prepočtom 3 / 2 / 12 ATP (palmitát 129 ATP); možnosti správne iba podľa staršieho prepočtu sú kľúčované ako nesprávne. Ďurfinová (2025, 1. časť) v kapitolách 6, 8 a 9 konkrétne hodnoty ATP na NADH/FADH₂ neuvádza; staršia Seminárna časť (s. 15) používa staršie hodnoty (36–38 ATP z glukózy). c) hovorí o aktivácii všeobecne, hoci stem začína palmitoyl-CoA. h) substrátová fosforylácia v Krebsovom cykle – všeobecná znalosť.",
+          "crossCheck": "Kľúč autorov zbierky „Cvičné otázky“ sa líši pri možnosti e, h."
         },
         "curriculum": {
           "week": 7
@@ -861,7 +870,7 @@
         "learning": {
           "status": "reviewed",
           "explanation": {
-            "summary": "Karnitín sa syntetizuje z dvoch esenciálnych aminokyselín lyzínu a metionínu; reakciou s acyl-CoA tvorí acylkarnitín (ester), ktorým sa acyl prenáša z cytosolu do mitochondrie na β-oxidáciu (Turecký I, s. 140–141). Poznámka: g) Turecký I (s. 149) uvádza ako menej významnú cestu aj prenos acetylu do cytosolu pomocou karnitínu (acetylkarnitín); „je potrebný“ preto kľúč berie ako nesprávne. h) esterová väzba – všeobecná znalosť.",
+            "summary": "Karnitín sa syntetizuje z dvoch esenciálnych aminokyselín lyzínu a metionínu; reakciou s acyl-CoA tvorí acylkarnitín (ester), ktorým sa acyl prenáša z cytosolu do mitochondrie na β-oxidáciu (Turecký I, s. 140–141). Poznámka: g) Turecký I (s. 149) uvádza ako menej významnú cestu aj prenos acetylu do cytosolu pomocou karnitínu (acetylkarnitín); „je potrebný“ preto kľúč berie ako nesprávne. h) esterová väzba – všeobecná znalosť. Nezávislá kontrola (Codex) hodnotí inak možnosť e.",
             "byAnswer": [
               "Nie – lyzín aj metionín sú esenciálne.",
               "Nie – arginín sa na syntéze nezúčastňuje.",
@@ -894,7 +903,8 @@
             "Turecký I, s. 149 (prenos acetyl-CoA citrátom)"
           ],
           "keyConfidence": "medium",
-          "reviewNote": "g) Turecký I (s. 149) uvádza ako menej významnú cestu aj prenos acetylu do cytosolu pomocou karnitínu (acetylkarnitín); „je potrebný“ preto kľúč berie ako nesprávne. h) esterová väzba – všeobecná znalosť."
+          "reviewNote": "g) Turecký I (s. 149) uvádza ako menej významnú cestu aj prenos acetylu do cytosolu pomocou karnitínu (acetylkarnitín); „je potrebný“ preto kľúč berie ako nesprávne. h) esterová väzba – všeobecná znalosť.",
+          "crossCheck": "Nezávislá kontrola (Codex) hodnotí inak možnosť e."
         },
         "curriculum": {
           "week": 7
@@ -982,7 +992,7 @@
         "learning": {
           "status": "reviewed",
           "explanation": {
-            "summary": "Kyselina stearová (C18) prejde 8 cyklami β-oxidácie: 9 acetyl-CoA, 8 FADH₂ a 8 NADH+H⁺. Redukované koenzýmy dávajú podľa skrípt 32 ATP, čistý zisk je 90 + 32 − 2 = 120 ATP. Podľa staršieho prepočtu by to bolo 40 ATP a 146 ATP. Párna VKK netvorí glukogénny substrát (Turecký I, s. 143–144). Poznámka: Konvencia ATP: kľúč podľa Tureckého I (s. 144): NADH+H⁺ = 2,5 ATP, FADH₂ = 1,5 ATP, acetyl-CoA = 10 ATP, kyselina palmitová čistý zisk 106 ATP. Zbierka otázok počíta so starším prepočtom 3 / 2 / 12 ATP (palmitát 129 ATP); možnosti správne iba podľa staršieho prepočtu sú kľúčované ako nesprávne. Ďurfinová (2025, 1. časť) v kapitolách 6, 8 a 9 konkrétne hodnoty ATP na NADH/FADH₂ neuvádza; staršia Seminárna časť (s. 15) používa staršie hodnoty (36–38 ATP z glukózy). h) neglukogénnosť acetyl-CoA – všeobecná znalosť.",
+            "summary": "Kyselina stearová (C18) prejde 8 cyklami β-oxidácie: 9 acetyl-CoA, 8 FADH₂ a 8 NADH+H⁺. Redukované koenzýmy dávajú podľa skrípt 32 ATP, čistý zisk je 90 + 32 − 2 = 120 ATP. Podľa staršieho prepočtu by to bolo 40 ATP a 146 ATP. Párna VKK netvorí glukogénny substrát (Turecký I, s. 143–144). Poznámka: Konvencia ATP: kľúč podľa Tureckého I (s. 144): NADH+H⁺ = 2,5 ATP, FADH₂ = 1,5 ATP, acetyl-CoA = 10 ATP, kyselina palmitová čistý zisk 106 ATP. Zbierka otázok počíta so starším prepočtom 3 / 2 / 12 ATP (palmitát 129 ATP); možnosti správne iba podľa staršieho prepočtu sú kľúčované ako nesprávne. Ďurfinová (2025, 1. časť) v kapitolách 6, 8 a 9 konkrétne hodnoty ATP na NADH/FADH₂ neuvádza; staršia Seminárna časť (s. 15) používa staršie hodnoty (36–38 ATP z glukózy). h) neglukogénnosť acetyl-CoA – všeobecná znalosť. Kľúč autorov zbierky „Cvičné otázky“ sa líši pri možnosti d.",
             "byAnswer": [
               "Áno – 18 uhlíkov = 9 acetyl-CoA.",
               "Áno – 8 cyklov dáva 8 NADH+H⁺ a 8 FADH₂.",
@@ -1014,7 +1024,8 @@
             "Turecký I, s. 143–144"
           ],
           "keyConfidence": "medium",
-          "reviewNote": "Konvencia ATP: kľúč podľa Tureckého I (s. 144): NADH+H⁺ = 2,5 ATP, FADH₂ = 1,5 ATP, acetyl-CoA = 10 ATP, kyselina palmitová čistý zisk 106 ATP. Zbierka otázok počíta so starším prepočtom 3 / 2 / 12 ATP (palmitát 129 ATP); možnosti správne iba podľa staršieho prepočtu sú kľúčované ako nesprávne. Ďurfinová (2025, 1. časť) v kapitolách 6, 8 a 9 konkrétne hodnoty ATP na NADH/FADH₂ neuvádza; staršia Seminárna časť (s. 15) používa staršie hodnoty (36–38 ATP z glukózy). h) neglukogénnosť acetyl-CoA – všeobecná znalosť."
+          "reviewNote": "Konvencia ATP: kľúč podľa Tureckého I (s. 144): NADH+H⁺ = 2,5 ATP, FADH₂ = 1,5 ATP, acetyl-CoA = 10 ATP, kyselina palmitová čistý zisk 106 ATP. Zbierka otázok počíta so starším prepočtom 3 / 2 / 12 ATP (palmitát 129 ATP); možnosti správne iba podľa staršieho prepočtu sú kľúčované ako nesprávne. Ďurfinová (2025, 1. časť) v kapitolách 6, 8 a 9 konkrétne hodnoty ATP na NADH/FADH₂ neuvádza; staršia Seminárna časť (s. 15) používa staršie hodnoty (36–38 ATP z glukózy). h) neglukogénnosť acetyl-CoA – všeobecná znalosť.",
+          "crossCheck": "Kľúč autorov zbierky „Cvičné otázky“ sa líši pri možnosti d."
         },
         "curriculum": {
           "week": 7
@@ -1040,7 +1051,7 @@
         "learning": {
           "status": "reviewed",
           "explanation": {
-            "summary": "Kyselina myristová (C14) prejde 6 cyklami: 7 acetyl-CoA, 6 FADH₂, 6 NADH+H⁺. Podľa skrípt: 24 ATP z koenzýmov β-oxidácie + 70 ATP z acetyl-CoA − 2 ATP na aktiváciu = 92 ATP. Podľa staršieho prepočtu by to bolo 30 + 84 − 2 = 112 ATP; skriptá uvádzajú hodnoty 2,5 / 1,5 / 10 ATP (Turecký I, s. 139, 144). Poznámka: Konvencia ATP: kľúč podľa Tureckého I (s. 144): NADH+H⁺ = 2,5 ATP, FADH₂ = 1,5 ATP, acetyl-CoA = 10 ATP, kyselina palmitová čistý zisk 106 ATP. Zbierka otázok počíta so starším prepočtom 3 / 2 / 12 ATP (palmitát 129 ATP); možnosti správne iba podľa staršieho prepočtu sú kľúčované ako nesprávne. Ďurfinová (2025, 1. časť) v kapitolách 6, 8 a 9 konkrétne hodnoty ATP na NADH/FADH₂ neuvádza; staršia Seminárna časť (s. 15) používa staršie hodnoty (36–38 ATP z glukózy). Po prepočte podľa skrípt zostávajú správne len počet cyklov (6) a spotreba 2 makroergických väzieb.",
+            "summary": "Kyselina myristová (C14) prejde 6 cyklami: 7 acetyl-CoA, 6 FADH₂, 6 NADH+H⁺. Podľa skrípt: 24 ATP z koenzýmov β-oxidácie + 70 ATP z acetyl-CoA − 2 ATP na aktiváciu = 92 ATP. Podľa staršieho prepočtu by to bolo 30 + 84 − 2 = 112 ATP; skriptá uvádzajú hodnoty 2,5 / 1,5 / 10 ATP (Turecký I, s. 139, 144). Poznámka: Konvencia ATP: kľúč podľa Tureckého I (s. 144): NADH+H⁺ = 2,5 ATP, FADH₂ = 1,5 ATP, acetyl-CoA = 10 ATP, kyselina palmitová čistý zisk 106 ATP. Zbierka otázok počíta so starším prepočtom 3 / 2 / 12 ATP (palmitát 129 ATP); možnosti správne iba podľa staršieho prepočtu sú kľúčované ako nesprávne. Ďurfinová (2025, 1. časť) v kapitolách 6, 8 a 9 konkrétne hodnoty ATP na NADH/FADH₂ neuvádza; staršia Seminárna časť (s. 15) používa staršie hodnoty (36–38 ATP z glukózy). Po prepočte podľa skrípt zostávajú správne len počet cyklov (6) a spotreba 2 makroergických väzieb. Kľúč autorov zbierky „Cvičné otázky“ sa líši pri možnosti a, c, d.",
             "byAnswer": [
               "Nie – podľa skrípt je čistý zisk 92 ATP; 112 ATP vychádza zo staršieho prepočtu.",
               "Nie – 35 ATP platí pre kyselinu palmitovú.",
@@ -1072,7 +1083,8 @@
             "Turecký I, s. 139, 144"
           ],
           "keyConfidence": "medium",
-          "reviewNote": "Konvencia ATP: kľúč podľa Tureckého I (s. 144): NADH+H⁺ = 2,5 ATP, FADH₂ = 1,5 ATP, acetyl-CoA = 10 ATP, kyselina palmitová čistý zisk 106 ATP. Zbierka otázok počíta so starším prepočtom 3 / 2 / 12 ATP (palmitát 129 ATP); možnosti správne iba podľa staršieho prepočtu sú kľúčované ako nesprávne. Ďurfinová (2025, 1. časť) v kapitolách 6, 8 a 9 konkrétne hodnoty ATP na NADH/FADH₂ neuvádza; staršia Seminárna časť (s. 15) používa staršie hodnoty (36–38 ATP z glukózy). Po prepočte podľa skrípt zostávajú správne len počet cyklov (6) a spotreba 2 makroergických väzieb."
+          "reviewNote": "Konvencia ATP: kľúč podľa Tureckého I (s. 144): NADH+H⁺ = 2,5 ATP, FADH₂ = 1,5 ATP, acetyl-CoA = 10 ATP, kyselina palmitová čistý zisk 106 ATP. Zbierka otázok počíta so starším prepočtom 3 / 2 / 12 ATP (palmitát 129 ATP); možnosti správne iba podľa staršieho prepočtu sú kľúčované ako nesprávne. Ďurfinová (2025, 1. časť) v kapitolách 6, 8 a 9 konkrétne hodnoty ATP na NADH/FADH₂ neuvádza; staršia Seminárna časť (s. 15) používa staršie hodnoty (36–38 ATP z glukózy). Po prepočte podľa skrípt zostávajú správne len počet cyklov (6) a spotreba 2 makroergických väzieb.",
+          "crossCheck": "Kľúč autorov zbierky „Cvičné otázky“ sa líši pri možnosti a, c, d."
         },
         "curriculum": {
           "week": 7
@@ -1157,7 +1169,7 @@
         "learning": {
           "status": "reviewed",
           "explanation": {
-            "summary": "Acetyl-CoA vzniká tiolytickým štiepením β-ketoacyl-CoA (produkt NAD⁺-dependentnej β-hydroxyacyl-CoA-dehydrogenázy) β-ketotiolázou za vstupu CoA-SH, nie vody. NADH+H⁺ z jeho tvorby dáva podľa skrípt 2,5 ATP (podľa staršieho prepočtu 3 ATP) (Turecký I, s. 142, 144). Poznámka: Konvencia ATP: kľúč podľa Tureckého I (s. 144): NADH+H⁺ = 2,5 ATP, FADH₂ = 1,5 ATP, acetyl-CoA = 10 ATP, kyselina palmitová čistý zisk 106 ATP. Zbierka otázok počíta so starším prepočtom 3 / 2 / 12 ATP (palmitát 129 ATP); možnosti správne iba podľa staršieho prepočtu sú kľúčované ako nesprávne. Ďurfinová (2025, 1. časť) v kapitolách 6, 8 a 9 konkrétne hodnoty ATP na NADH/FADH₂ neuvádza; staršia Seminárna časť (s. 15) používa staršie hodnoty (36–38 ATP z glukózy).",
+            "summary": "Acetyl-CoA vzniká tiolytickým štiepením β-ketoacyl-CoA (produkt NAD⁺-dependentnej β-hydroxyacyl-CoA-dehydrogenázy) β-ketotiolázou za vstupu CoA-SH, nie vody. NADH+H⁺ z jeho tvorby dáva podľa skrípt 2,5 ATP (podľa staršieho prepočtu 3 ATP) (Turecký I, s. 142, 144). Poznámka: Konvencia ATP: kľúč podľa Tureckého I (s. 144): NADH+H⁺ = 2,5 ATP, FADH₂ = 1,5 ATP, acetyl-CoA = 10 ATP, kyselina palmitová čistý zisk 106 ATP. Zbierka otázok počíta so starším prepočtom 3 / 2 / 12 ATP (palmitát 129 ATP); možnosti správne iba podľa staršieho prepočtu sú kľúčované ako nesprávne. Ďurfinová (2025, 1. časť) v kapitolách 6, 8 a 9 konkrétne hodnoty ATP na NADH/FADH₂ neuvádza; staršia Seminárna časť (s. 15) používa staršie hodnoty (36–38 ATP z glukózy). Kľúč autorov zbierky „Cvičné otázky“ sa líši pri možnosti f.",
             "byAnswer": [
               "Nie – acyl-CoA je substrátom prvej dehydrogenácie.",
               "Áno – substrátom tiolázy je β-ketoacyl-CoA.",
@@ -1190,7 +1202,8 @@
             "Turecký I, s. 144"
           ],
           "keyConfidence": "medium",
-          "reviewNote": "Konvencia ATP: kľúč podľa Tureckého I (s. 144): NADH+H⁺ = 2,5 ATP, FADH₂ = 1,5 ATP, acetyl-CoA = 10 ATP, kyselina palmitová čistý zisk 106 ATP. Zbierka otázok počíta so starším prepočtom 3 / 2 / 12 ATP (palmitát 129 ATP); možnosti správne iba podľa staršieho prepočtu sú kľúčované ako nesprávne. Ďurfinová (2025, 1. časť) v kapitolách 6, 8 a 9 konkrétne hodnoty ATP na NADH/FADH₂ neuvádza; staršia Seminárna časť (s. 15) používa staršie hodnoty (36–38 ATP z glukózy)."
+          "reviewNote": "Konvencia ATP: kľúč podľa Tureckého I (s. 144): NADH+H⁺ = 2,5 ATP, FADH₂ = 1,5 ATP, acetyl-CoA = 10 ATP, kyselina palmitová čistý zisk 106 ATP. Zbierka otázok počíta so starším prepočtom 3 / 2 / 12 ATP (palmitát 129 ATP); možnosti správne iba podľa staršieho prepočtu sú kľúčované ako nesprávne. Ďurfinová (2025, 1. časť) v kapitolách 6, 8 a 9 konkrétne hodnoty ATP na NADH/FADH₂ neuvádza; staršia Seminárna časť (s. 15) používa staršie hodnoty (36–38 ATP z glukózy).",
+          "crossCheck": "Kľúč autorov zbierky „Cvičné otázky“ sa líši pri možnosti f."
         },
         "curriculum": {
           "week": 7
@@ -1276,7 +1289,7 @@
         "learning": {
           "status": "reviewed",
           "explanation": {
-            "summary": "Karnitín (3-hydroxy-4-N-trimetylaminomaslová kyselina) vzniká z lyzínu a metionínu (S-adenozylmetionín) v pečeni a obličkách a prenáša acyly cez vnútornú mitochondriovú membránu, preto je nevyhnutný pre β-oxidáciu VKK (Turecký I, s. 140–141) Poznámka: Možnosť e (rozpustnosť vo vode) podľa všeobecnej znalosti. Možnosť f: karnitín sa na ketogenéze podieľa len nepriamo (prísun VKK do mitochondrií) – hodnotené ako nesprávne, overiť zámer.",
+            "summary": "Karnitín (3-hydroxy-4-N-trimetylaminomaslová kyselina) vzniká z lyzínu a metionínu (S-adenozylmetionín) v pečeni a obličkách a prenáša acyly cez vnútornú mitochondriovú membránu, preto je nevyhnutný pre β-oxidáciu VKK (Turecký I, s. 140–141) Poznámka: Možnosť e (rozpustnosť vo vode) podľa všeobecnej znalosti. Možnosť f: karnitín sa na ketogenéze podieľa len nepriamo (prísun VKK do mitochondrií) – hodnotené ako nesprávne, overiť zámer. Nezávislá kontrola (Codex) hodnotí inak možnosť f.",
             "byAnswer": [
               "Nie – nie je peptid, je derivát kyseliny maslovej (z lyzínu).",
               "Áno – bez karnitínu sa acyl-CoA nedostane do matrix mitochondrie.",
@@ -1308,7 +1321,8 @@
             "Turecký I, s. 140–141 (obr. 6.7, 6.8)"
           ],
           "keyConfidence": "medium",
-          "reviewNote": "Možnosť e (rozpustnosť vo vode) podľa všeobecnej znalosti. Možnosť f: karnitín sa na ketogenéze podieľa len nepriamo (prísun VKK do mitochondrií) – hodnotené ako nesprávne, overiť zámer."
+          "reviewNote": "Možnosť e (rozpustnosť vo vode) podľa všeobecnej znalosti. Možnosť f: karnitín sa na ketogenéze podieľa len nepriamo (prísun VKK do mitochondrií) – hodnotené ako nesprávne, overiť zámer.",
+          "crossCheck": "Nezávislá kontrola (Codex) hodnotí inak možnosť f."
         },
         "curriculum": {
           "week": 7
@@ -1335,7 +1349,7 @@
         "learning": {
           "status": "reviewed",
           "explanation": {
-            "summary": "β-oxidácia potrebuje reoxidáciu FADH₂ a NADH v dýchacom reťazci; je hlavným zdrojom energie myokardu a svalu pri dlhodobej (vytrvalostnej) záťaži. Glukokortikoidy (ako aktivátory HSL) zvyšujú mobilizáciu a odbúranie TAG (Turecký I, s. 144, 202) ⚠ Na overenie u vyučujúceho: Možnosti a, c, d, e, f, g učebnica priamo nerieši (fyziológia záťaže, rozpojenie). Možnosť a: Turecký I uvádza glukokortikoidy ako aktivátory HSL a odbúrania TAG, nie priamo β-oxidácie – overiť. Kľúč je založený prevažne na všeobecnej znalosti.",
+            "summary": "β-oxidácia potrebuje reoxidáciu FADH₂ a NADH v dýchacom reťazci; je hlavným zdrojom energie myokardu a svalu pri dlhodobej (vytrvalostnej) záťaži. Glukokortikoidy (ako aktivátory HSL) zvyšujú mobilizáciu a odbúranie TAG (Turecký I, s. 144, 202) ⚠ Na overenie u vyučujúceho: Možnosti a, c, d, e, f, g učebnica priamo nerieši (fyziológia záťaže, rozpojenie). Možnosť a: Turecký I uvádza glukokortikoidy ako aktivátory HSL a odbúrania TAG, nie priamo β-oxidácie – overiť. Kľúč je založený prevažne na všeobecnej znalosti. Kľúč autorov zbierky „Cvičné otázky“ sa líši pri možnosti a.",
             "byAnswer": [
               "Áno – glukokortikoidy aktivujú HSL a zvyšujú odbúranie TAG, tým aj ponuku VKK na β-oxidáciu.",
               "Áno – FADH₂ a NADH sa musia reoxidovať v dýchacom reťazci.",
@@ -1368,7 +1382,8 @@
             "Turecký I, s. 202 (6.9.2, 6.10)"
           ],
           "keyConfidence": "low",
-          "reviewNote": "Možnosti a, c, d, e, f, g učebnica priamo nerieši (fyziológia záťaže, rozpojenie). Možnosť a: Turecký I uvádza glukokortikoidy ako aktivátory HSL a odbúrania TAG, nie priamo β-oxidácie – overiť. Kľúč je založený prevažne na všeobecnej znalosti."
+          "reviewNote": "Možnosti a, c, d, e, f, g učebnica priamo nerieši (fyziológia záťaže, rozpojenie). Možnosť a: Turecký I uvádza glukokortikoidy ako aktivátory HSL a odbúrania TAG, nie priamo β-oxidácie – overiť. Kľúč je založený prevažne na všeobecnej znalosti.",
+          "crossCheck": "Kľúč autorov zbierky „Cvičné otázky“ sa líši pri možnosti a."
         },
         "curriculum": {
           "week": 7
@@ -1511,7 +1526,7 @@
         "learning": {
           "status": "reviewed",
           "explanation": {
-            "summary": "Acetoacetyl-CoA-tioláza štiepi pri ketolýze acetoacetyl-CoA na 2 acetyl-CoA. Pečeň ketolátky neutilizuje pre chýbajúcu CoA-transferázu, tiolázu má. (Turecký I, s. 211–213) ⚠ Na overenie u vyučujúceho: Možnosť f: v β-oxidácii štiepi 3-ketoacyl-CoA β-ketotioláza (Turecký s. 142); posledný cyklus β-oxidácie štiepi aj acetoacetyl-CoA, takže autor mohol f považovať za správnu. Možnosť b je nejednoznačne formulovaná (tioláza sa podieľa na syntéze cholesterolu, ale acetyl-CoA netvorí). Kľúč overiť u vyučujúceho.",
+            "summary": "Acetoacetyl-CoA-tioláza štiepi pri ketolýze acetoacetyl-CoA na 2 acetyl-CoA. Pečeň ketolátky neutilizuje pre chýbajúcu CoA-transferázu, tiolázu má. (Turecký I, s. 211–213) ⚠ Na overenie u vyučujúceho: Možnosť f: v β-oxidácii štiepi 3-ketoacyl-CoA β-ketotioláza (Turecký s. 142); posledný cyklus β-oxidácie štiepi aj acetoacetyl-CoA, takže autor mohol f považovať za správnu. Možnosť b je nejednoznačne formulovaná (tioláza sa podieľa na syntéze cholesterolu, ale acetyl-CoA netvorí). Kľúč overiť u vyučujúceho. Nezávislá kontrola (Codex) hodnotí inak možnosť f.",
             "byAnswer": [
               "Áno – pri extrahepatálnej utilizácii ketolátok štiepi acetoacetyl-CoA na 2 acetyl-CoA.",
               "Nie – pri syntéze cholesterolu tioláza acetyl-CoA spotrebúva (kondenzuje 2 acetyl-CoA), netvorí ho.",
@@ -1544,7 +1559,8 @@
             "Turecký I, s. 142 (6.2.1.1)"
           ],
           "keyConfidence": "low",
-          "reviewNote": "Možnosť f: v β-oxidácii štiepi 3-ketoacyl-CoA β-ketotioláza (Turecký s. 142); posledný cyklus β-oxidácie štiepi aj acetoacetyl-CoA, takže autor mohol f považovať za správnu. Možnosť b je nejednoznačne formulovaná (tioláza sa podieľa na syntéze cholesterolu, ale acetyl-CoA netvorí). Kľúč overiť u vyučujúceho."
+          "reviewNote": "Možnosť f: v β-oxidácii štiepi 3-ketoacyl-CoA β-ketotioláza (Turecký s. 142); posledný cyklus β-oxidácie štiepi aj acetoacetyl-CoA, takže autor mohol f považovať za správnu. Možnosť b je nejednoznačne formulovaná (tioláza sa podieľa na syntéze cholesterolu, ale acetyl-CoA netvorí). Kľúč overiť u vyučujúceho.",
+          "crossCheck": "Nezávislá kontrola (Codex) hodnotí inak možnosť f."
         },
         "curriculum": {
           "week": 7

@@ -89,7 +89,7 @@
         "learning": {
           "status": "reviewed",
           "explanation": {
-            "summary": "NAD⁺ je koenzýmom mnohých dehydrogenáz vrátane mitochondriovej glutamátdehydrogenázy, ktorá katalyzuje vratnú oxidačnú deamináciu glutamátu. Obsahuje adenín (purín) a nikotínamid (pyridín). NADH dáva podľa skrípt 2,5 ATP; podľa staršieho prepočtu (NADH = 3 ATP) by platila aj možnosť c (Turecký I, s. 144, 226, 235; Ďurfinová I, s. 102). ⚠ Na overenie u vyučujúceho: Počet ATP: kľúč je podľa skrípt (Turecký I, s. 144: NADH = 2,5 ATP, FADH₂ = 1,5 ATP). Zadanie zrejme vychádza zo staršieho prepočtu (NADH = 3 ATP, FADH₂ = 2 ATP), podľa ktorého by boli niektoré možnosti správne – overiť s vyučujúcim. Možnosť g je formulovaná všeobecne (podľa Ďurfinovej NAD⁺ je koenzýmom mnohých dehydrogenáz). Možnosť h: pyridín vs. pyrimidín – posúdené ako nepravda.",
+            "summary": "NAD⁺ je koenzýmom mnohých dehydrogenáz vrátane mitochondriovej glutamátdehydrogenázy, ktorá katalyzuje vratnú oxidačnú deamináciu glutamátu. Obsahuje adenín (purín) a nikotínamid (pyridín). NADH dáva podľa skrípt 2,5 ATP; podľa staršieho prepočtu (NADH = 3 ATP) by platila aj možnosť c (Turecký I, s. 144, 226, 235; Ďurfinová I, s. 102). ⚠ Na overenie u vyučujúceho: Počet ATP: kľúč je podľa skrípt (Turecký I, s. 144: NADH = 2,5 ATP, FADH₂ = 1,5 ATP). Zadanie zrejme vychádza zo staršieho prepočtu (NADH = 3 ATP, FADH₂ = 2 ATP), podľa ktorého by boli niektoré možnosti správne – overiť s vyučujúcim. Možnosť g je formulovaná všeobecne (podľa Ďurfinovej NAD⁺ je koenzýmom mnohých dehydrogenáz). Možnosť h: pyridín vs. pyrimidín – posúdené ako nepravda. Kľúč autorov zbierky „Cvičné otázky“ sa líši pri možnosti c.",
             "byAnswer": [
               "Nie – koenzýmom transamináz je pyridoxal-5′-fosfát.",
               "Nie – NADH dáva podľa skrípt 2,5 ATP (podľa staršieho prepočtu 3 ATP); 2 ATP nedáva ani v jednom prepočte.",
@@ -123,7 +123,8 @@
             "Turecký I, s. 144 (bilancia ATP)"
           ],
           "keyConfidence": "low",
-          "reviewNote": "Počet ATP: kľúč je podľa skrípt (Turecký I, s. 144: NADH = 2,5 ATP, FADH₂ = 1,5 ATP). Zadanie zrejme vychádza zo staršieho prepočtu (NADH = 3 ATP, FADH₂ = 2 ATP), podľa ktorého by boli niektoré možnosti správne – overiť s vyučujúcim. Možnosť g je formulovaná všeobecne (podľa Ďurfinovej NAD⁺ je koenzýmom mnohých dehydrogenáz). Možnosť h: pyridín vs. pyrimidín – posúdené ako nepravda."
+          "reviewNote": "Počet ATP: kľúč je podľa skrípt (Turecký I, s. 144: NADH = 2,5 ATP, FADH₂ = 1,5 ATP). Zadanie zrejme vychádza zo staršieho prepočtu (NADH = 3 ATP, FADH₂ = 2 ATP), podľa ktorého by boli niektoré možnosti správne – overiť s vyučujúcim. Možnosť g je formulovaná všeobecne (podľa Ďurfinovej NAD⁺ je koenzýmom mnohých dehydrogenáz). Možnosť h: pyridín vs. pyrimidín – posúdené ako nepravda.",
+          "crossCheck": "Kľúč autorov zbierky „Cvičné otázky“ sa líši pri možnosti c."
         },
         "curriculum": {
           "week": 12
@@ -213,7 +214,7 @@
         "learning": {
           "status": "reviewed",
           "explanation": {
-            "summary": "Pyridoxal-5′-fosfát je koenzýmom transamináz, dekarboxyláz AK (etanolamín, GABA, serotonín), aldoláz (treonínaldoláza), seríndehydratázy a cysteíndesulfhydrázy (Ďurfinová II, s. 105; Turecký I, s. 226–229, 247). ⚠ Na overenie u vyučujúceho: Možnosť a: PLP je koenzým všetkých dekarboxyláz AK, ale dekarboxylácia alanínu sa v učebniciach neuvádza (pravdepodobne pasca na β-alanín). Označená ako nesprávna, overiť zámer autora.",
+            "summary": "Pyridoxal-5′-fosfát je koenzýmom transamináz, dekarboxyláz AK (etanolamín, GABA, serotonín), aldoláz (treonínaldoláza), seríndehydratázy a cysteíndesulfhydrázy (Ďurfinová II, s. 105; Turecký I, s. 226–229, 247). ⚠ Na overenie u vyučujúceho: Možnosť a: PLP je koenzým všetkých dekarboxyláz AK, ale dekarboxylácia alanínu sa v učebniciach neuvádza (pravdepodobne pasca na β-alanín). Označená ako nesprávna, overiť zámer autora. Nezávislá kontrola (Codex) hodnotí inak možnosť a.",
             "byAnswer": [
               "Nie – dekarboxylácia alanínu nie je fyziologická reakcia; β-alanín vzniká z aspartátu.",
               "Áno – seríndehydratáza aj cysteíndesulfhydráza majú PLP.",
@@ -247,7 +248,8 @@
             "Turecký I, s. 247, 256"
           ],
           "keyConfidence": "low",
-          "reviewNote": "Možnosť a: PLP je koenzým všetkých dekarboxyláz AK, ale dekarboxylácia alanínu sa v učebniciach neuvádza (pravdepodobne pasca na β-alanín). Označená ako nesprávna, overiť zámer autora."
+          "reviewNote": "Možnosť a: PLP je koenzým všetkých dekarboxyláz AK, ale dekarboxylácia alanínu sa v učebniciach neuvádza (pravdepodobne pasca na β-alanín). Označená ako nesprávna, overiť zámer autora.",
+          "crossCheck": "Nezávislá kontrola (Codex) hodnotí inak možnosť a."
         },
         "curriculum": {
           "week": 12
@@ -334,7 +336,7 @@
         "learning": {
           "status": "reviewed",
           "explanation": {
-            "summary": "Katecholamíny sa degradujú metyláciou (COMT, donor metylu S-adenozylmetionín) a oxidačnou deamináciou (MAO, flavoproteín s FAD). Vzniknutý aldehyd oxiduje aldehyddehydrogenáza s NAD⁺. (všeobecné znalosti; Turecký I, s. 248) ⚠ Na overenie u vyučujúceho: Degradáciu katecholamínov som v Tureckom I ani v Ďurfinovej neoveril (pravdepodobne Turecký II, kap. 7.2.7, s. 280 a ďalej). Kľúč je podľa všeobecných znalostí. Nejasné je, či autor pri dvojiciach koenzýmov (NADH₂, FADH₂) myslí redukovanú formu ako produkt. Týždeň 12 je priradený, lebo ide o koenzýmy; téma patrí skôr k hormónom.",
+            "summary": "Katecholamíny sa degradujú metyláciou (COMT, donor metylu S-adenozylmetionín) a oxidačnou deamináciou (MAO, flavoproteín s FAD). Vzniknutý aldehyd oxiduje aldehyddehydrogenáza s NAD⁺. (všeobecné znalosti; Turecký I, s. 248) ⚠ Na overenie u vyučujúceho: Degradáciu katecholamínov som v Tureckom I ani v Ďurfinovej neoveril (pravdepodobne Turecký II, kap. 7.2.7, s. 280 a ďalej). Kľúč je podľa všeobecných znalostí. Nejasné je, či autor pri dvojiciach koenzýmov (NADH₂, FADH₂) myslí redukovanú formu ako produkt. Týždeň 12 je priradený, lebo ide o koenzýmy; téma patrí skôr k hormónom. Nezávislá kontrola (Codex) hodnotí inak možnosť a, g.",
             "byAnswer": [
               "Nie – NADPH sa pri degradácii katecholamínov nevyužíva.",
               "Áno – COMT prenáša metyl z S-adenozylmetionínu.",
@@ -366,7 +368,8 @@
             "Turecký I, s. 248 (8.4.2) – iba syntéza katecholamínov"
           ],
           "keyConfidence": "low",
-          "reviewNote": "Degradáciu katecholamínov som v Tureckom I ani v Ďurfinovej neoveril (pravdepodobne Turecký II, kap. 7.2.7, s. 280 a ďalej). Kľúč je podľa všeobecných znalostí. Nejasné je, či autor pri dvojiciach koenzýmov (NADH₂, FADH₂) myslí redukovanú formu ako produkt. Týždeň 12 je priradený, lebo ide o koenzýmy; téma patrí skôr k hormónom."
+          "reviewNote": "Degradáciu katecholamínov som v Tureckom I ani v Ďurfinovej neoveril (pravdepodobne Turecký II, kap. 7.2.7, s. 280 a ďalej). Kľúč je podľa všeobecných znalostí. Nejasné je, či autor pri dvojiciach koenzýmov (NADH₂, FADH₂) myslí redukovanú formu ako produkt. Týždeň 12 je priradený, lebo ide o koenzýmy; téma patrí skôr k hormónom.",
+          "crossCheck": "Nezávislá kontrola (Codex) hodnotí inak možnosť a, g."
         },
         "curriculum": {
           "week": 12

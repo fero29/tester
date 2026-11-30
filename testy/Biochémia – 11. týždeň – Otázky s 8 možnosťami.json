@@ -91,7 +91,7 @@
         "learning": {
           "status": "reviewed",
           "explanation": {
-            "summary": "Močovina je u ureotelných organizmov (cicavcov) konečná netoxická forma, do ktorej sa detoxikuje amoniak; je malá, bez náboja, dobre rozpustná, ľahko difunduje cez membrány a krvou sa prenáša do obličky. Obsahuje 46,6 % dusíka a kompletne sa syntetizuje len v pečeni (Turecký I, s. 231–235; Ďurfinová I, s. 85). Poznámka: b) formulácia „koncový produkt degradácie amoniaku“ je nepresná (správne: detoxikácie), hodnotené ako správne podľa zmyslu. c) Turecký uvádza filtráciu a spätnú resorpciu v tubuloch; „len glomerulárnou filtráciou“ používa Ďurfinová (s. 94) pre inulín – overiť zámer učiteľa.",
+            "summary": "Močovina je u ureotelných organizmov (cicavcov) konečná netoxická forma, do ktorej sa detoxikuje amoniak; je malá, bez náboja, dobre rozpustná, ľahko difunduje cez membrány a krvou sa prenáša do obličky. Obsahuje 46,6 % dusíka a kompletne sa syntetizuje len v pečeni (Turecký I, s. 231–235; Ďurfinová I, s. 85). Poznámka: b) formulácia „koncový produkt degradácie amoniaku“ je nepresná (správne: detoxikácie), hodnotené ako správne podľa zmyslu. c) Turecký uvádza filtráciu a spätnú resorpciu v tubuloch; „len glomerulárnou filtráciou“ používa Ďurfinová (s. 94) pre inulín – overiť zámer učiteľa. Kľúč autorov zbierky „Cvičné otázky“ sa líši pri možnosti g. Nezávislá kontrola (Codex) hodnotí inak možnosť d.",
             "byAnswer": [
               "Nie – koncovým produktom degradácie purínov je u človeka kyselina močová.",
               "Áno – ureotelné organizmy detoxikujú amoniak jeho premenou na močovinu.",
@@ -125,7 +125,8 @@
             "Ďurfinová I, s. 85, 88, 94"
           ],
           "keyConfidence": "medium",
-          "reviewNote": "b) formulácia „koncový produkt degradácie amoniaku“ je nepresná (správne: detoxikácie), hodnotené ako správne podľa zmyslu. c) Turecký uvádza filtráciu a spätnú resorpciu v tubuloch; „len glomerulárnou filtráciou“ používa Ďurfinová (s. 94) pre inulín – overiť zámer učiteľa."
+          "reviewNote": "b) formulácia „koncový produkt degradácie amoniaku“ je nepresná (správne: detoxikácie), hodnotené ako správne podľa zmyslu. c) Turecký uvádza filtráciu a spätnú resorpciu v tubuloch; „len glomerulárnou filtráciou“ používa Ďurfinová (s. 94) pre inulín – overiť zámer učiteľa.",
+          "crossCheck": "Kľúč autorov zbierky „Cvičné otázky“ sa líši pri možnosti g. Nezávislá kontrola (Codex) hodnotí inak možnosť d."
         },
         "curriculum": {
           "week": 11
@@ -263,16 +264,18 @@
           "NH₄⁺, HCO₃⁻, kyselina asparágová, H₂O, 2 ATP, 1 GTP"
         ],
         "correct": [
+          0,
+          1,
           3,
           6
         ],
         "learning": {
           "status": "reviewed",
           "explanation": {
-            "summary": "Jeden dusík močoviny pochádza z voľného amoniaku (NH₄⁺), druhý z aspartátu; uhlík z HCO₃⁻. Karbamoylfosfátsyntetáza I spotrebuje 2 ATP a H₂O, argininosukcinátsyntetáza ďalší ATP – spolu 3 ATP (Turecký I, s. 232–234). ⚠ Na overenie u vyučujúceho: a), b) sú neúplné zoznamy substrátov – ak učiteľ chápe otázku ako „ktoré látky sú potrebné“ (nie úplný zoznam), mohli by byť správne aj a) a najmä b) (všetky zdroje atómov močoviny). V b) je v origináli „NH₃⁺“, prepísané ako NH₄⁺. Ponechaný kľúč d, g – overiť.",
+            "summary": "Jeden dusík močoviny pochádza z voľného amoniaku (NH₄⁺), druhý z aspartátu; uhlík z HCO₃⁻. Karbamoylfosfátsyntetáza I spotrebuje 2 ATP a H₂O, argininosukcinátsyntetáza ďalší ATP – spolu 3 ATP (Turecký I, s. 232–234). ⚠ Na overenie u vyučujúceho: a), b) sú neúplné zoznamy substrátov – ak učiteľ chápe otázku ako „ktoré látky sú potrebné“ (nie úplný zoznam), mohli by byť správne aj a) a najmä b) (všetky zdroje atómov močoviny). V b) je v origináli „NH₃⁺“, prepísané ako NH₄⁺. Ponechaný kľúč d, g – overiť. a, b) Kľúč zmenený na správne podľa kľúča autorov a Codexu: ide o potrebné substráty, nie o úplný zoznam.",
             "byAnswer": [
-              "Nie – chýba aspartát (druhý dusík) a ATP; zoznam nie je úplný.",
-              "Nie – chýba ATP a voda; zoznam nie je úplný (posúdenie závisí od zámeru otázky).",
+              "Áno – NH₄⁺ a HCO₃⁻ sú potrebné substráty (na karbamoylfosfát); možnosť netvrdí, že sú jediné (Turecký I, s. 233).",
+              "Áno – aspartát, NH₄⁺ a HCO₃⁻ dodávajú oba dusíky a uhlík močoviny; zoznam nemusí byť úplný (Turecký I, s. 232–234).",
               "Nie – donorom druhého dusíka je kyselina asparágová, nie jantárová.",
               "Áno – NH₄⁺, HCO₃⁻, aspartát, H₂O a 3 ATP je úplná bilancia syntézy.",
               "Nie – amoniak pochádza aj z glutamínu (glutamináza), deaminácie nukleotidov či z čreva, nie len z GDH.",
@@ -301,7 +304,7 @@
             "Turecký I, s. 232–234 (obr. 8.10)"
           ],
           "keyConfidence": "low",
-          "reviewNote": "a), b) sú neúplné zoznamy substrátov – ak učiteľ chápe otázku ako „ktoré látky sú potrebné“ (nie úplný zoznam), mohli by byť správne aj a) a najmä b) (všetky zdroje atómov močoviny). V b) je v origináli „NH₃⁺“, prepísané ako NH₄⁺. Ponechaný kľúč d, g – overiť."
+          "reviewNote": "a), b) sú neúplné zoznamy substrátov – ak učiteľ chápe otázku ako „ktoré látky sú potrebné“ (nie úplný zoznam), mohli by byť správne aj a) a najmä b) (všetky zdroje atómov močoviny). V b) je v origináli „NH₃⁺“, prepísané ako NH₄⁺. Ponechaný kľúč d, g – overiť. a, b) Kľúč zmenený na správne podľa kľúča autorov a Codexu: ide o potrebné substráty, nie o úplný zoznam."
         },
         "curriculum": {
           "week": 11
@@ -449,7 +452,7 @@
         "learning": {
           "status": "reviewed",
           "explanation": {
-            "summary": "Enzýmy cyklu sú indukovateľné – ich množstvo stúpa pri zvýšenom príjme alebo katabolizme bielkovín, pri hladovaní a po glukokortikoidoch; anabolické pôsobenie rastového hormónu a inzulínu syntézu močoviny znižuje. Arginázu inhibuje ornitín, CPS I aktivuje N-acetylglutamát; kompletná výbava je len v pečeni (Turecký I, s. 232, 234–235). Poznámka: d) Turecký uvádza, že rastový hormón a inzulín vedú k „poklesu syntézy močoviny“ v odseku o indukcii enzýmov; priamo „inhibujú tvorbu enzýmov“ nepíše – hodnotené ako správne podľa zmyslu. a) „induktívne“ je zrejme preklep (indukovateľné).",
+            "summary": "Enzýmy cyklu sú indukovateľné – ich množstvo stúpa pri zvýšenom príjme alebo katabolizme bielkovín, pri hladovaní a po glukokortikoidoch; anabolické pôsobenie rastového hormónu a inzulínu syntézu močoviny znižuje. Arginázu inhibuje ornitín, CPS I aktivuje N-acetylglutamát; kompletná výbava je len v pečeni (Turecký I, s. 232, 234–235). Poznámka: d) Turecký uvádza, že rastový hormón a inzulín vedú k „poklesu syntézy močoviny“ v odseku o indukcii enzýmov; priamo „inhibujú tvorbu enzýmov“ nepíše – hodnotené ako správne podľa zmyslu. a) „induktívne“ je zrejme preklep (indukovateľné). Nezávislá kontrola (Codex) hodnotí inak možnosť e.",
             "byAnswer": [
               "Nie – sú indukovateľné, ale pri zvýšenom katabolizme bielkovín sa ich množstvo zvyšuje.",
               "Nie – nie sú konštitutívne, ale indukovateľné.",
@@ -482,7 +485,8 @@
             "Turecký I, s. 234–235"
           ],
           "keyConfidence": "medium",
-          "reviewNote": "d) Turecký uvádza, že rastový hormón a inzulín vedú k „poklesu syntézy močoviny“ v odseku o indukcii enzýmov; priamo „inhibujú tvorbu enzýmov“ nepíše – hodnotené ako správne podľa zmyslu. a) „induktívne“ je zrejme preklep (indukovateľné)."
+          "reviewNote": "d) Turecký uvádza, že rastový hormón a inzulín vedú k „poklesu syntézy močoviny“ v odseku o indukcii enzýmov; priamo „inhibujú tvorbu enzýmov“ nepíše – hodnotené ako správne podľa zmyslu. a) „induktívne“ je zrejme preklep (indukovateľné).",
+          "crossCheck": "Nezávislá kontrola (Codex) hodnotí inak možnosť e."
         },
         "curriculum": {
           "week": 11
@@ -633,7 +637,7 @@
         "learning": {
           "status": "reviewed",
           "explanation": {
-            "summary": "CPS I je mitochondriový enzým hepatocytov, ktorý z voľného amoniaku, HCO₃⁻ a 2 ATP tvorí karbamoylfosfát pre syntézu močoviny; aktivujú ho Mg²⁺ a N-acetylglutamát. Cytosólová CPS II (pre pyrimidíny) nie je aktivovaná N-acetylglutamátom a ako zdroj dusíka využíva glutamín (Turecký I, s. 233). ⚠ Na overenie u vyučujúceho: h) Nepriamo je glutamín zdrojom amoniaku pre CPS I (glutamináza v hepatocyte, Turecký I, s. 232; Ďurfinová I, obr. 11.1). Kľúč predpokladá zámer odlíšiť CPS I (voľný NH₃) od CPS II (glutamín) – overiť.",
+            "summary": "CPS I je mitochondriový enzým hepatocytov, ktorý z voľného amoniaku, HCO₃⁻ a 2 ATP tvorí karbamoylfosfát pre syntézu močoviny; aktivujú ho Mg²⁺ a N-acetylglutamát. Cytosólová CPS II (pre pyrimidíny) nie je aktivovaná N-acetylglutamátom a ako zdroj dusíka využíva glutamín (Turecký I, s. 233). ⚠ Na overenie u vyučujúceho: h) Nepriamo je glutamín zdrojom amoniaku pre CPS I (glutamináza v hepatocyte, Turecký I, s. 232; Ďurfinová I, obr. 11.1). Kľúč predpokladá zámer odlíšiť CPS I (voľný NH₃) od CPS II (glutamín) – overiť. Nezávislá kontrola (Codex) hodnotí inak možnosť h.",
             "byAnswer": [
               "Áno – v mitochondriách hepatocytov tvorí karbamoylfosfát pre cyklus.",
               "Nie – v cytoplazme je CPS II; CPS I je mitochondriová.",
@@ -665,7 +669,8 @@
             "Turecký I, s. 233"
           ],
           "keyConfidence": "low",
-          "reviewNote": "h) Nepriamo je glutamín zdrojom amoniaku pre CPS I (glutamináza v hepatocyte, Turecký I, s. 232; Ďurfinová I, obr. 11.1). Kľúč predpokladá zámer odlíšiť CPS I (voľný NH₃) od CPS II (glutamín) – overiť."
+          "reviewNote": "h) Nepriamo je glutamín zdrojom amoniaku pre CPS I (glutamináza v hepatocyte, Turecký I, s. 232; Ďurfinová I, obr. 11.1). Kľúč predpokladá zámer odlíšiť CPS I (voľný NH₃) od CPS II (glutamín) – overiť.",
+          "crossCheck": "Nezávislá kontrola (Codex) hodnotí inak možnosť h."
         },
         "curriculum": {
           "week": 11
@@ -997,7 +1002,7 @@
         "learning": {
           "status": "reviewed",
           "explanation": {
-            "summary": "Aktivita enzýmov cyklu je najvyššia v pečeni; v obličke, mozgu a sliznici tenkého čreva je neúplná výbava s minimálnou aktivitou arginázy, takže arginín zostáva k dispozícii – v obličke ako donor guanidínovej skupiny pre guanidínacetát (z arginínu a glycínu), prekurzor kreatínu (Turecký I, s. 232, 243; Ďurfinová I, s. 93). Poznámka: d), e) Učebnica uvádza len minimálnu aktivitu arginázy v extrahepatálnych tkanivách; že argininosukcinátsyntetáza v obličke (resp. OTC v mozgu) nie je „najmä“ znížená, je odvodené.",
+            "summary": "Aktivita enzýmov cyklu je najvyššia v pečeni; v obličke, mozgu a sliznici tenkého čreva je neúplná výbava s minimálnou aktivitou arginázy, takže arginín zostáva k dispozícii – v obličke ako donor guanidínovej skupiny pre guanidínacetát (z arginínu a glycínu), prekurzor kreatínu (Turecký I, s. 232, 243; Ďurfinová I, s. 93). Poznámka: d), e) Učebnica uvádza len minimálnu aktivitu arginázy v extrahepatálnych tkanivách; že argininosukcinátsyntetáza v obličke (resp. OTC v mozgu) nie je „najmä“ znížená, je odvodené. Nezávislá kontrola (Codex) hodnotí inak možnosť e.",
             "byAnswer": [
               "Nie – najvyššia je v pečeni.",
               "Áno – aktivita je najvyššia v pečeni.",
@@ -1031,7 +1036,8 @@
             "Ďurfinová I, s. 93 (obr. 12.2)"
           ],
           "keyConfidence": "medium",
-          "reviewNote": "d), e) Učebnica uvádza len minimálnu aktivitu arginázy v extrahepatálnych tkanivách; že argininosukcinátsyntetáza v obličke (resp. OTC v mozgu) nie je „najmä“ znížená, je odvodené."
+          "reviewNote": "d), e) Učebnica uvádza len minimálnu aktivitu arginázy v extrahepatálnych tkanivách; že argininosukcinátsyntetáza v obličke (resp. OTC v mozgu) nie je „najmä“ znížená, je odvodené.",
+          "crossCheck": "Nezávislá kontrola (Codex) hodnotí inak možnosť e."
         },
         "curriculum": {
           "week": 11
@@ -1109,16 +1115,17 @@
           "karbamoylfosfátsyntáza II, lebo katalyzuje tvorbu substrátu pre syntézu pyrimidínov"
         ],
         "correct": [
+          2,
           6
         ],
         "learning": {
           "status": "reviewed",
           "explanation": {
-            "summary": "Rýchlosť tvorby močoviny limituje enzým s najnižšou aktivitou – argininosukcinátsyntetáza; ostatné enzýmy cyklu majú 3- až 30-krát vyššiu aktivitu (Turecký I, s. 234). Poznámka: c) Fakty v možnosti (endergonická reakcia, 1 ATP) sú pravdivé, ale zdôvodnenie limitácie nie je to, ktoré uvádza učebnica (najnižšia aktivita) – hodnotené ako nesprávne.",
+            "summary": "Rýchlosť tvorby močoviny limituje enzým s najnižšou aktivitou – argininosukcinátsyntetáza; ostatné enzýmy cyklu majú 3- až 30-krát vyššiu aktivitu (Turecký I, s. 234). ⚠ Na overenie u vyučujúceho: c) Fakty v možnosti (endergonická reakcia, 1 ATP) sú pravdivé, ale zdôvodnenie limitácie nie je to, ktoré uvádza učebnica (najnižšia aktivita) – hodnotené ako nesprávne. c) Kľúč zmenený na správnu podľa kľúča autorov a Codexu; skriptá ako dôvod uvádzajú najnižšiu aktivitu enzýmu.",
             "byAnswer": [
               "Nie – reakcia je endergonická a dôvodom limitácie je najnižšia aktivita enzýmu.",
               "Nie – reakcia využíva ATP, nie GTP.",
-              "Nie – reakcia síce spotrebuje ATP, ale limitujúca je preto, že má enzým najnižšiu aktivitu.",
+              "Áno – argininosukcinátsyntetáza je enzým s najnižšou aktivitou a jej reakcia je endergonická, spotrebuje ATP (→ AMP + PPᵢ) (Turecký I, s. 234). Kľúč autorov aj Codex ju uznávajú.",
               "Nie – vyššia aktivita enzýmu ho nerobí limitujúcim.",
               "Nie – enzým s vyššou aktivitou rýchlosť nelimituje.",
               "Nie – argináza nelimituje rýchlosť a kompletne je len v pečeni.",
@@ -1145,8 +1152,8 @@
           "textbookRefs": [
             "Turecký I, s. 234"
           ],
-          "keyConfidence": "medium",
-          "reviewNote": "c) Fakty v možnosti (endergonická reakcia, 1 ATP) sú pravdivé, ale zdôvodnenie limitácie nie je to, ktoré uvádza učebnica (najnižšia aktivita) – hodnotené ako nesprávne."
+          "keyConfidence": "low",
+          "reviewNote": "c) Fakty v možnosti (endergonická reakcia, 1 ATP) sú pravdivé, ale zdôvodnenie limitácie nie je to, ktoré uvádza učebnica (najnižšia aktivita) – hodnotené ako nesprávne. c) Kľúč zmenený na správnu podľa kľúča autorov a Codexu; skriptá ako dôvod uvádzajú najnižšiu aktivitu enzýmu."
         },
         "curriculum": {
           "week": 11
@@ -1231,7 +1238,7 @@
         "learning": {
           "status": "reviewed",
           "explanation": {
-            "summary": "Aktivita mitochondriovej glutamátdehydrogenázy je regulačný mechanizmus, ktorý spája cyklus tvorby močoviny s tvorbou amoniaku a metabolizmom aminokyselín: amoniak uvoľnený z glutamátu sa využije na tvorbu karbamoylfosfátu a 2-oxoglutarát v Krebsovom cykle. GDH aktivujú ADP a GDP a inhibujú ATP a GTP (Turecký I, s. 232, 235). ⚠ Na overenie u vyučujúceho: h) Turecký uvádza inhibíciu len ATP a GTP; NADH/NADPH ako inhibítory neuvádza (v literatúre sa vysoký NADH niekedy uvádza) – možnosť hodnotená ako nesprávna, overiť. b) zámerne odlíšená od c) podľa formulácie učebnice; GDH reálne súvisí aj s Krebsovým cyklom cez 2-oxoglutarát. d) „v cytoplazme aj mitochondriách“ – Turecký: mitochondriový enzým.",
+            "summary": "Aktivita mitochondriovej glutamátdehydrogenázy je regulačný mechanizmus, ktorý spája cyklus tvorby močoviny s tvorbou amoniaku a metabolizmom aminokyselín: amoniak uvoľnený z glutamátu sa využije na tvorbu karbamoylfosfátu a 2-oxoglutarát v Krebsovom cykle. GDH aktivujú ADP a GDP a inhibujú ATP a GTP (Turecký I, s. 232, 235). ⚠ Na overenie u vyučujúceho: h) Turecký uvádza inhibíciu len ATP a GTP; NADH/NADPH ako inhibítory neuvádza (v literatúre sa vysoký NADH niekedy uvádza) – možnosť hodnotená ako nesprávna, overiť. b) zámerne odlíšená od c) podľa formulácie učebnice; GDH reálne súvisí aj s Krebsovým cyklom cez 2-oxoglutarát. d) „v cytoplazme aj mitochondriách“ – Turecký: mitochondriový enzým. Kľúč autorov zbierky „Cvičné otázky“ sa líši pri možnosti h. Nezávislá kontrola (Codex) hodnotí inak možnosť b.",
             "byAnswer": [
               "Nie – GDH spája cyklus tvorby močoviny s tvorbou amoniaku a metabolizmom AK, nie metabolizmus lipidov.",
               "Nie – učebnica uvádza spojenie s cyklom tvorby močoviny, nie s Krebsovým cyklom (2-oxoglutarát je len vedľajší produkt).",
@@ -1264,7 +1271,8 @@
             "Turecký I, s. 235"
           ],
           "keyConfidence": "low",
-          "reviewNote": "h) Turecký uvádza inhibíciu len ATP a GTP; NADH/NADPH ako inhibítory neuvádza (v literatúre sa vysoký NADH niekedy uvádza) – možnosť hodnotená ako nesprávna, overiť. b) zámerne odlíšená od c) podľa formulácie učebnice; GDH reálne súvisí aj s Krebsovým cyklom cez 2-oxoglutarát. d) „v cytoplazme aj mitochondriách“ – Turecký: mitochondriový enzým."
+          "reviewNote": "h) Turecký uvádza inhibíciu len ATP a GTP; NADH/NADPH ako inhibítory neuvádza (v literatúre sa vysoký NADH niekedy uvádza) – možnosť hodnotená ako nesprávna, overiť. b) zámerne odlíšená od c) podľa formulácie učebnice; GDH reálne súvisí aj s Krebsovým cyklom cez 2-oxoglutarát. d) „v cytoplazme aj mitochondriách“ – Turecký: mitochondriový enzým.",
+          "crossCheck": "Kľúč autorov zbierky „Cvičné otázky“ sa líši pri možnosti h. Nezávislá kontrola (Codex) hodnotí inak možnosť b."
         },
         "curriculum": {
           "week": 11
@@ -1604,7 +1612,7 @@
         "learning": {
           "status": "reviewed",
           "explanation": {
-            "summary": "Fyziologická koncentrácia močoviny v sére je 2,5–8,4 mmol/l. Závisí od tvorby voľného amoniaku a miery jeho detoxikácie, intenzity syntézy močoviny a vylučovania obličkami; katabolické stavy (kortizol) ju zvyšujú, anabolické (inzulín) znižujú (Ďurfinová I, s. 87; Turecký I, s. 235, 242). ⚠ Na overenie u vyučujúceho: c) vnútorne rozporná formulácia (anabolické procesy vs. kortizol); hodnotené ako nesprávne. d) učebnica uvádza pokles syntézy močoviny pri pôsobení inzulínu, nie priamo pokles sérovej koncentrácie. e) „hlavne“ – Turecký uvádza tri rovnocenné procesy; ak učiteľ chápe detoxikáciu amoniaku ako hlavný faktor, môže byť správne. Overiť c, d, e.",
+            "summary": "Fyziologická koncentrácia močoviny v sére je 2,5–8,4 mmol/l. Závisí od tvorby voľného amoniaku a miery jeho detoxikácie, intenzity syntézy močoviny a vylučovania obličkami; katabolické stavy (kortizol) ju zvyšujú, anabolické (inzulín) znižujú (Ďurfinová I, s. 87; Turecký I, s. 235, 242). ⚠ Na overenie u vyučujúceho: c) vnútorne rozporná formulácia (anabolické procesy vs. kortizol); hodnotené ako nesprávne. d) učebnica uvádza pokles syntézy močoviny pri pôsobení inzulínu, nie priamo pokles sérovej koncentrácie. e) „hlavne“ – Turecký uvádza tri rovnocenné procesy; ak učiteľ chápe detoxikáciu amoniaku ako hlavný faktor, môže byť správne. Overiť c, d, e. Kľúč autorov zbierky „Cvičné otázky“ sa líši pri možnosti e. Nezávislá kontrola (Codex) hodnotí inak možnosť b, e.",
             "byAnswer": [
               "Nie – fyziologické rozmedzie je 2,5–8,4 mmol/l.",
               "Áno – fyziologická koncentrácia je 2,5–8,4 mmol/l.",
@@ -1638,7 +1646,8 @@
             "Turecký I, s. 242 (8.3.2)"
           ],
           "keyConfidence": "low",
-          "reviewNote": "c) vnútorne rozporná formulácia (anabolické procesy vs. kortizol); hodnotené ako nesprávne. d) učebnica uvádza pokles syntézy močoviny pri pôsobení inzulínu, nie priamo pokles sérovej koncentrácie. e) „hlavne“ – Turecký uvádza tri rovnocenné procesy; ak učiteľ chápe detoxikáciu amoniaku ako hlavný faktor, môže byť správne. Overiť c, d, e."
+          "reviewNote": "c) vnútorne rozporná formulácia (anabolické procesy vs. kortizol); hodnotené ako nesprávne. d) učebnica uvádza pokles syntézy močoviny pri pôsobení inzulínu, nie priamo pokles sérovej koncentrácie. e) „hlavne“ – Turecký uvádza tri rovnocenné procesy; ak učiteľ chápe detoxikáciu amoniaku ako hlavný faktor, môže byť správne. Overiť c, d, e.",
+          "crossCheck": "Kľúč autorov zbierky „Cvičné otázky“ sa líši pri možnosti e. Nezávislá kontrola (Codex) hodnotí inak možnosť b, e."
         },
         "curriculum": {
           "week": 11
@@ -1786,7 +1795,7 @@
         "learning": {
           "status": "reviewed",
           "explanation": {
-            "summary": "Glutamín vzniká v cytosóle glutamínsyntetázou za spotreby ATP a spolu s alanínom je hlavnou transportnou formou amoniaku; v obličke sa glutaminázou uvoľnený amoniak využíva na udržiavanie pH moču a pri syntéze purínov dáva dusíky 3 a 9 a aminoskupinu pri tvorbe GMP z XMP (Turecký I, s. 229, 252–253). ⚠ Na overenie u vyučujúceho: e) Učebnica uvádza, že do obličky je krvou transportované „približne 5 %“ glutamínu; formulácia otázky („5 % glutamínu prichádzajúceho do obličky slúži…“) má iný význam – hodnotené ako správne podľa zjavného zámeru autora, overiť.",
+            "summary": "Glutamín vzniká v cytosóle glutamínsyntetázou za spotreby ATP a spolu s alanínom je hlavnou transportnou formou amoniaku; v obličke sa glutaminázou uvoľnený amoniak využíva na udržiavanie pH moču a pri syntéze purínov dáva dusíky 3 a 9 a aminoskupinu pri tvorbe GMP z XMP (Turecký I, s. 229, 252–253). ⚠ Na overenie u vyučujúceho: e) Učebnica uvádza, že do obličky je krvou transportované „približne 5 %“ glutamínu; formulácia otázky („5 % glutamínu prichádzajúceho do obličky slúži…“) má iný význam – hodnotené ako správne podľa zjavného zámeru autora, overiť. Kľúč autorov zbierky „Cvičné otázky“ sa líši pri možnosti c, d. Nezávislá kontrola (Codex) hodnotí inak možnosť e.",
             "byAnswer": [
               "Áno – glutamín a alanín sú hlavné transportné formy amoniaku v krvi.",
               "Áno – glutamínsyntetáza viaže NH₃ na glutamát za spotreby ATP.",
@@ -1820,7 +1829,8 @@
             "Ďurfinová I, s. 81–82"
           ],
           "keyConfidence": "low",
-          "reviewNote": "e) Učebnica uvádza, že do obličky je krvou transportované „približne 5 %“ glutamínu; formulácia otázky („5 % glutamínu prichádzajúceho do obličky slúži…“) má iný význam – hodnotené ako správne podľa zjavného zámeru autora, overiť."
+          "reviewNote": "e) Učebnica uvádza, že do obličky je krvou transportované „približne 5 %“ glutamínu; formulácia otázky („5 % glutamínu prichádzajúceho do obličky slúži…“) má iný význam – hodnotené ako správne podľa zjavného zámeru autora, overiť.",
+          "crossCheck": "Kľúč autorov zbierky „Cvičné otázky“ sa líši pri možnosti c, d. Nezávislá kontrola (Codex) hodnotí inak možnosť e."
         },
         "curriculum": {
           "week": 11
@@ -1966,7 +1976,7 @@
         "learning": {
           "status": "reviewed",
           "explanation": {
-            "summary": "V glukózo-alanínovom cykle prenáša ALT vo svale aminoskupinu z glutamátu na pyruvát a alanín ju krvou prenesie do pečene. V pečeni sa z alanínu glukoneogenézou tvorí glukóza, ktorá sa vracia do svalu. (Turecký I, s. 229–231) ⚠ Na overenie u vyučujúceho: Možnosti c a d sú nejednoznačné. GDH je na obr. 8.8 v pečeni aj vo svale (zber dusíka do glutamátu), takže autor ju mohol považovať za súčasť cyklu. Pri d svalu energiu dodáva glukóza, ktorá sa z pečene vracia. Kľúč overiť u vyučujúceho.",
+            "summary": "V glukózo-alanínovom cykle prenáša ALT vo svale aminoskupinu z glutamátu na pyruvát a alanín ju krvou prenesie do pečene. V pečeni sa z alanínu glukoneogenézou tvorí glukóza, ktorá sa vracia do svalu. (Turecký I, s. 229–231) ⚠ Na overenie u vyučujúceho: Možnosti c a d sú nejednoznačné. GDH je na obr. 8.8 v pečeni aj vo svale (zber dusíka do glutamátu), takže autor ju mohol považovať za súčasť cyklu. Pri d svalu energiu dodáva glukóza, ktorá sa z pečene vracia. Kľúč overiť u vyučujúceho. Nezávislá kontrola (Codex) hodnotí inak možnosť c, d.",
             "byAnswer": [
               "Nie – cyklus prebieha medzi svalom a pečeňou, nie obličkou.",
               "Áno – alanín prenáša aminodusík zo svalu do pečene.",
@@ -1998,7 +2008,8 @@
             "Turecký I, s. 229–231 (8.2.1.2, obr. 8.8, 8.9)"
           ],
           "keyConfidence": "low",
-          "reviewNote": "Možnosti c a d sú nejednoznačné. GDH je na obr. 8.8 v pečeni aj vo svale (zber dusíka do glutamátu), takže autor ju mohol považovať za súčasť cyklu. Pri d svalu energiu dodáva glukóza, ktorá sa z pečene vracia. Kľúč overiť u vyučujúceho."
+          "reviewNote": "Možnosti c a d sú nejednoznačné. GDH je na obr. 8.8 v pečeni aj vo svale (zber dusíka do glutamátu), takže autor ju mohol považovať za súčasť cyklu. Pri d svalu energiu dodáva glukóza, ktorá sa z pečene vracia. Kľúč overiť u vyučujúceho.",
+          "crossCheck": "Nezávislá kontrola (Codex) hodnotí inak možnosť c, d."
         },
         "curriculum": {
           "week": 11
@@ -2146,7 +2157,7 @@
         "learning": {
           "status": "reviewed",
           "explanation": {
-            "summary": "Periportálne sú enzýmy ureogenézy (CPS I, ornitínkarbamoyltransferáza, argináza) a glukoneogenézy (pyruvátkarboxyláza). Perivenózne sú glutamínsyntetáza, lipogenéza (ACC, ATP-citrátlyáza), ketogenéza a UDP-glukuronyltransferáza. (Turecký II, s. 93–96) Poznámka: Možnosť c: cytosolová HMG-CoA-syntáza slúži syntéze cholesterolu, ktorá je periportálna. Ak autor nemyslel ketogenézu, c môže byť správna. Pyruvátkarboxyláza (f) je priradená podľa periportálnej glukoneogenézy, nie výslovne.",
+            "summary": "Periportálne sú enzýmy ureogenézy (CPS I, ornitínkarbamoyltransferáza, argináza) a glukoneogenézy (pyruvátkarboxyláza). Perivenózne sú glutamínsyntetáza, lipogenéza (ACC, ATP-citrátlyáza), ketogenéza a UDP-glukuronyltransferáza. (Turecký II, s. 93–96) Poznámka: Možnosť c: cytosolová HMG-CoA-syntáza slúži syntéze cholesterolu, ktorá je periportálna. Ak autor nemyslel ketogenézu, c môže byť správna. Pyruvátkarboxyláza (f) je priradená podľa periportálnej glukoneogenézy, nie výslovne. Nezávislá kontrola (Codex) hodnotí inak možnosť c.",
             "byAnswer": [
               "Áno – CPS I je lokalizovaná periportálne.",
               "Nie – glutamínsyntetáza je len perivenózne okolo v. centralis.",
@@ -2178,7 +2189,8 @@
             "Turecký II, s. 93–96 (2.7.1, 2.7.4)"
           ],
           "keyConfidence": "medium",
-          "reviewNote": "Možnosť c: cytosolová HMG-CoA-syntáza slúži syntéze cholesterolu, ktorá je periportálna. Ak autor nemyslel ketogenézu, c môže byť správna. Pyruvátkarboxyláza (f) je priradená podľa periportálnej glukoneogenézy, nie výslovne."
+          "reviewNote": "Možnosť c: cytosolová HMG-CoA-syntáza slúži syntéze cholesterolu, ktorá je periportálna. Ak autor nemyslel ketogenézu, c môže byť správna. Pyruvátkarboxyláza (f) je priradená podľa periportálnej glukoneogenézy, nie výslovne.",
+          "crossCheck": "Nezávislá kontrola (Codex) hodnotí inak možnosť c."
         },
         "curriculum": {
           "week": 11
@@ -2269,7 +2281,7 @@
         "learning": {
           "status": "reviewed",
           "explanation": {
-            "summary": "Amoniak je toxický; v tkanivách vzniká deamináciou AK, v čreve bakteriálnou ureázou a deamináciou bielkovín. Krvácanie do GIT dodá veľa bielkovín, a tým amoniaku. Pečeň ho detoxikuje na močovinu aj glutamín; v obličke ho glutamináza uvoľňuje a vylučuje močom. (Turecký I, s. 229, 232) Poznámka: Možnosť b podľa všeobecných znalostí. Možnosť h: oblička amoniak nedetoxikuje v pravom zmysle, ale vylučuje ho (Turecký s. 229); ak autor rozlišuje detoxikáciu a vylučovanie, h je nesprávna.",
+            "summary": "Amoniak je toxický; v tkanivách vzniká deamináciou AK, v čreve bakteriálnou ureázou a deamináciou bielkovín. Krvácanie do GIT dodá veľa bielkovín, a tým amoniaku. Pečeň ho detoxikuje na močovinu aj glutamín; v obličke ho glutamináza uvoľňuje a vylučuje močom. (Turecký I, s. 229, 232) Poznámka: Možnosť b podľa všeobecných znalostí. Možnosť h: oblička amoniak nedetoxikuje v pravom zmysle, ale vylučuje ho (Turecký s. 229); ak autor rozlišuje detoxikáciu a vylučovanie, h je nesprávna. Nezávislá kontrola (Codex) hodnotí inak možnosť h.",
             "byAnswer": [
               "Áno – voľný amoniak je pre bunky toxický.",
               "Áno – rozkladom bielkovín krvi v čreve vzniká viac amoniaku.",
@@ -2301,7 +2313,8 @@
             "Turecký I, s. 229, 232 (8.2.1.2, 8.2.1.3)"
           ],
           "keyConfidence": "medium",
-          "reviewNote": "Možnosť b podľa všeobecných znalostí. Možnosť h: oblička amoniak nedetoxikuje v pravom zmysle, ale vylučuje ho (Turecký s. 229); ak autor rozlišuje detoxikáciu a vylučovanie, h je nesprávna."
+          "reviewNote": "Možnosť b podľa všeobecných znalostí. Možnosť h: oblička amoniak nedetoxikuje v pravom zmysle, ale vylučuje ho (Turecký s. 229); ak autor rozlišuje detoxikáciu a vylučovanie, h je nesprávna.",
+          "crossCheck": "Nezávislá kontrola (Codex) hodnotí inak možnosť h."
         },
         "curriculum": {
           "week": 11
