@@ -1,0 +1,267 @@
+<!doctype html>
+<html lang="sk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Biochémia – 02. týždeň – Transport látok cez membrány: na čítanie</title>
+<style>
+  :root { --ink:#1d1d1f; --muted:#666; --ans:#0a58ca; --ansbg:#e7f0ff; --line:#d0d5dd; --warn:#9a5b00; --warnbg:#fff4e0; --bg:#fff; --th:#f2f4f7; }
+  @media (prefers-color-scheme: dark) { :root { --ink:#e6e6ea; --muted:#a0a0a8; --ans:#8fb8ff; --ansbg:#1d2a44; --line:#444; --warn:#f0b35a; --warnbg:#3a2c14; --bg:#16161a; --th:#24242c; } }
+  a { color: var(--ans); }
+  body { font: 16px/1.55 system-ui, -apple-system, "Segoe UI", sans-serif; color:var(--ink); background:var(--bg); margin:0; padding:16px; }
+  main { max-width: 820px; margin: 0 auto; }
+  h1 { font-size: 1.5rem; margin: .2em 0; }
+  h2 { font-size: 1.25rem; margin: 2.2em 0 .3em; padding-top:.6em; border-top: 3px solid var(--ink); }
+  h3 { font-size: 1.05rem; margin: 1.6em 0 .4em; }
+  ol, ul { padding-left: 1.6em; }
+  li { margin: .25em 0; }
+  .intro { color: var(--muted); }
+  .src { font-size:.8rem; color: var(--muted); white-space: nowrap; }
+  .src::before { content: "("; } .src::after { content: ")"; }
+  .note { font-size:.92rem; color:var(--warn); background:var(--warnbg); border-radius:6px; padding:6px 10px; margin:.6em 0; }
+  .note b:first-child { margin-right:.3em; }
+  .traps { border-left: 4px solid var(--ans); background: var(--ansbg); border-radius: 0 6px 6px 0; padding: 4px 12px 4px 8px; margin: 1em 0; }
+  .traps h3 { margin: .5em 0 .2em; }
+  .scroll { overflow-x: auto; margin: .6em 0; }
+  table { border-collapse: collapse; width:100%; font-size: .95rem; }
+  th, td { border:1px solid var(--line); padding:4px 8px; text-align:left; vertical-align: top; }
+  th { background: var(--th); }
+  figure { margin: 1em 0; }
+  img { background:#fff; border-radius:8px; max-width:100%; height:auto; display:block; padding:6px; box-sizing:border-box; }
+  figcaption { font-size:.88rem; color:var(--muted); margin-top:.3em; }
+  nav ol { columns: 2; column-gap: 2em; }
+  @media (max-width: 560px) { nav ol { columns: 1; } }
+  @media print { body { padding:0; font-size: 11pt; } }
+</style>
+</head>
+<body>
+<main>
+<h1>Biochémia – 02. týždeň – Transport látok cez membrány: na čítanie</h1>
+<p class="intro">Podklad pred testami 2. týždňa: „Test – 02. týždeň“ (transportné systémy, 4 možnosti), „Biochémia – 02. týždeň – Otázky z Moodle“ a „Biochémia – 02. týždeň – Úlohy na písanie“ (reakcia ATP-ázy). Pre 2. týždeň neexistuje test s 8 možnosťami. Zahrnuté sú aj člnky redukovaných ekvivalentov (cieľ 7 programu), ktorých úlohy na písanie sú v sade 1. týždňa. Fakty sú zo skrípt Turecký: Lekárska biochémia I (2023) a Ďurfinová: Praktická a seminárna časť (2025, 1. diel); pri každom je strana knihy. Rozpory medzi zdrojmi a kľúčmi sú v rámčekoch „Pozor“.</p>
+
+<p><b>Ciele programu (týždeň 2):</b> opísať štruktúru a funkciu biologických membrán; rozdeliť transport podľa energetiky (pasívny, aktívny) a podľa počtu a smeru prenášaných molekúl (uniport, symport, antiport); typy transportných bielkovín pri pasívnom transporte (póry, kanály, prenášače) a príklady – akvaporíny, iónové kanály, GLUT; primárny aktívny transport, význam Na⁺/K⁺- a Ca²⁺-ATPázy, mechanizmus Ca²⁺-ATPázy, úloha Mg²⁺ a reakcia ATPázy; sekundárny aktívny transport na príklade vstrebávania glukózy do enterocytov; transport makromolekúl (endo- a exocytóza); reakcie glycerolfosfátového a malát-aspartátového člnku. Praktická časť: stanovenie aktivity Ca²⁺-závislej ATPázy v membráne erytrocytov. Literatúra: Turecký I, kap. 2; Ďurfinová I, kap. 4. <span class="src">Týždenné programy ZS 2026/27, 2. týždeň</span></p>
+
+<nav><ol>
+  <li><a href="#membrany">Biologické membrány</a></li>
+  <li><a href="#rozdelenie">Rozdelenie transportu</a></li>
+  <li><a href="#pasivny">Pasívny transport: difúzia, kanály, GLUT</a></li>
+  <li><a href="#primarny">Primárny aktívny transport a ATPázy</a></li>
+  <li><a href="#vapnik">Ca²⁺-ATPáza a homeostáza vápnika</a></li>
+  <li><a href="#sekundarny">Sekundárny aktívny transport</a></li>
+  <li><a href="#translokacia">Skupinová translokácia (γ-GT, glutatión)</a></li>
+  <li><a href="#makromolekuly">Transport makromolekúl</a></li>
+  <li><a href="#clnky">Člnky redukovaných ekvivalentov</a></li>
+  <li><a href="#prakticka">Praktická časť: Ca²⁺-ATPáza erytrocytov</a></li>
+</ol></nav>
+
+<!-- ============================================================ -->
+<h2 id="membrany">1. Biologické membrány</h2>
+<ul>
+  <li>Membrána oddeľuje bunku od extracelulárneho prostredia; výmena látok prebieha aj na membránach kompartmentov (mitochondrie, ER, jadro). <span class="src">Turecký I, s. 26</span></li>
+  <li>Tvorí ju <b>fosfolipidová dvojvrstva</b> s bielkovinami: <b>periférne</b> (na povrchu, elektrostatické sily, vodíkové mostíky) a <b>integrálne</b> (hydrofóbne interakcie; ak prechádzajú celou membránou, sú <b>transmembránové</b>). <span class="src">Turecký I, s. 26</span></li>
+  <li><b>Fluidita</b> (ako ľahko sa lipidy pohybujú v rovine dvojvrstvy): zvyšujú ju kratšie uhľovodíkové reťazce a dvojité väzby; <b>cholesterol</b> ju v živočíšnych bunkách <b>znižuje</b> (vypĺňa medzery medzi fosfolipidmi). <span class="src">Turecký I, s. 26</span></li>
+  <li>Nepolárne zlúčeniny prechádzajú dvojvrstvou voľne; každá polárna zlúčenina alebo ión potrebuje špecifický membránový proteínový prenášač – ľudský genóm ich kóduje asi 2 000. <span class="src">Ďurfinová I, s. 30</span></li>
+</ul>
+
+<!-- ============================================================ -->
+<h2 id="rozdelenie">2. Rozdelenie transportu</h2>
+<h3>Podľa energetiky</h3>
+<div class="scroll"><table>
+<tr><th></th><th>Pasívny</th><th>Aktívny</th></tr>
+<tr><td>smer</td><td>po koncentračnom gradiente (spáde)</td><td>proti koncentračnému gradientu (do prostredia s vyššou koncentráciou)</td></tr>
+<tr><td>energia</td><td>netreba; voľná energia systému klesá</td><td>treba; voľná energia systému stúpa</td></tr>
+<tr><td>formy</td><td>difúzia, sprostredkovaná (uľahčená) difúzia</td><td>primárny (hydrolýza ATP), sekundárny (gradient iónov), skupinová translokácia</td></tr>
+</table></div>
+<p><span class="src">Turecký I, s. 26, 28, 31, 35</span> Ďurfinová pridáva aj transport proti elektrickému potenciálu ako aktívny. <span class="src">Ďurfinová I, s. 30</span></p>
+<ul>
+  <li>Bez transportnej bielkoviny prechádzajú iba <b>nepolárne</b> molekuly (O₂, N₂) a <b>malé polárne</b> (etanol, močovina) – cez mikropóry membrány. <span class="src">Turecký I, s. 26, 28</span></li>
+</ul>
+<h3>Podľa počtu a smeru prenášaných látok</h3>
+<ul>
+  <li><b>Uniport</b> – jedna látka; napr. <b>GLUT</b> (glukóza z krvi do bunky). <span class="src">Turecký I, s. 26–27</span></li>
+  <li><b>Kotransport</b> – dve látky súčasne:
+    <ul>
+      <li><b>symport</b> (rovnakým smerom): H₂PO₄⁻ + H⁺ do matrix mitochondrie; SGLT1 (2 Na⁺ + glukóza do enterocytu); <span class="src">Turecký I, s. 27, 34</span></li>
+      <li><b>antiport</b> (opačnými smermi): Cl⁻/HCO₃⁻ v membráne erytrocytov; v tkanive vychytá erytrocyt CO₂, karboanhydráza ho mení na H₂CO₃ a HCO₃⁻ ide do plazmy výmenou za Cl⁻, v pľúcach naopak. <span class="src">Turecký I, s. 27</span></li>
+    </ul></li>
+  <li>Antiporty vnútornej mitochondriovej membrány: <b>ATP/ADP-translokáza</b> (ADP do matrix, ATP do cytosólu), malát/oxalacetát, aspartát/glutamát, HPO₄²⁻/OH⁻. <span class="src">Turecký I, s. 28</span></li>
+</ul>
+<div class="traps"><h3>Typické chyby v testoch</h3><ul>
+  <li>Plyny a malé nepolárne molekuly idú <b>jednoduchou difúziou</b> – nie uľahčenou difúziou, kanálmi ani aktívne.</li>
+  <li>Na⁺/K⁺-ATPáza je antiport (opačné smery), nie „obidva ióny do bunky“.</li>
+</ul></div>
+
+<!-- ============================================================ -->
+<h2 id="pasivny">3. Pasívny transport: difúzia, kanály, prenášače</h2>
+<h3>Difúzia a osmóza</h3>
+<ul>
+  <li><b>Difúzia</b>: látka prechádza z miesta s vyššou koncentráciou na miesto s nižšou; bielkoviny membrány sa na nej nezúčastňujú, energia netreba. Podmienkou je priepustnosť membrány pre danú látku a koncentračný gradient. <span class="src">Turecký I, s. 26, 28</span></li>
+  <li><b>Osmóza</b>: cez semipermeabilnú membránu prechádza <b>rozpúšťadlo (voda)</b> z prostredia s nižším do prostredia s vyšším osmotickým tlakom, t. j. na miesto s <b>vyššou koncentráciou rozpustenej látky</b>. Rozpustená látka cez polopriepustnú membránu neprechádza. <span class="src">Turecký I, s. 28</span></li>
+  <li>Voda difunduje pomaly (je polárna), väčšina prechádza <b>akvaporínmi</b> – integrálnymi proteínmi tvoriacimi póry; to je už sprostredkovaná difúzia. Veľa ich je v proximálnych tubuloch obličky a v erytrocytoch. <span class="src">Turecký I, s. 28</span></li>
+</ul>
+<h3>Sprostredkovaná (uľahčená) difúzia</h3>
+<p>Pasívny transport po gradiente bez energie, ale s <b>transportným proteínom</b>. Typy proteínov: <span class="src">Turecký I, s. 28</span></p>
+<div class="scroll"><table>
+<tr><th>Typ</th><th>Vlastnosti</th><th>Príklady</th></tr>
+<tr><td>póry</td><td>neustále otvorené a priepustné</td><td>akvaporíny (voda), póry pre ióny <span class="src">Turecký I, s. 28</span></td></tr>
+<tr><td>iónové kanály</td><td>iónovo selektívne (šírka kanála, náboj aminokyselinových zvyškov); v pokoji zatvorené, otvárajú sa po stimule; ióny idú po gradiente</td><td>napäťovo závislé (VGC – depolarizácia: Na⁺-kanály neurónov, Ca²⁺ zo SR kostrového svalu); ligandom riadené (nikotínový receptor – Na⁺ kanál na nervovo-svalovej platničke; Ca²⁺ kanály ER hladkého svalu otvárané IP₃); kovalentnou modifikáciou (Ca²⁺ kanál kardiomyocytov fosforylovaný PKA po vzostupe cAMP) <span class="src">Turecký I, s. 28–29</span></td></tr>
+<tr><td>prenášačové proteíny (transportéry, translokátory)</td><td>vlastnosti ako enzýmy: saturovateľné, špecifické, inhibovateľné analógmi či farmakologicky; prenos konformačnou zmenou</td><td>GLUT <span class="src">Turecký I, s. 30</span></td></tr>
+</table></div>
+<ul>
+  <li><b>Ionofóry</b> tvoria s katiónmi v lipidoch rozpustné komplexy a uľahčujú ich transport; môžu narušiť iónové gradienty (preťaženie bunky vápnikom, peroxidácia lipidov). Valinomycín (K⁺), gramicidín (K⁺, Na⁺). <span class="src">Turecký I, s. 29–30</span></li>
+</ul>
+<h3>Glukózové transportéry GLUT</h3>
+<p>Glukóza vstupuje z krvi do buniek sprostredkovanou difúziou cez GLUT (koncentrácia v krvi je vyššia ako v bunke). GLUT 2 v pečeni je <b>obojsmerný</b> – pri hypoglykémii vychádza glukóza z hepatocytu do krvi. Do tkanív s <b>GLUT 4</b> (tukové tkanivo, kostrový sval, myokard) vstupuje glukóza až po inzulínom vyvolanej redistribúcii GLUT 4 do plazmatickej membrány („inzulín-závislé“). <span class="src">Turecký I, s. 30</span></p>
+<div class="scroll"><table>
+<tr><th>Izoforma</th><th>Lokalizácia</th><th>Komentár</th></tr>
+<tr><td>GLUT 1</td><td>väčšina buniek: bariéra krv–tkanivo, mozog, endotelové bunky</td><td>K<sub>m</sub> = 5–10 mmol/l</td></tr>
+<tr><td>GLUT 2</td><td>pečeň, pankreas (β-bunky), tubulárne bunky obličky, enterocyty (bazolaterálna membrána)</td><td>K<sub>m</sub> = 20–40 mmol/l</td></tr>
+<tr><td>GLUT 3</td><td>neuróny</td><td>K<sub>m</sub> = 1–5 mmol/l</td></tr>
+<tr><td>GLUT 4</td><td>tukové tkanivo, myokard, kostrový sval</td><td>inzulín-závislé, induktívne</td></tr>
+<tr><td>GLUT 5</td><td>tenké črevo, bunky glie</td><td>transport fruktózy</td></tr>
+<tr><td>GLUT 7</td><td>pečeň</td><td>transport glukózy z ER po defosforylácii glukóza-6-fosfátu</td></tr>
+</table></div>
+<p><span class="src">Turecký I, s. 31 (tab. 2.1)</span></p>
+<div class="traps"><h3>Typické chyby v testoch</h3><ul>
+  <li>Rozdiel jednoduchej a sprostredkovanej difúzie je iba v <b>transportnom proteíne</b>; obe idú po gradiente a ani jedna nespotrebúva ATP.</li>
+  <li>Pri osmóze sa presúva <b>rozpúšťadlo</b> k vyššej koncentrácii rozpustenej látky, nie rozpustená látka.</li>
+  <li>Glukóza z krvi do buniek (GLUT) = sprostredkovaná difúzia; glukóza z lúmenu do <b>enterocytu</b> (SGLT1) = sekundárny aktívny transport.</li>
+  <li>Na⁺ vstupuje do bunky cez sodíkový kanál po gradiente – pasívne.</li>
+</ul></div>
+
+<!-- ============================================================ -->
+<h2 id="primarny">4. Primárny aktívny transport a ATPázy</h2>
+<p>Prenášač s ATPázovou aktivitou (<b>pumpa</b>) viaže prenášanú látku → hydrolýza ATP a <b>fosforylácia prenášača</b> → konformačná zmena → látka prejde proti gradientu; jej uvoľnenie vyvolá defosforyláciu a návrat do pôvodnej konformácie. Pumpa môže byť jednocestná alebo výmenná (dva ióny proti sebe, oba proti gradientu). <span class="src">Turecký I, s. 31</span></p>
+<ul>
+  <li><b>Mg²⁺</b> sú potrebné pre väzbu ATP ako substrátu do aktívneho centra ATPázy. <span class="src">Turecký I, s. 31; Ďurfinová I, s. 31</span></li>
+  <li><b>P-typ ATPáz</b> (Na⁺/K⁺-, H⁺/K⁺-, Ca²⁺-ATPáza): fosforylujú sa reverzibilne na zvyšku <b>kyseliny asparágovej</b>, sú integrálne proteíny a sú <b>inhibované vanadátom (vanadičnanom)</b>. <span class="src">Turecký I, s. 31; Ďurfinová I, s. 30</span></li>
+  <li><b>V-typ</b> (H⁺-ATPáza): lyzozómy (kyslé pH), osteoklasty, tubulárne bunky obličky (vylučovanie H⁺ do moču), synaptické vezikuly. <span class="src">Turecký I, s. 31, 34–35</span></li>
+  <li><b>ABC transportéry</b> (ATP binding cassette) prenášajú za spotreby ATP sacharidy, aminokyseliny, peptidy, toxíny, ióny; porucha génu CFTR (chloridový ABC transportér) → cystická fibróza. <span class="src">Turecký I, s. 32</span></li>
+  <li><b>F₀F₁-ATPáza</b> vnútornej mitochondriovej membrány pracuje opačne – <b>tvorí</b> ATP z ADP a Pᵢ z energie gradientu H⁺ (oxidačná fosforylácia). <span class="src">Turecký I, s. 32</span></li>
+</ul>
+
+<h3>Reakcia ATPázy (úloha na písanie)</h3>
+<figure><img src="bio-w02-atpaza-1.svg" alt="Substráty ATP-ázy: ATP a H₂O"><img src="bio-w02-atpaza-2.svg" alt="ATP-áza (Mg²⁺): ATP + H₂O → ADP + H₃PO₄, štiepi sa koncová väzba medzi Pβ a Pγ"><figcaption>ATP + H₂O → ADP + H₃PO₄ (Pᵢ), za prítomnosti Mg²⁺; štiepi sa koncová (γ) fosfoanhydridová väzba, AMP ani PPᵢ nevzniká. <span class="src">Ďurfinová I, s. 31; Turecký I, s. 33</span></figcaption></figure>
+
+<h3>Na⁺/K⁺-ATPáza</h3>
+<ul>
+  <li>Integrálny proteín všetkých živočíšnych buniek (veľa v tubuloch obličky, neurónoch, erytrocytoch). Udržiava Na⁺ ≈ 145 mmol/l mimo bunky a 5–10 mmol/l v bunke; K⁺ ≈ 140 mmol/l v cytosóle a 5 mmol/l extracelulárne. <span class="src">Turecký I, s. 32</span></li>
+  <li>Štruktúra (α₂β₂): α-podjednotky viažu Na⁺, K⁺, ATP/ADP, translokujú ióny a hydrolyzujú ATP; β-podjednotky nesú sacharidový reťazec na vonkajšej strane. Konformácia E₁ má vysokú afinitu k Na⁺ a ATP, E₂ k K⁺. <span class="src">Turecký I, s. 32</span></li>
+  <li>Cyklus: 3 Na⁺ z cytosólu → fosforylácia Asp (<b>acylfosfátová</b> makroergická väzba) → E₂, 3 Na⁺ von → väzba 2 K⁺ zvonku → defosforylácia → E₁, 2 K⁺ dnu. <span class="src">Turecký I, s. 33</span></li>
+  <li>Reakcia: 3 Na⁺(intra) + 2 K⁺(extra) + ATP + H₂O → 3 Na⁺(extra) + 2 K⁺(intra) + ADP + H₃PO₄ (Mg²⁺). <span class="src">Turecký I, s. 33</span></li>
+  <li>Udržiava záporný pokojový potenciál vnútra bunky (−50 až −90 mV; neurón −70 mV, myokard −80 mV); s 3 Na⁺ odchádza aj 1 Cl⁻ kvôli elektroneutralite. <span class="src">Turecký I, s. 33</span></li>
+</ul>
+<h3>H⁺/K⁺-ATPáza</h3>
+<p>V parietálnych bunkách žalúdka transportuje H⁺ do lúmenu (gradient až 1 : 10⁶) výmenou za K⁺ do bunky: H⁺(intra) + K⁺(extra) + ATP + H₂O → H⁺(extra) + K⁺(intra) + ADP + H₃PO₄ (Mg²⁺). <span class="src">Turecký I, s. 31, 33</span></p>
+<div class="traps"><h3>Typické chyby v testoch</h3><ul>
+  <li>Na⁺/K⁺-ATPáza: <b>Na⁺ von, K⁺ dnu</b> (3 : 2) – nie naopak.</li>
+  <li>Produktmi ATPázy sú <b>ADP + Pᵢ</b>, nie AMP; ATP je substrát.</li>
+  <li>Mg²⁺ nie je substrát ani alosterický aktivátor – umožňuje väzbu ATP (komplex Mg-ATP) do aktívneho centra; aktivátorom Ca²⁺-ATPázy je Ca²⁺.</li>
+  <li>Primárnym aktívnym transportom ide Na⁺ von a K⁺ dnu; Ca²⁺ z ER do cytosólu ide kanálmi, glukóza do enterocytu sekundárne aktívne.</li>
+</ul></div>
+
+<!-- ============================================================ -->
+<h2 id="vapnik">5. Ca²⁺-ATPáza a homeostáza vápnika</h2>
+<ul>
+  <li>Cytosolová koncentrácia Ca²⁺ v pokoji je veľmi nízka – okolo <b>100 nmol/l (10⁻⁷ mol/l)</b>, v krvi rádovo <b>10⁻³ mol/l</b>. <span class="src">Turecký I, s. 33</span> Ďurfinová uvádza 10⁻⁷–10⁻⁸ mol/l v cytoplazme a 10⁻³ mol/l extracelulárne. <span class="src">Ďurfinová I, s. 22–23</span></li>
+  <li>Intracelulárnou zásobou Ca²⁺ je <b>ER/SR</b> (a mitochondrie); po otvorení kanálov (napr. IP₃ v ER hladkého svalu) prúdi Ca²⁺ po koncentračnom spáde z ER do cytoplazmy. <span class="src">Turecký I, s. 33; Ďurfinová I, s. 22</span></li>
+  <li>Ca²⁺-ATPáza sa aktivuje vzostupom Ca²⁺ v cytosóle; nachádza sa v plazmatickej membráne aj v membráne mitochondrií a ER/SR. Je to <b>jednosmerný</b> systém, jeden polypeptidový reťazec. V membráne SR kostrového svalu tvorí až 90 % proteínov. Forma v ER/SR = <b>SERCA</b>. <span class="src">Turecký I, s. 33</span></li>
+  <li>Mechanizmus: väzba 2 Ca²⁺ → fosforylácia enzýmu → konformačná zmena → Ca²⁺ von z bunky alebo do ER/SR, príp. mitochondrií → hydrolytické uvoľnenie fosfátu, návrat konformácie. <span class="src">Turecký I, s. 33</span></li>
+  <li>Reakcia: 2 Ca²⁺(intra) + ATP + H₂O → 2 Ca²⁺(extra) + ADP + H₃PO₄ (Mg²⁺). <span class="src">Turecký I, s. 33; Ďurfinová I, s. 31</span></li>
+  <li><b>Svalová kontrakcia:</b> acetylcholín na nikotínovom receptore → vstup Na⁺, depolarizácia → napäťovo závislé Ca²⁺ kanály v T-tubuloch → vyplavenie Ca²⁺ zo SR do sarkoplazmy → troponín C. Rýchly návrat Ca²⁺ do lúmenu ER/SR zabezpečuje Ca²⁺-ATPáza. <span class="src">Turecký I, s. 18–19, 28</span></li>
+  <li>Erytrocyty: membránová Ca²⁺-ATPáza a nízka bazálna permeabilita držia voľný Ca²⁺ na 30–60 nmol/l, v plazme je 2,2–2,7 mmol/l; nadmerná akumulácia Ca²⁺ vedie k proteolýze, zmršťovaniu buniek, poklesu afinity hemoglobínu ku kyslíku a zmenám glykolytických enzýmov. <span class="src">Ďurfinová I, s. 30–31</span></li>
+  <li>Ca²⁺ sa z buniek (napr. kardiomyocytov) dostáva von aj <b>sekundárne aktívne</b> výmenníkom Na⁺/Ca²⁺ (NCX) – pozri ďalšiu kapitolu. <span class="src">Turecký I, s. 35</span></li>
+</ul>
+<div class="note"><b>Pozor – najvyššia koncentrácia Ca²⁺ v bunke.</b> Moodle otázka má správnu odpoveď „endoplazmatické retikulum“; mitochondrie sú tiež zásobou Ca²⁺ <span class="src">Turecký I, s. 33</span>, ale medzi možnosťami nie sú. Jadro, peroxizómy ani cytoplazma zásobou nie sú.</div>
+<div class="traps"><h3>Typické chyby v testoch</h3><ul>
+  <li>Ca²⁺-ATPáza prenáša Ca²⁺ <b>z cytosólu</b> (von z bunky, do ER/SR, do mitochondrií) – nikdy do cytosólu. Do cytosólu ide Ca²⁺ <b>kanálmi</b>.</li>
+  <li>Koncentrácia Ca²⁺ v cytosóle je <b>nižšia</b> ako mimo bunky aj ako v ER.</li>
+  <li>Pri kontrakcii svalu Ca²⁺-ATPáza vracia Ca²⁺ do SR (ukončenie kontrakcie); uvoľnenie zo SR zabezpečujú kanály.</li>
+  <li>Ca²⁺-ATPáza je hydroláza a je prítomná aj v erytrocytoch.</li>
+</ul></div>
+
+<!-- ============================================================ -->
+<h2 id="sekundarny">6. Sekundárny aktívny transport</h2>
+<ul>
+  <li>Najprv sa vytvorí gradient iónov (najčastejšie <b>Na⁺</b> alebo <b>H⁺</b>), ktorého energia poháňa transport látky proti jej gradientu. Gradient udržiava príslušná ATPáza za spotreby ATP – ATP sa teda nevyužíva priamo na prenos látky, ale na udržanie podmienok. <span class="src">Turecký I, s. 34</span></li>
+  <li><b>Glukóza do enterocytu:</b> SGLT1 (sodium-dependent glucose cotransporter) v luminálnej membráne naviaže 2 Na⁺, potom glukózu a prenesie obe do cytosólu – <b>symport</b>. Na⁺/K⁺-ATPáza (bazolaterálne) potom vyčerpáva 3 Na⁺ za 2 K⁺ a udržiava nízky Na⁺ v bunke. Z enterocytu do krvi ide glukóza <b>uľahčenou difúziou cez GLUT 2</b>. <span class="src">Turecký I, s. 34–35 (obr. 2.7)</span></li>
+  <li>Rovnako (gradient Na⁺) vstupujú do enterocytu <b>galaktóza a aminokyseliny</b>; v obličke sa glukóza z primárneho filtrátu resorbuje cez SGLT1 a SGLT2 a do krvi ide cez GLUT. <span class="src">Turecký I, s. 35</span></li>
+  <li><b>Na⁺/Ca²⁺ výmenník (NCX)</b>: 2 Na⁺ vstupujú po gradiente, 1 Ca²⁺ ide von proti gradientu (výmenný transport, napr. kardiomyocyty). <span class="src">Turecký I, s. 35</span></li>
+  <li>Gradient H⁺ (udržiavaný V-typom H⁺-ATPázy) poháňa transport neurotransmiterov do synaptických vezikúl. <span class="src">Turecký I, s. 35</span></li>
+</ul>
+<div class="note"><b>Pozor – „vyžaduje/nevyžaduje ATP“.</b> Pri sekundárnom aktívnom transporte sa ATP nespotrebúva priamo, ale je nevyhnutné na udržanie gradientu <span class="src">Turecký I, s. 34</span>. Kľúče testu sú preto: „nevyžaduje ATP pre svoj priebeh“ = <b>nesprávne</b>, „vyžaduje energiu z ATP“ = <b>správne</b> (nepriamo) a „transportný systém, ktorý regeneruje gradient iónov“ = správne. Kľúč zo zozbieraných Moodle testov sa pri možnosti „príkladom je transport glukózy do enterocytov“ líši – podľa skrípt je správna.</div>
+<div class="traps"><h3>Typické chyby v testoch</h3><ul>
+  <li>Sekundárne aktívne idú do enterocytov <b>glukóza a aminokyseliny</b>; Ca²⁺ do ER ide primárne aktívne (SERCA), glukóza do svalu uľahčenou difúziou (GLUT 4).</li>
+  <li>Sekundárny aktívny transport prenáša látku <b>proti</b> jej gradientu – nepatrí medzi transporty „z vyššej na nižšiu koncentráciu“.</li>
+  <li>Vstup Na⁺ do bunky nie je aktívny transport (Na⁺ ide po gradiente); aktívne sa Na⁺ prenáša von. Kľúč zozbieraných Moodle testov sa tu líši, skriptá sú jednoznačné. <span class="src">Turecký I, s. 28, 32, 34</span></li>
+</ul></div>
+
+<!-- ============================================================ -->
+<h2 id="translokacia">7. Skupinová translokácia (γ-glutamyltransferáza, glutatión)</h2>
+<ul>
+  <li>Aktívny transport, pri ktorom sa prenášaná látka v membráne enzýmovo <b>modifikuje</b> a v tejto forme vstupuje do bunky; v cytosóle sa regeneruje pôvodná podoba. Príklad: transport aminokyselín z krvi do hepatocytov a spätná resorpcia aminokyselín v tubuloch obličky. <span class="src">Turecký I, s. 35</span></li>
+  <li>Enzým: <b>γ-glutamyltransferáza (γ-GT)</b>, tiež γ-glutamyltranspeptidáza. Aminokyselina reaguje s <b>glutatiónom</b> – tripeptidom <b>γ-glutamyl-cysteinyl-glycín</b> (glutamát, cysteín, glycín) – za vzniku γ-glutamyl-AK a cysteinyl-glycínu. <span class="src">Turecký I, s. 36</span></li>
+  <li>V cytosóle sa AK uvoľní a odštiepi sa 5-oxoprolín, ktorý sa za spotreby ATP mení na glutamát; regenerácia glutatiónu spotrebuje spolu <b>3 ATP</b> – preto ide o aktívny transport. Využíva sa aj na prenos peptidov. <span class="src">Turecký I, s. 36</span></li>
+  <li>γ-GT je induktívny enzým (indukujú ho barbituráty, alkohol); v sére stúpa pri cholestáze a alkoholovom poškodení pečene. <span class="src">Turecký I, s. 36</span></li>
+</ul>
+<div class="traps"><h3>Typické chyby v testoch</h3><ul>
+  <li>Glutatión je <b>tripeptid</b>, nie dipeptid; obsahuje <b>glutamát</b> (γ-glutamyl), nie glutamín.</li>
+  <li>γ-GT katalyzuje <b>skupinovú translokáciu</b> – nie primárny, sekundárny transport ani sprostredkovanú difúziu.</li>
+</ul></div>
+
+<!-- ============================================================ -->
+<h2 id="makromolekuly">8. Transport makromolekúl</h2>
+<ul>
+  <li>Prenos makromolekúl (bielkoviny, lipoproteíny) je spojený s lokálnou prestavbou membrány: do bunky <b>endocytóza</b>, von z bunky <b>exocytóza</b>. <span class="src">Turecký I, s. 36</span></li>
+  <li>Endozómy: pinozómy (pinocytóza), fagozómy (fagocytóza), endozómy s receptormi. Hlavný typ v živočíšnych bunkách je <b>klatrín-závislá</b> endocytóza; klatrín-nezávislá prebieha cez kaveoly (lipidové rafty bohaté na cholesterol; kaveolíny, kavíny) – napr. niektoré vírusy, albumín, kyselina listová. <span class="src">Turecký I, s. 36–37</span></li>
+  <li><b>Receptorom sprostredkovaná</b> klatrín-závislá endocytóza: železo viazané na transferín (2 Fe³⁺), cholesterol v LDL. Endozómy majú protónové pumpy (pH 5–6), v kyslom prostredí sa ligand uvoľní a receptor sa vracia do membrány. <span class="src">Turecký I, s. 37</span></li>
+  <li><b>Exocytóza</b>: sekrečná bielkovina sa v Golgiho aparáte obalí membránou, vezikula splynie s plazmatickou membránou a bielkovina sa uvoľní do extracelulárneho priestoru. <span class="src">Turecký I, s. 37</span></li>
+</ul>
+<div class="traps"><h3>Typické chyby v testoch</h3><ul>
+  <li>Exocytózou idú <b>proteíny von z bunky</b>; do bunky je to endocytóza; ióny exocytózou neodchádzajú. Exocytóza je transport (makromolekúl).</li>
+</ul></div>
+
+<!-- ============================================================ -->
+<h2 id="clnky">9. Člnky redukovaných ekvivalentov do mitochondrie</h2>
+<p>NADH sa energeticky využije len v mitochondrii (terminálna oxidácia). Cytosolový NADH vzniká hlavne pri dehydrogenácii 3-fosfoglyceraldehydu v glykolýze; vnútorná mitochondriová membrána je pre NADH <b>nepriepustná</b>. Elektróny s protónmi sa preto prenesú na substrát (dihydroxyacetónfosfát alebo oxalacetát) a ten (ako glycerol-3-fosfát alebo malát) odovzdá ekvivalenty mitochondriovým dehydrogenázam na FAD alebo NAD⁺. <span class="src">Turecký I, s. 37</span></p>
+<h3>Glycerolfosfátový (glycerolfosfát-dihydroxyacetónfosfátový) člnok</h3>
+<ul>
+  <li>Cytosol: DHAP + NADH + H⁺ → glycerol-3-fosfát + NAD⁺ (cytosolová glycerol-3-fosfátdehydrogenáza). <span class="src">Turecký I, s. 38</span></li>
+  <li>Mitochondria: ekvivalenty prejdú na <b>FAD</b> mitochondriovej glycerol-3-fosfátdehydrogenázy na <b>vonkajšej strane vnútornej membrány</b>, odtiaľ cez ubichinón na komplex III; DHAP sa vracia do cytosólu. <span class="src">Turecký I, s. 38</span></li>
+  <li>Menej výhodný: z FADH₂ iba <b>1,5 ATP</b>. <span class="src">Turecký I, s. 38</span></li>
+</ul>
+<figure><img src="bio-w01-glycerolfosfatovy-clnok-1.svg" alt="Cytosól: dihydroxyacetónfosfát + NADH + H⁺ → glycerol-3-fosfát + NAD⁺ (glycerol-3-fosfátdehydrogenáza)"><img src="bio-w01-glycerolfosfatovy-clnok-2.svg" alt="Vnútorná mitochondriová membrána: glycerol-3-fosfát + FAD → dihydroxyacetónfosfát + FADH₂; FADH₂ → ubichinón → komplex III, 1,5 ATP"><figcaption>Glycerolfosfátový člnok (úloha na písanie zo sady 1. týždňa). <span class="src">Turecký I, s. 37–38 (obr. 2.10)</span></figcaption></figure>
+<h3>Malát-aspartátový člnok</h3>
+<ul>
+  <li>Enzýmy <b>malátdehydrogenáza</b> a <b>aspartátaminotransferáza (AST)</b>, každý v cytosóle aj v mitochondrii. <span class="src">Turecký I, s. 38</span></li>
+  <li>Cytosol: oxalacetát + NADH + H⁺ → malát + NAD⁺; malát prejde do mitochondrie. Matrix: malát + NAD⁺ → oxalacetát + NADH + H⁺ → dýchací reťazec, <b>2,5 ATP</b>. <span class="src">Turecký I, s. 38</span></li>
+  <li>Oxalacetát membránou neprejde: transaminuje sa s glutamátom (AST) na <b>aspartát</b>, ktorý s 2-oxoglutarátom ide do cytosólu, kde spätná transaminácia regeneruje oxalacetát. <span class="src">Turecký I, s. 38</span></li>
+  <li>Pre živočíšne bunky je významnejší; intenzívne ho využíva <b>srdcový sval a pečeň</b>. <span class="src">Turecký I, s. 39</span></li>
+</ul>
+<figure><img src="bio-w01-malat-aspartatovy-clnok-1.svg" alt="Cytosól: oxalacetát + NADH + H⁺ → malát + NAD⁺ (malátdehydrogenáza)"><img src="bio-w01-malat-aspartatovy-clnok-2.svg" alt="Mitochondria: malát + NAD⁺ → oxalacetát + NADH + H⁺; oxalacetát + glutamát → aspartát + 2-oxoglutarát (AST)"><img src="bio-w01-malat-aspartatovy-clnok-3.svg" alt="Cytosól: aspartát + 2-oxoglutarát → oxalacetát + glutamát (AST); zisk NADH v matrix, 2,5 ATP"><figcaption>Malát-aspartátový člnok (úloha na písanie zo sady 1. týždňa). Konkrétne prenášače (malát/2-oxoglutarát, glutamát/aspartát) Turecký v schéme nemenuje; na s. 28 uvádza antiporty malát/oxalacetát a aspartát/glutamát. <span class="src">Turecký I, s. 28, 38–39 (obr. 2.11)</span></figcaption></figure>
+<p>Glycerol-3-fosfátdehydrogenáza katalyzuje vratnú reakciu DHAP ⇌ glycerol-3-fosfát; v smere k DHAP zapája glycerol do <b>glukoneogenézy</b>. <span class="src">Turecký I, s. 105 (obr. 5.37)</span></p>
+<div class="note"><b>Pozor – otázka „Premena DHAP na glycerolfosfát … nemá význam pre glukoneogenézu“.</b> Kľúč testu označuje túto možnosť za nesprávnu (reakcia je vratná a opačným smerom privádza glycerol do glukoneogenézy, <span class="src">Turecký I, s. 105</span>). Balík kartičiek Anki ju má ako správnu – ak autor myslel výlučne smer DHAP → glycerolfosfát, mohol to tak hodnotiť; overiť u vyučujúceho.</div>
+<div class="note"><b>Pozor – vstup do dýchacieho reťazca.</b> Turecký píše, že ekvivalenty z glycerolfosfátového člnku idú cez ubichinón „na komplex III“ <span class="src">Turecký I, s. 38</span>; obchádzajú teda komplex I, preto 1,5 ATP. Starší prepočet uvádza 2 ATP (FADH₂) a 3 ATP (NADH); skriptá počítajú 1,5 a 2,5 ATP. <span class="src">Turecký I, s. 38, 144</span></div>
+<div class="traps"><h3>Typické chyby v testoch</h3><ul>
+  <li>NADH sám mitochondriovou membránou neprejde; neprejde ani oxalacetát (vracia sa ako aspartát).</li>
+  <li>Glycerolfosfátový člnok → FAD → 1,5 ATP; malát-aspartátový → NAD⁺ v matrix → 2,5 ATP.</li>
+  <li>Mitochondriová glycerol-3-fosfátdehydrogenáza je FAD-dependentná a leží na vonkajšej strane vnútornej membrány, nie v matrix.</li>
+</ul></div>
+
+<!-- ============================================================ -->
+<h2 id="prakticka">10. Praktická časť: stanovenie aktivity Ca²⁺-ATPázy v membránach erytrocytov</h2>
+<ul>
+  <li><b>Cieľ:</b> aktivita Ca²⁺-ATPázy v suspenzii membrán erytrocytov s aktiváciou iónmi Ca²⁺ (celková aktivita, zmes I) a bez Ca²⁺ (bazálna aktivita, zmes II); odčíta sa fosfát uvoľnený spontánne neenzýmovo (zmes III). <span class="src">Ďurfinová I, s. 31</span></li>
+  <li><b>Izolácia membrán:</b> heparinizovaná krv, centrifugácia, plazma sa zleje, erytrocyty sa lyzujú destilovanou vodou, membrány sa premyjú a suspendujú v izotonickom NaCl. Suspenzia membrán je <b>zdroj enzýmu</b>. <span class="src">Ďurfinová I, s. 31</span></li>
+  <li><b>Zložky:</b> Tris-HCl pH 7,4 (tlmivý roztok), EDTA, ATP (<b>substrát</b>), kreatínfosfát + kreatínkináza, MgCl₂, CaCl₂ (Ca²⁺ = <b>aktivátor</b>); zmes II bez CaCl₂, zmes III bez MgCl₂ (bez Mg²⁺ sa ATP nemôže viazať do aktívneho centra, meria sa len neenzýmovo uvoľnený Pᵢ). Reakcia sa zastaví 20 % TCA. <span class="src">Ďurfinová I, s. 31–32</span></li>
+  <li><b>Princíp merania:</b> uvoľnený Pᵢ reaguje s molybdénanom amónnym v kyslom prostredí na kyselinu fosfomolybdénovú, SnCl₂ ju redukuje na modré zlúčeniny Mo⁵⁺; absorbancia pri 720 nm, kalibračná krivka. <span class="src">Ďurfinová I, s. 32</span></li>
+  <li><b>Vyhodnotenie:</b> celková = I − III; bazálna = II − III; Ca²⁺-závislá = I − II. Fyziologická aktivita v membráne erytrocytov ≈ <b>80 nkat/g bielkovín</b>. <span class="src">Ďurfinová I, s. 32</span></li>
+</ul>
+<div class="traps"><h3>Typické chyby v testoch</h3><ul>
+  <li>Membrány erytrocytov sú <b>zdroj enzýmu</b>; substrát = ATP, aktivátor = Ca²⁺, tlmivý roztok = Tris-HCl.</li>
+  <li>Bez Mg²⁺ enzým ATP nenaviaže – zmes III slúži ako kontrola neenzýmovej hydrolýzy, nie ako „aktivita bez aktivátora“ (to je zmes II bez Ca²⁺).</li>
+</ul></div>
+
+</main>
+</body>
+</html>

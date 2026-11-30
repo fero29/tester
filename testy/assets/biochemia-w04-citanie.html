@@ -1,0 +1,381 @@
+<!doctype html>
+<html lang="sk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Biochémia – 04. týždeň – Aeróbna a anaeróbna oxidácia glukózy: na čítanie</title>
+<style>
+  :root { --ink:#1d1d1f; --muted:#666; --ans:#0a58ca; --ansbg:#e7f0ff; --line:#d0d5dd; --warn:#9a5b00; --warnbg:#fff4e0; --bg:#fff; --th:#f2f4f7; }
+  @media (prefers-color-scheme: dark) { :root { --ink:#e6e6ea; --muted:#a0a0a8; --ans:#8fb8ff; --ansbg:#1d2a44; --line:#444; --warn:#f0b35a; --warnbg:#3a2c14; --bg:#16161a; --th:#24242c; } }
+  a { color: var(--ans); }
+  body { font: 16px/1.55 system-ui, -apple-system, "Segoe UI", sans-serif; color:var(--ink); background:var(--bg); margin:0; padding:16px; }
+  main { max-width: 820px; margin: 0 auto; }
+  h1 { font-size: 1.5rem; margin: .2em 0; }
+  h2 { font-size: 1.25rem; margin: 2.2em 0 .3em; padding-top:.6em; border-top: 3px solid var(--ink); }
+  h3 { font-size: 1.05rem; margin: 1.6em 0 .4em; }
+  ol, ul { padding-left: 1.6em; }
+  li { margin: .25em 0; }
+  .intro { color: var(--muted); }
+  .src { font-size:.8rem; color: var(--muted); white-space: nowrap; }
+  .src::before { content: "("; } .src::after { content: ")"; }
+  .note { font-size:.92rem; color:var(--warn); background:var(--warnbg); border-radius:6px; padding:6px 10px; margin:.6em 0; }
+  .note b:first-child { margin-right:.3em; }
+  .traps { border-left: 4px solid var(--ans); background: var(--ansbg); border-radius: 0 6px 6px 0; padding: 4px 12px 4px 8px; margin: 1em 0; }
+  .traps h3 { margin: .5em 0 .2em; }
+  .scroll { overflow-x: auto; margin: .6em 0; }
+  table { border-collapse: collapse; width:100%; font-size: .95rem; }
+  th, td { border:1px solid var(--line); padding:4px 8px; text-align:left; vertical-align: top; }
+  th { background: var(--th); }
+  figure { margin: 1em 0; }
+  img { background:#fff; border-radius:8px; max-width:100%; height:auto; display:block; padding:6px; box-sizing:border-box; }
+  figcaption { font-size:.88rem; color:var(--muted); margin-top:.3em; }
+  nav ol { columns: 2; column-gap: 2em; }
+  @media (max-width: 560px) { nav ol { columns: 1; } }
+  @media print { body { padding:0; font-size: 11pt; } }
+</style>
+</head>
+<body>
+<main>
+<h1>Biochémia – 04. týždeň – Aeróbna a anaeróbna oxidácia glukózy: na čítanie</h1>
+<p class="intro">Podklad pred testami 4. týždňa: „Test – 04. týždeň“ (glykolýza, laktát, Krebsov cyklus), „Biochémia – 04. týždeň – Otázky s 8 možnosťami“ (trávenie, glykolýza a jej regulácia, člnky, PDH, citrátový cyklus), „Biochémia – 04. týždeň – Otázky z Moodle“ a „Biochémia – 04. týždeň – Úlohy na písanie“ (reakcie pyruvátkinázy, LDH, PDH, dehydrogenáz citrátového cyklu). Fakty sú zo skrípt Turecký: Lekárska biochémia I (2023) a Ďurfinová: Praktická a seminárna časť (2025, 1. diel); pri každom je strana knihy. Rozpory medzi zdrojmi a kľúčmi sú v rámčekoch „Pozor“.</p>
+
+<p><b>Ciele programu (týždeň 4):</b> spôsoby transportu glukózy do buniek a rozdielny vplyv inzulínu na izoformy GLUT; hlavné dráhy glukózy v bunke (glykolýza, syntéza glykogénu, pentózový cyklus) a ich význam; reakcie glykolýzy, oxidačnej dekarboxylácie pyruvátu a Krebsovho cyklu a ich regulácia; energetická bilancia aeróbnej (po pyruvát aj úplnej) a anaeróbnej (po laktát) oxidácie glukózy; význam laktátu, miesta jeho tvorby a utilizácie, Coriho cyklus; príčiny akumulácie laktátu a laktátová acidóza. Praktická časť: zostatková glukóza a vytvorená kyselina mliečna po oxidácii glukózy v mozgovom tkanive za aeróbnych a anaeróbnych podmienok, výpočet ATP. Literatúra: Turecký I, kap. 4, podkap. 5.2 a 5.4; Ďurfinová I, kap. 5. <span class="src">Týždenné programy ZS 2026/27, 4. týždeň</span></p>
+
+<div class="note"><b>Pozor – prepočet ATP.</b> Skriptá počítajú NADH + H⁺ = 2,5 ATP a FADH₂ = 1,5 ATP: acetyl-CoA v Krebsovom cykle = 10 ATP, aeróbna glykolýza = 7 ATP (čisto), úplná oxidácia glukózy = 32 ATP <span class="src">Turecký I, s. 71, 83–84</span>. Ďurfinová v obr. 5.1 uvádza pre úplnú oxidáciu 30–32 ATP (podľa člnku 3–5 ATP z glykolytického NADH) <span class="src">Ďurfinová I, s. 34</span>. Staršie zbierky používajú NADH = 3, FADH₂ = 2 ATP (12 ATP na acetyl-CoA, 8 ATP z aeróbnej glykolýzy, 36–38 ATP z glukózy). Kľúče testov sú podľa skrípt: možnosť, ktorá platí len podľa starého prepočtu (3 ATP z NADH, 2 ATP z FADH₂, 12 ATP, 8 ATP…), je nesprávna. <b>Výnimka:</b> 8-možnostná otázka 33 výslovne žiada bilanciu „podľa Mitchellovej teórie“ – tam kľúč berie 3 ATP z NADH (spolu 4 ATP).</div>
+
+<nav><ol>
+  <li><a href="#travenie">Trávenie sacharidov a transport glukózy</a></li>
+  <li><a href="#drahy">Dráhy glukózy v bunke</a></li>
+  <li><a href="#glykolyza">Reakcie glykolýzy</a></li>
+  <li><a href="#regulacia">Regulácia glykolýzy</a></li>
+  <li><a href="#clnky">Člnky pre cytosolový NADH</a></li>
+  <li><a href="#pdh">Pyruvátdehydrogenázový komplex</a></li>
+  <li><a href="#krebs">Citrátový cyklus a jeho regulácia</a></li>
+  <li><a href="#bilancia">Energetická bilancia aeróbne a anaeróbne</a></li>
+  <li><a href="#laktat">Laktát, Coriho cyklus, laktátová acidóza</a></li>
+  <li><a href="#prakticka">Praktická časť: mozog v O₂ a N₂</a></li>
+</ol></nav>
+
+<!-- ============================================================ -->
+<h2 id="travenie">1. Trávenie sacharidov a transport glukózy do buniek</h2>
+<h3>Zdroje glukózy v potrave a trávenie</h3>
+<ul>
+  <li>Prevažná časť sacharidov potravy je <b>škrob</b> (nerozvetvená amylóza a rozvetvený amylopektín; α-1,4 a v miestach vetvenia α-1,6 väzby). Ďalšou dôležitou zložkou je <b>sacharóza</b> (glukóza + fruktóza). Glykogénu, voľnej glukózy a fruktózy je v potrave len málo. V mlieku je <b>laktóza</b> (galaktóza + glukóza) – pre novorodenca hlavný sacharid. <span class="src">Turecký I, s. 74</span></li>
+  <li>Vstrebávať sa môžu <b>len monosacharidy</b>; oligo- a polysacharidy sa musia najprv rozložiť. <span class="src">Turecký I, s. 74</span></li>
+  <li><b>α-amyláza</b> štiepi škrob a glykogén na dextríny (3–10 glukóz) a nakoniec na zmes <b>maltózy</b> (glc-α1,4-glc, hlavný produkt trávenia škrobu aj glykogénu v tenkom čreve), maltotriózy a izomaltózy (α1,6 – z miest vetvenia). <span class="src">Turecký I, s. 75</span></li>
+  <li>Enzýmy <b>kefkového lemu enterocytov</b>: maltáza-glukoamyláza (odštiepuje glukózu z neredukujúceho konca), sacharáza-izomaltáza (asi 80 % maltózy, všetka izomaltóza a sacharóza) – obe štiepia len α-glykozidové väzby; <b>laktáza</b> štiepi β-1,4 väzbu laktózy. Laktáza je u väčšiny ľudí výrazne exprimovaná len v detstve, u Európanov a časti Afričanov aj v dospelosti. <span class="src">Turecký I, s. 75</span></li>
+  <li>Celulóza (β-1,4) je pre človeka nestráviteľná; glykogénfosforyláza je vnútrobunkový enzým, nie tráviaci. <span class="src">všeobecná znalosť</span></li>
+</ul>
+<div class="note"><b>Pozor:</b> 1,2-väzbu sacharózy (α1→β2) ani pôsobenie slinnej amylázy v žalúdku skriptá výslovne neuvádzajú; kľúč berie „disacharid s 1,2-glykozidovou väzbou“ ako správny zdroj glukózy a „trávenie v žalúdku“ ako nesprávne. Amyláza vzniká v pankrease aj slinných žľazách; „tvorí sa v pankrease“ je v kľúči správne.</div>
+
+<h3>Transport glukózy cez membrány</h3>
+<ul>
+  <li><b>Sekundárny aktívny transport</b> (SGLT, poháňaný gradientom Na⁺, ktorý udržiava Na⁺/K⁺-ATPáza): <b>SGLT1</b> na luminálnej strane enterocytov – symport glukózy alebo galaktózy s 2 Na⁺; <b>SGLT2</b> v proximálnom tubule obličky (S1 segment, asi 95 % glukózy) – 1 Na⁺ na 1 glukózu; zvyšok v S3 segmente cez SGLT1. <span class="src">Turecký I, s. 75–76</span></li>
+  <li><b>Uľahčená difúzia</b> (GLUT) vo všetkých bunkách; opísaných 14 transportérov. <span class="src">Turecký I, s. 76</span></li>
+</ul>
+<div class="scroll"><table>
+  <tr><th>Transportér</th><th>Kde</th><th>Vlastnosti</th></tr>
+  <tr><td>GLUT 1</td><td>kapiláry CNS a astrocyty (hematoencefalická bariéra), erytrocyty</td><td>Km 6,9 mM; <b>nezávislý od inzulínu</b></td></tr>
+  <tr><td>GLUT 2</td><td>hepatocyty, bazolaterálna strana enterocytov a tubulárnych buniek, β-bunky pankreasu</td><td>Km 17,1 mM (asi 2× vyššia ako GLUT 1) – zvládne veľký tok glukózy po najedení</td></tr>
+  <tr><td>GLUT 3</td><td>neuróny</td><td>veľmi nízka Km – vstup glukózy aj pri nízkej koncentrácii v intersticiu mozgu</td></tr>
+  <tr><td>GLUT 4</td><td>adipocyty, sval, spojivo</td><td><b>regulovaný inzulínom</b>: inzulín posúva fúziu vezikúl s membránou, počet GLUT 4 v membráne stúpne 10–20×</td></tr>
+  <tr><td>GLUT 5</td><td>luminálna membrána enterocytov, spermie</td><td>transportér <b>fruktózy</b></td></tr>
+</table></div>
+<p><span class="src">Turecký I, s. 76–77, obr. 5.1, 5.2</span></p>
+
+<div class="traps"><h3>Typické chyby v testoch</h3><ul>
+  <li>Disacharidy sa <i>nevstrebávajú</i> v nezmenenej forme; sacharóza sa neštiepi v žalúdku, ale sacharázou-izomaltázou kefkového lemu.</li>
+  <li>Koncový produkt amylázy je <b>maltóza</b> (disacharid α-1,4), nie glukóza ani glukóza-1-fosfát; na úplné trávenie škrobu amyláza nestačí.</li>
+  <li>Laktóza: disacharid <i>živočíšneho</i> pôvodu s β-1,4 väzbou, štiepi ju laktáza kefkového lemu; galaktóza sa v krvi priamo do glykolýzy nezapája (metabolizuje ju pečeň).</li>
+  <li>Inzulín zvyšuje vstup glukózy len cez <b>GLUT 4</b> (sval, tuk), nie cez GLUT 1, 2, 3 (mozog, pečeň, erytrocyty).</li>
+</ul></div>
+
+<!-- ============================================================ -->
+<h2 id="drahy">2. Hlavné dráhy glukózy v bunke</h2>
+<p>Glukóza sa v bunke najprv <b>aktivuje fosforyláciou na glukóza-6-fosfát</b> (ATP; hexokináza, v pečeni glukokináza) – ten je spoločným východiskom troch dráh, ktoré všetky prebiehajú v <b>cytosole</b>: <span class="src">Turecký I, s. 78, 95, 110</span></p>
+<ul>
+  <li><b>Glykolýza</b> – zisk energie (aj bez kyslíka) a medziproduktov; koniec pyruvát (aeróbne) alebo laktát (anaeróbne). <span class="src">Turecký I, s. 77–78</span></li>
+  <li><b>Syntéza glykogénu</b> – glukóza-6-fosfát sa fosfoglukomutázou mení na glukóza-1-fosfát (→ UDP-glukóza); zásoba hlavne v pečeni a svale. <span class="src">Turecký I, s. 110</span></li>
+  <li><b>Pentózový cyklus</b> (hexózomonofosfátový skrat, priama oxidácia glukózy) – nie zisk energie, ale <b>NADPH</b> (redukčné syntézy VKK a cholesterolu, cytochróm P-450, regenerácia glutatiónu v erytrocytoch) a <b>ribóza-5-fosfát</b> pre nukleotidy; prebieha celý v cytosole, metabolizuje sa ním asi 10 % glukózy. Prvá reakcia: glukóza-6-fosfátdehydrogenáza → 6-fosfoglukono-δ-laktón. <span class="src">Turecký I, s. 94–95, 99; Ďurfinová I, s. 33</span></li>
+</ul>
+<p>Ďalšie dráhy glukózy: glukoneogenéza (syntéza glukózy z nesacharidových látok, hlavne aminokyselín a laktátu) a premeny na iné monosacharidy. Krebsov cyklus je konečná spoločná dráha oxidácie sacharidov, tukov aj bielkovín. <span class="src">Turecký I, s. 66, 74; Ďurfinová I, s. 33</span></p>
+<p><b>Závislosť tkanív na glukóze:</b> erytrocyty nemajú mitochondrie – glukóza (anaeróbna glykolýza na laktát) je ich jediný zdroj energie; nemôžu oxidovať VKK ani ketolátky. CNS využíva takmer výlučne glukózu (mozog spotrebuje asi 6 g/h), pri dlhšom hladovaní aj ketolátky; VKK mozog nevyužíva. <span class="src">Turecký I, s. 78, 92, 213; Ďurfinová I, s. 35</span></p>
+
+<div class="traps"><h3>Typické chyby v testoch</h3><ul>
+  <li>Pentózový cyklus prebieha v <i>cytosole</i> (nie v mitochondriách) a NADPH z neho <i>nejde</i> do terminálnej oxidácie; erytrocytom dáva NADPH, nie energiu.</li>
+  <li>Syntéza glykogénu nevychádza priamo z glukóza-6-fosfátu, ale z glukóza-1-fosfátu (fosfoglukomutáza); nie je v lyzozómoch.</li>
+  <li>CNS mitochondrie má; „tkanivo takmer úplne závislé na glukóze“ = CNS (pri hladovaní aj ketolátky), „jediný zdroj“ = erytrocyty.</li>
+  <li>Glukoneogenéza nevyužíva acetyl-CoA (PDH je nevratná).</li>
+</ul></div>
+
+<!-- ============================================================ -->
+<h2 id="glykolyza">3. Reakcie glykolýzy</h2>
+<p>Glykolýza prebieha v <b>cytosole každej bunky</b>, aeróbne aj anaeróbne; je jediný proces, ktorý dáva energiu aj bez kyslíka. Prípravná fáza (kroky 1–5) spotrebuje 2 ATP a vytvorí 2 triózafosfáty; fáza tvorby energie (kroky 6–10) dá 2 pyruváty, 2 NADH + H⁺ a 4 ATP. <span class="src">Turecký I, s. 77–78, 83</span></p>
+<div class="scroll"><table>
+  <tr><th>Krok</th><th>Enzým</th><th>Reakcia</th><th>Poznámka</th></tr>
+  <tr><td>1</td><td>hexokináza / glukokináza (pečeň)</td><td>glukóza + ATP → glukóza-6-fosfát + ADP</td><td><b>nevratná</b>, regulačná; „aktivácia glukózy“ (1 ATP)</td></tr>
+  <tr><td>2</td><td>glukóza-6-fosfátizomeráza (fosfohexoizomeráza)</td><td>glukóza-6-P ⇌ fruktóza-6-P</td><td>vratná</td></tr>
+  <tr><td>3</td><td><b>fosfofruktokináza 1</b></td><td>fruktóza-6-P + ATP → fruktóza-1,6-bisfosfát + ADP</td><td><b>nevratná</b>, najpomalšia – pacemaker</td></tr>
+  <tr><td>4</td><td>aldoláza (lyáza)</td><td>fruktóza-1,6-bisP ⇌ dihydroxyacetónfosfát + glyceraldehyd-3-P</td><td>pomer 95 % DHAP : 5 % GAP</td></tr>
+  <tr><td>5</td><td>triózafosfátizomeráza</td><td>DHAP ⇌ glyceraldehyd-3-P</td><td>vratná; ďalej ide len GAP</td></tr>
+  <tr><td>6</td><td>glyceraldehyd-3-fosfátdehydrogenáza (NAD⁺)</td><td>GAP + NAD⁺ + Pᵢ ⇌ 1,3-bisfosfoglycerát + NADH + H⁺</td><td><b>jediná oxidácia</b>; vzniká acylfosfát na C1</td></tr>
+  <tr><td>7</td><td>fosfoglycerátkináza</td><td>1,3-bisP-glycerát + ADP ⇌ 3-fosfoglycerát + ATP</td><td>vratná; <b>substrátová fosforylácia</b> (2 ATP/glukózu)</td></tr>
+  <tr><td>8</td><td>fosfoglycerátmutáza</td><td>3-fosfoglycerát ⇌ 2-fosfoglycerát</td><td>plne vratná</td></tr>
+  <tr><td>9</td><td>enoláza</td><td>2-fosfoglycerát ⇌ fosfoenolpyruvát + H₂O</td><td>vratná; <b>dehydratácia</b> → enolfosfát</td></tr>
+  <tr><td>10</td><td><b>pyruvátkináza</b></td><td>fosfoenolpyruvát + ADP → pyruvát + ATP</td><td><b>nevratná</b>, regulačná; substrátová fosforylácia (2 ATP/glukózu)</td></tr>
+</table></div>
+<p><span class="src">Turecký I, s. 78–83, obr. 5.3–5.12</span></p>
+
+<h3>Hexokináza vs. glukokináza</h3>
+<div class="scroll"><table>
+  <tr><th></th><th>Hexokináza</th><th>Glukokináza</th></tr>
+  <tr><td>Výskyt</td><td>väčšina tkanív (aj mozog, erytrocyty)</td><td>pečeň</td></tr>
+  <tr><td>Špecificita</td><td>každá hexóza</td><td>len glukóza</td></tr>
+  <tr><td>Km pre glukózu</td><td>0,2 mM – vysoká afinita</td><td>10 mM – nízka afinita, pracuje pri vysokej glukóze po najedení</td></tr>
+  <tr><td>Inhibícia glukóza-6-fosfátom</td><td>áno</td><td>nie (pri nízkej glukóze ju viaže inhibičný proteín GKRP)</td></tr>
+  <tr><td>Expresia</td><td>konštitutívna</td><td>inducibilná (inzulín)</td></tr>
+</table></div>
+<p>Obe využívajú ATP; reakcia je výrazne exergonická a nevratná, v glukoneogenéze ju obchádza glukóza-6-fosfatáza. <span class="src">Turecký I, s. 78–79, 89, 100</span></p>
+
+<h3>Makroergické medziprodukty</h3>
+<ul>
+  <li><b>1,3-bisfosfoglycerát</b>: na C1 makroergická <b>acylfosfátová</b> väzba (využije ju fosfoglycerátkináza), na C3 nemakroergický fosfomonoester. <span class="src">Turecký I, s. 81</span></li>
+  <li><b>Fosfoenolpyruvát</b>: <b>enolfosfátová</b> väzba na C2 s najväčším energetickým potenciálom v tele (ΔG ≈ −60 kJ/mol, ATP ≈ −30 kJ/mol); preto pyruvátkinázová reakcia uvoľní ďalších asi 30 kJ/mol ako teplo a je nevratná. <span class="src">Turecký I, s. 82–83</span></li>
+  <li>Substrátová fosforylácia prebieha aeróbne aj anaeróbne vo všetkých bunkách vrátane erytrocytov a mozgu. <span class="src">Turecký I, s. 81–83</span></li>
+</ul>
+<figure><img src="bio-w01-acylfosfat-bisfosfoglycerat.svg" alt="Vzorec 1,3-bisfosfoglycerátu s acylfosfátovou väzbou na C1"><figcaption>1,3-bisfosfoglycerát – acylfosfát na C1.</figcaption></figure>
+<figure><img src="bio-w04-pyruvatkinaza-substrat.svg" alt="Vzorec fosfoenolpyruvátu, substrátu pyruvátkinázy"><figcaption>Fosfoenolpyruvát – substrát pyruvátkinázy (druhý substrát je ADP).</figcaption></figure>
+<figure><img src="bio-w04-pyruvatkinaza.svg" alt="Reakcia pyruvátkinázy: fosfoenolpyruvát + ADP → pyruvát + ATP"><figcaption>Pyruvátkináza: PEP + ADP → pyruvát + ATP (Turecký I, s. 82–83).</figcaption></figure>
+<div class="note"><b>Pozor:</b> Obr. 5.12 v Tureckom omylom opakuje enolázovú reakciu; pyruvátkinázová reakcia je správne len v texte <span class="src">Turecký I, s. 82</span>. Skriptá nazývajú reakcie PFK-1 a pyruvátkinázy „vysoko endergonickými“ <span class="src">Turecký I, s. 79, 83</span>; v skutočnosti sú silne <i>exergonické</i> (ΔG výrazne záporná), preto nevratné. Zaradenie aldolázy medzi lyázy, 2,3-bisfosfoglycerát ako kosubstrát fosfoglycerátmutázy (a regulátor väzby O₂ na hemoglobín) a tioesterový medziprodukt GAPDH skriptá neopisujú – kľúče 8-možnostného testu (ot. 25, 39, 40, 31) sú tu podľa všeobecnej biochémie; ot. 40h („2,3-BPG je aj produktom mutázy“) a 31e/f sú sporné.</div>
+<p><b>Glycerol-3-fosfátdehydrogenáza</b> (nie je enzým glykolýzy) vratne redukuje DHAP na glycerol-3-fosfát (cytosol, NADH): spája glykolýzu so syntézou TAG a fosfolipidov, v opačnom smere zapája glycerol z TAG do glukoneogenézy a je súčasťou glycerolfosfátového člnku; mitochondriová izoforma používa FAD. <span class="src">Turecký I, s. 91, 105, 160</span></p>
+<div class="note"><b>Pozor:</b> Alkoholové kvasenie (glukóza → pyruvát → etanol + CO₂ v kvasinkách, anaeróbne, regenerácia NAD⁺, zisk ATP) skriptá neopisujú – 8-možnostné ot. 6, 53, 71 sú hodnotené podľa všeobecnej znalosti.</div>
+
+<div class="traps"><h3>Typické chyby v testoch</h3><ul>
+  <li>Nevratné sú <b>tri</b> reakcie: hexokináza/glukokináza, PFK-1, pyruvátkináza (nie „štyri“). Fosfoglycerátkináza a enoláza sú vratné.</li>
+  <li>Obe reakcie spotrebúvajúce ATP sú nevratné; z reakcií tvoriacich ATP je nevratná len pyruvátkináza.</li>
+  <li>Aktivácia glukózy tvorí glukóza-6-fosfát (nie glukóza-1-fosfát), spotrebuje 1 ATP (nie GTP, nie 2 ATP); celá prípravná fáza spotrebuje 2 ATP (hexokináza + PFK-1).</li>
+  <li>Glukokináza má <i>vyššiu</i> Km = nižšiu afinitu; hexokináza je takmer všade, glukokináza len v pečeni; glukokinázu glukóza-6-fosfát neinhibuje.</li>
+  <li>Hexokináza fosforyluje hexózy (glukózu, manózu, produkt maltázy = glukózu), nie disacharidy (maltózu, laktózu).</li>
+  <li>Enolfosfát vzniká <b>dehydratáciou</b> (enoláza), nie dehydrogenáciou; pyruvátkináza ho štiepi. Acylfosfát vzniká dehydrogenáciou (GAPDH) a je na <b>C1</b>, nie na C3.</li>
+  <li>1,3-bisfosfoglycerát má <i>jednu</i> makroergickú väzbu; vzniká účinkom glyceraldehyd-3-fosfátdehydrogenázy, nie glycerolfosfátdehydrogenázy; nevyužíva ho „glycerolkináza“.</li>
+  <li>Pyruvátkinázová reakcia je nevratná, lebo PEP má <i>viac</i> energie ako ATP. PEP v glukoneogenéze tvorí PEP-karboxykináza, nie pyruvátkináza.</li>
+  <li>Aldoláza tvorí aldotriózu (GAP) a ketotriózu (DHAP) – nie dve aldotriózy, nie v rovnakom pomere; nie je regulačná.</li>
+  <li>V glykolýze nevzniká acetyl-CoA, citrát, GTP, sukcinyl-CoA, CO₂ ani „1-fosfoglycerát“.</li>
+</ul></div>
+
+<!-- ============================================================ -->
+<h2 id="regulacia">4. Regulácia glykolýzy</h2>
+<p>Regulačné enzýmy: <b>hexokináza/glukokináza, fosfofruktokináza 1, pyruvátkináza</b>. Mechanizmy: alosterické efektory (substrátová regulácia na úrovni bunky), kovalentná modifikácia (fosforylácia/defosforylácia, hormóny) a génová expresia (indukcia/represia). <span class="src">Turecký I, s. 84</span></p>
+<h3>Alosterická regulácia</h3>
+<div class="scroll"><table>
+  <tr><th>Enzým</th><th>Aktivátory</th><th>Inhibítory</th></tr>
+  <tr><td>Hexokináza</td><td>–</td><td>glukóza-6-fosfát (glukokináza nie)</td></tr>
+  <tr><td>PFK-1 (rýchlosť určujúci enzým vo všetkých tkanivách)</td><td>ADP, AMP, fruktóza-2,6-bisfosfát (ruší inhibíciu ATP)</td><td>ATP, citrát</td></tr>
+  <tr><td>Pyruvátkináza</td><td>fruktóza-1,6-bisfosfát (<b>feed-forward</b>)</td><td>ATP, alanín (len vo vysokých koncentráciách)</td></tr>
+</table></div>
+<p><span class="src">Turecký I, s. 85–88</span> PFK-1 je senzor energetického stavu bunky. <b>Pasteurov efekt:</b> pri prechode tkaniva do hypoxie/anoxie stúpne AMP, aktivuje PFK-1 a intenzita glykolýzy sa výrazne zvýši. <span class="src">Turecký I, s. 85</span> Redukované koenzýmy (NADH) sú všeobecne alosterickými inhibítormi glykolýzy a citrátového cyklu, oxidované ich aktivujú. <span class="src">Turecký I, s. 63</span></p>
+
+<h3>Fruktóza-2,6-bisfosfát a tandemový enzým</h3>
+<ul>
+  <li>Fruktóza-2,6-bisfosfát je alosterický aktivátor PFK-1, ktorý <b>potláča inhibičný účinok ATP</b> – umožní glykolýzu v pečeni aj pri dostatku ATP, keď treba spracovať glukózu z portálnej krvi. <span class="src">Turecký I, s. 86</span></li>
+  <li>Tvorí ho <b>fosfofruktokináza 2</b> z fruktóza-6-fosfátu, odbúrava fruktóza-2,6-bisfosfatáza – obe aktivity má jedna molekula, <b>tandemový (bifunkčný) enzým</b> s regulačným serínom a kinázovou a fosfatázovou doménou. <span class="src">Turecký I, s. 86</span></li>
+  <li><b>Pečeň:</b> fosforylovaná forma (glukagón alebo katecholamíny → Gs → adenylátcykláza → cAMP → proteínkináza A) = <b>bisfosfatáza</b> → F-2,6-BP klesá → glykolýza klesá. Defosforylovaná forma (inzulín: aktivácia fosfodiesterázy, pokles cAMP, proteínfosfatáza 1) = <b>PFK-2</b> → F-2,6-BP stúpa → glykolýza stúpa. <span class="src">Turecký I, s. 87, obr. 5.17–5.19</span></li>
+  <li><b>Myokard:</b> iná izoforma, PKA fosforyluje iný serín – fosforylovaná forma má kinázovú aktivitu, adrenalín tu glykolýzu zvyšuje. <span class="src">Turecký I, s. 87</span></li>
+</ul>
+<h3>Kovalentná modifikácia a génová expresia</h3>
+<ul>
+  <li>Fosforyláciou (PKA, cAMP – glukagón, katecholamíny) sa inaktivujú <b>PFK-2 a pyruvátkináza</b>; defosforyláciou (PP1, inzulín) sa aktivujú. Pyruvátkináza je teda aktívna v <b>defosforylovanej</b> forme. <span class="src">Turecký I, s. 88–89</span></li>
+  <li>Inzulín je priamy induktor glukokinázy (cez SREBP-1c); PFK-1, PFK-2 a pyruvátkinázu indukuje inzulín spolu s glukózou (ChREBP, pravdepodobne cez xylulóza-5-fosfát). Glukagón a katecholamíny cez PKA ChREBP inaktivujú → represia. <span class="src">Turecký I, s. 89</span></li>
+</ul>
+<figure><img src="bio-w03-adenylatcyklaza.svg" alt="Reakcia adenylátcyklázy: ATP → cAMP + PPi"><figcaption>cAMP – druhý posol glukagónu, ktorý cez PKA fosforyluje tandemový enzým a pyruvátkinázu.</figcaption></figure>
+<div class="note"><b>Pozor:</b> Turecký na s. 88 píše, že pyruvátkináza je aktivovaná „fruktóza-2,6-bisfosfátom“; na s. 86 správne fruktóza-1,6-bisfosfátom (feed-forward) – ide o preklep, kľúče berú F-1,6-BP. NADH a NAD⁺ ako efektory PFK-1 (8-možnostné ot. 20, 21, 22, 55) skriptá pri PFK-1 neuvádzajú (len ATP, citrát, ADP, AMP); kľúč ich hodnotí podľa autorov. Či F-2,6-BP ruší aj inhibíciu citrátom (ot. 22h, kľúč „nie“), skriptá neriešia – na overenie u vyučujúceho.</div>
+<div class="note"><b>Pozor – hypoxia a glykolýza:</b> Otázky „hypoxia neovplyvňuje priebeh anaeróbnej glykolýzy“ (Test ot. 22d, 8-možnostný ot. 69f) majú kľúč <b>nie</b>, lebo hypoxia glykolýzu zrýchľuje (Pasteurov efekt, <span class="src">Turecký I, s. 85</span>). Zbierky Anki a „Cvičné otázky“ mali „áno“ (myslené: glykolýza kyslík nepotrebuje).</div>
+
+<div class="traps"><h3>Typické chyby v testoch</h3><ul>
+  <li>ATP PFK-1 a pyruvátkinázu <i>inhibuje</i> (nikdy neaktivuje); ADP/AMP aktivujú PFK-1; citrát PFK-1 inhibuje.</li>
+  <li>Fruktóza-1,6-bisfosfát <i>aktivuje pyruvátkinázu</i> (feed-forward), neovplyvňuje PFK-1, PFK-2 ani enolázu. PFK-1 aktivuje fruktóza-2,6-bisfosfát.</li>
+  <li>F-2,6-BP tvorí <b>defosforylovaná</b> PFK-2 po najedení (inzulín), nie počas hladovania (glukagón). Ovplyvnenie PFK-1 cez F-2,6-BP je alosterické a súvisí s hormonálnou reguláciou – nie kovalentná modifikácia PFK-1.</li>
+  <li>Pyruvátkináza: glukagón ju cez cAMP <i>fosforyluje a inhibuje</i>; inzulín ju defosforyluje a aktivuje; acetyl-CoA nie je jej aktivátor.</li>
+  <li>Rýchlosť určujúca reakcia je fruktóza-6-P → fruktóza-1,6-bisP (nie tvorba glukóza-6-fosfátu); PFK-1 sama nie je fosforylovaná.</li>
+  <li>PFK-1 sa nevyužíva „pri nedostatku glukózy“; v glukoneogenéze ju obchádza fruktóza-1,6-bisfosfatáza (nie glukóza-6-fosfatáza).</li>
+</ul></div>
+
+<!-- ============================================================ -->
+<h2 id="clnky">5. Vstup cytosolového NADH do mitochondrie (člnky)</h2>
+<p>NADH + H⁺ z glyceraldehyd-3-fosfátdehydrogenázy vzniká v cytosole, ale vnútornou mitochondriovou membránou neprejde. Prenos redukčných ekvivalentov zabezpečujú člnky založené na tom istom enzýme v cytosole aj v mitochondrii; uplatňujú sa vo všetkých bunkách s aeróbnou glykolýzou. <span class="src">Turecký I, s. 90–91</span></p>
+<ul>
+  <li><b>Glycerolfosfátový člnok:</b> cytosolová glycerolfosfátdehydrogenáza (NADH) redukuje DHAP na glycerol-3-fosfát; mitochondriová glycerolfosfátdehydrogenáza ho oxiduje späť a vodíky dá na <b>FAD</b> → FADH₂ (1,5 ATP). Jednoduchý, ale znižuje výťažok. <span class="src">Turecký I, s. 91</span></li>
+  <li><b>Malát-aspartátový člnok:</b> cytosolová malátdehydrogenáza redukuje oxalacetát na malát; malát vstúpi do mitochondrie (antiport za 2-oxoglutarát), mitochondriová MDH ho oxiduje s <b>NAD⁺</b> → NADH (2,5 ATP). Oxalacetát sa vracia transamináciou ako aspartát. Energeticky výhodnejší, zložitejší. <span class="src">Turecký I, s. 91–92</span></li>
+</ul>
+<figure><img src="bio-w01-glycerolfosfatovy-clnok-1.svg" alt="Glycerolfosfátový člnok, krok v cytosole"><img src="bio-w01-glycerolfosfatovy-clnok-2.svg" alt="Glycerolfosfátový člnok, krok v mitochondrii s FAD"><figcaption>Glycerolfosfátový člnok: NADH v cytosole → FADH₂ v mitochondrii.</figcaption></figure>
+<figure><img src="bio-w01-malat-aspartatovy-clnok-1.svg" alt="Malát-aspartátový člnok, krok 1 v cytosole"><img src="bio-w01-malat-aspartatovy-clnok-2.svg" alt="Malát-aspartátový člnok, krok 2 v mitochondrii"><img src="bio-w01-malat-aspartatovy-clnok-3.svg" alt="Malát-aspartátový člnok, krok 3 v cytosole"><figcaption>Malát-aspartátový člnok: NADH v cytosole → NADH v matrix.</figcaption></figure>
+<div class="note"><b>Pozor:</b> 8-možnostná ot. 28g („redukcia DHAP prebieha len v cytosole“) má kľúč „nie“ (enzým je v oboch kompartmentoch), hoci smer DHAP → glycerol-3-P s NADH je cytosolový – sporné. Moodle ot. 7a: Turecký na s. 101 uvádza, že oxalacetát cez vnútornú membránu neprechádza, na s. 28 však spomína „transportér pre malát/oxalacetát“; kľúč berie „nemá špecifický prenášač“.</div>
+
+<div class="traps"><h3>Typické chyby v testoch</h3><ul>
+  <li>Člnky sú potrebné vo všetkých bunkách s aeróbnou glykolýzou, nie v erytrocytoch a nie za anaeróbnych podmienok.</li>
+  <li>Výhodnejší je malát-aspartátový člnok (rovnaký koenzým NAD⁺ v oboch kompartmentoch); glycerolfosfátový má NAD⁺ v cytosole a FAD v mitochondrii.</li>
+  <li>Glycerolfosfátový člnok dá 1,5 ATP na NADH (nie 2 ani 3); glycerolfosfátdehydrogenáza nie je súčasťou malát-aspartátového člnku.</li>
+</ul></div>
+
+<!-- ============================================================ -->
+<h2 id="pdh">6. Pyruvátdehydrogenázový komplex (oxidačná dekarboxylácia pyruvátu)</h2>
+<p>Pyruvát (z glykolýzy, aj z alanínu, serínu, cysteínu) sa v <b>matrix mitochondrie</b> mení na acetyl-CoA: <span class="src">Turecký I, s. 67</span></p>
+<p style="text-align:center"><b>pyruvát + NAD⁺ + HS-CoA → acetyl-CoA + CO₂ + NADH + H⁺</b></p>
+<figure><img src="bio-w04-pyruvat-acetyl-coa.svg" alt="Sumárna reakcia pyruvátdehydrogenázového komplexu"><figcaption>Sumárna reakcia PDH komplexu (Turecký I, s. 67–68).</figcaption></figure>
+<div class="scroll"><table>
+  <tr><th>Enzým (katalytická jednotka)</th><th>Koenzým</th><th>Úloha</th></tr>
+  <tr><td>pyruvátdehydrogenáza (E1)</td><td>tiamíndifosfát (TDP, z vitamínu B₁)</td><td>dekarboxylácia pyruvátu → „aktívny acetaldehyd“ na TDP; ten sa oxiduje oxidovanou kyselinou lipoovou na acetyl (acetyllipoát), lipoát sa pritom redukuje</td></tr>
+  <tr><td>dihydrolipoáttransacetyláza (E2)</td><td>kyselina lipoová, HS-CoA (kys. pantoténová)</td><td>prenos acetylu z lipoátu na CoA → acetyl-CoA</td></tr>
+  <tr><td>dihydrolipoátdehydrogenáza (E3)</td><td>FAD, NAD⁺ (B₂, niacín)</td><td>reoxidácia lipoátu: vodíky → FAD → NAD⁺ → NADH</td></tr>
+</table></div>
+<p><b>3 enzýmy, 5 koenzýmov</b> (TDP, lipoová kyselina, CoA, FAD, NAD⁺) – biotín nie. Súčasťou komplexu je aj regulačná kináza a fosfatáza. <span class="src">Turecký I, s. 67, tab. 4.1, obr. 4.2</span></p>
+<figure><img src="bio-w04-pdh-zlozenie.svg" alt="Zloženie pyruvátdehydrogenázového komplexu: enzýmy a koenzýmy"><figcaption>Zloženie PDH komplexu.</figcaption></figure>
+<h3>Regulácia PDH</h3>
+<ul>
+  <li><b>Fosforylovaný = neaktívny.</b> Serín α-podjednotky PD fosforyluje PDH-kináza (cAMP-nezávislá, pevne viazaná na komplex); defosforyluje PDH-fosfatáza, ktorá sa viaže len v prítomnosti Ca²⁺. <span class="src">Turecký I, s. 68</span></li>
+  <li>Produkty <b>acetyl-CoA, NADH a ATP</b> aktivujú kinázu → PDH sa inaktivuje (aj pri β-oxidácii VKK); <b>pyruvát</b> kinázu silne inhibuje. CoA, NAD⁺, ADP (s Ca²⁺) podporujú fosfatázu → aktivácia. <span class="src">Turecký I, s. 68–69</span></li>
+  <li>Inzulín aktivuje PDH v adipocytoch, adrenalín v myokarde (cez Ca²⁺); inzulín mierne zvyšuje aj množstvo enzýmu. <span class="src">Turecký I, s. 69</span></li>
+  <li>Reakcia je <b>nevratná</b> – z acetyl-CoA nemôže vzniknúť glukóza. <span class="src">Turecký I, s. 203–204</span></li>
+  <li>Deficit zložky PDH alebo <b>vitamínu B₁</b> (chýba TDP): pyruvát sa hromadí, mení sa na laktát a alanín → chronická laktátová acidóza a neurologické poškodenie (nervové tkanivo je odkázané na glukózu). <span class="src">Turecký I, s. 69</span></li>
+</ul>
+<div class="traps"><h3>Typické chyby v testoch</h3><ul>
+  <li>PDH je v <b>mitochondrii</b> (nie v cytosole) a chýba v erytrocytoch; acetyl-CoA z glukózy aj z VKK vzniká v mitochondriách.</li>
+  <li>Dekarboxyláciu zabezpečuje <b>tiamíndifosfát</b> (nie tiamínmonofosfát), ktorý nie je redoxný koenzým; ten istý koenzým má 2-oxoglutarátdehydrogenáza a transketoláza (nie transaldoláza).</li>
+  <li>Lipoová kyselina prenáša acetyl <i>z TDP na CoA</i>, oxiduje aktívny acetaldehyd, sama sa redukuje a reoxiduje sa na <b>FAD</b> (nie priamo na NAD⁺).</li>
+  <li>ATP inhibuje PDH (nepriamo, aktiváciou kinázy). PDH nie je enzým Krebsovho cyklu.</li>
+  <li>NADH z PDH dá 2,5 ATP (nie 3).</li>
+</ul></div>
+
+<!-- ============================================================ -->
+<h2 id="krebs">7. Citrátový (Krebsov) cyklus a jeho regulácia</h2>
+<p>Cyklus prebieha v <b>matrix mitochondrie</b> (sukcinátdehydrogenáza je pevne viazaná na vnútornú membránu); oxiduje acetyl zo všetkých živín na 2 CO₂ za tvorby redukovaných koenzýmov – <b>spoločná konečná dráha</b> oxidácie cukrov, tukov a bielkovín. Prebieha len aeróbne (dehydrogenázy potrebujú NAD⁺ a FAD regenerované v dýchacom reťazci). <span class="src">Turecký I, s. 66, 70–71; Ďurfinová I, s. 33–34</span></p>
+<div class="scroll"><table>
+  <tr><th>Enzým</th><th>Reakcia</th><th>Koenzým / produkt energie</th></tr>
+  <tr><td>citrátsyntáza</td><td>acetyl-CoA + oxalacetát + H₂O → citrát + CoA (cez citroyl-CoA)</td><td>bez ATP; energiu dá tioester</td></tr>
+  <tr><td>akonitáza</td><td>citrát ⇌ cis-akonitát ⇌ izocitrát (dvojstupňovo, −H₂O, +H₂O)</td><td>rovnováha až 90 % na strane citrátu</td></tr>
+  <tr><td><b>izocitrátdehydrogenáza</b></td><td>izocitrát → (oxalsukcinát) → 2-oxoglutarát + CO₂</td><td>NAD⁺ → NADH; oktamér; kľúčový regulačný enzým</td></tr>
+  <tr><td>2-oxoglutarátdehydrogenázový komplex</td><td>2-oxoglutarát + CoA → sukcinyl-CoA + CO₂</td><td>NADH; 3 enzýmy, 5 koenzýmov ako PDH (TDP, lipoát, CoA, FAD, NAD⁺)</td></tr>
+  <tr><td>sukcinyltiokináza (sukcinyl-CoA syntetáza)</td><td>sukcinyl-CoA + GDP + Pᵢ → sukcinát + GTP + CoA</td><td><b>substrátová fosforylácia</b> – GTP</td></tr>
+  <tr><td>sukcinátdehydrogenáza</td><td>sukcinát → fumarát (trans)</td><td><b>FAD</b> → FADH₂</td></tr>
+  <tr><td>fumaráza</td><td>fumarát + H₂O → L-malát</td><td>hydratácia; stereošpecifická (len trans-forma), tetramér</td></tr>
+  <tr><td>malátdehydrogenáza</td><td>malát + NAD⁺ ⇌ oxalacetát + NADH + H⁺</td><td>NADH</td></tr>
+</table></div>
+<p><span class="src">Turecký I, s. 70–71, obr. 4.4</span> Sumárne: acetyl-CoA + 3 NAD⁺ + FAD + GDP + Pᵢ + 2 H₂O → CoA + 3 NADH + FADH₂ + GTP + 2 CO₂ + 3 H⁺. <span class="src">Turecký I, s. 71</span></p>
+<figure><img src="bio-w04-oxoglutaratdehydrogenaza.svg" alt="Reakcia 2-oxoglutarátdehydrogenázy"><figcaption>2-oxoglutarátdehydrogenáza: vzniká sukcinyl-CoA s makroergickou tioesterovou väzbou; inhibítory ATP, NADH, sukcinyl-CoA (Turecký I, s. 70–72).</figcaption></figure>
+<figure><img src="bio-w04-sukcinatdehydrogenaza.svg" alt="Reakcia sukcinátdehydrogenázy: sukcinát + FAD → fumarát + FADH₂"><figcaption>Sukcinátdehydrogenáza (FAD): kyselina butándiová (jantárová) → fumarová (trans-buténdiová).</figcaption></figure>
+<figure><img src="bio-w04-malatdehydrogenaza.svg" alt="Reakcia malátdehydrogenázy: malát + NAD⁺ ⇌ oxalacetát + NADH + H⁺"><figcaption>Malátdehydrogenáza: produkt oxalacetát; enzým je v mitochondrii aj v cytosole.</figcaption></figure>
+<h3>Látky cyklu – na čo sa pýtajú</h3>
+<ul>
+  <li><b>Oxalacetát</b>: 4 uhlíky, dve –COOH, oxoskupina (kyselina oxaloctová); vzniká aj karboxyláciou pyruvátu (pyruvátkarboxyláza); môže ísť do glukoneogenézy alebo transamináciou na aspartát. <span class="src">Turecký I, s. 70–71, 100</span></li>
+  <li><b>Malát</b> je hydroxykyselina (kyselina jablčná); fumarát je trans-buténdiová kyselina; sukcinát je butándiová (jantárová). <span class="src">Turecký I, s. 70–71</span></li>
+  <li><b>2-oxoglutarát</b> (5 C, dikarboxylová oxokyselina) vzniká aj oxidačnou deamináciou glutamátu a redukčnou amináciou viaže NH₃. <span class="src">Turecký I, s. 72, 224</span></li>
+  <li><b>Sukcinyl-CoA</b> (tioester) sa využíva aj na aktiváciu acetoacetátu pri utilizácii ketolátok v extrahepatálnych tkanivách. <span class="src">Ďurfinová I, s. 58</span></li>
+  <li>GTP je energeticky ekvivalentný ATP; v glukoneogenéze ho spotrebúva PEP-karboxykináza. <span class="src">Turecký I, s. 71, 100</span></li>
+  <li>Fumarát vzniká aj pri katabolizme fenylalanínu a tyrozínu; medziprodukty cyklu prepájajú metabolizmus aminokyselín a glukózy (obr. 4.6). <span class="src">Turecký I, s. 72–73</span></li>
+</ul>
+<h3>Regulácia</h3>
+<ul>
+  <li>Rozhoduje <b>energetický stav bunky</b> (ATP/ADP) a pomer NADH/NAD⁺. <span class="src">Turecký I, s. 71</span></li>
+  <li><b>Izocitrátdehydrogenáza</b> – kľúčový (nie jediný) regulačný enzým: aktivujú ADP, NAD⁺ (a citrát, obr. 4.5), inhibujú <b>ATP a NADH</b>. <span class="src">Turecký I, s. 72</span></li>
+  <li><b>Citrátsyntáza</b>: inhibujú ATP, NADH, sukcinyl-CoA. <b>2-oxoglutarátdehydrogenáza</b>: inhibujú ATP, NADH, sukcinyl-CoA; in vivo majú menší význam. <span class="src">Turecký I, s. 72, obr. 4.5</span></li>
+  <li>Pri vysokom energetickom náboji je cyklus minimálny, pri poklese (viac ADP, NAD⁺) sa výrazne zrýchli. Hormonálna regulácia enzýmov cyklu sa v skriptách neuvádza. <span class="src">Turecký I, s. 72</span></li>
+  <li>Izocitrátdehydrogenáza má aj cytosolový izoenzým s NADP⁺; malátdehydrogenáza je v mitochondrii aj cytosole; citrátsyntáza len v mitochondrii. <span class="src">Turecký I, s. 91, 150</span></li>
+</ul>
+<div class="note"><b>Pozor:</b> Inhibíciu citrátsyntázy citrátom (8-možnostná ot. 78f) skriptá neuvádzajú, kľúč „nie“. Nevratnosť 2-oxoglutarátdehydrogenázovej reakcie je odvodená analogicky s PDH. Vratnosť fumarázovej reakcie a prenos elektrónov zo sukcinátdehydrogenázy na koenzým Q sú všeobecná znalosť. Niektoré tkanivá majú izoenzým sukcinyltiokinázy tvoriaci ATP – skriptá uvádzajú len GTP, preto „vzniká ATP“ je v kľúči nesprávne.</div>
+
+<div class="traps"><h3>Typické chyby v testoch</h3><ul>
+  <li>Medziprodukty cyklu: citrát, izocitrát, 2-oxoglutarát, sukcinyl-CoA, sukcinát, fumarát, malát, oxalacetát. <b>Nepatrí</b> sem acetyl-CoA (substrát), pyruvát, 1,3-bisfosfoglycerát („bis-fosfoglutarát“ neexistuje).</li>
+  <li>NADH vzniká v <b>troch</b> reakciách (izocitrát-, 2-oxoglutarát-, malátdehydrogenáza), FADH₂ v jednej (sukcinátdehydrogenáza); NADPH v cykle nevzniká.</li>
+  <li>Sukcinátdehydrogenáza má <b>FAD</b> (nie NAD⁺ ako izocitrátdehydrogenáza), substrátom je sukcinát (nie sukcinyl-CoA), produkt fumarát je <i>trans</i>-izomér.</li>
+  <li>Substrátová fosforylácia v cykle: tioester sukcinyl-CoA → <b>GTP</b> (nie ATP, nie acylfosfát), len aeróbne, v mitochondrii – nie v erytrocytoch.</li>
+  <li>Fumaráza aduje vodu (hydratácia), koenzým nepotrebuje; dehydrogenácia je až malát → oxalacetát.</li>
+  <li>Akonitáza: dvojstupňová reakcia, rovnováha na strane citrátu; nie je oxidačná. „Citrátizomeráza“ neexistuje.</li>
+  <li>Citrát izocitrátdehydrogenázu neinhibuje (aktivuje); ATP a NADH ju inhibujú, ADP a NAD⁺ aktivujú.</li>
+  <li>Cyklus potrebuje oxalacetát a kyslík (nepriamo), nie ATP a laktát. 2-oxoglutarátdehydrogenáza nemá biotín a nie je „najdôležitejší“ regulačný enzým.</li>
+</ul></div>
+
+<!-- ============================================================ -->
+<h2 id="bilancia">8. Energetická bilancia oxidácie glukózy</h2>
+<div class="scroll"><table>
+  <tr><th>Reakcia</th><th>Anaeróbne</th><th>Aeróbne</th></tr>
+  <tr><td>hexokináza / glukokináza</td><td>−1 ATP</td><td>−1 ATP</td></tr>
+  <tr><td>fosfofruktokináza 1</td><td>−1 ATP</td><td>−1 ATP</td></tr>
+  <tr><td>fosfoglycerátkináza</td><td>+2 ATP</td><td>+2 ATP</td></tr>
+  <tr><td>pyruvátkináza</td><td>+2 ATP</td><td>+2 ATP</td></tr>
+  <tr><td>2 NADH + H⁺ (GAPDH)</td><td>spotrebujú sa na laktát</td><td>+5 ATP (malát-aspartát); +3 ATP (glycerolfosfát)</td></tr>
+  <tr><td><b>Glykolýza spolu</b></td><td><b>+2 ATP</b></td><td><b>+7 ATP</b> (5 pri glycerolfosfátovom člnku)</td></tr>
+</table></div>
+<p><span class="src">Turecký I, s. 83, tab. 5.1; s. 91</span></p>
+<p><b>Úplná oxidácia 1 glukózy</b> na 6 CO₂ a H₂O: glykolýza 2 ATP + 5 ATP (2 NADH) + PDH 2 NADH = 5 ATP + 2 acetyl-CoA × 10 ATP = 20 ATP → <b>32 ATP</b>. CO₂: 2 z PDH, 4 z Krebsovho cyklu, v glykolýze žiadny. Substrátovou fosforyláciou spolu 6 (4 ATP v glykolýze brutto + 2 GTP v cykle). <span class="src">Turecký I, s. 71, 83–84, obr. 5.13</span></p>
+<ul>
+  <li>Glykolýza po pyruvát je aeróbne aj anaeróbne rovnaká, aj substrátová fosforylácia je rovnaká; rozdiel je len v osude NADH. <span class="src">Turecký I, s. 83</span></li>
+  <li>Anaeróbne: ATP len substrátovou fosforyláciou; NADH z GAPDH odovzdá vodíky pyruvátu (LDH) – preto len 2 ATP; aeróbne o 5 ATP viac (stará konvencia o 6). <span class="src">Turecký I, s. 83, 92</span></li>
+  <li>Oxidácia 1 GAP na 3-fosfoglycerát: 1 ATP substrátovou fosforyláciou + aeróbne NADH (2,5 alebo 1,5 ATP podľa člnku). <span class="src">Turecký I, s. 81, 83</span></li>
+</ul>
+<div class="note"><b>Pozor:</b> Ďurfinová uvádza pre úplnú oxidáciu <b>30–32 ATP</b> (obr. 5.1: „3–5 ATP“ z glykolytického NADH podľa člnku), v texte 32 ATP <span class="src">Ďurfinová I, s. 34</span>; Turecký 32 ATP. Kľúče: 8 ATP (aeróbna glykolýza), 6–8 ATP, 36–38 ATP, 24 ATP z Krebsovho cyklu, 12 ATP z acetyl-CoA, „3 ATP z izocitrátdehydrogenázy“, „2 ATP zo sukcinátdehydrogenázy“ sú <b>nesprávne</b>. 8-možnostná ot. 91 je celá postavená na starých hodnotách – podľa skrípt nie je správna žiadna možnosť. Výnimka ot. 33 (Mitchellova teória) – pozri rámček hore.</div>
+
+<div class="traps"><h3>Typické chyby v testoch</h3><ul>
+  <li>Anaeróbna glykolýza: čistý zisk <b>2 ATP</b>, ale substrátovou fosforyláciou <i>vzniknú 4 ATP</i> (preto „vedie k tvorbe 2 ATP substrátovou fosforyláciou“ = nie).</li>
+  <li>Aeróbna glykolýza: 4 ATP substrátovou fosforyláciou, 2 ATP spotrebované, NADH → ďalšie ATP; nevzniká acetyl-CoA ani CO₂; čistý zisk 7 ATP (nie 8).</li>
+  <li>Oxidáciou 1 acetyl-CoA vzniknú 2 CO₂, 3 NADH, 1 FADH₂, 1 GTP = <b>10 ATP</b> (nie 12); substrátovou fosforyláciou len 1 GTP (nie 6 ATP).</li>
+  <li>129 ATP je stará hodnota pre palmitát, nie pre glukózu. ATP vzniká v cytosole aj mitochondriách; hlavné množstvo v mitochondriách – na plný zisk treba oba kompartmenty.</li>
+  <li>Kyslík sa neviaže na medziprodukty – je len konečný akceptor elektrónov; CO₂ vzniká dekarboxyláciou. β-oxidácia nepatrí k oxidácii glukózy.</li>
+</ul></div>
+
+<!-- ============================================================ -->
+<h2 id="laktat">9. Laktát, Coriho cyklus a laktátová acidóza</h2>
+<h3>Vznik laktátu</h3>
+<ul>
+  <li>Bez mitochondrií (erytrocyty) alebo pri nedostatku O₂ sa NADH neregeneruje v dýchacom reťazci; aby glykolýza neustala pre nedostatok NAD⁺, <b>laktátdehydrogenáza</b> redukuje pyruvát na laktát a oxiduje NADH + H⁺ na NAD⁺. Laktát je „slepá ulička“, ktorá bunke zabezpečí aspoň 2 ATP. <span class="src">Turecký I, s. 92</span></li>
+  <li>Laktát = anión <b>kyseliny mliečnej (2-hydroxypropánovej)</b>, hydroxykyselina (pyruvát je oxokyselina, 2-oxopropánová). <span class="src">Turecký I, s. 92; Ďurfinová I, s. 37</span></li>
+  <li>Hlavní producenti: <b>erytrocyty</b> (stále, vysoká aktivita LDH; ATP spotrebujú hlavne iónové pumpy) a <b>kostrový sval</b> – na začiatku intenzívnej práce (šprint, relatívny nedostatok O₂, kým sa neprispôsobí krvný obeh) a pri náhlom zvýšení výkonu vytrvalca. Fyziologická koncentrácia laktátu v krvi 1–2 mmol/l. <span class="src">Turecký I, s. 92–94</span></li>
+</ul>
+<figure><img src="bio-w04-laktatdehydrogenaza.svg" alt="Reakcia laktátdehydrogenázy: pyruvát + NADH + H⁺ ⇌ laktát + NAD⁺"><figcaption>LDH: pyruvát + NADH + H⁺ ⇌ laktát + NAD⁺ (Turecký I, s. 92–94).</figcaption></figure>
+<h3>Laktátdehydrogenáza</h3>
+<ul>
+  <li><b>Tetramér</b> z podjednotiek H a M → 5 izoenzýmov LDH-1 až LDH-5. Kostrový sval: LDH-5, prednostne pyruvát → laktát (producent). Srdce: LDH-1, prednostne laktát → pyruvát (konzument). Smer reakcie určuje hlavne pomer NAD⁺/NADH. Reakcia je vratná. <span class="src">Turecký I, s. 94</span></li>
+</ul>
+<h3>Utilizácia laktátu a Coriho cyklus</h3>
+<ul>
+  <li>Erytrocyt ani pracujúci sval laktát spracovať nevedia → vylúčia ho do krvi. Utilizujú ho <b>pečeň</b> (hlavný orgán) a <b>myokard</b> (LDH-1 → pyruvát → acetyl-CoA → Krebsov cyklus). <span class="src">Turecký I, s. 94, 108</span></li>
+  <li>Pečeň: po najedení laktát oxiduje až na CO₂ a H₂O; v postresorpčnej fáze z neho tvorí glukoneogenézou glukózu (cez glukóza-6-fosfát a <b>glukóza-6-fosfatázu</b> na voľnú glukózu) alebo glykogén. <span class="src">Turecký I, s. 94</span></li>
+  <li><b>Coriho (glukózo-laktátový) cyklus</b>: laktát zo svalov a erytrocytov → krv → pečeň → glukoneogenéza → glukóza → krv → späť do svalov a erytrocytov. <span class="src">Turecký I, s. 94, 108, obr. 5.41</span></li>
+</ul>
+<h3>Hypoxia a laktátová acidóza</h3>
+<ul>
+  <li>Hypoxia inhibuje terminálnu oxidáciu a oxidačnú fosforyláciu → pokles ATP, dominuje anaeróbna glykolýza s nadprodukciou laktátu a <b>poklesom pH</b>; nedostatok energie naruší iónové gradienty (Na⁺/K⁺-ATPáza), bunky a mitochondrie napučiavajú, uvoľnia sa lyzozómové enzýmy – pri dlhšej hypoxii nevratné poškodenie. <span class="src">Turecký I, s. 63</span></li>
+  <li>Laktát je relatívne silná organická kyselina; výraznejší vzostup v krvi spôsobí <b>metabolickú acidózu</b>. <span class="src">Turecký I, s. 94</span></li>
+  <li>Príčiny akumulácie laktátu podľa skrípt: hypoxia (aj po uzávere cievy), intenzívna svalová práca, porucha PDH komplexu alebo nedostatok vitamínu B₁ (chronická laktátová acidóza s neurologickým poškodením). <span class="src">Turecký I, s. 63, 69, 85, 93</span></li>
+  <li>Pri hromadení laktátu v bunke pokles pH inhibuje enzýmy glykolýzy a výrazne klesá tvorba ATP. <span class="src">Ďurfinová I, s. 35</span></li>
+</ul>
+<div class="note"><b>Pozor:</b> Test ot. 30b „LDH je aktívna vo svaloch pri dostatku kyslíka“ má kľúč „nie“ (v zmysle: hlavne anaeróbne); enzým je pritom vo svale prítomný stále a laktát vzniká aj u vytrvalca pri zvýšení výkonu <span class="src">Turecký I, s. 94</span>. Test ot. 33d „laktát sa využíva vo svaloch“ = nie (myslí sa kostrový sval), hoci myokard laktát využíva.</div>
+
+<div class="traps"><h3>Typické chyby v testoch</h3><ul>
+  <li>Laktát vzniká <b>redukciou</b> pyruvátu (nie oxidáciou, nie z kyseliny octovej); pri tom sa NADH <i>oxiduje</i> na NAD⁺. Význam reakcie je regenerácia NAD⁺, nie „tvorba laktátu“ ani tvorba ATP.</li>
+  <li>Anaeróbne: konečné produkty laktát + NAD⁺; aeróbne pyruvát + NADH + H⁺.</li>
+  <li>LDH je tetramér (nie dimér), nie je regulačný enzým glykolýzy; v pečeni mení laktát na pyruvát (nie naopak).</li>
+  <li>Laktát znižuje pH (acidóza, nie alkalóza); kompenzácia nie je témou – laktát sa nevylučuje hlavne obličkou, ale spracuje ho pečeň a myokard.</li>
+  <li>Coriho cyklus: sval uvoľňuje <b>laktát</b> (nie pyruvát), neprebieha len v pečeni, laktát nepochádza z CNS; pentózový cyklus ani 6-fosfoglukonolaktón s ním nesúvisia.</li>
+  <li>Erytrocyty: jediný zdroj energie glukóza → laktát; nemajú mitochondrie, neoxidujú VKK ani ketolátky; ich laktát sa ďalej v erytrocyte nespracuje.</li>
+  <li>Mozog oxiduje glukózu prevažne <b>aeróbne</b> (glykolýza končí pyruvátom) – anaeróbna glykolýza nie je jeho hlavným zdrojom energie.</li>
+</ul></div>
+
+<!-- ============================================================ -->
+<h2 id="prakticka">10. Praktická časť: oxidácia glukózy v mozgovom tkanive</h2>
+<ul>
+  <li>Používa sa homogenát mozgu potkana (200 mg tkaniva v 1 ml Krebsovho-Ringerovho média), lebo mozog je takmer úplne závislý od glukózy a má malé zásoby glykogénu. Inkubácia 30 min vo Warburgovej nádobke v atmosfére <b>O₂</b> (aeróbne) a <b>N₂</b> (anaeróbne), reakcia sa zastaví TCA. <span class="src">Ďurfinová I, s. 35–36</span></li>
+  <li>Za fyziologických podmienok mozog oxiduje asi 85 % glukózy na CO₂ a H₂O, asi 15 % na laktát; glukóza v mozgu 2,5 µmol/g, laktát asi 1 µmol/g. <span class="src">Ďurfinová I, s. 35</span></li>
+  <li><b>Krátka anoxia</b> mozgu: pokles glukózy, glykogénu, citrátu a makroergických fosfátov, vzostup laktátu (po 10 min anoxie 10–12 µmol/g) a mierny vzostup pyruvátu; pokles pH. <span class="src">Ďurfinová I, s. 35</span></li>
+  <li><b>Glukóza</b> sa stanoví testom Bio-La oxochróm glukóza: glukózaoxidáza → glukonát + H₂O₂; peroxidáza → oxidačná kopulácia s 3-metylfenolom a 4-aminofenazónom na červený komplex (500 nm). Spotreba = pridaná glukóza − zostatková. <span class="src">Ďurfinová I, s. 36–37</span></li>
+  <li><b>Laktát</b>: pridaná LDH oxiduje laktát vo vzorke na pyruvát (NAD⁺ → NADH + H⁺); elektróny z NADH prijíma <b>umelý akceptor ferrifenantrolín</b> (Fe³⁺), ktorý sa redukuje na červený ferrofenantrolín (Fe²⁺), meria sa pri 510 nm. <span class="src">Ďurfinová I, s. 37–38</span></li>
+  <li>Vyhodnotenie: porovnať rýchlosť oxidácie glukózy, napísať reakcie v O₂ a N₂, reakcie substrátovej fosforylácie a vypočítať ATP z oxidovanej glukózy (aeróbne 32, anaeróbne 2 ATP na glukózu). <span class="src">Ďurfinová I, s. 34, 38</span></li>
+</ul>
+<div class="traps"><h3>Typické chyby v testoch</h3><ul>
+  <li>S ferrifenantrolínom nereaguje laktát ani pyruvát – redukuje ho NADH vytvorený pridanou LDH.</li>
+  <li>Po anoxii v mozgu glukóza aj ATP <i>klesajú</i>, laktát a H⁺ <i>stúpajú</i>, Krebsov cyklus sa spomalí.</li>
+  <li>Za anaeróbnych podmienok glukóza v bunkách neklesá „pomalšie“ – spotrebúva sa rýchlejšie (Pasteurov efekt).</li>
+</ul></div>
+
+</main>
+</body>
+</html>

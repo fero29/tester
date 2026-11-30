@@ -1234,8 +1234,7 @@
           "keyCheck": {
             "previousCorrect": [
               1,
-              2,
-              3
+              2
             ],
             "refs": [
               "Ďurfinová, s. 49–50",
@@ -2309,7 +2308,8 @@
           "keyCheck": {
             "previousCorrect": [
               0,
-              1
+              1,
+              2
             ],
             "refs": [
               "Ďurfinová, s. 48, 51–52",
@@ -3257,6 +3257,7 @@
           }
         }
       }
-    ]
+    ],
+    "studyMaterial": "biochemia-w06-citanie.html"
   }
 ]

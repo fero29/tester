@@ -1,0 +1,267 @@
+<!doctype html>
+<html lang="sk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Biochémia – 03. týždeň – Regulácia metabolizmu a bunková signalizácia: na čítanie</title>
+<style>
+  :root { --ink:#1d1d1f; --muted:#666; --ans:#0a58ca; --ansbg:#e7f0ff; --line:#d0d5dd; --warn:#9a5b00; --warnbg:#fff4e0; --bg:#fff; --th:#f2f4f7; }
+  @media (prefers-color-scheme: dark) { :root { --ink:#e6e6ea; --muted:#a0a0a8; --ans:#8fb8ff; --ansbg:#1d2a44; --line:#444; --warn:#f0b35a; --warnbg:#3a2c14; --bg:#16161a; --th:#24242c; } }
+  a { color: var(--ans); }
+  body { font: 16px/1.55 system-ui, -apple-system, "Segoe UI", sans-serif; color:var(--ink); background:var(--bg); margin:0; padding:16px; }
+  main { max-width: 820px; margin: 0 auto; }
+  h1 { font-size: 1.5rem; margin: .2em 0; }
+  h2 { font-size: 1.25rem; margin: 2.2em 0 .3em; padding-top:.6em; border-top: 3px solid var(--ink); }
+  h3 { font-size: 1.05rem; margin: 1.6em 0 .4em; }
+  ol, ul { padding-left: 1.6em; }
+  li { margin: .25em 0; }
+  .intro { color: var(--muted); }
+  .src { font-size:.8rem; color: var(--muted); white-space: nowrap; }
+  .src::before { content: "("; } .src::after { content: ")"; }
+  .note { font-size:.92rem; color:var(--warn); background:var(--warnbg); border-radius:6px; padding:6px 10px; margin:.6em 0; }
+  .note b:first-child { margin-right:.3em; }
+  .traps { border-left: 4px solid var(--ans); background: var(--ansbg); border-radius: 0 6px 6px 0; padding: 4px 12px 4px 8px; margin: 1em 0; }
+  .traps h3 { margin: .5em 0 .2em; }
+  .scroll { overflow-x: auto; margin: .6em 0; }
+  table { border-collapse: collapse; width:100%; font-size: .95rem; }
+  th, td { border:1px solid var(--line); padding:4px 8px; text-align:left; vertical-align: top; }
+  th { background: var(--th); }
+  figure { margin: 1em 0; }
+  img { background:#fff; border-radius:8px; max-width:100%; height:auto; display:block; padding:6px; box-sizing:border-box; }
+  figcaption { font-size:.88rem; color:var(--muted); margin-top:.3em; }
+  nav ol { columns: 2; column-gap: 2em; }
+  @media (max-width: 560px) { nav ol { columns: 1; } }
+  @media print { body { padding:0; font-size: 11pt; } }
+</style>
+</head>
+<body>
+<main>
+<h1>Biochémia – 03. týždeň – Regulácia metabolizmu a bunková signalizácia: na čítanie</h1>
+<p class="intro">Podklad pred testami 3. týždňa: „Test – 03. týždeň“ (Regulácia a bunková signalizácia, otázky so 4 možnosťami), „Biochémia – 03. týždeň – Otázky z Moodle“ a „Biochémia – 03. týždeň – Úlohy na písanie“ (vzorce druhých poslov a reakcie adenylátcyklázy, guanylátcyklázy, fosfolipázy C a tyrozínkinázy). Test s 8 možnosťami pre 3. týždeň neexistuje. Fakty sú zo skrípt Ďurfinová: Praktická a seminárna časť (2025, 1. diel, kap. 2), Turecký, Ďurfinová: Lekárska biochémia II (2025, podkap. 7.1.4–7.1.6) a Turecký: Lekárska biochémia I (2023); pri každom je strana knihy. Rozpory medzi zdrojmi a kľúčmi sú v rámčekoch „Pozor“.</p>
+
+<p><b>Ciele programu (týždeň 3):</b> vymenovať spôsoby regulácie aktivity enzýmov v bunkách (regulácia množstva, alosterická regulácia, kovalentná modifikácia); napísať reakcie katalyzované kinázami a fosfatázami; vysvetliť rozdiely v mechanizme účinku hydrofilných a hydrofóbnych signálnych látok, rozdeliť receptory na intracelulárne a membránové; uviesť základné typy membránových receptorov (s iónovými kanálmi, katalytické, s G-proteínmi); opísať štruktúru G-proteínu, mechanizmus jeho aktivácie a ukončenia pôsobenia, typy G-proteínov (Gs, Gi, Gq/p) a kroky signálnych kaskád; napísať reakcie tvorby druhých poslov (cAMP, IP₃, DAG) a ich účinky v bunke. Literatúra: Ďurfinová I, kap. 2; Turecký II, podkap. 7.1.4, 7.1.5, 7.1.6. <span class="src">Týždenné programy ZS 2026/27, 3. týždeň</span></p>
+
+<nav><ol>
+  <li><a href="#enzymy">Regulácia aktivity enzýmov</a></li>
+  <li><a href="#kinazy">Proteínkinázy a fosfatázy</a></li>
+  <li><a href="#signaly">Signálne molekuly a typy receptorov</a></li>
+  <li><a href="#lipofilne">Lipofilné hormóny a vnútrobunkové receptory</a></li>
+  <li><a href="#kanaly">Receptory s iónovým kanálom a katalytické receptory</a></li>
+  <li><a href="#gproteiny">G-proteíny</a></li>
+  <li><a href="#camp">Adenylátcykláza, cAMP a proteínkináza A</a></li>
+  <li><a href="#plc">Fosfolipáza C, IP₃, DAG a Ca²⁺</a></li>
+  <li><a href="#prehlad">Prehľad hormónov podľa druhého posla</a></li>
+</ol></nav>
+
+<!-- ============================================================ -->
+<h2 id="enzymy">1. Regulácia aktivity enzýmov</h2>
+<p>Bunka mení rýchlosť metabolickej dráhy tromi základnými spôsobmi:</p>
+<ul>
+  <li><b>Regulácia množstva enzýmu</b> (indukcia alebo represia syntézy na úrovni transkripcie či translácie) – pomalá. Napr. kortizol pri dlhotrvajúcej hypoglykémii indukuje expresiu génov pre enzýmy glukoneogenézy; viaceré hormóny (napr. steroidy) stimulujú syntézu bielkovín, výsledkom je zvýšenie obsahu a aktivity enzýmov. <span class="src">Ďurfinová I, s. 19; Turecký II, s. 206</span> Aj membránové receptory môžu cez druhého posla a proteínkinázu (PKA, PKC) fosforylovať transkripčný faktor, ktorý v jadre naviaže HRE a aktivuje prepis génu. <span class="src">Turecký II, s. 211</span></li>
+  <li><b>Alosterická regulácia</b> – efektor sa viaže mimo aktívneho miesta a posúva rovnováhu medzi málo aktívnou T-formou a aktívnou R-formou. Príklad: glykogénfosforylázu vo svale aktivuje AMP, inhibujú ATP a glukóza-6-fosfát; v pečeni ju inhibuje glukóza. Glukóza-6-fosfát je alosterický aktivátor glykogénsyntázy. <span class="src">Turecký I, s. 115, 118</span></li>
+  <li><b>Kovalentná modifikácia</b> – hlavne reverzibilná fosforylácia/defosforylácia (proteínkinázy/proteínfosfatázy), základ hormonálnej regulácie. Glykogénfosforyláza je aktívna fosforylovaná (forma a), glykogénsyntáza naopak defosforylovaná. <span class="src">Turecký I, s. 115–118; Turecký II, s. 208</span></li>
+</ul>
+
+<h3>Enzýmy regulované fosforyláciou <span class="src">Turecký II, s. 211 (tab. 7.3)</span></h3>
+<div class="scroll"><table>
+  <tr><th>Aktívne vo fosforylovanej forme</th><th>Neaktívne vo fosforylovanej forme</th></tr>
+  <tr><td>fosforyláza kináza</td><td>pyruvátkináza</td></tr>
+  <tr><td>glykogénfosforyláza</td><td>glykogénsyntáza</td></tr>
+  <tr><td>hormón-senzitívna lipáza (HSL)</td><td>acetyl-CoA-karboxyláza</td></tr>
+  <tr><td>ATP-citrátlyáza</td><td>HMG-CoA-reduktáza</td></tr>
+  <tr><td>ribozomálna S6 kináza</td><td>fruktokináza 2</td></tr>
+</table></div>
+<p>Glukagón a adrenalín (Gs → cAMP → PKA) fosforylujú fosforylázu kinázu → glykogénfosforyláza b sa mení na aktívnu a; súčasne PKA fosforyluje a inaktivuje glykogénsyntázu. Inzulín aktivuje fosfodiesterázu (cAMP klesá) a proteínfosfatázu 1, ktorá defosforyluje fosforylázu a jej kinázu. <span class="src">Turecký I, s. 116–118</span> Fosforyláza kináza má δ-podjednotku = kalmodulín, takže ju vo svale aktivuje aj samotný vzostup Ca²⁺ pri kontrakcii; v pečeni môže adrenalín cez α₁-receptory a IP₃ zvýšiť Ca²⁺ a spustiť glykogenolýzu. <span class="src">Turecký I, s. 117</span></p>
+
+<div class="traps"><h3>Typické chyby v testoch</h3><ul>
+  <li>Indukcia enzýmov (glukokortikoidy) je zmena <i>množstva</i> enzýmu cez génovú expresiu, nie fosforylácia – Moodle: glukokortikoidy „nesprostredkujú fosforyláciu enzýmov glukoneogenézy“.</li>
+  <li>Fosforylácia nemusí enzým aktivovať: glykogénsyntáza, pyruvátkináza, acetyl-CoA-karboxyláza a HMG-CoA-reduktáza sú fosforyláciou inaktivované.</li>
+</ul></div>
+
+<!-- ============================================================ -->
+<h2 id="kinazy">2. Proteínkinázy a proteínfosfatázy</h2>
+<ul>
+  <li>Fosforyláciu a defosforyláciu bielkovín katalyzujú proteínkinázy a proteínfosfatázy; <b>fosforylácia serínu, treonínu alebo tyrozínu</b> v polypeptidovom reťazci navodzuje konformačné zmeny a tým zmenu aktivity. Aktiváciu kináz a fosfatáz podmieňujú intracelulárne signály (druhí poslovia). <span class="src">Turecký II, s. 208</span></li>
+  <li>Poznáme asi 50 proteínkináz; delia sa podľa fosforylovanej aminokyseliny, substrátu a závislosti od intracelulárneho signálu. Fosforylácia jedného substrátu viacerými kinázami na rôznych –OH skupinách = viacmiestna fosforylácia. <span class="src">Turecký II, s. 210</span></li>
+  <li>Fosfát sa viaže <b>fosfoesterovou väzbou na –OH skupinu postranného reťazca</b>: Ser/Thr fosforylujú napr. PKA (prenáša fosfát z ATP na serínové a treonínové zvyšky), PKC; Tyr fosforylujú tyrozínkinázy (receptor pre inzulín). <span class="src">Turecký II, s. 216; Ďurfinová I, s. 20</span></li>
+  <li>Defosforyláciu (antagonistický zásah voči kinázam) katalyzujú špecifické proteínfosfatázy defosforylujúce serín a treonín. <span class="src">Turecký II, s. 210</span></li>
+</ul>
+<h3>Reakcie</h3>
+<ul>
+  <li><b>proteínkináza:</b> proteín–OH (Ser/Thr/Tyr) + ATP → proteín–O–PO₃H₂ + ADP <span class="src">Turecký II, s. 208, 216; Ďurfinová I, s. 20</span></li>
+  <li><b>proteínfosfatáza:</b> proteín–O–PO₃H₂ + H₂O → proteín–OH + Pᵢ (hydrolýza fosfoesteru; skriptá reakciu nevypisujú, uvádzajú iba „defosforyláciu“) <span class="src">Turecký II, s. 210</span></li>
+</ul>
+<figure><img src="bio-w03-fosforylovane-aminokyseliny.svg" alt="Serín, treonín a tyrozín – aminokyseliny s –OH skupinou, ktoré fosforylujú proteínkinázy"><figcaption>Aminokyseliny, na ktoré proteínkináza viaže fosfát fosfoesterovou väzbou: serín, treonín, tyrozín. <span class="src">Turecký II, s. 208; Ďurfinová I, s. 20</span></figcaption></figure>
+<figure><img src="bio-w03-tyrozinkinaza.svg" alt="Tyrozínkináza: tyrozínový zvyšok proteínu + ATP → fosfotyrozín + ADP"><figcaption>Tyrozínkináza: tyrozínový zvyšok + ATP → fosfotyrozínový zvyšok + ADP. <span class="src">Ďurfinová I, s. 20</span></figcaption></figure>
+
+<div class="note"><b>Pozor – treonín.</b> Vysvetlenia v testoch uvádzajú, že fosforyláciu treonínu skriptá výslovne nespomínajú. Turecký II ju uvádza výslovne („fosforylácia serínu, treonínu alebo tyrozínu“; PKA fosforyluje „serínové a treonínové zvyšky“). <span class="src">Turecký II, s. 208, 216</span> Kľúč (treonín = áno) je teda podložený aj skriptami.</div>
+
+<div class="traps"><h3>Typické chyby v testoch</h3><ul>
+  <li>Fosforylujú sa iba aminokyseliny s –OH skupinou: Ser, Thr, Tyr. Lyzín, prolín a kyslé aminokyseliny (Asp, Glu) nie.</li>
+  <li>Kináza tvorí ADP (nie AMP); fosfatáza je hydroláza (spotrebúva vodu, uvoľní Pᵢ).</li>
+  <li>cAMP aktivuje serín/treonínovú PKA, nie „tyrozínšpecifickú proteínkinázu“.</li>
+</ul></div>
+
+<!-- ============================================================ -->
+<h2 id="signaly">3. Signálne molekuly a typy receptorov</h2>
+<ul>
+  <li>Signálne molekuly sú hormóny (do krvi), neurotransmitery (do synaptickej štrbiny) a tkanivové hormóny (eikozanoidy, cytokíny, rastové faktory) pôsobiace parakrinne alebo autokrinne. Účinok je selektívny (len orgán s receptorom) a orgánovo špecifický (glukagón aktivuje v hepatocytoch glukoneogenézu, v adipocytoch lipolýzu). <span class="src">Ďurfinová I, s. 18</span></li>
+  <li><b>Lipofilné</b> (zvyčajne steroidného charakteru) prechádzajú plazmatickou membránou, receptory majú <b>intracelulárne</b> – v cytoplazme alebo jadre. <b>Hydrofilné</b> (aminokyselinové deriváty, proteohormóny) majú receptory <b>v plazmatickej membráne</b>. <span class="src">Ďurfinová I, s. 18</span></li>
+  <li>Hormón je „prvý posol“; „druhý posol“ je látka vznikajúca v bunke membránovým receptor-efektorovým komplexom (prvým identifikovaným bol cAMP). Základnú úlohu majú dva intracelulárne signály – cAMP a Ca²⁺. <span class="src">Turecký II, s. 207–208</span></li>
+</ul>
+<h3>Tri typy membránových receptorov <span class="src">Ďurfinová I, s. 19–20 (obr. 2.1); Turecký II, s. 207 (obr. 7.1)</span></h3>
+<div class="scroll"><table>
+  <tr><th>Typ</th><th>Mechanizmus</th><th>Príklad</th></tr>
+  <tr><td>spojený s iónovým kanálom</td><td>väzba ligandu otvorí kanál → zmena koncentrácie iónov</td><td>nikotínový receptor pre acetylcholín (vstup Na⁺)</td></tr>
+  <tr><td>katalytický</td><td>vlastná enzýmová aktivita (tyrozínkináza, guanylátcykláza) alebo asociovaný enzým (JAK)</td><td>receptor pre inzulín, pre cytokíny, pre ANP</td></tr>
+  <tr><td>spojený s G-proteínom (tvorba druhého posla)</td><td>G-proteín ovplyvní adenylátcyklázu alebo fosfolipázu C</td><td>glukagón, katecholamíny, ADH, PTH, ACTH, TSH</td></tr>
+</table></div>
+<p>Turecký II rozlišuje mechanizmy účinku hormónov: na membrány (zmena permeability a transportu, napr. inzulín zvyšuje vstup glukózy), na syntézu druhých poslov, na syntézu bielkovín (napr. steroidy) a na diferenciáciu buniek (steroidy a tyroxín zvyšujú aktivitu DNA-dependentnej RNA-polymerázy). <span class="src">Turecký II, s. 206–207</span></p>
+
+<div class="traps"><h3>Typické chyby v testoch</h3><ul>
+  <li>Vo vode rozpustné (hydrofilné) látky <i>nevstupujú</i> do bunky; viažu sa na membránové receptory, môžu využiť IP₃, cAMP, Ca²⁺ a môžu meniť priepustnosť membrány pre ióny (receptory s iónovým kanálom).</li>
+  <li>Druhé posly nie sú hormóny, nevznikajú po steroidoch a nie sú to ATP ani AMP – ide o cyklický AMP, cGMP, IP₃, DAG, Ca²⁺. Môžu vznikať z fosfolipidov (IP₃ a DAG z PIP₂).</li>
+</ul></div>
+
+<!-- ============================================================ -->
+<h2 id="lipofilne">4. Lipofilné hormóny a vnútrobunkové receptory</h2>
+<ul>
+  <li>Patria sem glukokortikoidy, mineralokortikoidy, vitamín D, kyselina retinová a hormóny štítnej žľazy. Nesyntetizujú sa do zásoby, uvoľňujú sa až pri zmene podmienok. <span class="src">Ďurfinová I, s. 18–19</span></li>
+  <li>Receptory sú <b>v cytoplazme (steroidy)</b>, resp. <b>v jadre (retinoidy, vitamín D, trijódtyronín)</b>. Po väzbe hormónu sa uvoľnia heat-shock proteíny (chaperóny), komplex hormón–receptor dimerizuje, prechádza do jadra a viaže sa na <b>HRE</b> (hormone response element) v oblasti promótora → expresia génu, tvorba nových proteínov. <span class="src">Ďurfinová I, s. 19</span></li>
+  <li>Príklady: <b>kortizol</b> v hepatocytoch pri dlhotrvajúcej hypoglykémii indukuje enzýmy glukoneogenézy; <b>aldosterón</b> v distálnom tubule indukuje tvorbu Na⁺/K⁺-ATPázy → zvýšený návrat Na⁺. Nástup účinku je pomalší; rýchle (negenómové) účinky steroidov cez membránové receptory sú málo preskúmané. <span class="src">Ďurfinová I, s. 19</span></li>
+  <li>Vnútrobunkové receptory tvoria veľkorodinu transkripčných faktorov (steroidy, hormóny štítnej žľazy, vitamín D, kyselina retinová). Majú domény A–F: C = DNA-väzbová doména s dvoma „zinkovými prstami“ (P-box určuje špecifickosť väzby na HRE), E = väzba ligandu (aj heat-shock bielkovín, dimerizácia). Na DNA sa viažu ako diméry. <span class="src">Turecký II, s. 219–222</span></li>
+</ul>
+
+<div class="note"><b>Pozor – vitamín D a cytosolové receptory.</b> Ďurfinová radí receptor vitamínu D medzi <b>jadrové</b> <span class="src">Ďurfinová I, s. 19</span>; preto otázka „Cytozolové receptory – uplatňujú sa pri účinku vitamínu D“ má v kľúči možnosť b nesprávnu. Pôvodný kľúč a kartičky Anki ju mali za správnu (vitamín D ako sekosteroid). Ak vyučujúci hodnotí inak, ide o túto možnosť.</div>
+<div class="note"><b>Pozor – „hydrofóbne hormóny môžu meniť permeabilitu membrán pre ióny“.</b> Kľúč ju má za správnu (nepriamo, napr. aldosterón indukciou Na⁺/K⁺-ATPázy). Skriptá opisujú len túto indukciu, nie priamu zmenu permeability. <span class="src">Ďurfinová I, s. 19</span> Kľúč s nízkou istotou.</div>
+<div class="note"><b>Pozor – „steroidné hormóny stimulujú štiepenie tkanivových bielkovín“.</b> Kľúč: nesprávne. Kortizol proteolýzu stimuluje, ale tvrdenie neplatí pre steroidy všeobecne (napr. androgény pôsobia anabolicky).</div>
+
+<div class="traps"><h3>Typické chyby v testoch</h3><ul>
+  <li>Steroidy <i>nepoužívajú</i> cAMP, G-proteín (Gp) ani PKC; viažu sa na cytosolové receptory a miesto ich účinku je jadro (zmena génovej expresie, aktivácia transkripcie).</li>
+  <li>Hormóny štítnej žľazy (tyroxín, T₃) sú lipofilné, receptor majú v jadre – cAMP ani fosfolipázu C neaktivujú, druhé posly nepotrebujú.</li>
+  <li>Glukokortikoidy sa tvoria v <i>kôre</i> nadobličiek (v dreni adrenalín), vyplavujú sa pri strese a hypoglykémii, nie pri hyperglykémii. <span class="src">Ďurfinová I, s. 19, 22</span></li>
+</ul></div>
+
+<!-- ============================================================ -->
+<h2 id="kanaly">5. Receptory s iónovým kanálom a katalytické receptory</h2>
+<h3>Receptory spojené s iónovým kanálom <span class="src">Ďurfinová I, s. 20</span></h3>
+<ul>
+  <li>Bez hormónu je kanál zatvorený; po väzbe sa otvorí pre konkrétne ióny a ich presun v smere elektrochemického spádu zmení koncentráciu v bunke: ↑Na⁺ → depolarizácia; ↑Ca²⁺ → kontrakcia alebo ďalšie signálne dráhy; ↓K⁺ → hyperpolarizácia.</li>
+  <li>Príklad: nikotínový receptor pre acetylcholín (vstup Na⁺, depolarizácia).</li>
+</ul>
+<h3>Katalytické receptory <span class="src">Ďurfinová I, s. 20–21</span></h3>
+<ul>
+  <li>Najčastejšie s <b>tyrozínkinázovou</b> aktivitou: prenos fosfátu z ATP na tyrozínové zvyšky. Po väzbe hormónu sa fosforyluje najskôr samotný receptor (autofosforylácia) a potom intracelulárny substrát.</li>
+  <li><b>Receptor pre inzulín</b>: fosforyluje IRS (substrát inzulínového receptora) na tyrozínoch → anabolické dráhy (syntéza glykogénu, lipidov, cholesterolu); vo svale, tukovom tkanive a myokarde presun GLUT z cytosolových vezikúl do membrány. Inzulínový efekt na transport glukózy nastupuje za sekundy a je nezávislý od cAMP. <span class="src">Ďurfinová I, s. 20–21; Turecký II, s. 213</span></li>
+  <li>Receptory pre cytokíny, interferóny, niektoré rastové faktory, prolaktín nemajú vlastnú tyrozínkinázu – sú asociované s <b>JAK</b> (Janusove kinázy), ktoré fosforylujú STAT → jadro → génová expresia.</li>
+  <li>Receptory s <b>guanylátcyklázovou</b> aktivitou: napr. pre ANP. GTP → cGMP; cGMP v proximálnom tubule inhibuje vstup Na⁺ (zatvorí cGMP-závislý kanál) a Na⁺/K⁺-ATPázu → natriuréza a diuréza; ANP zastaví aj tvorbu aldosterónu. <span class="src">Ďurfinová I, s. 21</span> cGMP aktivuje cGMP-dependentnú proteínkinázu (proteínkinázu G); druhým poslom cGMP je aj pre oxid dusnatý. <span class="src">Turecký II, s. 209–210</span></li>
+</ul>
+<figure><img src="bio-w03-tyrozin-inzulinovy-receptor.svg" alt="Tyrozín – aminokyselina fosforylovaná po aktivácii receptora pre inzulín"><figcaption>Tyrozín – fosforyluje sa po aktivácii receptora pre inzulín (fenolová –OH). <span class="src">Ďurfinová I, s. 20</span></figcaption></figure>
+<figure><img src="bio-w03-guanylatcyklaza.svg" alt="Guanylátcykláza: GTP → cGMP + PPi"><figcaption>Guanylátcykláza: GTP → cGMP (+ PPᵢ). <span class="src">Ďurfinová I, s. 21</span></figcaption></figure>
+<figure><img src="bio-w03-cgmp.svg" alt="cGMP – guanozín-3′,5′-cyklický monofosfát"><figcaption>cGMP – guanín, ribóza, fosfát ako cyklický diester medzi C3′ a C5′. <span class="src">Ďurfinová I, s. 21</span></figcaption></figure>
+<div class="note"><b>Pozor – pyrofosfát.</b> Skriptá píšu len „cAMP z ATP“, „cGMP z GTP“. Druhý produkt PPᵢ v úlohách na písanie je doplnený zo všeobecnej biochémie. <span class="src">Ďurfinová I, s. 21–22; Turecký II, s. 216</span></div>
+
+<div class="traps"><h3>Typické chyby v testoch</h3><ul>
+  <li>Inzulín (proteínový hormón) pôsobí cez tyrozínkinázový receptor, <i>nie</i> cez G-proteín, a hladinu cAMP znižuje (aktivuje fosfodiesterázu). <span class="src">Turecký I, s. 117</span></li>
+  <li>cGMP aktivuje proteínkinázu G, nie PKA.</li>
+</ul></div>
+
+<!-- ============================================================ -->
+<h2 id="gproteiny">6. G-proteíny</h2>
+<ul>
+  <li>G-proteíny sú ukotvené <b>na vnútornej strane plazmatickej membrány</b> v blízkosti receptorov a skladajú sa z <b>troch podjednotiek α, β, γ</b> (heterotriméry). <span class="src">Ďurfinová I, s. 21; Turecký II, s. 213</span></li>
+  <li>α-podjednotka určuje receptorovú a efektorovú špecificitu; <b>všetky α-podjednotky viažu GTP a majú GTPázovú aktivitu</b>. <span class="src">Turecký II, s. 213</span></li>
+  <li><b>Cyklus:</b> v pokoji je na α naviazaný <b>GDP</b> (trimér) → väzba ligandu na receptor → výmena GDP za <b>GTP</b> → disociácia na βγ a aktívnu α-GTP → α-GTP aktivuje (alebo inhibuje) efektorový enzým (adenylátcykláza, fosfolipáza C) → vlastná GTPázová aktivita α hydrolyzuje GTP na GDP (v priebehu desiatok sekúnd) → α-GDP sa vráti k βγ. <span class="src">Ďurfinová I, s. 21–22 (obr. 2.2); Turecký II, s. 214–215 (obr. 7.5)</span></li>
+  <li>G-proteíny pôsobia aj ako <b>amplifikačný faktor</b>: jeden receptor aktivuje mnoho G-proteínov, jedna adenylátcykláza tvorí mnoho cAMP atď. <span class="src">Turecký II, s. 215, 220 (obr. 7.11)</span></li>
+  <li><b>Ukončenie signálu:</b> hydrolýza GTP α-podjednotkou (spoločný mechanizmus všetkých G-proteínov); pri dlhodobom stimule fosforylácia receptora kinázami GRK, väzba arestínu a internalizácia receptora – podstata tolerancie pri niektorých liekoch (nosové spreje – dekongestíva). <span class="src">Ďurfinová I, s. 23</span></li>
+</ul>
+<figure><img src="bio-w03-gdp-g-protein.svg" alt="GDP – guanozíndifosfát, naviazaný na α-podjednotku neaktívneho G-proteínu"><figcaption>GDP – látka naviazaná na α-podjednotku G-proteínu v neaktívnom stave. <span class="src">Ďurfinová I, s. 21–22</span></figcaption></figure>
+
+<h3>Typy G-proteínov <span class="src">Ďurfinová I, s. 22–23; Turecký II, s. 215 (tab. 7.4)</span></h3>
+<div class="scroll"><table>
+  <tr><th>Typ</th><th>Efektor</th><th>Výsledok</th><th>Príklady receptorov</th></tr>
+  <tr><td><b>Gs</b></td><td>↑ adenylátcykláza</td><td>↑ cAMP → PKA</td><td>glukagón, β-adrenergné, ADH (V₂), PTH, kalcitonín, ACTH, TSH</td></tr>
+  <tr><td><b>Gi</b></td><td>↓ adenylátcykláza (αᵢ₂ aj ↑ draslíkové kanály)</td><td>↓ cAMP, PKA neaktívna</td><td>muskarínové M₂, M₄; α₂-adrenergné</td></tr>
+  <tr><td><b>Gq (Gp)</b></td><td>↑ fosfolipáza C</td><td>IP₃ + DAG → Ca²⁺, PKC</td><td>muskarínové M₁, M₃, M₅; α₁-adrenergné; V₁ pre vazopresín; angiotenzín II</td></tr>
+  <tr><td>Gt (transducín)</td><td>↑ cGMP-fosfodiesteráza</td><td>videnie</td><td>svetlo</td></tr>
+</table></div>
+<p>Pri Gi skriptá Turecký II uvádzajú, že mechanizmus nie je jednoznačne jasný: buď αᵢ inhibuje adenylátcyklázu priamo, alebo βγ z Gi viaže a inaktivuje αs. <span class="src">Turecký II, s. 216</span> Ďurfinová uvádza len inhibíciu adenylátcyklázy αᵢ-podjednotkou. <span class="src">Ďurfinová I, s. 22</span></p>
+
+<div class="note"><b>Pozor – Gi a fosfodiesteráza (Moodle).</b> Možnosť „α-podjednotka Gi aktivuje fosfodiesterázu cAMP“ je podľa skrípt nesprávna (Gi znižuje cAMP inhibíciou adenylátcyklázy); kľúč zozbieraných Moodle testov ju má za správnu. Fosfodiesterázu (cGMP) aktivuje transducín αt v sietnici, nie Gi. <span class="src">Ďurfinová I, s. 22; Turecký II, s. 215</span></div>
+<div class="note"><b>Pozor – „G-proteíny sú potrebné pre účinok proteínových hormónov“.</b> Kľúč ju má za správnu aj bez slova „niektorých“, hoci inzulín (proteínový hormón) pôsobí cez tyrozínkinázový receptor bez G-proteínu. <span class="src">Ďurfinová I, s. 20</span> Pri formulácii „niektorých peptidových/polypeptidových hormónov“ je správna bez výhrad.</div>
+
+<div class="traps"><h3>Typické chyby v testoch</h3><ul>
+  <li>Aktívny stav = GTP na α; s GDP je G-proteín v pokoji. GTP/GDP viaže α, nie γ.</li>
+  <li>G-proteíny sú v <i>plazmatickej</i> membráne, nie v membráne ER; steroidy ich nepotrebujú.</li>
+  <li>αs aktivuje adenylátcyklázu (nie fosfolipázu C) a môže hydrolyzovať GTP (nie GDP); αq (Gp) aktivuje fosfolipázu <b>C</b>, nie A.</li>
+  <li>Typ α-podjednotky určuje, ktorý enzým a ako bude ovplyvnený.</li>
+</ul></div>
+
+<!-- ============================================================ -->
+<h2 id="camp">7. Adenylátcykláza, cAMP a proteínkináza A</h2>
+<ul>
+  <li><b>Adenylátcykláza</b> je integrálny membránový glykoproteín plazmatickej membrány (jeden reťazec, 12 transmembránových domén, 115–150 kDa). Katalyzuje tvorbu cyklického 3′,5′-AMP <b>z ATP</b>; stimulujú ju Rs/Gs, inhibujú Ri/Gi. <span class="src">Turecký II, s. 216</span></li>
+  <li><b>cAMP</b> aktivuje v cytosóle <b>proteínkinázu A</b> (cAMP-dependentnú). Neaktívna PKA je <b>tetramér R₂C₂</b> (2 regulačné + 2 katalytické podjednotky); na každú regulačnú podjednotku sa viažu 2 cAMP: 4 cAMP + R₂C₂ ⇌ R₂(4 cAMP) + 2 C. Uvoľnené katalytické podjednotky prenášajú fosfát z ATP na serínové a treonínové zvyšky cieľových proteínov. <span class="src">Turecký II, s. 216–217 (obr. 7.7); Ďurfinová I, s. 23 (obr. 2.3)</span></li>
+  <li><b>Fosfodiesteráza</b> hydrolyzuje 3′,5′-cAMP na <b>5′-AMP</b> – zabezpečuje rýchle odstránenie signálu; aj jej aktivita je hormonálne regulovaná (inzulín ju aktivuje). <span class="src">Turecký II, s. 216; Turecký I, s. 117</span> Pokles cAMP → opäť neaktívny tetramér PKA. <span class="src">Turecký I, s. 118</span></li>
+  <li>Účinky Gs/cAMP: v hepatocytoch (glukagón) aktivácia degradácie glykogénu, inhibícia glykolýzy, aktivácia glukoneogenézy; v adipocytoch (katecholamíny cez β-receptory) lipolýza – PKA fosforyluje a aktivuje <b>hormón-senzitívnu lipázu</b>; vo svale degradácia glykogénu; v myokarde zvýšená činnosť srdca; v bronchoch dilatácia. <span class="src">Ďurfinová I, s. 22; Turecký II, s. 211, 215</span> V kardiomyocytoch PKA fosforyláciou otvára vápnikový kanál plazmatickej membrány. <span class="src">Turecký I, s. 29</span></li>
+</ul>
+<figure><img src="bio-w03-adenylatcyklaza.svg" alt="Adenylátcykláza: ATP → cAMP + PPi"><figcaption>Adenylátcykláza: ATP → cAMP + PPᵢ. <span class="src">Ďurfinová I, s. 22; Turecký II, s. 216</span></figcaption></figure>
+<figure><img src="bio-w03-gs-adenylatcyklaza.svg" alt="Reakcia aktivovaná α-podjednotkou Gs: ATP (vzorcom) → cAMP + PPi"><figcaption>Reakcia, ktorú aktivuje αs: ATP (vzorcom) → cAMP + PPᵢ. <span class="src">Ďurfinová I, s. 22–23</span></figcaption></figure>
+<figure><img src="bio-w03-pka-aktivator-camp.svg" alt="cAMP – aktivátor proteínkinázy A"><figcaption>cAMP – aktivátor proteínkinázy A. <span class="src">Turecký II, s. 216</span></figcaption></figure>
+<figure><img src="bio-w03-camp-glukagon.svg" alt="cAMP – druhý posol glukagónu"><figcaption>cAMP – druhý posol, ktorého tvorbu aktivuje glukagón (receptor → Gs → adenylátcykláza). <span class="src">Ďurfinová I, s. 22</span></figcaption></figure>
+<figure><img src="bio-w03-hsl-camp.svg" alt="Tvorba cAMP, ktorý cez PKA aktivuje hormón-senzitívnu lipázu"><figcaption>Druhý posol pri aktivácii HSL: ATP → cAMP + PPᵢ; cAMP → PKA → fosforylácia (aktivácia) HSL. <span class="src">Turecký II, s. 211; Ďurfinová I, s. 22</span></figcaption></figure>
+
+<div class="note"><b>Pozor – kľúč Moodle pri cAMP.</b> Pri otázkach „cAMP vzniká po pôsobení glukagónu / niektorých polypeptidových hormónov / sprostredkuje účinok adrenalínu cez β-receptory“ sa kľúč zozbieraných Moodle testov líši; podľa skrípt sú tieto možnosti správne. <span class="src">Ďurfinová I, s. 22; Turecký II, s. 209</span></div>
+
+<div class="traps"><h3>Typické chyby v testoch</h3><ul>
+  <li>Adenylátcykláza cAMP <i>tvorí</i> (z ATP, nie z ADP); štiepi ho fosfodiesteráza na AMP. Enzým je v plazmatickej membráne, nie v cytosóle.</li>
+  <li>cAMP aktivuje <b>PKA</b>, nie PKC; PKA nie je dimér z dvoch regulačných podjednotiek ani nie je závislá od cGMP.</li>
+  <li>cAMP nevzniká po inzulíne (ten ho znižuje), po steroidoch ani po hormónoch štítnej žľazy.</li>
+  <li>Aktivácii PKA predchádza aktivácia Gs (nie fosfolipázy C).</li>
+</ul></div>
+
+<!-- ============================================================ -->
+<h2 id="plc">8. Fosfolipáza C, IP₃, DAG a Ca²⁺</h2>
+<ul>
+  <li>Po väzbe ligandu na receptor s <b>Gq (Gp)</b> sa aktivuje <b>fosfolipáza C v plazmatickej membráne</b>; štiepi fosfatidylinozitol-4,5-bisfosfát (<b>PIP₂</b>) na <b>IP₃</b> (inozitol-1,4,5-trisfosfát) a <b>DAG</b> (1,2-diacylglycerol) – obe sú druhé posly. <span class="src">Ďurfinová I, s. 22–23 (obr. 2.3); Turecký II, s. 218</span></li>
+  <li>Fosfolipáza C štiepi fosfoesterovú väzbu medzi C3 glycerolu a kyselinou fosforečnou (vzniká DAG a fosforylovaný alkohol); fosfolipáza D štiepi z druhej strany fosfátu. <span class="src">Turecký I, s. 172</span></li>
+  <li>PIP₂ tvorí 2–6 % membránových lipidov; uvoľňuje tri mediátory: IP₃, DAG a kyselinu arachidonovú (viazanú na C2) – prekurzor eikozanoidov. <span class="src">Turecký I, s. 169</span></li>
+  <li><b>IP₃</b> otvára vápnikové kanály v membráne hladkého ER → Ca²⁺ prechádza v smere koncentračného spádu z ER do cytoplazmy. Intracelulárne je Ca²⁺ 10⁻⁷–10⁻⁸ mol/l, extracelulárne rádovo 10⁻³ mol/l. <span class="src">Ďurfinová I, s. 22–23</span> Uvoľnením zo zásob stúpne cytosolový Ca²⁺ asi z 10⁻⁷ na 10⁻⁵ mol/l. <span class="src">Turecký II, s. 219</span></li>
+  <li>Ca²⁺ sa viaže na <b>kalmodulín</b> (148 aminokyselín, 4 väzobné miesta pre Ca²⁺) → komplex aktivuje Ca²⁺/kalmodulín-dependentné proteínkinázy a ďalšie enzýmy (fosfodiesteráza, membránové ATPázy, fosforyláza kináza). <span class="src">Ďurfinová I, s. 23; Turecký II, s. 219</span></li>
+  <li><b>DAG</b> zostáva v membráne a <b>spolu s Ca²⁺</b> aktivuje <b>proteínkinázu C</b>, ktorá sa podieľa hlavne na regulácii membránových procesov (permeabilita, transport, sekrécia, rast). <span class="src">Ďurfinová I, s. 23; Turecký II, s. 210</span></li>
+  <li>Príklady Gq: angiotenzín II (kontrakcia hladkých svalov ciev, aldosterón), vazopresín cez V₁ (vazokonstrikcia), α₁-adrenergné a M₁, M₃, M₅ receptory. <span class="src">Ďurfinová I, s. 23</span></li>
+</ul>
+<figure><img src="bio-w03-pip2.svg" alt="Fosfatidylinozitol-4,5-bisfosfát (PIP₂)"><figcaption>PIP₂ – kyselina fosfatidová esterovo viazaná na C1 inozitolu s fosfátmi na C4 a C5. <span class="src">Turecký I, s. 169; Ďurfinová I, s. 23</span></figcaption></figure>
+<figure><img src="bio-w03-fosfolipaza-c.svg" alt="Fosfolipáza C: PIP₂ + H₂O → DAG + IP₃"><figcaption>Fosfolipáza C: PIP₂ + H₂O → 1,2-diacylglycerol + inozitol-1,4,5-trisfosfát. <span class="src">Ďurfinová I, s. 23; Turecký I, s. 172</span></figcaption></figure>
+<figure><img src="bio-w03-ip3-dag.svg" alt="IP₃ a DAG – druhé posly zo štiepenia PIP₂"><figcaption>Druhé posly zo štiepenia PIP₂: IP₃ (hydrofilný, do cytosolu) a DAG (zostáva v membráne). <span class="src">Ďurfinová I, s. 22–23</span></figcaption></figure>
+<figure><img src="bio-w03-pkc-aktivator-dag.svg" alt="1,2-diacylglycerol – aktivátor proteínkinázy C"><figcaption>DAG – aktivátor proteínkinázy C (spolu s Ca²⁺). <span class="src">Ďurfinová I, s. 23; Turecký II, s. 210</span></figcaption></figure>
+
+<div class="note"><b>Pozor – IP₃ v myokarde.</b> Otázka „IP₃ vedie k vyplaveniu Ca²⁺ z hladkého ER v myokarde / v hladkom svale“ má kľúč [b, c]. Turecký I uvádza IP₃-kanály ER výslovne v bunkách hladkej svaloviny, kým v kardiomyocytoch opisuje Ca²⁺-kanál plazmatickej membrány otváraný fosforyláciou cez cAMP/PKA. <span class="src">Turecký I, s. 29</span> Ďurfinová opisuje uvoľnenie Ca²⁺ cez IP₃ všeobecne. <span class="src">Ďurfinová I, s. 22</span> Ak autor stavia myokard proti hladkému svalu, správna by bola iba c.</div>
+
+<div class="traps"><h3>Typické chyby v testoch</h3><ul>
+  <li>IP₃ <i>zvyšuje</i> Ca²⁺ v cytosole; viaže sa na Ca²⁺-kanály ER (nie Na⁺), priepustnosť plazmatickej membrány pre Na⁺ nemení.</li>
+  <li>PKC aktivuje DAG (+ Ca²⁺), nie IP₃ ani cAMP.</li>
+  <li>Fosfolipáza C je membránová, aktivuje ju Gq, nie Gs ani hormóny štítnej žľazy; fosfodiesterovú väzbu PIP₂ štiepi, nevytvára.</li>
+  <li>Vo vzorci IP₃ sú fosfáty na C1, C4 a C5 inozitolu (fosfát z C1 zostáva na inozitole).</li>
+</ul></div>
+
+<!-- ============================================================ -->
+<h2 id="prehlad">9. Prehľad hormónov podľa druhého posla</h2>
+<div class="scroll"><table>
+  <tr><th>Druhý posol</th><th>Hormóny (Turecký II, tab. 7.1)</th><th>Proteínkináza (tab. 7.2)</th></tr>
+  <tr><td>cAMP</td><td>katecholamíny (α₂ a β), ACTH, TSH, angiotenzín II, ADH, kalcitonín, hCG, FSH, LH, glukagón, kortikoliberín, parathormón, somatostatín</td><td>PKA</td></tr>
+  <tr><td>cGMP</td><td>atriálny natriuretický faktor, oxid dusnatý</td><td>proteínkináza G</td></tr>
+  <tr><td>Ca²⁺ alebo inozitolfosfáty</td><td>acetylcholín, katecholamíny (α₁), angiotenzín II, ADH, cholecystokinín, gastrín, gonadoliberín, oxytocín, tyreoliberín</td><td>Ca²⁺/CaM-PK; DAG → PKC</td></tr>
+  <tr><td>kinázová kaskáda</td><td>erytropoetín, rastový hormón, inzulín, somatomedíny (IGF-I, IGF-II), prolaktín</td><td>–</td></tr>
+</table></div>
+<p><span class="src">Turecký II, s. 209–210</span></p>
+<div class="note"><b>Pozor – zaradenie α₂-receptorov a angiotenzínu II.</b> Turecký II zaraďuje α₂-receptory do skupiny „druhý posol cAMP“ (účinok je však pokles cAMP cez Gi) a angiotenzín II aj ADH uvádza v skupine cAMP aj Ca²⁺/IP₃. <span class="src">Turecký II, s. 209, 215</span> Ďurfinová: α₂ cez Gi, angiotenzín II a V₁ cez Gq, V₂ cez Gs. <span class="src">Ďurfinová I, s. 22–23</span></div>
+
+<div class="traps"><h3>Typické chyby v testoch</h3><ul>
+  <li>Peptidové hormóny glukagón, PTH, ACTH, TSH, kalcitonín → cAMP; inzulín → kinázová kaskáda (tyrozínkináza), nie cAMP.</li>
+  <li>Druhé posly sú potrebné pre hydrofilné hormóny, nie pre tyroxín ani steroidy.</li>
+</ul></div>
+
+</main>
+</body>
+</html>

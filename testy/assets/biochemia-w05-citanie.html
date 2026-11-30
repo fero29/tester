@@ -1,0 +1,298 @@
+<!doctype html>
+<html lang="sk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Biochémia – 05. týždeň – Glykogén, glukoneogenéza, pentózový cyklus a krátkodobé hladovanie: na čítanie</title>
+<style>
+  :root { --ink:#1d1d1f; --muted:#666; --ans:#0a58ca; --ansbg:#e7f0ff; --line:#d0d5dd; --warn:#9a5b00; --warnbg:#fff4e0; --bg:#fff; --th:#f2f4f7; }
+  @media (prefers-color-scheme: dark) { :root { --ink:#e6e6ea; --muted:#a0a0a8; --ans:#8fb8ff; --ansbg:#1d2a44; --line:#444; --warn:#f0b35a; --warnbg:#3a2c14; --bg:#16161a; --th:#24242c; } }
+  a { color: var(--ans); }
+  body { font: 16px/1.55 system-ui, -apple-system, "Segoe UI", sans-serif; color:var(--ink); background:var(--bg); margin:0; padding:16px; }
+  main { max-width: 820px; margin: 0 auto; }
+  h1 { font-size: 1.5rem; margin: .2em 0; }
+  h2 { font-size: 1.25rem; margin: 2.2em 0 .3em; padding-top:.6em; border-top: 3px solid var(--ink); }
+  h3 { font-size: 1.05rem; margin: 1.6em 0 .4em; }
+  ol, ul { padding-left: 1.6em; }
+  li { margin: .25em 0; }
+  .intro { color: var(--muted); }
+  .src { font-size:.8rem; color: var(--muted); white-space: nowrap; }
+  .src::before { content: "("; } .src::after { content: ")"; }
+  .note { font-size:.92rem; color:var(--warn); background:var(--warnbg); border-radius:6px; padding:6px 10px; margin:.6em 0; }
+  .note b:first-child { margin-right:.3em; }
+  .traps { border-left: 4px solid var(--ans); background: var(--ansbg); border-radius: 0 6px 6px 0; padding: 4px 12px 4px 8px; margin: 1em 0; }
+  .traps h3 { margin: .5em 0 .2em; }
+  .scroll { overflow-x: auto; margin: .6em 0; }
+  table { border-collapse: collapse; width:100%; font-size: .95rem; }
+  th, td { border:1px solid var(--line); padding:4px 8px; text-align:left; vertical-align: top; }
+  th { background: var(--th); }
+  figure { margin: 1em 0; }
+  img { background:#fff; border-radius:8px; max-width:100%; height:auto; display:block; padding:6px; box-sizing:border-box; }
+  figcaption { font-size:.88rem; color:var(--muted); margin-top:.3em; }
+  nav ol { columns: 2; column-gap: 2em; }
+  @media (max-width: 560px) { nav ol { columns: 1; } }
+  @media print { body { padding:0; font-size: 11pt; } }
+</style>
+</head>
+<body>
+<main>
+<h1>Biochémia – 05. týždeň – Glykogén, glukoneogenéza, pentózový cyklus a krátkodobé hladovanie: na čítanie</h1>
+<p class="intro">Podklad pred testami 5. týždňa: „Test – 05. týždeň“ (metabolizmus glykogénu), „Biochémia – 05. týždeň – Otázky s 8 možnosťami“ (Coriho cyklus, glukoneogenéza, galaktóza, glykogén, pentózový cyklus), „Biochémia – 05. týždeň – Otázky z Moodle“ (glukóza-6-fosfatáza, glukoneogenéza, glykogén) a „Biochémia – 05. týždeň – Úlohy na písanie“ (vzorce UTP, UDP-glukózy, glukóza-1-fosfátu, glukózy, galaktózy, fruktózy a reakcie syntézy a degradácie glykogénu). Fakty sú zo skrípt Turecký: Lekárska biochémia I (2023) a Ďurfinová: Praktická a seminárna časť (2025, 1. diel); pri každom je tlačená strana knihy. Rozpory medzi zdrojmi a kľúčmi sú v rámčekoch „Pozor“.</p>
+
+<p><b>Ciele programu (týždeň 5):</b> vysvetliť význam udržiavania glykémie a zdroje glukózy podľa stavu organizmu (potrava, pečeňový glykogén, glukoneogenéza); opísať štruktúru glykogénu a rozdiely vo funkcii pečeňového a svalového glykogénu; napísať reakcie syntézy glykogénu (UDPG-pyrofosforyláza, glykogénsyntáza, vetviaci enzým) a úlohu glykogenínu; napísať reakcie degradácie (glykogénfosforyláza, odvetvujúci enzým) a osud produktov v pečeni a vo svale; vysvetliť reguláciu glykogénsyntázy a glykogénfosforylázy kovalentnou modifikáciou a alostericky; pôsobenie inzulínu a glukagónu na pečeňový glykogén; aktiváciu štiepenia svalového glykogénu pri práci (AMP, Ca²⁺, adrenalín). Praktická časť: glykémia a obsah pečeňového glykogénu u sýteho a hladného zvieraťa. Literatúra: Turecký I, podkap. 5.5; Ďurfinová, kap. 6. <span class="src">Týždenné programy ZS 2026/27, 5. týždeň</span> 8-možnostný test skúša aj glukoneogenézu, Coriho cyklus, pentózový cyklus a metabolizmus galaktózy (Turecký I, podkap. 5.2.6, 5.3, 5.4, 5.6) – sú preto zaradené tiež.</p>
+
+<div class="note"><b>Pozor – prepočet ATP.</b> Skriptá počítajú NADH + H⁺ = 2,5 ATP a FADH₂ = 1,5 ATP <span class="src">Turecký I, s. 144</span>. Staršie zbierky používajú 3 / 2 ATP. Ak možnosť tvrdí „koenzým reakcie (LDH) umožní vznik 3 ATP“, kľúč 8-možnostného testu ju hodnotí ako nesprávnu (podľa skrípt 2,5 ATP).</div>
+
+<nav><ol>
+  <li><a href="#glykemia">Glykémia a zdroje glukózy</a></li>
+  <li><a href="#struktura">Štruktúra a funkcia glykogénu</a></li>
+  <li><a href="#synteza">Syntéza glykogénu</a></li>
+  <li><a href="#degradacia">Degradácia glykogénu</a></li>
+  <li><a href="#regulacia">Regulácia enzýmov a hormóny</a></li>
+  <li><a href="#sval">Svalový glykogén pri práci</a></li>
+  <li><a href="#gng">Glukoneogenéza a Coriho cyklus</a></li>
+  <li><a href="#pentozy">Pentózový cyklus a NADPH</a></li>
+  <li><a href="#galaktoza">Galaktóza a fruktóza</a></li>
+  <li><a href="#hladovanie">Krátkodobé a dlhodobé hladovanie</a></li>
+  <li><a href="#prakticka">Praktická časť</a></li>
+</ol></nav>
+
+<!-- ============================================================ -->
+<h2 id="glykemia">1. Význam glykémie a zdroje glukózy podľa stavu</h2>
+<ul>
+  <li>Mozog a nervový systém využívajú glukózu prednostne ako energetický substrát; erytrocyty, niektoré časti oka a pracujúci sval získavajú ATP anaeróbnou premenou glukózy na laktát – preto je nevyhnutné plynulé zásobovanie glukózou. <span class="src">Ďurfinová I, s. 39</span></li>
+  <li>Erytrocyty a dreň obličiek sú energeticky odkázané výlučne na glukózu; CNS až po niekoľkodňovom hladovaní dokáže oxidovať aj ketolátky. <span class="src">Turecký I, s. 100</span></li>
+  <li><b>Po jedle:</b> glukóza z čreva prichádza cez v. portae do pečene, vstupuje do hepatocytov transportérom GLUT2 nezávisle od inzulínu a glukokináza (hexokináza IV, K<sub>m</sub> ≈ 10 mmol/l, nie je inhibovaná glukóza-6-fosfátom) ju fosforyluje; glukóza-6-fosfát ide do glykolýzy, pentózového cyklu a syntézy glykogénu. <span class="src">Ďurfinová I, s. 41</span></li>
+  <li><b>Krátkodobé hladovanie</b> (medzi jedlami, max. do 24 h): klesá inzulín, stúpa glukagón → štiepi sa pečeňový glykogén; súčasne sa rozbieha glukoneogenéza. <span class="src">Ďurfinová I, s. 39, 41–42</span></li>
+  <li><b>Dlhodobé hladovanie</b> (&gt; 24 h): glykogén je vyčerpaný, glukózu dodáva glukoneogenéza (hlavne z glukogénnych aminokyselín) a tkanivá prechádzajú na VKK a ketolátky. <span class="src">Turecký I, s. 100, 104; Ďurfinová I, s. 42</span></li>
+  <li>Zásoby 70-kg muža: glykogén ≈ 0,2 kg (3 360 kJ, 800 kcal), tuky ≈ 15 kg (135 000 kcal) – glykogén kryje potreby niekoľko hodín, tuky asi 80 dní. <span class="src">Ďurfinová I, s. 40</span></li>
+</ul>
+<div class="traps"><h3>Typické chyby v testoch</h3><ul>
+  <li>Glykogén sa netvorí počas hladovania, ale po najedení (inzulín).</li>
+  <li>Tvorba glukózy z glykogénu je glykogenolýza, nie glukoneogenéza; z VKK (acetyl-CoA) glukóza nevznikne.</li>
+</ul></div>
+
+<!-- ============================================================ -->
+<h2 id="struktura">2. Štruktúra glykogénu; pečeňový vs. svalový glykogén</h2>
+<ul>
+  <li>Glykogén je rozvetvený <b>homopolysacharid</b> glukózy; lineárne reťazce α-1,4-glykozidové, rozvetvenia α-1,6-glykozidové po každých 8–10 jednotkách. Jadrom každej molekuly je glykoproteín <b>glykogenín</b>. <span class="src">Turecký I, s. 109</span></li>
+  <li>Granuly β (≈ 30 nm, až 60 000 glukóz); v hepatocytoch sa spájajú do rozetových α-granúl (100–150 nm); s granulami sú asociované enzýmy syntézy aj degradácie. <span class="src">Turecký I, s. 109</span></li>
+  <li>Malé množstvo glykogénu má väčšina buniek (okrem erytrocytov); kvantitatívne významné zásoby sú len v pečeni a kostrovom svale. <span class="src">Turecký I, s. 109</span></li>
+</ul>
+<figure><img src="bio-w05-alfa-d-glukoza.svg" alt="α-D-glukopyranóza v Haworthovom vzorci"><figcaption>α-D-glukóza: OH na C1 na opačnej strane kruhu ako CH₂OH (v Haworthovom vzorci dole). <span class="src">Turecký I, s. 79, 113</span></figcaption></figure>
+<figure><img src="bio-w05-alfa-1-4-glykozidova-vazba.svg" alt="Dve glukózové jednotky spojené α-1,4-glykozidovou väzbou"><figcaption>α-1,4-glykozidová väzba v glykogéne (C1 v polohe α → O → C4 susednej glukózy). <span class="src">Turecký I, s. 109–110</span></figcaption></figure>
+
+<div class="scroll"><table>
+  <tr><th></th><th>Pečeň</th><th>Kostrový sval</th></tr>
+  <tr><td>Obsah</td><td>4–5 % hmotnosti (zriedka až 10 %) <span class="src">Ďurfinová I, s. 40</span>; priemerne ≈ 5 %, max. 10 %, t. j. 70–150 g <span class="src">Turecký I, s. 109</span>; 80–100 g <span class="src">Ďurfinová I, s. 40</span></td><td>1–2 % hmotnosti svalu, spolu ≈ 250–300 g (celkovo viac ako v pečeni) <span class="src">Turecký I, s. 109; Ďurfinová I, s. 40</span></td></tr>
+  <tr><td>Úloha</td><td>dopĺňa glukózu do krvi pre všetky tkanivá</td><td>len pre potreby svalovej bunky <span class="src">Turecký I, s. 109</span></td></tr>
+  <tr><td>Glukóza-6-fosfatáza</td><td>áno (membrána ER) → voľná glukóza do krvi</td><td>nie → koncový produkt glukóza-6-fosfát, ide do glykolýzy <span class="src">Turecký I, s. 112–113; Ďurfinová I, s. 40</span></td></tr>
+  <tr><td>Hormón aktivujúci glykogenolýzu</td><td>glukagón (hlad), aj adrenalín (stres)</td><td>len adrenalín (receptor pre glukagón chýba) <span class="src">Ďurfinová I, s. 40</span></td></tr>
+  <tr><td>Ako dlho stačí</td><td colspan="2">pečeňový glykogén udrží normoglykémiu v krátkodobom hladovaní „do 24 hodín“ <span class="src">Turecký I, s. 114</span>; „len počas 12–16 hodín“ <span class="src">Ďurfinová I, s. 40</span></td></tr>
+</table></div>
+<div class="note"><b>Pozor – čísla sa medzi zdrojmi líšia.</b> Množstvo pečeňového glykogénu: Turecký 70–150 g, Ďurfinová 80–100 g; kľúče testov používajú 80–100 g (správne) a 4–5 % (správne), 20 % ani 1–2 % pre pečeň nie. Trvanie zásoby: Turecký do 24 h, Ďurfinová 12–16 h; kľúč Testu 5. týždňa uznáva „takmer vyčerpanie za 16–24 h“ ako správne, „48–72 h“ je nesprávne.</div>
+<div class="traps"><h3>Typické chyby v testoch</h3><ul>
+  <li>Svalový glykogén neposkytuje voľnú glukózu do krvi a nie je zásobou pre celý organizmus.</li>
+  <li>1–2 % je obsah glykogénu vo <i>svale</i>, nie v pečeni; glykogén nie je lineárny a nie je uložený „najmä v mozgu“.</li>
+  <li>V glykogéne nie sú β-väzby (tie má celulóza).</li>
+</ul></div>
+
+<!-- ============================================================ -->
+<h2 id="synteza">3. Syntéza glykogénu (glykogenéza)</h2>
+<p>Glykogénsyntáza väčšinou len predlžuje existujúce molekuly. Kroky: <span class="src">Turecký I, s. 109–111</span></p>
+<ol>
+  <li><b>Aktivácia glukózy</b> ATP: hexokináza (v pečeni glukokináza) → glukóza-6-fosfát.</li>
+  <li><b>Fosfoglukomutáza:</b> glukóza-6-fosfát → glukóza-1-fosfát (presun fosfátu z C-6 na C-1; UTP sa viaže na C-1).</li>
+  <li><b>Glukóza-1-fosfát UTP-transferáza</b> (UDP-glukóza-pyrofosforyláza, v testoch „UDPG-fosforyláza“): glukóza-1-fosfát + UTP → UDP-glukóza + PP<sub>i</sub>; PP<sub>i</sub> sa hneď hydrolyzuje na 2 P<sub>i</sub>, čo ťahá rovnováhu k UDP-glukóze. Jeden fosfát UDP-glukózy je z glukóza-1-fosfátu, druhý z UTP.</li>
+  <li><b>Glykogénsyntáza:</b> prenesie glukózu z UDP-glukózy α-1,4-glykozidovou väzbou na 4′-OH (neredukujúci) koniec reťazca; uvoľní sa UDP.</li>
+</ol>
+<figure><img src="bio-w05-utp.svg" alt="Vzorec UTP – uracil, ribóza, tri fosfáty"><figcaption>UTP – špecifický donor energie pre syntézu glykogénu (uracil, nie adenín). <span class="src">Turecký I, s. 109–110</span></figcaption></figure>
+<figure><img src="bio-w05-tvorba-udp-glukozy.svg" alt="Reakcia glukóza-1-fosfát + UTP na UDP-glukózu a pyrofosfát"><figcaption>Tvorba UDP-glukózy. <span class="src">Turecký I, s. 110, obr. 5.43</span></figcaption></figure>
+<figure><img src="bio-w05-udp-glukoza.svg" alt="Vzorec UDP-glukózy"><figcaption>UDP-glukóza – aktivovaná glukóza, bezprostredný substrát glykogénsyntázy. <span class="src">Turecký I, s. 110</span></figcaption></figure>
+<h3>Vetviaci enzým a glykogenín</h3>
+<ul>
+  <li><b>Vetviaci enzým</b> (amylo-1,4→1,6-transglukozyláza): z reťazca dlhého aspoň 11 glukóz odštiepi úsek 6–7 glukóz a pripojí ho bočne <b>α-1,6</b>-väzbou na iný reťazec, aspoň 4 jednotky od predchádzajúceho rozvetvenia. UDP-glukózu nepotrebuje – prenáša hotový reťazec. <span class="src">Turecký I, s. 111</span></li>
+  <li><b>Glykogenín</b> (≈ 37 kDa, glukozyltransferázová aktivita, homodimér): pomocou UDP-glukózy naviaže prvú glukózu na OH tyrozínu 194 a predĺži ju na oligosacharid z 8 glukóz – <b>primer</b> pre glykogénsyntázu; pri odbúraní zostáva neporušený. <span class="src">Turecký I, s. 109, 111–112</span></li>
+</ul>
+<div class="traps"><h3>Typické chyby v testoch</h3><ul>
+  <li>Donorom glukózy pre glykogénsyntázu je UDP-glukóza, nie glukóza-1-fosfát ani glukóza-6-fosfát; vzniká z glukóza-1-fosfátu a <b>UTP</b> (nie z glukóza-6-fosfátu a UDP); neexistuje „UTP-glukóza“.</li>
+  <li>Glykogénsyntáza tvorí α-1,4, vetviaci enzým α-1,6 väzby; reakcia glykogénsyntázy je hlavným regulačným miestom syntézy a nie je plne reverzibilná.</li>
+  <li>UDP-glukóza nevzniká pri degradácii glykogénu, nie je medziproduktom glukoneogenézy a nereguluje glykolýzu; využíva sa aj pri premene galaktóza ↔ glukóza.</li>
+  <li>Glukóza-1-fosfát je medziproduktom syntézy (fosfoglukomutáza) <i>aj</i> degradácie (fosforyláza) – pri syntéze a degradácii ho tvoria rôzne enzýmy; nie je medziproduktom glykolýzy ani oxidácie VKK.</li>
+</ul></div>
+
+<!-- ============================================================ -->
+<h2 id="degradacia">4. Degradácia glykogénu (glykogenolýza) a osud produktov</h2>
+<ol>
+  <li><b>Glykogénfosforyláza</b> (koenzým pyridoxal-5-fosfát) <b>fosforolyticky</b> štiepi α-1,4-väzby: glykogén<sub>n</sub> + P<sub>i</sub> → glukóza-1-fosfát + glykogén<sub>n−1</sub>. Fosfát je anorganický z cytosolu, nie z ATP. Končí 4 glukózy pred rozvetvením. <span class="src">Turecký I, s. 112–113</span></li>
+  <li><b>Odvetvujúci enzým</b> (debranching, bifunkčný): glykozyltransferáza prenesie 3 zo 4 zostávajúcich glukóz na susedný reťazec; <b>α-1,6-glukozidáza hydrolyticky</b> odštiepi poslednú glukózu viazanú α-1,6 ako <b>voľnú glukózu</b> (v pečeni aj vo svale). Ak sa má využiť v bunke, fosforyluje sa ATP; inak uniká do krvi. <span class="src">Turecký I, s. 113</span></li>
+  <li><b>Fosfoglukomutáza:</b> glukóza-1-fosfát → glukóza-6-fosfát. <span class="src">Turecký I, s. 112</span></li>
+  <li><b>Glukóza-6-fosfatáza</b> (membrána ER hepatocytov, aj obličky): glukóza-6-fosfát + H₂O → glukóza + P<sub>i</sub>; len voľná glukóza prejde z bunky do krvi. Sval ju nemá. <span class="src">Turecký I, s. 104, 113</span></li>
+</ol>
+<figure><img src="bio-w05-glukoza-1-fosfat.svg" alt="Vzorec glukóza-1-fosfátu"><figcaption>Glukóza-1-fosfát – priamy produkt glykogénfosforylázy. <span class="src">Turecký I, s. 112–113, obr. 5.46</span></figcaption></figure>
+<figure><img src="bio-w05-glukoza-6-fosfataza.svg" alt="Reakcia glukóza-6-fosfatázy: glukóza-6-fosfát + voda na glukózu a fosfát"><figcaption>Glukóza-6-fosfatáza umožní uvoľnenie glukózy z pečene do krvi. <span class="src">Turecký I, s. 104, 113</span></figcaption></figure>
+<div class="note"><b>Pozor – zle napísané názvy enzýmov.</b> V Teste 5. týždňa (ot. 10 a 13) sú možnosti „glukóza-6-bisfosfátfosfatáza“ a „glukóza-1-fosfátfosfatáza“ – také enzýmy v dráhe nie sú, kľúč ich hodnotí ako nesprávne. Zozbierané Moodle kľúče ich uvádzajú ako správne (pravdepodobne iné znenie „glukóza-6-fosfatáza“). Ak je v otázke správny názov „glukóza-6-fosfatáza“ (ot. 18), je potrebná.</div>
+<div class="traps"><h3>Typické chyby v testoch</h3><ul>
+  <li>Fosforyláza tvorí glukóza-1-fosfát (nie glukóza-6-fosfát, nie voľnú glukózu); štiepenie je fosforolytické, nie hydrolytické, a ATP nie je substrát.</li>
+  <li>Voľná glukóza vzniká priamo len α-1,6-glukozidázou – vo svale je to jediný zdroj voľnej glukózy z glykogénu; v pečeni je hlavným zdrojom voľnej glukózy glukóza-6-fosfatáza.</li>
+  <li>Koncový produkt: pečeň – voľná glukóza; sval – glukóza-6-fosfát (nie glukóza-1-fosfát, nie voľná glukóza do krvi).</li>
+  <li>Glukokináza sa na degradácii glykogénu nepodieľa; glukóza-6-fosfatáza nie je regulačný enzým glykogenolýzy, nie je v cytosole všetkých buniek ani vo svale.</li>
+</ul></div>
+
+<!-- ============================================================ -->
+<h2 id="regulacia">5. Regulácia glykogénfosforylázy a glykogénsyntázy; inzulín a glukagón</h2>
+<div class="scroll"><table>
+  <tr><th></th><th>Glykogénfosforyláza</th><th>Glykogénsyntáza (GS)</th></tr>
+  <tr><td>Aktívna forma</td><td><b>fosforylovaná</b> (fosforyláza a; Ser 14) <span class="src">Turecký I, s. 115</span></td><td><b>defosforylovaná</b> (fosforylácia až na 9 serínoch inaktivuje) <span class="src">Turecký I, s. 117</span></td></tr>
+  <tr><td>Kinázy</td><td>fosforylázakináza (aktivovaná PKA alebo Ca²⁺/kalmodulínom) <span class="src">Turecký I, s. 116–117</span></td><td>PKA, glykogénsyntáza-kináza 3 (najdôležitejšia), Ca²⁺-kalmodulín-dependentná PK, PKC, PKG <span class="src">Turecký I, s. 117</span></td></tr>
+  <tr><td>Alosterické aktivátory</td><td>AMP (sval) <span class="src">Turecký I, s. 115</span></td><td>glukóza-6-fosfát (aktivuje aj fosforylovanú GS) <span class="src">Turecký I, s. 118</span></td></tr>
+  <tr><td>Alosterické inhibítory</td><td>ATP, glukóza-6-fosfát; v pečeni glukóza (po jedle) <span class="src">Turecký I, s. 115</span></td><td>–</td></tr>
+</table></div>
+<h3>Glukagón a adrenalín (cAMP)</h3>
+<p>Hormón sa viaže na membránový receptor → G<sub>s</sub>-proteín → <b>membránová adenylátcykláza</b> tvorí z ATP cAMP → cAMP aktivuje proteínkinázu A → PKA fosforyluje (aktivuje) fosforylázakinázu → tá fosforyluje fosforylázu b na aktívnu <b>a</b>. Kaskáda zosilňuje signál (1 molekula hormónu → tisíce glukóz). Súčasne PKA fosforyluje a <b>inaktivuje GS</b>. Výsledok: degradácia beží, syntéza stojí. <span class="src">Turecký I, s. 116, 118</span> V pečeni sa cAMP tvorí hlavne po glukagóne (peptidový hormón vylučovaný pri poklese glykémie). <span class="src">Ďurfinová I, s. 40–41</span> Adrenalín cez α₁-receptory zvyšuje v hepatocytoch aj IP₃ a Ca²⁺. <span class="src">Turecký I, s. 117</span></p>
+<h3>Inzulín (antagonista)</h3>
+<ul>
+  <li>Cez PDK-1 a proteínkinázu B: fosforyluje a <b>inaktivuje GSK-3</b> (GS zostane defosforylovaná), aktivuje <b>fosfodiesterázu</b> (štiepi cAMP). <span class="src">Turecký I, s. 117–118</span></li>
+  <li>Aktivuje <b>proteínfosfatázu 1</b> → defosforylácia fosforylázakinázy, fosforylázy (inaktivácia) a GS (aktivácia). Pri vysokom cAMP PKA fosforyluje regulačnú podjednotku G a inhibítor 1, čím PP1 vypne. <span class="src">Turecký I, s. 117, 119</span></li>
+</ul>
+<div class="note"><b>Pozor – názov enzýmu.</b> 8-možnostný test (ot. 40) používa názov „glykogénsyntázafosforylázakináza (GSPK)“; skriptá ho nepoznajú, odpovede sú hodnotené ako pre fosforylázakinázu aktivovanú cez cAMP/PKA (aktívna vo fosforylovanej forme). Že by fosforylázakináza fosforylovala aj GS, skriptá výslovne neuvádzajú (len všeobecne viaceré kinázy, tab. 5.2).</div>
+<div class="traps"><h3>Typické chyby v testoch</h3><ul>
+  <li>Glykogénsyntáza je aktivovaná <i>defosforyláciou</i> po inzulíne, nie fosforyláciou; oba enzýmy sú regulované kovalentnou modifikáciou, ale nie sú obidva aktívne v rovnakej forme.</li>
+  <li>cAMP tvorí membránová (nie cytosolová) adenylátcykláza, inaktivuje ho fosfodiesteráza; cAMP fosforyláciou glykogénfosforylázu <i>aktivuje</i>, GS <i>inaktivuje</i>; posolom nie je AMP ani ATP.</li>
+  <li>Hormón znižujúci aktivitu GS v pečeni je predovšetkým glukagón (nie adrenalín); je peptidový, neprechádza do bunky, pôsobí cez receptor.</li>
+  <li>UDP-glukóza-pyrofosforyláza a 1,6-glukozidáza nie sú regulované cAMP; regulačným enzýmom syntézy je GS, degradácie fosforyláza.</li>
+  <li>Inzulín glykogenolýzu neaktivuje; degradáciu pri hladovaní stimuluje glukagón.</li>
+</ul></div>
+
+<!-- ============================================================ -->
+<h2 id="sval">6. Svalový glykogén pri práci: AMP, Ca²⁺, adrenalín</h2>
+<ul>
+  <li><b>AMP</b> – alosterický aktivátor svalovej fosforylázy b (prechod do R-formy bez fosforylácie); dôležité pri intenzívnej práci a hypoxii (napr. infarkt myokardu). <span class="src">Turecký I, s. 115</span></li>
+  <li><b>Ca²⁺</b> – pri kontrakcii stúpa Ca²⁺ v sarkoplazme; δ-podjednotka fosforylázakinázy je <b>kalmodulín</b>, väzba Ca²⁺ aktivuje kinázu aj bez fosforylácie – spája svalovú prácu s glykogenolýzou. <span class="src">Turecký I, s. 117</span></li>
+  <li><b>Adrenalín</b> – cez receptor, cAMP a PKA; sval nereaguje na glukagón. Uvoľnená glukóza slúži ako substrát pre svalovú prácu, nie do krvi. <span class="src">Turecký I, s. 116; Ďurfinová I, s. 40</span></li>
+</ul>
+<div class="note"><b>Pozor:</b> 8-možnostný test (ot. 41) má ako správne „vo svale je degradácia glykogénu aktivovaná <i>hlavne</i> Ca²⁺“. Skriptá uvádzajú Ca²⁺ ako dôležitý mechanizmus vo svale <span class="src">Turecký I, s. 117</span>, slovo „hlavne“ nepotvrdzujú (uplatňuje sa aj adrenalín a AMP).</div>
+<div class="traps"><h3>Typické chyby v testoch</h3><ul>
+  <li>Adrenalín aktivuje svalovú glykogenolýzu, ale glukóza sa <i>neuvoľňuje do krvi</i>; glykémiu zvyšuje len pečeňová glykogenolýza.</li>
+  <li>Glukagón ani inzulín svalovú glykogenolýzu neaktivujú.</li>
+</ul></div>
+
+<!-- ============================================================ -->
+<h2 id="gng">7. Glukoneogenéza, laktát a Coriho cyklus</h2>
+<h3>Miesto, substráty, význam</h3>
+<ul>
+  <li>Syntéza glukózy z necukorných substrátov, <b>predovšetkým z glukogénnych aminokyselín</b>; kompletná výbava len v pečeni (75–90 %), obličkách (10–25 %) a sliznici tenkého čreva (pri dlhšom hladovaní až 20 %). Vo svale a tukovom tkanive len nepatrne. <span class="src">Turecký I, s. 100, 104</span></li>
+  <li>Substráty: <b>laktát</b> (erytrocyty, sval), <b>glukogénne AK</b> z proteolýzy (kvantitatívne hlavne kostrový sval), <b>glycerol</b> z lipolýzy, propionyl-CoA (nepárne VKK, Val, Ile, Met, Thr → metylmalonyl-CoA → sukcinyl-CoA, B₁₂); v obličke hlavne glutamín. <span class="src">Turecký I, s. 100, 104–106</span></li>
+  <li>Z <b>acetyl-CoA</b> (VKK, ketolátky, leucín) glukóza vzniknúť nemôže – pyruvátdehydrogenázová reakcia je nevratná. <span class="src">Turecký I, s. 203–204</span> Serín a cysteín dávajú pyruvát; alanín sa transamináciou mení na pyruvát. <span class="src">Turecký I, s. 237</span></li>
+  <li>Glycerol: <b>glycerolkináza</b> (ATP; pečeň, obličky, aj enterocyty – tam však na resyntézu TAG) → glycerol-3-fosfát → glycerol-3-fosfátdehydrogenáza → DHAP. Adipocyty glycerolkinázu nemajú. <span class="src">Turecký I, s. 105, 161, 210</span></li>
+  <li>Bilancia: z pyruvátu (laktát, alanín) 6 ATP na glukózu, cez oxalacetát 4 ATP, z glycerolu 2 ATP, z propionyl-CoA 4 ATP. <span class="src">Turecký I, s. 106</span></li>
+</ul>
+<h3>Obchádzkové reakcie</h3>
+<div class="scroll"><table>
+  <tr><th>Nevratná reakcia glykolýzy</th><th>Obchádzka v glukoneogenéze</th><th>Detaily</th></tr>
+  <tr><td>pyruvátkináza</td><td>1. <b>pyruvátkarboxyláza</b>: pyruvát + CO₂ + ATP → oxalacetát<br>2. <b>PEP-karboxykináza</b>: oxalacetát + GTP → PEP + CO₂</td><td>PC: matrix mitochondrie, koenzým <b>biotín</b>, ATP, aktivátor <b>acetyl-CoA</b>. PEPCK: <b>GTP</b>, mitochondriová a cytosolová forma, regulovaná je cytosolová (cAMP, indukcia). <span class="src">Turecký I, s. 100–101, 106</span></td></tr>
+  <tr><td>fosfofruktokináza 1</td><td><b>fruktóza-1,6-bisfosfatáza</b></td><td>inhibuje ju AMP a v pečeni fruktóza-2,6-bisfosfát <span class="src">Turecký I, s. 103, 107</span></td></tr>
+  <tr><td>hexokináza / glukokináza</td><td><b>glukóza-6-fosfatáza</b></td><td>ER pečene a obličiek; hydrolýza, ATP nevzniká <span class="src">Turecký I, s. 104</span></td></tr>
+</table></div>
+<p><b>Transport oxalacetátu z mitochondrie</b> (membrána je pre neho nepriepustná): hlavne ako <b>malát</b> (cytosolová MDH vytvorí aj NADH pre glyceraldehyd-3-fosfátdehydrogenázu), ako <b>aspartát</b> (ak je v cytosole dostatok NADH, napr. substrát laktát), minoritne ako <b>citrát</b> (ATP-citrátlyáza); časť sa mení na PEP priamo v mitochondrii. <span class="src">Turecký I, s. 101–102</span></p>
+<div class="note"><b>Pozor:</b> Moodle ot. 4 – skriptá výslovne uvádzajú malát, aspartát aj citrát; kľúč v teste ich uznáva všetky, zozbierané Moodle kľúče len malát.</div>
+<h3>Regulácia glukoneogenézy</h3>
+<ul>
+  <li>Regulačné enzýmy: pyruvátkarboxyláza, tandemový enzým (PFK-2/F-2,6-bisfosfatáza) a glukóza-6-fosfatáza. Alosterický aktivátor: <b>acetyl-CoA</b> (pyruvátkarboxyláza). <span class="src">Turecký I, s. 106</span></li>
+  <li><b>Glukagón, katecholamíny:</b> cAMP → PKA → fosforylácia CREB a indukcia PEPCK; PKA fosforyluje a inaktivuje pyruvátkinázu a PFK-2 (klesá fruktóza-2,6-bisfosfát) – glykolýza v pečeni stojí, PEP sa šetrí. <span class="src">Turecký I, s. 89, 106–107; Ďurfinová I, s. 41</span></li>
+  <li><b>Glukokortikoidy (kortizol):</b> cez GRE indukujú pyruvátkarboxylázu, PEPCK, fruktóza-1,6-bisfosfatázu a glukóza-6-fosfatázu (génová expresia, nie fosforylácia, nie cAMP); zvyšujú proteolýzu vo svale. <span class="src">Turecký I, s. 106–107; Ďurfinová I, s. 42</span></li>
+  <li><b>Inzulín</b> potláča expresiu enzýmov glukoneogenézy. <span class="src">Turecký I, s. 107</span></li>
+</ul>
+<h3>Laktát a Coriho cyklus</h3>
+<ul>
+  <li>Laktát vzniká anaeróbnou glykolýzou (LDH, regenerácia NAD⁺); hlavní producenti: <b>erytrocyty</b> (nemajú mitochondrie – tvoria ho vždy, aj pri dostatku O₂) a <b>pracujúci kostrový sval</b>. Fyziologicky 1–2 mmol/l v krvi. <span class="src">Turecký I, s. 92–93</span></li>
+  <li>Spätná oxidácia laktátu na pyruvát (LDH, cytosol, vratná reakcia, NAD⁺ → NADH) prebieha v pečeni a myokarde, kde je pomer NAD⁺/NADH posunutý v prospech NAD⁺; LDH-5 (sval) prednostne pyruvát → laktát, LDH-1 (srdce) laktát → pyruvát. <span class="src">Turecký I, s. 94</span></li>
+  <li>Pečeň v resorpčnej fáze laktát oxiduje na CO₂, v postresorpčnej z neho glukoneogenézou tvorí glukózu (alebo glukóza-1-fosfát pre glykogén). <span class="src">Turecký I, s. 94</span></li>
+  <li><b>Coriho (glukózo-laktátový) cyklus:</b> laktát zo svalov a erytrocytov → krvou do pečene → glukoneogenéza (vrátane glukóza-6-fosfatázy) → glukóza krvou späť. <span class="src">Turecký I, s. 94, 108</span></li>
+</ul>
+<div class="traps"><h3>Typické chyby v testoch</h3><ul>
+  <li>Glukoneogenéza neprebieha vo všetkých bunkách, ani „jedine v pečeni“, ani v kostrovom svale; nie je aktivovaná inzulínom.</li>
+  <li>Pyruvátkarboxyláza: biotín + ATP (nie TDP, nie GTP), produkt oxalacetát (nie acetyl-CoA). PEPCK: GTP, substrát oxalacetát (nie pyruvát), bez biotínu. Acetyl-CoA aktivuje PC, nie PEPCK.</li>
+  <li>Fosfatázy glukoneogenézy obchádzajú hexokinázu a PFK-1 (nie pyruvátkinázu); pri degradácii glykogénu sa uplatní len glukóza-6-fosfatáza; ich reakcie nie sú vratné.</li>
+  <li>Glukagón enzýmy glukoneogenézy neaktivuje priamou fosforyláciou – fosforyluje (inaktivuje) pyruvátkinázu; kortizol pôsobí indukciou, nie cez cAMP.</li>
+  <li>Prvým krokom zapojenia glycerolu je glycerolkináza (ATP), nie glycerolfosfátdehydrogenáza; v tukovom tkanive glycerol-3-fosfát vzniká z DHAP. Glycerol z pankreatickej lipázy ide na resyntézu TAG v enterocyte, nie do glukoneogenézy.</li>
+  <li>LDH reakcia nie je substrátová fosforylácia; NADH z nej sa neuplatní pri syntéze VKK (tá potrebuje NADPH); mozog nie je hlavným zdrojom laktátu (pri hypoxii ho však tvorí); premena laktátu na pyruvát v pečeni nie je anaeróbna.</li>
+  <li>Pri glukoneogenéze z bielkovín sa štiepia hlavne svalové bielkoviny; transaminujú sa voľné aminokyseliny, nie bielkoviny; LDH sa neuplatní.</li>
+</ul></div>
+<div class="note"><b>Pozor – nástup glukoneogenézy.</b> Turecký: glukoneogenéza „sa stáva aktívnou“ pri hladovaní dlhšom ako 24 h <span class="src">Turecký I, s. 100</span>. Ďurfinová: už v skorej fáze hladovania poskytuje 150–200 g glukózy denne (≈ 36 g z laktátu, 16–18 g z glycerolu, zvyšok z AK) <span class="src">Ďurfinová I, s. 42</span>. Kľúč 8-možnostného testu (ot. 13) uznáva aj „už pri krátkodobom hladovaní“ ako správne. Ot. 12 („glukoneogenéza je aktivovaná <i>predovšetkým</i> kortizolom“ = áno) skriptá jednoznačne nepotvrdzujú – Turecký uvádza glukagón, katecholamíny aj glukokortikoidy <span class="src">Turecký I, s. 106</span>.</div>
+
+<!-- ============================================================ -->
+<h2 id="pentozy">8. Pentózový cyklus a NADPH</h2>
+<ul>
+  <li>Pentózový cyklus (hexózomonofosfátový skrat; v testoch aj „priama oxidácia glukózy“) prebieha <b>kompletne v cytosole</b> prakticky každej bunky vrátane erytrocytov; slúži ako zdroj <b>ribóza-5-fosfátu</b> a <b>NADPH</b>, nie ATP. Metabolizuje sa ním ≈ 10 % glukózy, v niektorých tkanivách 20–30 %. <span class="src">Turecký I, s. 94–95, 99</span></li>
+  <li><b>Oxidačná časť:</b> glukóza-6-fosfát → (<b>glukóza-6-fosfátdehydrogenáza</b>, NADP⁺ → NADPH) 6-fosfoglukono-δ-laktón → (laktonáza) 6-fosfoglukonát → (<b>6-fosfoglukonátdehydrogenáza</b>, NADP⁺ → NADPH; 3-oxo-kyselina spontánne dekarboxyluje) <b>ribulóza-5-fosfát</b> + CO₂. <span class="src">Turecký I, s. 95</span></li>
+  <li><b>Neoxidačná časť (všetky reakcie vratné):</b> ribulóza-5-fosfát<b>epimeráza</b> → xylulóza-5-fosfát; ribulóza-5-fosfát<b>izomeráza</b> → ribóza-5-fosfát (nukleotidy). <b>Transketoláza</b> (koenzým <b>TDP</b>, B₁) prenáša 2C: xylulóza-5-P + ribóza-5-P → sedoheptulóza-7-P + glyceraldehyd-3-P; xylulóza-5-P + erytróza-4-P → fruktóza-6-P + glyceraldehyd-3-P. <b>Transaldoláza</b> (Schiffova báza, bez TDP) prenáša 3C: sedoheptulóza-7-P + GA-3-P → fruktóza-6-P + erytróza-4-P. Ribulóza-5-P nie je substrátom transketolázy ani transaldolázy. <span class="src">Turecký I, s. 95–96</span></li>
+  <li><b>Regulácia:</b> rýchlosť určuje glukóza-6-fosfátdehydrogenáza; hlavný podnet je pomer NADPH/NADP⁺ (≈ 100 : 1), inhibuje acyl-CoA, inzulín indukuje jej syntézu. <span class="src">Turecký I, s. 99–100</span></li>
+</ul>
+<h3>NADPH – zdroje a využitie</h3>
+<ul>
+  <li>Štruktúra: nikotínamid, adenín, 2 ribózy a <b>3</b> fosfáty (NAD má 2; NADP má navyše fosfát na ribóze adenozínu). <span class="src">Turecký I, s. 51</span></li>
+  <li>Zdroje: pentózový cyklus, <b>jablčný enzým</b> (malát → pyruvát, cytosol), cytosolová NADP-izocitrátdehydrogenáza. <span class="src">Turecký I, s. 150</span></li>
+  <li>Využitie: syntéza VKK (pečeň, tukové tkanivo, laktujúca mliečna žľaza), cholesterolu a steroidov (kôra nadobličiek, gonády), desaturázy, biotransformácia v pečeni (cytochróm P-450), glutatiónreduktáza v erytrocytoch, redukcia tioredoxínu pre ribonukleotidreduktázu (deoxyribonukleotidy). V dýchacom reťazci sa neoxiduje. <span class="src">Turecký I, s. 99, 292</span></li>
+  <li>Methemoglobín: ≈ 61 % redukcie zabezpečuje NADH-methemoglobínreduktáza, NADPH-nukleotidreduktáza len ≈ 5 %. <span class="src">Turecký I, s. 271</span></li>
+</ul>
+<div class="note"><b>Pozor:</b> 8-možnostný test (ot. 47e) hodnotí „NADPH je potrebný pre redukciu methemoglobínu na hemoglobín“ ako správne – podieľa sa, ale hlavnú časť redukuje NADH <span class="src">Turecký I, s. 271</span>. Ot. 27h (UDP-glukóza → UDP-glukurónová kyselina) je všeobecná biochémia, skriptá tento krok neopisujú.</div>
+<div class="traps"><h3>Typické chyby v testoch</h3><ul>
+  <li>Pentózový cyklus neprebieha v mitochondriách, netvorí ATP a prebieha aj v erytrocytoch.</li>
+  <li>6-fosfoglukonátdehydrogenáza tvorí ribulóza-5-fosfát (nie xylulóza-, nie ribóza-5-fosfát); G6PD tvorí laktón, nie ribózu; ribóza-5-fosfát tvorí izomeráza (bezprostredný prekurzor ribulóza-5-fosfát), xylulóza-5-fosfát epimeráza – obe bez koenzýmu.</li>
+  <li>TDP je derivát B₁ (nie B₂) a koenzým transketolázy (sedoheptulóza-7-P, erytróza-4-P), nie transaldolázy.</li>
+  <li>NADPH sa nevyužíva v terminálnej oxidácii ani v β-oxidácii (tá používa NAD⁺ a FAD); netvorí ho transketoláza ani hexokináza.</li>
+</ul></div>
+
+<!-- ============================================================ -->
+<h2 id="galaktoza">9. Galaktóza a fruktóza</h2>
+<ul>
+  <li>V potrave: škrob (amylóza, amylopektín), sacharóza (glukóza + fruktóza), laktóza (galaktóza + glukóza). <span class="src">Turecký I, s. 74</span></li>
+  <li><b>Galaktóza</b> (aldohexóza, C4-epimér glukózy) prichádza hlavne z laktózy (laktáza ju štiepi na glukózu a galaktózu); v pečeni: <b>galaktokináza</b> (ATP) → galaktóza-1-fosfát; ten s <b>UDP-glukózou</b> (galaktóza-1-fosfát-uridyltransferáza) → UDP-galaktóza + glukóza-1-fosfát; <b>UDP-galaktóza-4-epimeráza</b> → UDP-glukóza. <span class="src">Turecký I, s. 122–123</span></li>
+  <li>Opačne: glukóza → UDP-glukóza (UTP) → epimeráza → UDP-galaktóza – potrebné pre glykoproteíny, glykolipidy a v laktujúcej mliečnej žľaze pre syntézu <b>laktózy</b> (laktózasyntáza). <span class="src">Turecký I, s. 123</span></li>
+  <li><b>Fruktóza</b> (ketohexóza, C=O na C2; v sacharóze ako β-fruktofuranóza): v pečeni GLUT5 (nezávislý od inzulínu), <b>fruktokináza</b> (ATP) → fruktóza-1-fosfát → aldoláza → DHAP + glyceraldehyd. <span class="src">Turecký I, s. 120</span></li>
+</ul>
+<figure><img src="bio-w05-galaktoza.svg" alt="Vzorec D-galaktózy"><figcaption>D-galaktóza – líši sa od glukózy len na C4. <span class="src">Turecký I, s. 122–123</span></figcaption></figure>
+<figure><img src="bio-w05-fruktoza.svg" alt="Vzorec D-fruktózy"><figcaption>D-fruktóza – ketohexóza, zložka sacharózy. <span class="src">Turecký I, s. 74, 120</span></figcaption></figure>
+<div class="note"><b>Pozor:</b> 8-možnostný test, ot. 21g: „je potrebný enzým izomeráza“ = nie (zámer: kľúčový je enzým <i>epimeráza</i>), hoci epimerázy formálne patria do triedy izomeráz. Ot. 20h („vedie k tvorbe látky, na premenu ktorej je potrebný UTP“) platí len nepriamo – UTP treba na tvorbu UDP-glukózy.</div>
+<div class="traps"><h3>Typické chyby v testoch</h3><ul>
+  <li>Galaktokináza je u človeka prítomná, používa ATP (nie UTP, nie GTP) a je potrebná pri premene galaktózy na glukózu, nie opačne.</li>
+  <li>Glukóza ↔ galaktóza sa mení epimerázou (cez UDP-deriváty), nie fosfohexoizomerázou; vyžaduje aj UTP, nie len ATP.</li>
+  <li>Metabolizmus fruktózy (repný cukor) využíva iné enzýmy (fruktokináza, aldoláza) ako galaktóza.</li>
+</ul></div>
+
+<!-- ============================================================ -->
+<h2 id="hladovanie">10. Krátkodobé a dlhodobé hladovanie</h2>
+<h3>Krátkodobé hladovanie (do 24 h)</h3>
+<ul>
+  <li>Pokles glukózy, AK a TAG v plazme → klesá inzulín, stúpa glukagón a adrenalín → katabolizmus zásob glykogénu, TAG a proteínov. Cieľ: zachovať glykémiu pre mozog a erytrocyty a mobilizovať VKK na tvorbu ketolátok. <span class="src">Ďurfinová I, s. 39</span></li>
+  <li>Pre vysokú K<sub>m</sub> glukokinázy a nízku glukózu v v. portae sa fosforylácia glukózy v pečeni zastaví; glukagón (cAMP, PKA) fosforyluje GS (inaktivácia) a fosforylázu (aktivácia) a tlmí glykolýzu na úrovni PFK-1 (cez tandemový enzým a fruktóza-2,6-bisfosfát) a pyruvátkinázy → umožní glukoneogenézu. <span class="src">Ďurfinová I, s. 41</span></li>
+  <li>Hlavným zdrojom glukózy je pečeňový glykogén, svalový glykogén do krvi neprispieva; VKK erytrocyty neoxidujú (nemajú mitochondrie) a VKK nie sú substrátom glukoneogenézy. <span class="src">Turecký I, s. 113, 213; Ďurfinová I, s. 40</span></li>
+</ul>
+<h3>Dlhodobé hladovanie (&gt; 24 h)</h3>
+<ul>
+  <li>Pokračujúca glukoneogenéza (pečeň, oblička) a lipolýza v tukovom tkanive (HSL aktivuje glukagón cez PKA, zosilňujú katecholamíny); substráty aj enzýmy glukoneogenézy zabezpečuje <b>kortizol</b>. <span class="src">Ďurfinová I, s. 42</span></li>
+  <li>Po 24–48 h sa organizmus prestavuje na šetrenie bielkovín (smrť pri strate 30–50 % bielkovín): produkcia glukózy klesá zo 150–200 g/deň na 40–50 g/deň po 4–6 týždňoch, mozog prechádza na ketolátky, kostrový sval na VKK (GLUT4 je inzulín-dependentný). <span class="src">Ďurfinová I, s. 42</span></li>
+  <li>Acetyl-CoA vzniká pri hladovaní hlavne β-oxidáciou VKK a v pečeni sa mení na ketolátky; na glukózu ani pyruvát sa premeniť nemôže, ale aktivuje pyruvátkarboxylázu. <span class="src">Turecký I, s. 106, 204</span></li>
+</ul>
+<div class="note"><b>Pozor – podiel ketolátok v mozgu.</b> Turecký: po 3 dňoch 30 %, po 40 dňoch až 70 % energetickej potreby mozgu <span class="src">Turecký I, s. 213</span>; Ďurfinová: 50–60 % <span class="src">Ďurfinová I, s. 42</span>. Erytrocyty ketolátky nevyužívajú.</div>
+<div class="traps"><h3>Typické chyby v testoch</h3><ul>
+  <li>Pri dlhodobom hladovaní nie je hlavným zdrojom glukózy pečeňový ani svalový glykogén, ani glycerol (malý podiel), ale glukogénne AK; glykémia neklesá na nulu.</li>
+  <li>Glukoneogenézu neaktivuje inzulín; aktivuje ju glukagón, kortizol indukuje jej enzýmy a zvyšuje proteolýzu.</li>
+  <li>Ketolátky sú zdrojom energie pre mozog, nie pre erytrocyty; acetyl-CoA sa pri hladovaní nevyužíva na tvorbu VKK.</li>
+</ul></div>
+
+<!-- ============================================================ -->
+<h2 id="prakticka">11. Praktická časť: glykémia a pečeňový glykogén sýteho a hladného zvieraťa</h2>
+<ul>
+  <li>Potkany Wistar: sýte zvieratá s potravou a vodou, hladné 48 h len voda; po dekapitácii krv na glykémiu a pečeň na glykogén. <span class="src">Ďurfinová I, s. 42</span></li>
+  <li>Spracovanie: 500 mg pečene sa varí s KOH (deštrukcia bielkovín a voľných sacharidov, glykogén je v alkalickom prostredí stabilný), glykogén sa zráža 96 % etanolom, premyje, hydrolyzuje koncentrovanou H₂SO₄ na glukózu a neutralizuje NaOH. Hydrolyzát sýteho zvieraťa sa riedi 100×. <span class="src">Ďurfinová I, s. 42–43</span></li>
+  <li>Glukóza v sére a hydrolyzátoch: test oxochróm glukóza, 30 min pri laboratórnej teplote, absorbancia pri 500 nm proti blanku, výpočet zo štandardu. Glykogén sa vyjadruje v % (g glykogénu na 100 g tkaniva; M<sub>r</sub> glukózy 180 g/mol). <span class="src">Ďurfinová I, s. 43–44</span></li>
+</ul>
+<div class="traps"><h3>Typické chyby v testoch</h3><ul>
+  <li>Pri interpretácii: 48 h hladovania presahuje dobu, na ktorú stačí pečeňový glykogén (do 24 h) <span class="src">Turecký I, s. 114</span>; glykémiu potom udržiava glukoneogenéza <span class="src">Ďurfinová I, s. 42</span> – nižší obsah glykogénu u hladného zvieraťa je preto očakávaný, glykémia neklesá na nulu.</li>
+</ul></div>
+
+</main>
+</body>
+</html>

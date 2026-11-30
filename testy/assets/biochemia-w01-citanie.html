@@ -1,0 +1,387 @@
+<!doctype html>
+<html lang="sk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Biochémia – 01. týždeň – Kompartmentácia, biologické oxidácie a makroergické zlúčeniny: na čítanie</title>
+<style>
+  :root { --ink:#1d1d1f; --muted:#666; --ans:#0a58ca; --ansbg:#e7f0ff; --line:#d0d5dd; --warn:#9a5b00; --warnbg:#fff4e0; --bg:#fff; --th:#f2f4f7; }
+  @media (prefers-color-scheme: dark) { :root { --ink:#e6e6ea; --muted:#a0a0a8; --ans:#8fb8ff; --ansbg:#1d2a44; --line:#444; --warn:#f0b35a; --warnbg:#3a2c14; --bg:#16161a; --th:#24242c; } }
+  a { color: var(--ans); }
+  body { font: 16px/1.55 system-ui, -apple-system, "Segoe UI", sans-serif; color:var(--ink); background:var(--bg); margin:0; padding:16px; }
+  main { max-width: 820px; margin: 0 auto; }
+  h1 { font-size: 1.5rem; margin: .2em 0; }
+  h2 { font-size: 1.25rem; margin: 2.2em 0 .3em; padding-top:.6em; border-top: 3px solid var(--ink); }
+  h3 { font-size: 1.05rem; margin: 1.6em 0 .4em; }
+  ol, ul { padding-left: 1.6em; }
+  li { margin: .25em 0; }
+  .intro { color: var(--muted); }
+  .src { font-size:.8rem; color: var(--muted); white-space: nowrap; }
+  .src::before { content: "("; } .src::after { content: ")"; }
+  .note { font-size:.92rem; color:var(--warn); background:var(--warnbg); border-radius:6px; padding:6px 10px; margin:.6em 0; }
+  .note b:first-child { margin-right:.3em; }
+  .traps { border-left: 4px solid var(--ans); background: var(--ansbg); border-radius: 0 6px 6px 0; padding: 4px 12px 4px 8px; margin: 1em 0; }
+  .traps h3 { margin: .5em 0 .2em; }
+  .scroll { overflow-x: auto; margin: .6em 0; }
+  table { border-collapse: collapse; width:100%; font-size: .95rem; }
+  th, td { border:1px solid var(--line); padding:4px 8px; text-align:left; vertical-align: top; }
+  th { background: var(--th); }
+  figure { margin: 1em 0; }
+  img { background:#fff; border-radius:8px; max-width:100%; height:auto; display:block; padding:6px; box-sizing:border-box; }
+  figcaption { font-size:.88rem; color:var(--muted); margin-top:.3em; }
+  nav ol { columns: 2; column-gap: 2em; }
+  @media (max-width: 560px) { nav ol { columns: 1; } }
+  @media print { body { padding:0; font-size: 11pt; } }
+</style>
+</head>
+<body>
+<main>
+<h1>Biochémia – 01. týždeň – Kompartmentácia, biologické oxidácie a makroergické zlúčeniny: na čítanie</h1>
+<p class="intro">Podklad pred testami 1. týždňa: „Test – 01. týždeň“ (4 možnosti: makroergické väzby, kreatínkináza, LDH, oxidoreduktázy, koenzýmy, terminálna oxidácia, kompartmenty), „Biochémia – 01. týždeň – Otázky s 8 možnosťami“ (biologické oxidácie, redox potenciál, makroergické zlúčeniny, dýchací reťazec, oxidačná fosforylácia), „Biochémia – 01. týždeň – Otázky z Moodle“ (väzby v ATP) a „Úlohy na písanie“ (vzorce makroergických zlúčenín a nukleotidov, reakcie kreatínkinázy a LDH, FMN, člnky). Fakty sú zo skrípt Turecký: Lekárska biochémia I (2023) a Ďurfinová: Praktická a seminárna časť (2025, 1. diel); pri každom je strana knihy. Rozpory medzi zdrojmi a kľúčmi sú v rámčekoch „Pozor“.</p>
+
+<p><b>Ciele programu (týždeň 1):</b> vymenovať základné bunkové štruktúry a hlavné metabolické procesy v nich; uviesť spôsoby biologických oxidácií, typy oxidoredukčných enzýmov (dehydrogenázy, oxidázy, oxygenázy, hydroperoxidázy) a význam koenzýmov dehydrogenáz (NAD⁺, FAD, NADP⁺); vysvetliť význam oxidácií pre získavanie energie a rozdiely oxidácie in vivo a in vitro; vymenovať 5 typov makroergických zlúčenín, miesta ich tvorby a využitia. Po praktickom cvičení: rozdiel tvorby ATP za aeróbnych a anaeróbnych podmienok; funkcia laktátdehydrogenázy a význam stanovenia jej aktivity v sére. Praktická časť: stanovenie aktivity LDH v sére. Literatúra: Turecký I, kap. 1 a kap. 3 (3.1–3.7); Ďurfinová I, kap. 1 a podkap. 3.1. <span class="src">Týždenné programy ZS 2026/27, 1. týždeň</span></p>
+
+<div class="note"><b>Pozor – prepočet ATP.</b> Skriptá počítajú NADH + H⁺ = 2,5 ATP (prenos 10 H⁺) a FADH₂ = 1,5 ATP (prenos 6 H⁺) <span class="src">Turecký I, s. 61</span>; acetyl-CoA v Krebsovom cykle = 10 ATP <span class="src">Turecký I, s. 71</span>; glukóza úplnou oxidáciou 30–32 ATP <span class="src">Ďurfinová I, s. 15</span>. Staršie zbierky používajú 3 / 2 / 12 / 38 ATP. Kľúče testov sú podľa skrípt: možnosť, ktorá platí iba podľa starého prepočtu („NADH dáva 3 ATP“, „FADH₂ dáva 2 ATP“, „acetyl-CoA 12 ATP“, „38 ATP z glukózy“), je nesprávna – a nesprávne je aj „NADH dáva 2 ATP“ či „FADH₂ dáva 3 ATP“.</div>
+
+<nav><ol>
+  <li><a href="#kompartmenty">Kompartmentácia bunky</a></li>
+  <li><a href="#oxidacie">Biologické oxidácie a redox potenciál</a></li>
+  <li><a href="#enzymy">Enzýmy oxidačno-redukčných reakcií</a></li>
+  <li><a href="#koenzymy">Koenzýmy a prenášače</a></li>
+  <li><a href="#makroergy">Makroergické zlúčeniny</a></li>
+  <li><a href="#nukleotidy">Nukleotidy a nukleozidy (úlohy na písanie)</a></li>
+  <li><a href="#tvorbaatp">Tvorba ATP: substrátová a oxidačná fosforylácia</a></li>
+  <li><a href="#dychaci">Dýchací reťazec (terminálna oxidácia)</a></li>
+  <li><a href="#oxfos">Oxidačná fosforylácia a jej regulácia</a></li>
+  <li><a href="#clnky">Člnky redukovaných ekvivalentov</a></li>
+  <li><a href="#kreatin">Kreatínfosfát a kreatínkináza</a></li>
+  <li><a href="#ldh">Laktátdehydrogenáza a praktická časť</a></li>
+</ol></nav>
+
+<!-- ============================================================ -->
+<h2 id="kompartmenty">1. Kompartmentácia bunky</h2>
+<p>Membrány eukaryotickej bunky vytvárajú oddelené kompartmenty; to umožňuje lokalizovať protichodné dráhy do rôznych priestorov (syntéza VKK v cytosóle, oxidácia VKK v mitochondriách) a regulovať dráhu už na úrovni vstupu substrátu do kompartmentu. Narušenie kompartmentácie sprevádza nekrózu (uvoľnenie obsahu lyzozómov, mitochondrií) alebo apoptózu. <span class="src">Turecký I, s. 15</span> Membrány tvoria lipidy (fosfolipidy a steroly, 40–80 %) a integrálne a periférne bielkoviny; zabezpečujú transport, iónové gradienty a separáciu funkcií. <span class="src">Turecký I, s. 16</span></p>
+
+<div class="scroll"><table>
+<tr><th>Kompartment</th><th>Hlavné procesy</th></tr>
+<tr><td><b>Cytosól</b> (50–60 % objemu bunky)</td><td>glykolýza (aeróbna aj anaeróbna), pentózový cyklus, syntéza a degradácia glykogénu, <b>syntéza VKK</b>, metabolizmus AK (deaminácia, dekarboxylácia, väčšina transaminácií), v pečeni a obličkách podstatná časť glukoneogenézy <span class="src">Turecký I, s. 16</span>; procesy tvorby a využitia NADPH (s hladkým ER) <span class="src">Ďurfinová I, s. 15</span></td></tr>
+<tr><td><b>Matrix mitochondrie</b></td><td>enzýmy citrátového cyklu, β-oxidácie VKK, pyruvátdehydrogenázový komplex, glutamátdehydrogenáza, glutamináza, AST, pyruvátkarboxyláza, karbamoylfosfátsyntetáza I, ornitíntranskarbamoyláza <span class="src">Turecký I, s. 18</span></td></tr>
+<tr><td><b>Vnútorná membrána mitochondrie</b></td><td>enzýmy terminálnej oxidácie (tvorba protónového gradientu), ATP-áza, prenášače (fosfát, pyruvát, malát, citrát, 2-oxoglutarát…), karnitín-acylkarnitíntranslokáza, CPT II, ADP/ATP-translokáza; nepriepustná pre látky s nábojom vrátane H⁺; veľa bielkovín (75 %), bez cholesterolu, veľa kardiolipínu <span class="src">Turecký I, s. 18</span></td></tr>
+<tr><td><b>Medzimembránový priestor</b></td><td>adenylátkináza, nukleozid-difosfátkináza, nukleozid-monofosfátkináza, kreatínkináza <span class="src">Turecký I, s. 18</span></td></tr>
+<tr><td><b>Vonkajšia membrána mitochondrie</b></td><td>elongácia VKK, glycerolfosfát-acyltransferáza, fosfatidátfosfatáza, fosfolipáza A <span class="src">Turecký I, s. 18</span></td></tr>
+<tr><td><b>Drsné ER</b></td><td>syntéza sekrečných bielkovín (plazmatické bielkoviny okrem imunoglobulínov) a membránových bielkovín <span class="src">Turecký I, s. 20</span></td></tr>
+<tr><td><b>Hladké ER</b></td><td>syntéza TAG, fosfolipidov, časť syntézy cholesterolu (HMG-CoA-reduktáza), lipoproteínov, žlčových kyselín; inaktivácia steroidov; detoxikácie (konjugácie, cytochróm P-450); Ca²⁺-ATP-áza vracia Ca²⁺ do lúmenu; glukóza-6-fosfatáza <span class="src">Turecký I, s. 17, 19–20</span></td></tr>
+<tr><td><b>Golgiho aparát</b></td><td>úprava bielkovín a lipidov (glykozylové zvyšky, fosforylácia), triedenie – manóza-6-fosfát ako signál pre lyzozómové enzýmy <span class="src">Turecký I, s. 19–22</span></td></tr>
+<tr><td><b>Jadro</b></td><td>uloženie genómu, replikácia a transkripcia (DNA + históny); lipofilné hormóny cez receptory ovplyvňujú prepis génov (HRE). Translácia prebieha na ribozómoch mimo jadra – voľných v cytosóle alebo na ER. <span class="src">Turecký I, s. 17, 20–21</span></td></tr>
+<tr><td><b>Lyzozómy</b></td><td>hydrolázy (lipázy, fosfodiesterázy, kyslá fosfatáza – marker, glykozidázy, katepsíny); <b>pH optimum 4–5</b> (iné enzýmy 6,5–7,5), H⁺ udržiava ATP-závislá protónová pumpa; degradujú najmä extracelulárne bielkoviny prijaté endocytózou <span class="src">Turecký I, s. 21–23</span></td></tr>
+<tr><td><b>Proteazóm</b> (cytosól, jadro)</td><td>ATP-dependentná degradácia intracelulárnych bielkovín označených ubikvitínom (26S proteazóm) <span class="src">Turecký I, s. 23–24</span></td></tr>
+<tr><td><b>Peroxizómy</b></td><td>oxidázy tvoriace H₂O₂ a kataláza, ktorá ho odbúrava; energia sa tu do ATP netransformuje; oxidácia VKK s dlhým a rozvetveným reťazcom; D-aminooxidáza <span class="src">Turecký I, s. 24–25</span></td></tr>
+</table></div>
+<ul>
+  <li>Dráhy rozdelené medzi kompartmenty: cyklus močoviny (mitochondria + cytosól), syntéza hému (prvá a posledné reakcie v mitochondrii), glukoneogenéza (pyruvátkarboxyláza mitochondriová, glukóza-6-fosfatáza v hladkom ER, zvyšok v cytosóle). <span class="src">Turecký I, s. 16–17</span></li>
+  <li>Oxidácia glukózy je rozdelená medzi cytosól (glykolýza, pentózový cyklus) a mitochondriu (PDH, Krebsov cyklus, dýchací reťazec). <span class="src">Ďurfinová I, s. 13, 16 (obr. 1.2)</span></li>
+  <li>Markery poškodenia: ALT je cytosólová, AST hlavne mitochondriová (vzostup oboch = ťažšie poškodenie hepatocytov); kyslá fosfatáza = marker lyzozómov. <span class="src">Turecký I, s. 25</span></li>
+</ul>
+<div class="traps"><h3>Typické chyby v testoch</h3><ul>
+  <li>Syntéza VKK (de novo) je v cytosóle, nie v hladkom ER; v hladkom ER je <b>desaturácia</b> a v ER/vonkajšej membráne mitochondrie elongácia VKK. <span class="src">Turecký I, s. 16, 18, 156</span></li>
+  <li>Enzýmy Krebsovho cyklu sú v matrix; kreatínkináza a adenylátkináza v medzimembránovom priestore. <span class="src">Turecký I, s. 18</span></li>
+  <li>Glukoneogenéza sa v teste ráta ako cytosólový proces (podstatná časť je v cytosóle). β-oxidácia je v mitochondrii, H₂O₂ odbúrava hlavne kataláza peroxizómov.</li>
+  <li>Ribozómy nie sú membránové organely; v jadre neprebieha translácia; lyzozómové enzýmy majú optimum pH 4–5, nie &gt; 7. <span class="src">Turecký I, s. 17, 22</span></li>
+</ul></div>
+
+<!-- ============================================================ -->
+<h2 id="oxidacie">2. Biologické oxidácie a redox potenciál</h2>
+<p>Človek je <b>chemotrofný</b> organizmus: energiu získava oxidačným odbúraním živín a ukladá ju vo forme chemických väzieb špecializovaných molekúl (fototrofné organizmy využívajú slnečné žiarenie). Bunka je z hľadiska tvorby chemickej energie sebestačná – túto formu energie neprijíma z prostredia ani ju doň neuvoľňuje. Dospelý potrebuje 7 000–9 000 kJ/deň. <span class="src">Turecký I, s. 41</span></p>
+
+<h3>Oxidácia in vitro a in vivo</h3>
+<div class="scroll"><table>
+<tr><th>Horenie (in vitro)</th><th>Oxidácia v bunke (in vivo)</th></tr>
+<tr><td>priame zlučovanie kyslíka s C a H na CO₂ a H₂O</td><td>postupne, cez veľký počet medziproduktov; najčastejšie dehydrogenáciou</td></tr>
+<tr><td>vysoká teplota</td><td>normotermia – umožňujú ju špecifické enzýmy</td></tr>
+<tr><td>energia sa uvoľní ako teplo</td><td>časť energie sa zachytí ako chemická energia v makroergických väzbách, zvyšok je teplo</td></tr>
+<tr><td colspan="2">Koncové produkty sú rovnaké: glukóza → 6 CO₂ + 6 H₂O (ΔG = −2 870 kJ/mol), kyselina palmitová → 16 CO₂ + 16 H₂O (ΔG = −11 340 kJ/mol); aminokyselina (alanín) dáva navyše NH₃ (ΔG = −1 046 kJ/mol).</td></tr>
+</table></div>
+<p><span class="src">Turecký I, s. 41–42</span> Prepočet na gram z týchto hodnôt: glukóza (180 g/mol) ≈ 16 kJ/g, palmitát (256 g/mol) ≈ 44 kJ/g – 1 g VKK poskytne niekoľkonásobne viac energie ako 1 g glukózy.</p>
+
+<h3>Tri spôsoby oxidácie</h3>
+<ol>
+  <li><b>Odovzdanie elektrónov</b> – oxidovaná látka je donorom elektrónov, redukovaná látka akceptorom (Zn⁰ + Cu²⁺ → Zn²⁺ + Cu⁰).</li>
+  <li><b>Dehydrogenácia</b> – odovzdanie dvoch vodíkov (2 e⁻ + 2 H⁺), napr. etanol → etanal; <b>najčastejší spôsob oxidácie v živých systémoch</b>.</li>
+  <li><b>Zlučovanie s kyslíkom</b> (Cu + ½O₂ → CuO) – v živých systémoch menej zastúpené, skôr v niektorých degradačných dráhach.</li>
+</ol>
+<p><span class="src">Turecký I, s. 42–43</span> Redukcia je opak: prijatie elektrónov alebo vodíkov (napr. z NADH + H⁺). Samotné prijatie alebo odovzdanie protónu nie je redoxná zmena.</p>
+
+<h3>Redox systém a redox potenciál</h3>
+<ul>
+  <li><b>Redox systém</b> = dvojica oxidovanej a redukovanej formy tej istej látky (Zn²⁺/Zn, Cu²⁺/Cu, NAD⁺/NADH + H⁺); môže elektróny prijímať aj odovzdávať. Mierou jeho afinity k elektrónom je <b>redox potenciál</b>. <span class="src">Turecký I, s. 43</span></li>
+  <li><b>Nernstova-Petersova rovnica:</b> E = E°′ + (R·T / n·F) · ln([ox]/[red]) – E závisí od štandardného potenciálu E°′ a od pomeru oxidovanej a redukovanej zložky; zvýšenie [ox] potenciál zvyšuje, zvýšenie [red] ho znižuje; pri [ox] = [red] je E = E°′. <span class="src">Turecký I, s. 43–44</span></li>
+  <li>Elektróny sa prenášajú od systému s <b>nižším</b> k systému s <b>vyšším</b> redox potenciálom, kým sa potenciály nevyrovnajú; pri vhodných koncentráciách môže prenos ísť aj zo systému s vyšším štandardným potenciálom. <span class="src">Turecký I, s. 44</span></li>
+  <li>Zmena voľnej (Gibbsovej) energie: <b>ΔG = −n·F·ΔE°′</b>. Pre NADH → ½O₂: ΔE°′ = 0,82 − (−0,32) = 1,14 V, ΔG = −2 · 96,5 · 1,14 ≈ <b>−220 kJ/mol</b>, čo stačí na syntézu ATP oxidačnou fosforyláciou. <span class="src">Turecký I, s. 44–45</span></li>
+</ul>
+<div class="note"><b>Pozor.</b> Otázka 7 testu s 8 možnosťami („energia… závisí od absolútnej teploty“, „je úmerná pomeru [ox]/[red]“) je formulačne nejasná: rovnica obsahuje T a závislosť od pomeru je logaritmická. Kľúč autorov: „pomer“ áno, „teplota“ nie – v teste je označená na overenie u vyučujúceho. Podobne „gradient vodíkov“ je v kľúči nesprávne (správne: gradient <b>protónov</b>).</div>
+<div class="traps"><h3>Typické chyby v testoch</h3><ul>
+  <li>H₂ → 2 H⁺ je oxidácia (odovzdanie 2 e⁻), nie disociácia ani redukcia. <span class="src">Turecký I, s. 42</span></li>
+  <li>Látka sa oxiduje reakciou s NAD(P)⁺ (prijme jej vodíky), redukuje reakciou s NADH. Dehydrogenácia ≠ dehydratácia (strata vody).</li>
+  <li>Dehydrogenáciou vzniká: laktát → pyruvát, malát → oxalacetát, 2-propanol → acetón; z glycerolu nevznikne etylénglykol. <span class="src">Turecký I, s. 42, 49, 71</span></li>
+  <li>NAD⁺ a FADH₂ netvoria redox systém (rôzne látky); redox systémy existujú aj mimo živých systémov.</li>
+  <li>Úplná oxidácia živín je aeróbna, katalyzovaná enzýmami; anaeróbne sa energia získa len z glukózy (glykolýza). Syntéza VKK nie je oxidácia (je redukčná, spotrebúva NADPH).</li>
+</ul></div>
+
+<!-- ============================================================ -->
+<h2 id="enzymy">3. Enzýmy oxidačno-redukčných reakcií</h2>
+<p>Oxidoreduktázy sú 1. hlavná trieda enzýmov; podľa spôsobu prenosu elektrónov ich delíme na 4 skupiny. <span class="src">Turecký I, s. 47</span></p>
+<div class="scroll"><table>
+<tr><th>Skupina</th><th>Čo robí</th><th>Príklady</th></tr>
+<tr><td><b>Oxidázy</b></td><td>elektróny alebo celé vodíky zo substrátu priamo na kyslík → <b>H₂O</b> (SH₂ + ½O₂ → S + H₂O)</td><td>cytochróm c-oxidáza (hemoproteín s Cu), oxidáza kyseliny askorbovej (rastliny) <span class="src">Turecký I, s. 47–48</span></td></tr>
+<tr><td><b>Dehydrogenázy aeróbne</b></td><td>2 H zo substrátu na koenzým, z neho priamo na O₂ → <b>H₂O₂</b>, bez tvorby ATP</td><td>oxidázy D-aminokyselín (koenzým <b>FMN</b>; AK → 2-oxokyselina + NH₃ + H₂O₂) <span class="src">Turecký I, s. 48</span></td></tr>
+<tr><td><b>Dehydrogenázy anaeróbne</b></td><td>2 H na koenzým (NAD⁺, FAD); vodíky sa využijú na redukciu iného substrátu alebo idú cez dýchací reťazec na O₂ → H₂O; z hľadiska energetiky najdôležitejšie</td><td>laktátdehydrogenáza (NAD⁺), sukcinátdehydrogenáza (FAD) <span class="src">Turecký I, s. 48–49</span></td></tr>
+<tr><td><b>Hydroperoxidázy</b> (hemoproteíny)</td><td>odstraňujú H₂O₂: <b>peroxidáza</b> SH₂ + H₂O₂ → S + 2 H₂O; <b>kataláza</b> 2 H₂O₂ → O₂ + 2 H₂O (jedna molekula sa oxiduje, druhá redukuje – dismutácia)</td><td>kataláza (peroxizómy), peroxidáza <span class="src">Turecký I, s. 49</span></td></tr>
+<tr><td><b>Oxygenázy</b></td><td>zabudujú kyslík do substrátu: <b>monooxygenázy</b> jeden atóm (hydroxylácia, potrebný donor vodíkov, napr. THB, NADPH); <b>dioxygenázy</b> celú molekulu O₂ (štiepenie aromatického jadra)</td><td>fenylalanín-4-monooxygenáza (Phe → Tyr, THB); tryptofánpyroláza (Trp → formylkynurenín) <span class="src">Turecký I, s. 50</span></td></tr>
+</table></div>
+<p>Oxidoreduktázy obsahujú okrem bielkoviny aj koenzýmovú zložku: nikotínamidové (NAD⁺, NADP⁺), flavínové (FMN, FAD) a cytochrómy (porfyrín so železom); ďalej koenzým Q a Fe-S proteíny. <span class="src">Turecký I, s. 50</span></p>
+<div class="traps"><h3>Typické chyby v testoch</h3><ul>
+  <li>Oxidázy tvoria vodu; H₂O₂ tvoria aeróbne dehydrogenázy (oxidázy D-aminokyselín s FMN), nie sú súčasťou dýchacieho reťazca a ATP netvoria.</li>
+  <li>Kataláza H₂O₂ „redukuje na vodu“ aj „oxiduje na O₂“ – obe tvrdenia platia (dismutácia); „katalázou je H₂O₂ redukovaný na O₂“ je nesprávne. Peroxidáza H₂O₂ redukuje na vodu.</li>
+  <li>Hydroperoxidázy sú hemoproteíny, nemajú FMN/FAD. Monooxygenázy nemajú NAD⁺ (potrebujú redukovaný donor – NADPH, THB) a nie sú dôležité pre tvorbu energie.</li>
+  <li>Dehydrogenázy nie sú len v cytosóle; často katalyzujú vratné reakcie (LDH, MDH) a sú súčasťou dýchacieho reťazca (komplexy I a II). Koenzým LDH je NAD⁺ (dinukleotid), sukcinátdehydrogenázy FAD (nie FMN).</li>
+  <li>Medzi oxidoreduktázy patrí aj HMG-CoA-reduktáza a tryptofánpyroláza; nie glykogénfosforyláza či transketoláza (transferázy).</li>
+</ul></div>
+
+<!-- ============================================================ -->
+<h2 id="koenzymy">4. Koenzýmy a prenášače</h2>
+<div class="scroll"><table>
+<tr><th>Prenášač</th><th>Štruktúra</th><th>Čo prenáša</th></tr>
+<tr><td><b>NAD⁺, NADP⁺</b></td><td>dinukleotid: adenín (purín) + <b>nikotínamid</b> (pyridínové jadro, účinná zložka); odvodený od niacínu</td><td>zo substrátu sa odoberú 2 H (2 H⁺ + 2 e⁻), na pyridínové jadro sa viaže 1 H⁺ + 2 e⁻ (hydridový ión), druhý protón ostáva v roztoku → NADH + H⁺ <span class="src">Turecký I, s. 51</span></td></tr>
+<tr><td><b>FMN, FAD</b></td><td>flavín (riboflavín, vit. B₂) + fosfát (FMN); riboflavín + difosfát + adenozín (FAD)</td><td><b>izoaloxazínové jadro</b> prijme 2 H⁺ + 2 e⁻ (2 celé vodíky) → FMNH₂, FADH₂ <span class="src">Turecký I, s. 52</span></td></tr>
+<tr><td><b>Cytochrómy</b></td><td>hemoproteíny – porfyrín (tetrapyrol) s Fe</td><td><b>iba elektróny</b>, po jednom: Fe³⁺ + e⁻ → Fe²⁺ <span class="src">Turecký I, s. 53</span></td></tr>
+<tr><td><b>Koenzým Q</b> (ubichinón)</td><td>benzochinónový derivát s dlhým izoprenoidným reťazcom – lipofilný, mobilný vo vnútornej membráne</td><td>2 e⁻ + 2 H⁺ dvojstupňovo: chinón → semichinón → hydrochinón (QH₂); prenášač medzi flavoproteínmi a cytochrómami <span class="src">Turecký I, s. 53</span></td></tr>
+<tr><td><b>Fe-S proteín</b> (neporfyrínové železo)</td><td>Fe a S viazané cez síru cysteínov</td><td><b>iba elektróny</b> (Fe³⁺ → Fe²⁺) <span class="src">Turecký I, s. 54</span></td></tr>
+</table></div>
+<figure><img src="bio-w01-fmn-akceptor-nadh.svg" alt="FMN – flavínmononukleotid, akceptor vodíkov z NADH v komplexe I"><figcaption>FMN – prostetická skupina NADH-ubichinónreduktázy (komplex I), prvý akceptor vodíkov z NADH + H⁺; redukuje sa na FMNH₂. <span class="src">Turecký I, s. 52, 58</span></figcaption></figure>
+<div class="traps"><h3>Typické chyby v testoch</h3><ul>
+  <li>NAD⁺ obsahuje pyridínový (nikotínamid) a purínový (adenín) kruh – nie tiazolový (tiamín) ani pyrolový (hém). <span class="src">Turecký I, s. 51</span></li>
+  <li>NAD⁺ pri redukcii viaže 2 elektróny a 1 protón; FAD/FMN 2 protóny a 2 elektróny („2 celé vodíky“). FAD nie je koenzýmom hydroperoxidáz ani alkoholdehydrogenázy.</li>
+  <li>Iba elektróny prenášajú cytochrómy a Fe-S proteíny; FMN a CoQ prenášajú vodíky. Prostetickou skupinou cytochrómov nie je chinón; redukovaný cytochróm má Fe²⁺.</li>
+  <li>Koenzým Q nepreberá elektróny priamo z NADH (ide cez FMN a Fe-S komplexu I), nie je viazaný na vonkajšiu membránu, nemá tetrapyrol; prijatím 1 e⁻ + 1 H⁺ vzniká semichinón, nie hydrochinón. <span class="src">Turecký I, s. 53, 58</span></li>
+  <li>V pentózovom cykle vzniká NADPH (nie NADH); NADPH sa v dýchacom reťazci neoxiduje. <span class="src">Ďurfinová I, s. 15</span></li>
+  <li>FAD je koenzýmom acyl-CoA-dehydrogenázy β-oxidácie aj PDH komplexu; FMN v PDH nie je. <span class="src">Turecký I, s. 144</span></li>
+</ul></div>
+
+<!-- ============================================================ -->
+<h2 id="makroergy">5. Makroergické zlúčeniny</h2>
+<p>Energia sa uvoľní pri <b>hydrolytickom</b> odštiepení skupiny; nie je uložená v samotnej väzbe, ide o energetický stav celej molekuly (produkty prejdú do energeticky nižšieho stavu, −ΔG). Makroergická väzba sa značí vlnovkou (~). Bežné väzby (esterové, peptidové, glykozidové) uvoľnia 10–15 kJ/mol, makroergické <b>30–60 kJ/mol</b>. <span class="src">Turecký I, s. 45; Ďurfinová I, s. 24</span></p>
+<p>Využitie: aktívny transport cez membrány, endergonické reakcie, svalová kontrakcia, prenos nervového vzruchu. <span class="src">Turecký I, s. 45–46</span></p>
+<h3>Tri cesty tvorby makroergických zlúčenín</h3>
+<ol>
+  <li>pri oxidácii substrátov vznikajú medziprodukty s makroergicky viazaným fosfátom (1,3-bisfosfoglycerát, fosfoenolpyruvát);</li>
+  <li>ATP sa tvorí predovšetkým oxidačnou fosforyláciou v mitochondriách;</li>
+  <li>kinázovou reakciou sa fosfát z ATP prenesie na inú molekulu so zachovaním makroergického charakteru (kreatínfosfát, GTP, UTP, CTP).</li>
+</ol>
+<p><span class="src">Turecký I, s. 45; Ďurfinová I, s. 24</span></p>
+
+<h3>Päť typov makroergických väzieb</h3>
+<div class="scroll"><table>
+<tr><th>Väzba</th><th>Vzniká</th><th>Energia hydrolýzy</th><th>Príklady</th></tr>
+<tr><td><b>difosfátová</b> (fosfoanhydridová)</td><td>medzi dvoma zvyškami H₃PO₄</td><td>30,5 kJ/mol</td><td>ATP (2 väzby), ADP (1), GTP, GDP, UTP, UDP, CTP, CDP; aj NAD⁺, NADP⁺, FAD (difosfát spája dva nukleotidy) <span class="src">Ďurfinová I, s. 25</span></td></tr>
+<tr><td><b>enolfosfátová</b></td><td>fosfát na –OH viazanej na uhlík s dvojitou väzbou</td><td><b>61 kJ/mol – najbohatšia</b></td><td>fosfoenolpyruvát (enoláza v glykolýze) <span class="src">Turecký I, s. 47</span></td></tr>
+<tr><td><b>acylfosfátová</b> (karboxyfosfátová)</td><td>karboxyl + fosfát</td><td>49 kJ/mol</td><td>1,3-bisfosfoglycerát (glyceraldehyd-3-fosfátdehydrogenáza), acyladenylát a aminoacyladenylát (aktivácia VKK a AK), karbamoylfosfát <span class="src">Turecký I, s. 47; Ďurfinová I, s. 25</span></td></tr>
+<tr><td><b>guanidínfosfátová</b></td><td>fosfát na guanidínovú skupinu</td><td>43 kJ/mol</td><td>kreatínfosfát (sval), u niektorých živočíchov arginínfosfát <span class="src">Turecký I, s. 47</span></td></tr>
+<tr><td><b>tioesterová</b> (netypická – bez fosfátu)</td><td>acylový zvyšok na síru –SH skupiny (koenzýmu A)</td><td>41 kJ/mol</td><td>acetyl-CoA, acyl-CoA (aktivovaná VKK), sukcinyl-CoA, acetoacetyl-CoA <span class="src">Turecký I, s. 47; Ďurfinová I, s. 25</span></td></tr>
+</table></div>
+<ul>
+  <li>V <b>ATP</b> sú dve makroergické difosfátové väzby; tretia väzba – fosfát na ribózu – je nemakroergická <b>fosfoesterová</b>. <span class="src">Turecký I, s. 46</span> Adenín je na ribózu viazaný N-glykozidovou väzbou (štruktúra nukleotidu, obr. 3.1). <span class="src">Ďurfinová I, s. 26 (obr. 3.1)</span></li>
+  <li>ATP je univerzálny donor energie; <b>GTP</b> je donorom energie pri syntéze bielkovín a glukoneogenéze, <b>UTP</b> v metabolizme cukrov (UDP-glukóza pri syntéze glykogénu), <b>CTP</b> pri metabolizme zložených lipidov. <span class="src">Turecký I, s. 47</span></li>
+  <li>Energia makroergického fosfátu 1,3-bisfosfoglycerátu a PEP sa kinázou prenesie na ADP – <b>substrátová fosforylácia</b>. <span class="src">Turecký I, s. 47</span></li>
+</ul>
+<figure><img src="bio-w01-atp.svg" alt="Vzorec ATP: adenín – ribóza – P–O~P–O~P"><figcaption>ATP – dve fosfoanhydridové (difosfátové) väzby Pα~Pβ a Pβ~Pγ; ribóza–O–Pα je obyčajný fosfoester. <span class="src">Turecký I, s. 46</span></figcaption></figure>
+<figure><img src="bio-w01-enolfosfat.svg" alt="Fosfoenolpyruvát – enolfosfátová väzba"><figcaption>Látka s enolfosfátovou väzbou: fosfoenolpyruvát CH₂=C(–O~PO₃H₂)–COOH. Rovnaké riešenie má úloha „Napíšte vzorec fosfoenolpyruvátu“ (bio-w01-fosfoenolpyruvat.svg). <span class="src">Turecký I, s. 46–47; Ďurfinová I, s. 25–26</span></figcaption></figure>
+<figure><img src="bio-w01-fosfoenolpyruvat.svg" alt="Fosfoenolpyruvát, makroergický fosfát na C2"><figcaption>Fosfoenolpyruvát – makroergický je fosfát na enolovej –OH (C2), nie na karboxyle. <span class="src">Turecký I, s. 46–47</span></figcaption></figure>
+<figure><img src="bio-w01-acylfosfat-bisfosfoglycerat.svg" alt="1,3-bisfosfoglycerát – acylfosfátová väzba na C1, fosfoester na C3"><figcaption>1,3-bisfosfoglycerát: makroergická acylfosfátová väzba na C1, obyčajná fosfoesterová väzba na C3. <span class="src">Turecký I, s. 46–47; Ďurfinová I, s. 25–26</span></figcaption></figure>
+<figure><img src="bio-w01-guanidinfosfat-kreatinfosfat.svg" alt="Kreatínfosfát – guanidínfosfátová väzba"><figcaption>Kreatínfosfát: HOOC–CH₂–N(CH₃)–C(=NH)–NH~PO₃H₂ – fosfát na dusíku guanidínovej skupiny. <span class="src">Turecký I, s. 46–47; Ďurfinová I, s. 25–26</span></figcaption></figure>
+<div class="note"><b>Pozor.</b> Riešenia úloh kreslia fosfát v kyselinovej forme (–PO₃H₂) ako Turecký; Ďurfinová kreslí aniónovú formu (–PO₃²⁻). Obe sú správne. <span class="src">Turecký I, s. 46; Ďurfinová I, s. 26</span></div>
+<div class="note"><b>Pozor – GTP a proteosyntéza.</b> Kľúč (test, otázka 3) uznáva len GTP ako „donora energie pre proteosyntézu“ podľa výslovného textu Turecký I, s. 47. Pritom aj ATP sa pri proteosyntéze spotrebuje (aktivácia AK na aminoacyladenylát). V teste voľ GTP.</div>
+<div class="traps"><h3>Typické chyby v testoch</h3><ul>
+  <li>Nemakroergické sú väzby fosfoesterová (glukóza-6-fosfát, AMP, FMN, cAMP), fosfodiesterová (DNA, cAMP), peptidová, glykozidová, karboxyesterová (TAG). <span class="src">Turecký I, s. 45–46</span></li>
+  <li>1,3-bisfosfoglycerát má <b>jednu</b> makroergickú väzbu (acylfosfát na C1), nie dve; 3-fosfoglycerát, 2,3-bisfosfoglycerát, glyceraldehyd-3-fosfát, fruktóza-1,6-bisfosfát majú len fosfoestery.</li>
+  <li>Acylfosfátovú väzbu nemá ATP, 3-fosfoglycerát, PEP ani kreatínfosfát (otázka 69: žiadna možnosť nie je správna).</li>
+  <li>Guanidínfosfát ≠ guanozín: GTP má difosfátové väzby, guanidínfosfátovú väzbu má kreatínfosfát a arginínfosfát.</li>
+  <li>HS-CoA ani homocysteín, metionín (tioéter), SAM (sulfóniová väzba) nemajú tioester; tioester má acetyl-CoA, acyl-CoA, sukcinyl-CoA, acetyllipoát.</li>
+  <li>Najviac energie uvoľní enolfosfátová väzba (61 kJ/mol), nie difosfátová (30,5); „enolpyruvát“ bez fosfátu makroergický nie je.</li>
+  <li>Makroergické väzby sa odlišujú energiou uvoľnenou pri <b>hydrolýze</b>, nie pri tvorbe; nie sú stabilné; tioesterová väzba neobsahuje fosfát.</li>
+  <li>Medzi dvoma molekulami H₃PO₄ vzniká difosfátová (fosfoanhydridová) väzba; fosfát na ribózu (adenozín → AMP) = fosfoester; fosfát na AMP alebo ADP = fosfoanhydrid.</li>
+  <li>Kinázami s ATP vznikajú makroergické väzby v kreatínfosfáte, ADP (adenylátkináza), PRPP; nie v glukóza-6-fosfáte, FMN, ribulóza-5-fosfáte; acetyl-CoA nevzniká kinázou.</li>
+</ul></div>
+
+<!-- ============================================================ -->
+<h2 id="nukleotidy">6. Nukleotidy a nukleozidy (úlohy na písanie)</h2>
+<p>Nukleozid = báza + cukor (β-N-glykozidová väzba, purín cez N9, pyrimidín cez N1), bez fosfátu. Nukleotid má navyše fosfát na C5′ (fosfoesterová väzba); monofosfát nemá makroergickú väzbu, di- a trifosfáty majú difosfátové väzby. <span class="src">Turecký I, s. 46</span></p>
+<div class="note"><b>Pozor.</b> Skriptá v rozsahu týždňa kreslia iba ATP a acetyl-CoA, nie samostatné nukleozidy; vzorce adenozínu, guanozínu, uridínu, tymidínu a CMP v riešeniach sú štandardné vzorce, nie prekreslené zo skrípt.</div>
+<figure><img src="bio-w01-gtp-proteosynteza.svg" alt="GTP – guanozíntrifosfát"><figcaption>GTP – zlúčenina s difosfátovou väzbou potrebná v proteosyntéze (aj glukoneogenéza). <span class="src">Turecký I, s. 47</span></figcaption></figure>
+<figure><img src="bio-w01-gtp-guanin.svg" alt="GTP – guanín a fosfoanhydridová väzba"><figcaption>Zlúčenina s guanínom a fosfoanhydridovou väzbou: GTP (vyhovuje aj GDP; GMP nie). Guanín = 2-amino-6-oxopurín.</figcaption></figure>
+<figure><img src="bio-w01-ctp.svg" alt="CTP – cytidíntrifosfát"><figcaption>Makroergická zlúčenina s cytozínom: CTP (aj CDP) – metabolizmus zložených lipidov. <span class="src">Turecký I, s. 47</span></figcaption></figure>
+<figure><img src="bio-w01-cmp.svg" alt="CMP – cytidínmonofosfát"><figcaption>CMP: cytozín (4-amino-2-oxopyrimidín) + ribóza + fosfát na C5′ (fosfoester, nie makroergický).</figcaption></figure>
+<figure><img src="bio-w01-adenozin.svg" alt="Adenozín – adenín + ribóza"><figcaption>Adenozín = adenín (6-aminopurín) + β-D-ribóza, väzba N9–C1′; bez fosfátu (nezamieňať s adenínom ani AMP).</figcaption></figure>
+<figure><img src="bio-w01-guanozin.svg" alt="Guanozín – guanín + ribóza"><figcaption>Guanozín = guanín (=O na C6, –NH₂ na C2) + ribóza.</figcaption></figure>
+<figure><img src="bio-w01-uridin.svg" alt="Uridín – uracil + ribóza"><figcaption>Uridín = uracil (2,4-dioxopyrimidín) + ribóza, väzba N1–C1′.</figcaption></figure>
+<figure><img src="bio-w01-tymidin.svg" alt="Tymidín – tymín + 2′-deoxyribóza"><figcaption>Tymidín = tymín (5-metyluracil) + <b>2′-deoxyribóza</b> (chýba –OH na C2′; tymín je v DNA).</figcaption></figure>
+<div class="traps"><h3>Typické chyby v testoch</h3><ul>
+  <li>GDP obsahuje N-glykozidovú, fosfoesterovú a fosfoanhydridovú väzbu, nie guanidínfosfátovú; v ATP nie je tioesterová ani amidová väzba.</li>
+  <li>ATP má 2 makroergické väzby (nie 3); väzba fosfátu na ribózu v adenozíne/AMP je fosfoesterová.</li>
+  <li>Tymidín s ribózou alebo bez CH₃ na C5 je chyba.</li>
+</ul></div>
+
+<!-- ============================================================ -->
+<h2 id="tvorbaatp">7. Tvorba ATP: substrátová a oxidačná fosforylácia</h2>
+<ul>
+  <li>ATP je až na malé výnimky bezprostredným zdrojom energie. Vzniká <b>substrátovou fosforyláciou</b>, <b>oxidačnou fosforyláciou</b> (v mitochondriách) a v rastlinách fotosyntetickou fosforyláciou. <span class="src">Turecký I, s. 54</span></li>
+  <li><b>Substrátová fosforylácia:</b> z 1,3-bisfosfoglycerátu a PEP (glykolýza) sa kinázou prenáša fosfát na ADP; je to malá časť tvorby ATP, väčší význam má za <b>anaeróbnych</b> podmienok. <span class="src">Turecký I, s. 54</span> V citrátovom cykle: sukcinyl-CoA → sukcinát (sukcinyltiokináza) tvorí <b>GTP</b> (energeticky ekvivalentný ATP). <span class="src">Turecký I, s. 71</span></li>
+  <li><b>Oxidačná fosforylácia</b> je dominujúci spôsob tvorby ATP v živočíšnych bunkách; prebieha na vnútornej mitochondriovej membráne a využíva protónový gradient z terminálnej oxidácie. <span class="src">Turecký I, s. 54–55</span></li>
+</ul>
+<h3>Aeróbne a anaeróbne podmienky</h3>
+<div class="scroll"><table>
+<tr><th></th><th>Aeróbne</th><th>Anaeróbne</th></tr>
+<tr><td>Koncový produkt glykolýzy</td><td>pyruvát → mitochondria (PDH → acetyl-CoA → Krebsov cyklus)</td><td>laktát (LDH redukuje pyruvát pomocou NADH + H⁺)</td></tr>
+<tr><td>Regenerácia NAD⁺</td><td>vodíky z cytosólového NADH idú člnkami do mitochondrie a v dýchacom reťazci na O₂</td><td>v cytosóle reakciou LDH – umožňuje pokračovanie glykolýzy</td></tr>
+<tr><td>Zisk ATP z 1 glukózy</td><td>30–32 ATP (úplná oxidácia na CO₂ a H₂O)</td><td>2 ATP (glukóza → 2 laktát)</td></tr>
+</table></div>
+<p><span class="src">Ďurfinová I, s. 13–15</span> Anaeróbna glykolýza má význam pri nedostatku kyslíka vo svale (svalová práca), v bunkách bez mitochondrií (erytrocyty – glukóza je jediný zdroj energie), v anaeróbnych mikroorganizmoch a v rýchlo rastúcich nádorových bunkách. <span class="src">Ďurfinová I, s. 14</span> Laktát z erytrocytov a svalu sa v pečeni, obličke a myokarde oxiduje LDH na pyruvát (pečeň, obličky: glukoneogenéza; myokard: zdroj energie). <span class="src">Ďurfinová I, s. 15</span></p>
+<div class="note"><b>Pozor – „ATP priamo v Krebsovom cykle“.</b> Otázka 58 testu hodnotí „ATP priamo v Krebsovom cykle“ ako nesprávne (vzniká GTP), otázka 61 hodnotí „energia priamo v Krebsovom cykle“ ako správne. Otázka 60: „sukcinátkináza“ je v kľúči nesprávne (enzým sa volá sukcinyltiokináza) – označené na overenie u vyučujúceho. <span class="src">Turecký I, s. 71</span></div>
+<div class="traps"><h3>Typické chyby v testoch</h3><ul>
+  <li>V β-oxidácii ani v Krebsovom cykle nevzniká priamo ATP; v glykolýze vzniká ATP aj NADH.</li>
+  <li>Substrátová fosforylácia nevyžaduje gradient protónov ani kyslík; oxidačná fosforylácia gradient potrebuje.</li>
+  <li>Makroergické zlúčeniny vznikajú v mitochondriách aj v cytosóle, aeróbne aj anaeróbne; erytrocyty ATP oxidačnou fosforyláciou netvoria (nemajú mitochondrie).</li>
+  <li>V reakcii LDH ATP nevzniká; pentózový cyklus netvorí ATP ani makroergickú ribóza-5-fosfát.</li>
+  <li>ATP sa spotrebúva v anabolických dejoch aj na aktiváciu substrátov katabolizmu (fosforylácia glukózy, aktivácia VKK); ATP alostericky inhibuje fosfofruktokinázu (regulačná funkcia).</li>
+</ul></div>
+
+<!-- ============================================================ -->
+<h2 id="dychaci">8. Dýchací reťazec (terminálna oxidácia)</h2>
+<p>Vodíky redukovaných koenzýmov NADH + H⁺ a FADH₂ = <b>redukované ekvivalenty</b>. Systém prenášačov elektrónov na konečný akceptor kyslík = dýchací reťazec vnútornej mitochondriovej membrány. Oxidáciou redukovaných koenzýmov (terminálna oxidácia) vzniká na vnútornej membráne <b>gradient protónov</b> – nová forma energie, ktorú oxidačná fosforylácia využije na tvorbu ATP. <span class="src">Turecký I, s. 55</span></p>
+<p>Mitochondria: vonkajšia membrána voľne priepustná pre menšie molekuly; vnútorná membrána (kristy) nepriepustná pre väčšinu molekúl a iónov vrátane protónov; vnútro = matrix; hepatocyt má 800–2 500 mitochondrií. <span class="src">Turecký I, s. 55</span></p>
+<h3>Greenove komplexy</h3>
+<div class="scroll"><table>
+<tr><th>Komplex</th><th>Názov</th><th>Zložky a funkcia</th></tr>
+<tr><td>I</td><td>NADH-ubichinónreduktáza</td><td>~25 reťazcov, 1 FMN, 8 Fe-S centier; 2 e⁻ z NADH na CoQ → CoQH₂</td></tr>
+<tr><td>II</td><td>sukcinát-ubichinónreduktáza</td><td>FAD, 3 Fe-S centrá; sukcinát → FADH₂ → CoQ; oxiduje aj FADH₂ z iných reakcií</td></tr>
+<tr><td>III</td><td>ubichinón-cytochróm c-reduktáza</td><td>cytochrómy b (2) a c₁, Fe-S; e⁻ z CoQH₂ na cytochróm c (Fe³⁺ → Fe²⁺)</td></tr>
+<tr><td>IV</td><td>cytochróm c-oxidáza</td><td>cytochrómy a, a₃ a dva ióny Cu; e⁻ z cytochrómu c na O₂ → O²⁻ (+ 2 H⁺ z matrix → H₂O)</td></tr>
+<tr><td>V</td><td>F₀F₁-ATP-áza</td><td>protónový kanál + ATP-áza; elektróny neprenáša, tvorí ATP</td></tr>
+</table></div>
+<p><span class="src">Turecký I, s. 56, 58</span> Koenzým Q a cytochróm c (na vonkajšej strane vnútornej membrány) nie sú pevne fixované – sú pohyblivé. Zložky sú zoradené v smere narastajúceho redox potenciálu: <span class="src">Turecký I, s. 56</span></p>
+<div class="scroll"><table>
+<tr><th>Redox systém</th><th>E°′ (V)</th></tr>
+<tr><td>NAD⁺/NADH + H⁺</td><td>−0,32</td></tr>
+<tr><td>FAD/FADH₂</td><td>−0,12</td></tr>
+<tr><td>2H⁺/H₂ (pH 0)</td><td>0,0</td></tr>
+<tr><td>koenzým Q/QH₂</td><td>+0,1</td></tr>
+<tr><td>cytochróm c (Fe³⁺/Fe²⁺)</td><td>+0,25</td></tr>
+<tr><td>½O₂/H₂O</td><td>+0,82</td></tr>
+</table></div>
+<p><span class="src">Turecký I, s. 57 (tab. 3.1)</span></p>
+
+<h3>Prenos podľa Mitchella (chemiosmotická teória)</h3>
+<ul>
+  <li>Z NADH (v matrix) prechádzajú 2 e⁻ a protón + 1 protón z matrix na FMN → FMNH₂; na vonkajšej strane vnútornej membrány sa rozpadnú: 2 H⁺ do medzimembránového priestoru, 2 e⁻ na Fe-S centrá. <span class="src">Turecký I, s. 58</span></li>
+  <li>Z Fe-S sa elektrón spolu s protónom z matrix prenesie na ubichinón (semichinón); druhý elektrón príde z redukovaného <b>cytochrómu b</b> a ďalší protón z matrix → hydrochinón. Hydrochinón na vonkajšej strane odovzdá 2 H⁺, jeden elektrón späť na cytochróm b, druhý na cytochróm c₁ – elektróny cirkulujú medzi cyt. b a CoQ. <span class="src">Turecký I, s. 58</span></li>
+  <li>Komplex IV prenesie 2 e⁻ z cytochrómu c na kyslík (Fe cytochrómov a, a₃ a Cu²⁺/Cu⁺); O²⁻ viaže 2 H⁺ v matrix → H₂O. <span class="src">Turecký I, s. 58</span></li>
+  <li>Pri FADH₂ (komplex II) vodíky idú na ubichinón – komplex I s FMN sa obchádza. <span class="src">Turecký I, s. 58–59</span></li>
+</ul>
+<div class="scroll"><table>
+<tr><th>Počet H⁺ do medzimembránového priestoru</th><th>Mitchell (pôvodne)</th><th>Novšie pohľady</th></tr>
+<tr><td>NADH → CoQ (komplex I)</td><td>2</td><td>4</td></tr>
+<tr><td>CoQ → cytochróm c (komplex III)</td><td>4</td><td>4</td></tr>
+<tr><td>cytochróm c → O₂ (komplex IV)</td><td>0</td><td>2</td></tr>
+<tr><td><b>spolu z NADH</b></td><td><b>6</b></td><td><b>10</b></td></tr>
+<tr><td><b>spolu z FADH₂</b></td><td><b>4</b></td><td><b>6</b></td></tr>
+</table></div>
+<p><span class="src">Turecký I, s. 58–60</span></p>
+<div class="note"><b>Pozor – počty protónov.</b> Kľúče uznávajú obe verzie podľa kontextu: „komplex I prenesie 2 protóny do medzimembránového priestoru“ je správne podľa Mitchella (novšie 4); „pri FADH₂ sa prenesie 6 protónov“ je správne podľa novších pohľadov (Mitchell 4); „pri oxidácii NADH sa prenesie 6 protónov do matrix“ je nesprávne kvôli smeru. <span class="src">Turecký I, s. 58–60</span></div>
+<div class="traps"><h3>Typické chyby v testoch</h3><ul>
+  <li>Protóny sa pumpujú <b>z matrix do medzimembránového priestoru</b>, nie do matrix a nie do cytoplazmy; elektróny sa „netransportujú do mitochondrie“.</li>
+  <li>Pri FADH₂ je prvým akceptorom vodíkov koenzým Q (nie FMN); FADH₂ z glykolýzy môže pochádzať cez glycerolfosfátový člnok.</li>
+  <li>Komplex III je ubichinón-cytochróm c-<b>reduktáza</b> (nie oxidáza); v cytochróme c sa Fe³⁺ redukuje na Fe²⁺. Cytochróm b₅ a P-450 sú mikrozómové, nie súčasť Greenových komplexov. Komplex IV obsahuje aj Cu.</li>
+  <li>Cytochróm c-oxidáza katalyzuje <b>poslednú</b>, nie prvú fázu; pri terminálnej oxidácii samotnej ATP nevzniká (vzniká až pri oxidačnej fosforylácii).</li>
+  <li>Elektróny cytochrómu b sa vracajú na ubichinón (spolu s protónmi z matrix ho redukujú), nie na Fe-S ani priamo na kyslík; cytochróm b nemá meď.</li>
+  <li>Gradient tvoria oxidácia NADH/FADH₂ z citrátového cyklu a glykolýzy (cez člnky), nie NADPH zo syntézy VKK či pentózového cyklu; komplex V gradient spotrebúva, nevytvára.</li>
+</ul></div>
+
+<!-- ============================================================ -->
+<h2 id="oxfos">9. Oxidačná fosforylácia a jej regulácia</h2>
+<ul>
+  <li><b>Komplex V (F₀F₁-ATP-áza):</b> F₀ (podjednotky a, b, c) tvorí protónový kanál – protóny prechádzajú z medzimembránového priestoru <b>do matrix</b>; F₁ (3α, 3β, γ, δ, ε) syntetizuje ATP z ADP a P<sub>i</sub>, aktívne miesta sú na β-podjednotkách. <span class="src">Turecký I, s. 60</span></li>
+  <li>Konformačný mechanizmus: ATP v aktívnom mieste vznikne bez energie gradientu, energia prechodu protónov sa použije na zmenu tvaru aktívneho miesta a <b>uvoľnenie ATP</b>; tri β-podjednotky kooperujú. <span class="src">Turecký I, s. 61</span></li>
+  <li><b>10 H⁺ z NADH → 2,5 ATP; 6 H⁺ z FADH₂ → 1,5 ATP.</b> <span class="src">Turecký I, s. 61</span> Starší prepočet: 3 a 2 ATP.</li>
+  <li><b>ATP/ADP-translokáza</b> (antiport): ATP z matrix von, ADP dovnútra; tvorí 10–15 % bielkovín membrány. Fosfát vstupuje ako H₂PO₄⁻ výmenou za OH⁻ (fosfát/OH⁻ antiport). Vnútorná membrána je pre ATP a ADP nepriepustná. <span class="src">Turecký I, s. 62–63</span></li>
+  <li><b>Regulácia:</b> pomer NADH/NAD⁺, pO₂, gradient pH a hlavne energetický stav (ATP/ADP). Veľa ATP = málo ADP → gradient sa nevybíja → prenos elektrónov sa tlmí. Spotreba ATP → ADP vstúpi do mitochondrie → gradient klesá → oxidácia sa zrýchli; oxidované koenzýmy aktivujú citrátový cyklus a glykolýzu (redukované ich alostericky inhibujú). <span class="src">Turecký I, s. 63</span></li>
+  <li><b>Hypoxia:</b> inhibícia terminálnej oxidácie aj oxidačnej fosforylácie → pokles ATP, anaeróbna glykolýza, laktát, pokles pH, zlyhanie Na⁺/K⁺- a Ca²⁺-ATP-ázy, napučiavanie, uvoľnenie lyzozómových enzýmov, autolýza; krátka hypoxia spôsobí len vratné poškodenie. <span class="src">Turecký I, s. 63</span></li>
+  <li><b>Inhibítory:</b> rotenón (rybí jed) a amytal – komplex I (FADH₂ sa ďalej oxiduje); antimycín A – cytochróm b v komplexe III; CN⁻, azid sodný – Fe cytochrómov a, a₃; CO – Fe²⁺ (komplex IV). <span class="src">Turecký I, s. 64</span></li>
+  <li><b>Rozpojovače</b> (lipofilné slabé kyseliny – dinitrofenol, dinitrokrezol, pentachlórfenol) prenášajú H⁺ do matrix a vybíjajú gradient <b>bez tvorby ATP</b> – energia sa uvoľní ako teplo; prirodzený rozpojovač je <b>termogenín</b> v hnedom tuku. <span class="src">Turecký I, s. 64–65</span></li>
+</ul>
+<div class="traps"><h3>Typické chyby v testoch</h3><ul>
+  <li>ATP-áza je komplex V (nie IV); v mitochondrii syntetizuje, nie hydrolyzuje ATP; energiu oxidácie nevyužíva priamo, ale cez gradient protónov.</li>
+  <li>Energia oxidácie redukovaných koenzýmov sa priamo využije na tvorbu gradientu, nie priamo na ATP.</li>
+  <li>Oxidácia sa zrýchľuje pri vzostupe ADP, nie pri dostatku ATP; tlmí ju nadbytok (nie nedostatok) ATP. ADP terminálnu oxidáciu aktivuje.</li>
+  <li>Rozpojovače rušia tvorbu ATP, ale terminálnu oxidáciu nezastavujú. Rybí jed zastaví aj oxidačnú fosforyláciu (z NADH).</li>
+  <li>Hypoxia terminálnu oxidáciu inhibuje (nie aktivuje); pokles pH ju neaktivuje. Hormonálnu reguláciu terminálnej oxidácie skriptá neuvádzajú.</li>
+  <li>Transport ATP/ADP je antiport bez priamej spotreby ATP, nie primárny aktívny transport.</li>
+</ul></div>
+
+<!-- ============================================================ -->
+<h2 id="clnky">10. Člnky redukovaných ekvivalentov</h2>
+<p>NADH sa energeticky využije len v mitochondrii, ale veľa ho vzniká v cytosóle (glyceraldehyd-3-fosfátdehydrogenáza v glykolýze). Vnútorná membrána je pre NADH nepriepustná, preto elektróny s protónmi prenesú dehydrogenázy na substrát (dihydroxyacetónfosfát, oxalacetát) – vzniknú člnky, ktoré prejdú do mitochondrie. <span class="src">Turecký I, s. 37</span> Téma je aj cieľom 2. týždňa.</p>
+<h3>Glycerolfosfátový člnok</h3>
+<p>Cytosólová glycerol-3-fosfátdehydrogenáza redukuje DHAP na glycerol-3-fosfát (NADH + H⁺); z neho prejdú ekvivalenty na FAD mitochondriovej glycerol-3-fosfátdehydrogenázy (vonkajšia strana vnútornej membrány), odtiaľ cez ubichinón do reťazca. DHAP sa vracia do cytosólu. Menej výhodný – z FADH₂ len <b>1,5 ATP</b>. <span class="src">Turecký I, s. 38</span></p>
+<figure><img src="bio-w01-glycerolfosfatovy-clnok-1.svg" alt="Cytosól: DHAP + NADH + H⁺ → glycerol-3-fosfát + NAD⁺"><figcaption>Cytosól: dihydroxyacetónfosfát + NADH + H⁺ → glycerol-3-fosfát + NAD⁺. <span class="src">Turecký I, s. 38 (obr. 2.10)</span></figcaption></figure>
+<figure><img src="bio-w01-glycerolfosfatovy-clnok-2.svg" alt="Mitochondria: glycerol-3-fosfát + FAD → DHAP + FADH₂"><figcaption>Mitochondria: glycerol-3-fosfát + FAD → dihydroxyacetónfosfát + FADH₂ → CoQ. <span class="src">Turecký I, s. 38 (obr. 2.10)</span></figcaption></figure>
+<h3>Malát-aspartátový člnok</h3>
+<p>Potrebuje malátdehydrogenázu a aspartátaminotransferázu (AST) v cytosóle aj v mitochondrii. Cytosólová MDH redukuje oxalacetát na malát, malát prejde do matrix, mitochondriová MDH ho oxiduje na oxalacetát a NADH + H⁺ (<b>2,5 ATP</b>). Oxalacetát membránou neprejde – AST ho s glutamátom premení na aspartát, ktorý s 2-oxoglutarátom prejde do cytosólu, kde spätná transaminácia regeneruje oxalacetát. Významnejší, intenzívne ho využíva srdce a pečeň. <span class="src">Turecký I, s. 38–39</span></p>
+<figure><img src="bio-w01-malat-aspartatovy-clnok-1.svg" alt="Cytosól: oxalacetát + NADH + H⁺ → malát + NAD⁺"><figcaption>Cytosól: oxalacetát + NADH + H⁺ → malát + NAD⁺ (MDH). <span class="src">Turecký I, s. 38–39 (obr. 2.11)</span></figcaption></figure>
+<figure><img src="bio-w01-malat-aspartatovy-clnok-2.svg" alt="Mitochondria: malát + NAD⁺ → oxalacetát + NADH + H⁺"><figcaption>Matrix: malát + NAD⁺ → oxalacetát + NADH + H⁺ (MDH). <span class="src">Turecký I, s. 38–39</span></figcaption></figure>
+<figure><img src="bio-w01-malat-aspartatovy-clnok-3.svg" alt="Oxalacetát + glutamát → aspartát + 2-oxoglutarát (AST)"><figcaption>Matrix: oxalacetát + glutamát → aspartát + 2-oxoglutarát (AST); v cytosóle opačná reakcia. <span class="src">Turecký I, s. 38–39</span></figcaption></figure>
+<div class="traps"><h3>Typické chyby v testoch</h3><ul>
+  <li>Glycerolfosfátový člnok končí na FAD (1,5 ATP), malát-aspartátový na NAD⁺ (2,5 ATP).</li>
+  <li>Membránou prechádza malát a aspartát, nie oxalacetát ani NADH.</li>
+</ul></div>
+
+<!-- ============================================================ -->
+<h2 id="kreatin">11. Kreatínfosfát a kreatínkináza</h2>
+<ul>
+  <li>Priamym zdrojom energie svalovej kontrakcie je <b>ATP</b>. V pokoji je pomer ATP : ADP ≈ <b>10 : 1</b>. <span class="src">Ďurfinová I, s. 27</span></li>
+  <li>Pri intenzívnej práci vznikajú anaeróbne podmienky a regenerácia ATP oxidáciou substrátov je obmedzená; preto si sval v pokoji vytvára rezervu – <b>kreatínfosfát</b>, ktorého je v pokoji až <b>5-krát viac ako ATP</b>. <span class="src">Ďurfinová I, s. 27</span></li>
+  <li><b>Kreatínkináza (CK):</b> v pokoji kreatín + ATP → kreatínfosfát + ADP; pri svalovej práci kreatínfosfát + ADP → kreatín + ATP. CK je v mitochondriách (CK<sub>mit</sub>, medzimembránový priestor) a v cytosóle (CK<sub>cyt</sub>). <span class="src">Ďurfinová I, s. 27; Turecký I, s. 18</span></li>
+  <li>Ďalšia regenerácia ATP vo svale: myokinázová (adenylátkinázová) reakcia 2 ADP → ATP + AMP – pri práci stúpa AMP. <span class="src">Ďurfinová I, s. 27 (obr. 3.2)</span></li>
+  <li>Kreatínfosfát (makroergický, nestabilný) sa spontánnou neenzýmovou cyklizáciou mení na odpadový <b>kreatinín</b> (v menšej miere aj z kreatínu); kreatinín sa vylučuje obličkami. <span class="src">Ďurfinová I, s. 27</span></li>
+  <li>CK je dimér z podjednotiek M (muscle) a B (brain): CK-MM (CK₃), CK-BB (CK₁), CK-MB (CK₂). CK-BB je v mozgu (do krvi sa pre hematoencefalickú bariéru dostáva zriedka), CK-MM v kostrovom svale aj myokarde, CK-MB hlavne v myokarde: kostrový sval 97 % MM + 3 % MB, myokard 58 % MM + 42 % MB. <span class="src">Ďurfinová I, s. 28</span></li>
+  <li>Aktivity CK: pečeň ~12 nkat/g, myokard ~6 µkat/g, <b>kostrový sval ~35 µkat/g</b> (najvyššia); sérum ~0,8 nkat/ml, z toho 94–96 % CK₃. <span class="src">Ďurfinová I, s. 29</span></li>
+  <li>Praktické cvičenie: CK tvorí ATP z kreatínfosfátu a ADP (substrát s MgCl₂); vzniknutý kreatín dáva s α-naftolom a diacetylom ružový komplex (525 nm). <span class="src">Ďurfinová I, s. 28–29</span></li>
+</ul>
+<figure><img src="bio-w01-kreatinkinaza.svg" alt="Kreatín + ATP ⇌ kreatínfosfát + ADP"><figcaption>Reakcia kreatínkinázy: kreatín + ATP ⇌ kreatínfosfát + ADP. <span class="src">Ďurfinová I, s. 27 (obr. 3.2)</span></figcaption></figure>
+<figure><img src="bio-w01-kreatinkinaza-substrat.svg" alt="Kreatínfosfát + ADP → kreatín + ATP"><figcaption>Substrát v smere regenerácie ATP: <b>kreatínfosfát</b> (+ ADP). Kreatín je substrát opačného smeru. <span class="src">Ďurfinová I, s. 27</span></figcaption></figure>
+<div class="note"><b>Pozor – „hydrolýza kreatínfosfátu“.</b> Otázky 10 a 47 testu majú v kľúči správne aj „kreatínkináza katalyzuje (hydrolytické) štiepenie kreatínfosfátu“. Chemicky ide o prenos fosfátu na ADP (kináza), nie hydrolýzu – kľúč autora je ponechaný a označený na overenie u vyučujúceho. <span class="src">Ďurfinová I, s. 27</span></div>
+<div class="traps"><h3>Typické chyby v testoch</h3><ul>
+  <li>Substráty CK: kreatínfosfát + ADP (alebo kreatín + ATP); nie kreatínfosfát + ATP, nie kreatín + ADP, nie kreatinín ani AMP.</li>
+  <li>V pracujúcom svale CK tvorí ATP (difosfátovú/fosfoanhydridovú väzbu) a kreatín; kreatínfosfát vzniká v pokoji a jeho tvorba ATP spotrebúva.</li>
+  <li>Kreatínfosfát má guanidínfosfátovú (nie karboxyfosfátovú ani enolfosfátovú) väzbu; vzniká z kreatínu (nie kreatinínu) a ATP (nie GDP); obličkami sa vylučuje kreatinín, nie kreatínfosfát.</li>
+  <li>V pokoji: ATP &gt; ADP (10 : 1) a kreatínfosfát &gt; ATP &gt; ADP.</li>
+  <li>Najvyššia aktivita CK je v kostrovom svale (nie myokard, mozog, pečeň).</li>
+</ul></div>
+
+<!-- ============================================================ -->
+<h2 id="ldh">12. Laktátdehydrogenáza a praktická časť</h2>
+<ul>
+  <li>LDH je anaeróbna dehydrogenáza s koenzýmom <b>NAD⁺</b>; katalyzuje vratnú reakciu <b>pyruvát + NADH + H⁺ ⇌ L-laktát + NAD⁺</b> v cytosóle. <span class="src">Turecký I, s. 49; Ďurfinová I, s. 13</span></li>
+  <li>Smer pyruvát → laktát: pyruvát sa redukuje, NADH sa oxiduje – regenerácia NAD⁺ pre glykolýzu za anaeróbnych podmienok. Smer laktát → pyruvát: laktát sa oxiduje (pečeň, oblička, myokard). <span class="src">Ďurfinová I, s. 13, 15</span></li>
+  <li>LDH je cytosólový enzým vo všetkých bunkách; uvoľňuje sa už pri miernom poškodení – stanovenie má <b>nízku špecificitu</b>. Fyziologická aktivita v sére <b>4,2–6 µkat/l</b>. <span class="src">Ďurfinová I, s. 17</span></li>
+  <li>Izoenzýmy: tetraméry z podjednotiek H (heart) a M (muscle) – 5 typov, delia sa elektroforézou. Zvýšenie: hemolýza vzorky (LD₁), infarkt myokardu (LD₁, LD₁ &gt; LD₂), poškodenie pečene (LD₅), choroby svalov, perniciózna anémia, nádory. <span class="src">Ďurfinová I, s. 17</span></li>
+  <li><b>Princíp stanovenia:</b> LDH oxiduje laktát na pyruvát, vodíky prechádzajú na NAD⁺; elektróny z NADH + H⁺ prijme umelý akceptor ferifenantrolín (Fe³⁺) a redukuje sa na červený <b>ferofenantrolín (Fe²⁺)</b> – absorbancia pri 510 nm je úmerná aktivite LDH; deproteinizácia TCA, výsledok v µkat/l. <span class="src">Ďurfinová I, s. 16–17</span></li>
+</ul>
+<figure><img src="bio-w01-laktatdehydrogenaza.svg" alt="L-laktát + NAD⁺ ⇌ pyruvát + NADH + H⁺ (laktátdehydrogenáza)"><figcaption>Oxidácia laktátu: L-laktát + NAD⁺ ⇌ pyruvát + NADH + H⁺; enzým laktátdehydrogenáza, koenzým NAD⁺ (nie FAD). <span class="src">Turecký I, s. 49; Ďurfinová I, s. 17</span></figcaption></figure>
+<div class="traps"><h3>Typické chyby v testoch</h3><ul>
+  <li>Substráty LDH: laktát + NAD⁺ alebo pyruvát + NADH; nie pyruvát + NAD⁺ ani laktát + NADH.</li>
+  <li>Oxidáciou NADH vzniká laktát; redukciou NAD⁺ vzniká pyruvát. LDH katalyzuje oxidoredukčnú, nie acidobázickú reakciu.</li>
+  <li>Premena pyruvátu na laktát je redukcia pyruvátu, nie oxidácia.</li>
+</ul></div>
+
+</main>
+</body>
+</html>

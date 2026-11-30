@@ -1,0 +1,361 @@
+<!doctype html>
+<html lang="sk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Biochémia – 06. týždeň – Regulácia glykémie, diabetes mellitus: na čítanie</title>
+<style>
+  :root { --ink:#1d1d1f; --muted:#666; --ans:#0a58ca; --ansbg:#e7f0ff; --line:#d0d5dd; --warn:#9a5b00; --warnbg:#fff4e0; --bg:#fff; --th:#f2f4f7; }
+  @media (prefers-color-scheme: dark) { :root { --ink:#e6e6ea; --muted:#a0a0a8; --ans:#8fb8ff; --ansbg:#1d2a44; --line:#444; --warn:#f0b35a; --warnbg:#3a2c14; --bg:#16161a; --th:#24242c; } }
+  a { color: var(--ans); }
+  body { font: 16px/1.55 system-ui, -apple-system, "Segoe UI", sans-serif; color:var(--ink); background:var(--bg); margin:0; padding:16px; }
+  main { max-width: 820px; margin: 0 auto; }
+  h1 { font-size: 1.5rem; margin: .2em 0; }
+  h2 { font-size: 1.25rem; margin: 2.2em 0 .3em; padding-top:.6em; border-top: 3px solid var(--ink); }
+  h3 { font-size: 1.05rem; margin: 1.6em 0 .4em; }
+  ol, ul { padding-left: 1.6em; }
+  li { margin: .25em 0; }
+  .intro { color: var(--muted); }
+  .src { font-size:.8rem; color: var(--muted); white-space: nowrap; }
+  .src::before { content: "("; } .src::after { content: ")"; }
+  .note { font-size:.92rem; color:var(--warn); background:var(--warnbg); border-radius:6px; padding:6px 10px; margin:.6em 0; }
+  .note b:first-child { margin-right:.3em; }
+  .traps { border-left: 4px solid var(--ans); background: var(--ansbg); border-radius: 0 6px 6px 0; padding: 4px 12px 4px 8px; margin: 1em 0; }
+  .traps h3 { margin: .5em 0 .2em; }
+  .scroll { overflow-x: auto; margin: .6em 0; }
+  table { border-collapse: collapse; width:100%; font-size: .95rem; }
+  th, td { border:1px solid var(--line); padding:4px 8px; text-align:left; vertical-align: top; }
+  th { background: var(--th); }
+  figure { margin: 1em 0; }
+  img { background:#fff; border-radius:8px; max-width:100%; height:auto; display:block; padding:6px; box-sizing:border-box; }
+  figcaption { font-size:.88rem; color:var(--muted); margin-top:.3em; }
+  nav ol { columns: 2; column-gap: 2em; }
+  @media (max-width: 560px) { nav ol { columns: 1; } }
+  @media print { body { padding:0; font-size: 11pt; } }
+</style>
+</head>
+<body>
+<main>
+<h1>Biochémia – 06. týždeň – Regulácia glykémie, diabetes mellitus: na čítanie</h1>
+<p class="intro">Podklad pred testami 6. týždňa: „Test – 06. týždeň“ (regulácia glykémie, glukoneogenéza, DM, oGTT), „Biochémia – 06. týždeň – Otázky s 8 možnosťami“ (oGTT, DM, hypoglykémia, hormóny), „Biochémia – 06. týždeň – Otázky z Moodle“ a „Biochémia – 06. týždeň – Úlohy na písanie“ (reakcie glukoneogenézy, PFK-2, pyruvátkináza). Fakty sú zo skrípt Turecký: Lekárska biochémia I (2023) a Ďurfinová: Praktická a seminárna časť (2025, 1. diel); pri každom je strana knihy. Rozpory medzi zdrojmi a kľúčmi sú v rámčekoch „Pozor“.</p>
+
+<p><b>Ciele programu (týždeň 6):</b> vysvetliť reguláciu glykémie hormónmi (inzulín, glukagón, katecholamíny, kortizol) a ich účinky na pečeň, kostrový sval a tukové tkanivo; napísať reakcie glukoneogenézy a vysvetliť recipročnú reguláciu glykolýzy a glukoneogenézy v pečeni cez tandemový enzým a fruktóza-2,6-bisfosfát; zhrnúť príčiny DM 1. a 2. typu, odvodiť metabolické následky a klinické prejavy; opísať a zhodnotiť glykémiu nalačno, glykozúriu a oGTT; použiť diagnostický algoritmus porúch regulácie glykémie v kazuistikách. Praktická časť: oGTT, kazuistiky. Literatúra: Turecký I, kap. 5 (5.2.4, 5.4.5); Ďurfinová, kap. 7. <span class="src">Týždenné programy ZS 2026/27, 6. týždeň</span></p>
+
+<nav><ol>
+  <li><a href="#glykemia">Glykémia: hodnoty, zdroje a utilizácia</a></li>
+  <li><a href="#hormony">Hormóny regulujúce glykémiu</a></li>
+  <li><a href="#gng">Glukoneogenéza: substráty a reakcie</a></li>
+  <li><a href="#reciproc">Recipročná regulácia glykolýzy a glukoneogenézy</a></li>
+  <li><a href="#dm">Diabetes mellitus</a></li>
+  <li><a href="#diag">Glykémia, glykozúria a oGTT v diagnostike</a></li>
+  <li><a href="#prakt">Praktická časť a diagnostický algoritmus</a></li>
+</ol></nav>
+
+<!-- ============================================================ -->
+<h2 id="glykemia">1. Glykémia: hodnoty, zdroje a utilizácia</h2>
+<ul>
+  <li><b>Glykémia</b> = koncentrácia glukózy v krvi. Referenčné hodnoty <b>3,3–5,6 mmol/l</b>; ráno nalačno u zdravého asi 4,0–5,2 mmol/l, po jedle neprekročí 8–10 mmol/l a do 2–4 h sa vráti k norme. <span class="src">Turecký I, s. 128</span></li>
+  <li>Glukóza je jediný zdroj energie erytrocytov a hlavný zdroj CNS; mozog spotrebuje denne asi 100 g glukózy. <span class="src">Turecký I, s. 128; Ďurfinová I, s. 45</span></li>
+  <li>Prvé poruchy funkcií CNS sa objavujú pri poklese pod <b>2,25 mmol/l</b>; neupravená hypoglykémia je príčinou smrti v dôsledku porúch CNS. <span class="src">Ďurfinová I, s. 45</span></li>
+  <li><b>Zdroje glukózy v krvi:</b> príjem z tráviaceho traktu, glykogenolýza v pečeni, glukoneogenéza (z látok necukornej povahy). <span class="src">Ďurfinová I, s. 45; Turecký I, s. 128</span></li>
+  <li><b>Pečeň = „glukostat“:</b> glukózu podľa potreby tvorí a vylučuje do krvi (glykogenolýza, glukoneogenéza) alebo ju ukladá ako glykogén či po premene na VKK ako TAG, ktoré secernuje vo VLDL. <span class="src">Turecký I, s. 128</span></li>
+  <li><b>Svalový glykogén</b> glykémiu nezvyšuje: sval nemá glukóza-6-fosfatázu, glukóza-6-fosfát neprejde membránou a slúži len svalovej práci. <span class="src">Turecký I, s. 109, 209</span> Zásoby pečeňového glykogénu stačia na 15–20 h hladovania. <span class="src">Turecký I, s. 209</span></li>
+  <li>Nehormonálny mechanizmus odstránenia nadbytku glukózy: vylučovanie obličkami po prekročení obličkového prahu. <span class="src">Ďurfinová I, s. 48; Turecký I, s. 209</span></li>
+</ul>
+<div class="note"><b>Pozor:</b> Hranica neurologických príznakov hypoglykémie je v skriptách rôzna: Turecký uvádza okolo 3,0 mmol/l <span class="src">Turecký I, s. 128</span>, Ďurfinová prvé poruchy CNS pod 2,25 mmol/l <span class="src">Ďurfinová I, s. 45</span>. Referenčné hodnoty závisia aj od veku: do 18 r. 3,1–5,6; 18–45 r. 3,3–6,1; nad 45 r. 3,8–6,6 mmol/l (sérum) <span class="src">Ďurfinová I, s. 49, tab. 7.1</span> – s vekom teda <i>stúpajú</i>.</div>
+
+<div class="traps"><h3>Typické chyby v testoch</h3><ul>
+  <li>Hypoglykémia poškodzuje najmä CNS (nie pečeň) a môže viesť ku kóme.</li>
+  <li>5,6 mmol/l je horná hranica normy, nie hranica hypoglykémie.</li>
+  <li>Svalový glykogén neposkytuje glukózu do krvi (chýba glukóza-6-fosfatáza).</li>
+</ul></div>
+
+<!-- ============================================================ -->
+<h2 id="hormony">2. Hormóny regulujúce glykémiu</h2>
+<p>Glykémiu <b>znižuje len jeden hormón – inzulín</b>. Zvyšujú ju glukagón, adrenalín, kortizol a rastový hormón; hlavnú úlohu majú glukagón, adrenalín a kortizol. <span class="src">Turecký I, s. 129</span> Ďurfinová medzi hormóny ovplyvňujúce metabolizmus sacharidov zaraďuje aj hormóny štítnej žľazy. <span class="src">Ďurfinová I, s. 46</span> Regulácia má zložku neurohumorálnu (rýchla – signály CNS uvoľnia katecholamíny, ktoré stimulujú štiepenie glykogénu v pečeni) a hormonálnu. <span class="src">Ďurfinová I, s. 45</span></p>
+
+<h3>Inzulín</h3>
+<ul>
+  <li>Tvoria ho <b>β-bunky</b> Langerhansových ostrovčekov; vyplaví sa, ak krv pretekajúca pankreasom má zvýšenú glykémiu (postprandiálne). <span class="src">Ďurfinová I, s. 47</span></li>
+  <li>Mechanizmus sekrécie: glukóza vstupuje do β-buniek cez <b>GLUT 2</b> (nezávislý od inzulínu), jej metabolizmom stúpne ATP, uzavrie sa ATP-senzitívny K⁺-kanál, otvoria sa napäťovo závislé Ca²⁺-kanály a influx Ca²⁺ vyvolá vyplavenie inzulínu. Sekréciu zvyšujú aj inkretíny z tenkého čreva – <b>GIP a GLP-1</b> (receptory s G-proteínom, cAMP). <span class="src">Turecký I, s. 208</span></li>
+  <li>Receptor pre inzulín je membránový receptor s <b>tyrozínkinázovou aktivitou</b>. <span class="src">Ďurfinová I, s. 48</span></li>
+  <li>Hlavný účinok: zvýšenie priepustnosti membrán pre glukózu (<b>GLUT 4</b>) najmä vo svaloch a tukovom tkanive (aj myokard) – translokácia vezikúl s GLUT 4 do membrány už do niekoľkých sekúnd (proteínkináza B); vstup glukózy stúpne až 20-násobne; dlhodobo zvyšuje aj syntézu GLUT 4. <span class="src">Ďurfinová I, s. 47–48; Turecký I, s. 77</span></li>
+  <li>Glukóza vstupuje do neurónov (GLUT 3) a cez hematoencefalickú bariéru (GLUT 1) nezávisle od inzulínu; GLUT 2 je v hepatocytoch. <span class="src">Turecký I, s. 76–77</span></li>
+  <li>Proti glukagónu a adrenalínu pôsobí inzulín aktiváciou <b>fosfodiesterázy</b> (pokles cAMP) a <b>proteínfosfatázy 1</b> (defosforylácia regulačných enzýmov). <span class="src">Turecký I, s. 87, 89, 117</span></li>
+  <li>Inzulín je priamym induktorom <b>glukokinázy</b> (nezávisle od glukózy); indukcia PFK-1, PFK-2 a PK vyžaduje inzulín aj glukózu. <span class="src">Turecký I, s. 89</span></li>
+  <li>Inzulín zvyšuje vstup neutrálnych AK do svalu, pečene a tukového tkaniva a aktivuje lipoproteínovú lipázu v kapilárach tukového tkaniva. Potlačením lipolýzy nepriamo tlmí tvorbu ketolátok. <span class="src">Ďurfinová I, s. 48</span></li>
+</ul>
+
+<h3>Glukagón</h3>
+<ul>
+  <li>Vyplavuje sa z <b>α-buniek</b> pankreasu, ak je pretekajúca krv hypoglykemická; hlavný hormón zvyšujúci glykémiu v postabsorpčnom stave. <span class="src">Ďurfinová I, s. 46; Turecký I, s. 209</span></li>
+  <li>Receptor spriahnutý s G<sub>s</sub>-proteínom → adenylátcykláza → cAMP → proteínkináza A (PKA). <span class="src">Ďurfinová I, s. 46; Turecký I, s. 116</span></li>
+  <li>V pečeni aktivuje glykogenolýzu (PKA → fosforylázakináza → glykogénfosforyláza a), inaktivuje glykogénsyntázu, inhibuje glykolýzu a zvyšuje vychytávanie AK (hlavne alanínu a glutamínu) na glukoneogenézu. <span class="src">Ďurfinová I, s. 46; Turecký I, s. 116, 118</span></li>
+  <li><b>Sval glukagón neovplyvňuje</b> – svalové bunky nemajú receptory pre glukagón. <span class="src">Turecký I, s. 209; Ďurfinová I, s. 46</span></li>
+  <li>V adipocytoch aktivuje lipolýzu (PKA-fosforylácia HSL a perilipínov); VKK slúžia pečeni, myokardu a svalu, čím sa šetrí glukóza; z VKK pečeň tvorí ketolátky; zároveň inaktivuje acetyl-CoA-karboxylázu. <span class="src">Ďurfinová I, s. 46; Turecký I, s. 129, 209</span></li>
+</ul>
+
+<h3>Katecholamíny (adrenalín)</h3>
+<ul>
+  <li>Hlavný hormón <b>stresovej hyperglykémie</b>. Pôsobí cez adrenergné receptory spriahnuté s G<sub>s</sub>-proteínom (účinok podobný glukagónu). Glykogenolýzu v pečeni aktivuje len vo vysokých koncentráciách; aktivuje aj lipolýzu. <span class="src">Ďurfinová I, s. 46</span></li>
+  <li>K jeho hlavným efektom patrí štiepenie <b>svalového</b> glykogénu (glukóza pre svalovú prácu, nie pre glykémiu). <span class="src">Turecký I, s. 209</span> V pečeni môže pôsobiť aj cez α₁-receptory (IP₃, Ca²⁺). <span class="src">Turecký I, s. 117</span></li>
+  <li>Sympatikus podporuje glykogenolýzu a glukoneogenézu, znižuje vychytávanie glukózy svalom a tukom, podporuje lipolýzu a <b>inhibuje sekréciu inzulínu</b>. <span class="src">Turecký I, s. 129, tab. 5.4</span></li>
+</ul>
+
+<h3>Kortizol (glukokortikoidy)</h3>
+<ul>
+  <li>Pri dlhotrvajúcej záťaži sympatikus vedie k uvoľneniu ACTH a ten ku glukokortikoidom kôry nadobličiek. <span class="src">Ďurfinová I, s. 46; Turecký I, s. 210</span></li>
+  <li>Steroidný hormón – <b>vnútrobunkový receptor, ovplyvnenie génovej expresie</b> (indukcia, nie fosforylácia). V svaloch indukuje proteázy (uvoľnenie AK) a transaminázy (alanín, glutamín), v pečeni enzýmy metabolizmu AK, močovinového cyklu a glukoneogenézy. <span class="src">Turecký I, s. 210; Ďurfinová I, s. 46</span></li>
+  <li>Znižuje utilizáciu (vstup) glukózy vo svale a tukovom tkanive; lipolýzu aktivuje novotvorbou HSL; udržiava glykémiu asi na 3,3 mmol/l. <span class="src">Ďurfinová I, s. 46; Turecký I, s. 129</span></li>
+</ul>
+
+<h3>Rastový hormón a hormóny štítnej žľazy</h3>
+<ul>
+  <li><b>STH (GH):</b> podporuje glykogenolýzu v pečeni, znižuje utilizáciu glukózy na periférii, aktivuje oxidáciu tukov (šetrí glukózu); zvyšuje vychytávanie AK svalmi na proteosyntézu – anabolický účinok. <span class="src">Turecký I, s. 129, 210; Ďurfinová I, s. 46–47</span></li>
+  <li><b>T₃, T₄:</b> cez vnútrobunkové receptory stimulujú glukoneogenézu, glykogenolýzu, katabolizmus lipidov, znižujú cholesterolémiu (viac LDL-receptorov); hlavný efekt je zvýšená spotreba kyslíka (oxidácia glukózy) a termogenéza. <span class="src">Ďurfinová I, s. 46</span></li>
+</ul>
+<div class="note"><b>Pozor – tyroxín:</b> Turecký uvádza, že T₃/T₄ zvyšujú oxidáciu glukózy, ale súčasne aktivujú glykogenolýzu, preto „nemajú výraznejší vplyv na reguláciu hladiny glukózy v krvi“ <span class="src">Turecký I, s. 209</span>. Kľúče testov (Test ot. 17, 26, 46; 8-možnostný ot. 9) sa riadia Ďurfinovou: tyroxín sa na regulácii glykémie <i>podieľa</i>, aktivuje glykogenolýzu a „stimuluje glykolýzu“ (výslovne len zvýšená oxidácia glukózy). Kalcitonín, parathormón, testosterón, relaxín a aldosterón medzi hormóny regulujúce glykémiu nepatria.</div>
+
+<h3>Prehľad účinkov na orgány</h3>
+<div class="scroll"><table>
+  <tr><th>Hormón</th><th>Pečeň</th><th>Kostrový sval</th><th>Tukové tkanivo</th></tr>
+  <tr><td><b>Inzulín</b></td><td>↓ glykogenolýza a glukoneogenéza; ↑ glykogénsyntáza; ↑ glykolýza (PFK); ↑ PDH a acetyl-CoA-karboxyláza (lipogenéza)</td><td>↑ vstup glukózy (GLUT 4); ↑ glykogénsyntáza; ↑ glykolýza</td><td>↓ HSL (inhibícia lipolýzy); ↑ glycerol-3-fosfát (reesterifikácia); ↑ lipoproteínová lipáza</td></tr>
+  <tr><td><b>Glukagón</b></td><td>↑ glykogenolýza, ↑ glukoneogenéza, ↑ výdaj glukózy, ↑ ketolátky; ↓ glykolýza</td><td>bez účinku (nemá receptory)</td><td>↑ lipolýza</td></tr>
+  <tr><td><b>Adrenalín</b></td><td>↑ glykogenolýza (vo vysokých koncentráciách), ↑ glukoneogenéza</td><td>↑ glykogenolýza (pre sval); ↓ vychytávanie glukózy</td><td>↑ lipolýza; ↓ vychytávanie glukózy</td></tr>
+  <tr><td><b>Kortizol</b></td><td>indukcia enzýmov glukoneogenézy, ↑ výdaj glukózy</td><td>↑ proteolýza (AK pre glukoneogenézu); ↓ vstup glukózy</td><td>↓ vstup glukózy; ↑ lipolýza (novotvorba HSL)</td></tr>
+  <tr><td><b>STH</b></td><td>↑ glykogenolýza</td><td>↓ utilizácia glukózy; ↑ vychytávanie AK</td><td>↑ lipolýza</td></tr>
+</table></div>
+<p><span class="src">Turecký I, s. 128–129, tab. 5.3, 5.4; Ďurfinová I, s. 46–48, obr. 7.1</span></p>
+<p>Hormóny súčasne stimulujú len súhlasné dráhy: glukagón/adrenalín zároveň glykogenolýzu a lipolýzu (cAMP, PKA), inzulín zároveň glykolýzu a syntézu VKK. Protichodné dráhy (glykolýza × glukoneogenéza, syntéza × štiepenie glykogénu) sú regulované recipročne. <span class="src">Turecký I, s. 87, 116, 128–129</span></p>
+
+<div class="traps"><h3>Typické chyby v testoch</h3><ul>
+  <li>Glukagón z α-buniek pri hypoglykémii, inzulín z β-buniek pri hyperglykémii – nie naopak.</li>
+  <li>cAMP vzniká po väzbe glukagónu (pri hypoglykémii), nie po väzbe inzulínu; inzulín cAMP znižuje (fosfodiesteráza).</li>
+  <li>Inzulínový receptor = tyrozínkináza; glukagónový = G<sub>s</sub>/adenylátcykláza.</li>
+  <li>Kortizol pôsobí <i>indukciou</i> enzýmov, nie ich fosforyláciou.</li>
+  <li>Stresovú hyperglykémiu podmieňuje adrenalín (nie glukagón, nie aldosterón).</li>
+  <li>Inzulín priepustnosť membrán pre glukózu <i>zvyšuje</i>; nevyvoláva vyplavenie katecholamínov ani kortizolu.</li>
+  <li>Vzostup glykémie u zdravého → viac inzulínu, menej glukagónu, aktivácia glykogénsyntázy, menej uvoľnených VKK a ketolátok.</li>
+</ul></div>
+
+<!-- ============================================================ -->
+<h2 id="gng">3. Glukoneogenéza: substráty a reakcie</h2>
+<p>Glukoneogenéza je syntéza glukózy z necukorných substrátov, predovšetkým z glukogénnych aminokyselín. Je dôležitá pre erytrocyty a dreň obličiek (odkázané výlučne na glukózu) a pre CNS. Kompletnú enzýmovú výbavu majú len <b>pečeň (75–90 % glukózy z glukoneogenézy), obličky (10–25 %) a sliznica tenkého čreva</b>; sval a tukové tkanivo majú enzýmy len v nepatrnom množstve. <span class="src">Turecký I, s. 100, 104</span></p>
+<div class="note"><b>Pozor – kedy sa zapája:</b> Turecký píše, že glukoneogenéza sa stáva aktívnou pri hladovaní dlhšom ako 24 h <span class="src">Turecký I, s. 100</span> a že pečeňový glykogén stačí na 15–20 h <span class="src">Turecký I, s. 209</span>. Kľúč Testu (ot. 16) však hodnotí ako nesprávne, že glukoneogenéza tvorí glukózu „len pri dlhodobom hladovaní“ (podieľa sa aj Coriho cyklus a skoršia fáza hladovania, podľa vysvetlenia Ďurfinová I, s. 42).</div>
+
+<h3>Substráty</h3>
+<ul>
+  <li><b>Laktát</b> (erytrocyty, pracujúci sval) – LDH ho v pečeni oxiduje na pyruvát (<b>Coriho, glukóza-laktátový cyklus</b>). <span class="src">Turecký I, s. 100, 108</span></li>
+  <li><b>Glukogénne aminokyseliny</b> – hlavný substrát pri dlhodobom hladovaní; kvantitatívne najdôležitejším zdrojom je proteolýza v <b>kostrovom svale</b>; po transaminácii dávajú pyruvát alebo medziprodukt citrátového cyklu (oxokyseliny). <span class="src">Turecký I, s. 104</span> V obličke je hlavným substrátom glutamín. <span class="src">Turecký I, s. 106</span></li>
+  <li><b>Glycerol</b> z lipolýzy – glycerolkináza (pečeň, oblička; <i>nie</i> adipocyt) → glycerol-3-fosfát → glycerol-3-fosfátdehydrogenáza → dihydroxyacetónfosfát. <span class="src">Turecký I, s. 105, 210</span></li>
+  <li><b>Propionyl-CoA</b> (VKK s nepárnym počtom C, Val, Ile, Met, Thr) → metylmalonyl-CoA → (B₁₂) sukcinyl-CoA. <span class="src">Turecký I, s. 106</span></li>
+  <li><b>Z acetyl-CoA (párne VKK) glukóza nevzniká</b>, lebo oxidačná dekarboxylácia pyruvátu pyruvátdehydrogenázou je nevratná. <span class="src">Turecký I, s. 203–204</span></li>
+</ul>
+<figure><img src="bio-w06-glycerolkinaza.svg" alt="Glycerolkináza: glycerol + ATP → glycerol-3-fosfát + ADP"><figcaption>Prvá reakcia využitia glycerolu. <span class="src">Turecký I, s. 105, obr. 5.37</span></figcaption></figure>
+<figure><img src="bio-w06-laktatdehydrogenaza.svg" alt="Laktátdehydrogenáza: laktát + NAD⁺ ⇌ pyruvát + NADH + H⁺"><figcaption>Zapojenie laktátu – laktátdehydrogenáza (vratná reakcia). <span class="src">Turecký I, s. 108</span></figcaption></figure>
+
+<h3>Priebeh – tri obchádzky nevratných reakcií glykolýzy</h3>
+<p>Väčšina reakcií sú obrátené reakcie glykolýzy; obísť treba tri nevratné kroky: hexokinázu/glukokinázu, fosfofruktokinázu 1 a pyruvátkinázu. <span class="src">Turecký I, s. 100</span></p>
+<ol>
+  <li><b>Pyruvát → oxalacetát</b>: pyruvátkarboxyláza, mitochondriálna matrix, koenzým <b>biotín</b>, spotreba ATP (pyruvát + HCO₃⁻/CO₂ + ATP → oxalacetát + ADP + Pᵢ). Aktivátor: acetyl-CoA. <span class="src">Turecký I, s. 100, 102, 106</span></li>
+  <li><b>Oxalacetát → fosfoenolpyruvát</b>: PEP-karboxykináza (PEPCK) – dekarboxylácia a fosforylácia, donor energie <b>GTP</b> (oxalacetát + GTP → PEP + CO₂ + GDP). Mitochondriová a cytosólová izoforma; regulovaná je len cytosólová (cAMP, inzulín). <span class="src">Turecký I, s. 100–101</span> Oxalacetát neprejde vnútornou mitochondriovou membránou – do cytosolu ide ako <b>malát</b> (dodá aj NADH pre GAPDH), ako <b>aspartát</b> (keď je v cytosole dosť NADH, napr. z laktátu), minimálne ako citrát. <span class="src">Turecký I, s. 101–102</span></li>
+  <li>PEP → … → fruktóza-1,6-bisfosfát obrátenými reakciami glykolýzy (enoláza, fosfoglycerátmutáza, fosfoglycerátkináza s ATP, GAPDH s NADH, aldoláza). <span class="src">Turecký I, s. 100–101, obr. 5.31</span></li>
+  <li><b>Fruktóza-1,6-bisfosfát → fruktóza-6-fosfát</b>: fruktóza-1,6-bisfosfatáza (pečeň, obličky). <span class="src">Turecký I, s. 103</span></li>
+  <li><b>Glukóza-6-fosfát → glukóza</b>: glukóza-6-fosfatáza v membráne <b>endoplazmatického retikula</b> (pečeň, obličky); bez nej vzniká len glukóza-6-fosfát, ktorý neprejde z bunky. <span class="src">Turecký I, s. 104</span></li>
+</ol>
+<figure><img src="bio-w06-pyruvat-prekurzor-oxalacetatu.svg" alt="Pyruvát ako prekurzor oxalacetátu – pyruvátkarboxyláza"><figcaption>Pyruvátkarboxyláza (biotín, ATP). <span class="src">Turecký I, s. 102, obr. 5.32</span></figcaption></figure>
+<figure><img src="bio-w06-oxalacetat-pepck.svg" alt="PEP-karboxykináza: oxalacetát + GTP → fosfoenolpyruvát + CO₂ + GDP"><figcaption>PEP-karboxykináza (GTP). <span class="src">Turecký I, s. 102, obr. 5.33</span></figcaption></figure>
+<figure><img src="bio-w06-enolaza-glukoneogeneza.svg" alt="Enoláza v glukoneogenéze: fosfoenolpyruvát + H₂O → 2-fosfoglycerát"><figcaption>Premena PEP v glukoneogenéze – enoláza (vratná), nie pyruvátkináza. <span class="src">Turecký I, s. 82, 100</span></figcaption></figure>
+<figure><img src="bio-w05-glukoza-6-fosfataza.svg" alt="Glukóza-6-fosfatáza: glukóza-6-fosfát + H₂O → glukóza + Pᵢ"><figcaption>Posledný krok – glukóza-6-fosfatáza (ER). <span class="src">Turecký I, s. 104</span></figcaption></figure>
+
+<h3>Lokalizácia a energetika</h3>
+<ul>
+  <li>Väčšina reakcií v cytosole; v mitochondrii pyruvátkarboxyláza, v ER glukóza-6-fosfatáza. <span class="src">Turecký I, s. 104</span></li>
+  <li>Z 2 pyruvátov (laktát, alanín) na 1 glukózu <b>6 ATP</b> (pyruvátkarboxyláza, PEPCK – GTP, fosfoglycerátkináza, každá 2×); z AK vstupujúcich cez oxalacetát 4 ATP; z propionyl-CoA 4 ATP; z glycerolu len 2 ATP (glycerolkináza). <span class="src">Turecký I, s. 106</span></li>
+  <li>Medziprodukty: oxalacetát, PEP, 2- a 3-fosfoglycerát, 1,3-bisfosfoglycerát, glyceraldehyd-3-fosfát, dihydroxyacetónfosfát, fruktózafosfáty, glukóza-6-fosfát; acetyl-CoA nie je medziprodukt. <span class="src">Turecký I, s. 101, obr. 5.31</span></li>
+</ul>
+
+<div class="traps"><h3>Typické chyby v testoch</h3><ul>
+  <li>Z VKK (acetyl-CoA) glukóza nevzniká – príčinou je nevratnosť PDH (pyruvát → acetyl-CoA + CO₂), nie premena pyruvátu na oxalacetát či laktátu na pyruvát.</li>
+  <li>Energia: ATP a GTP (PEPCK), nie UTP ani CTP.</li>
+  <li>Acetyl-CoA aktivuje pyruvátkarboxylázu, nie PEPCK.</li>
+  <li>Proteolýza pre glukoneogenézu prebieha hlavne v kostrovom svale (nie v pečeni, myokarde či obličke); AK sa menia na <i>oxo</i>kyseliny, nie hydroxykyseliny; LDH je potrebná pre laktát, nie pre AK.</li>
+  <li>Glukoneogenéza nie je tvorba glukózy z glykogénu (to je glykogenolýza) a vyžaduje špecifické obchádzkové enzýmy.</li>
+  <li>Glukóza-6-fosfatáza nie je vo všetkých bunkách (chýba vo svale); je v pečeni a obličkách.</li>
+  <li>V písomke: PEP sa v glukoneogenéze mení enolázou (PEP + H₂O → 2-fosfoglycerát), nie pyruvátkinázou.</li>
+</ul></div>
+
+<!-- ============================================================ -->
+<h2 id="reciproc">4. Recipročná regulácia glykolýzy a glukoneogenézy</h2>
+<h3>Glykolýza (5.2.4)</h3>
+<ul>
+  <li><b>Hexokináza</b> je inhibovaná produktom glukóza-6-fosfátom; <b>glukokináza</b> (pečeň) nie. <span class="src">Turecký I, s. 85</span></li>
+  <li><b>Fosfofruktokináza 1</b> – rýchlosť určujúci enzým („pacemaker“) vo všetkých tkanivách. Inhibítory: vysoký <b>ATP a citrát</b>; aktivátory: ADP, AMP, fruktóza-6-fosfát a <b>fruktóza-2,6-bisfosfát</b> (ruší inhibičný účinok ATP). Pasteurov efekt: hypoxia → ↑ AMP → aktivácia PFK-1. <span class="src">Turecký I, s. 85–86</span></li>
+  <li><b>Pyruvátkináza</b>: aktivátor fruktóza-1,6-bisfosfát (feed-forward), inhibítor vysoký ATP a vo vysokých koncentráciách alanín. <span class="src">Turecký I, s. 86, 88</span></li>
+  <li><b>Kovalentná modifikácia</b>: fosforylácia (PKA) znižuje aktivitu <b>PFK-2 a pyruvátkinázy</b>, defosforylácia (proteínfosfatáza 1, inzulín) ju zvyšuje. <span class="src">Turecký I, s. 88–89</span></li>
+</ul>
+<div class="note"><b>Pozor:</b> Na s. 88 Turecký píše, že pyruvátkinázu aktivuje „fruktóza-2,6-bisfosfát“, kým na s. 86 je jej aktivátorom fruktóza-1,6-bisfosfát (feed-forward). Bežne platí fruktóza-1,6-bisfosfát. Ako inhibítor PFK-1 a PK skriptá uvádzajú ATP (PFK-1 aj citrát), nie NADH – preto Test ot. 21 b („ATP a NADH₂ inhibujú PFK a PK“) je podľa kľúča nesprávne.</div>
+
+<h3>Tandemový (bifunkčný) enzým a fruktóza-2,6-bisfosfát</h3>
+<p>Jedna molekula má kinázovú doménu (<b>PFK-2</b>: fruktóza-6-fosfát + ATP → fruktóza-2,6-bisfosfát + ADP) a fosfatázovú doménu (<b>fruktóza-2,6-bisfosfatáza</b>) a regulačný serín fosforylovaný PKA. <span class="src">Turecký I, s. 86</span></p>
+<ul>
+  <li><b>Pečeň, glukagón/katecholamíny:</b> G<sub>s</sub> → adenylátcykláza → cAMP → PKA → fosforylovaný tandemový enzým = <b>fosfatáza</b> → ↓ fruktóza-2,6-bisfosfát → ↓ PFK-1 (glykolýza) a zároveň odpadne inhibícia fruktóza-1,6-bisfosfatázy (↑ glukoneogenéza). <span class="src">Turecký I, s. 87, 107</span></li>
+  <li><b>Pečeň, inzulín:</b> fosfodiesteráza (↓ cAMP) a proteínfosfatáza 1 → defosforylovaný enzým = <b>PFK-2</b> → ↑ fruktóza-2,6-bisfosfát → ↑ glykolýza. <span class="src">Turecký I, s. 87–88</span></li>
+  <li><b>Myokard</b> má inú izoformu: fosforylácia PKA aktivuje PFK-2 – adrenalín tu glykolýzu zvyšuje. <span class="src">Turecký I, s. 87</span></li>
+  <li>Fruktóza-2,6-bisfosfát je alosterický efektor, nie medziprodukt glykolýzy. <span class="src">Turecký I, s. 86</span></li>
+</ul>
+<figure><img src="bio-w06-fosfofruktokinaza-2.svg" alt="Fosfofruktokináza 2: fruktóza-6-fosfát + ATP → fruktóza-2,6-bisfosfát + ADP"><figcaption>Reakcia PFK-2 (kinázová aktivita tandemového enzýmu). <span class="src">Turecký I, s. 86, obr. 5.15</span></figcaption></figure>
+<figure><img src="bio-w06-glukagon-pyruvatkinaza.svg" alt="Reakcie glykolýzy inhibované glukagónom: pyruvátkináza (a nepriamo PFK-1)"><figcaption>Glukagón → PKA fosforyluje pečeňovú pyruvátkinázu (neaktívna); PFK-1 sa spomalí nepriamo poklesom fruktóza-2,6-bisfosfátu. <span class="src">Turecký I, s. 87–89</span></figcaption></figure>
+
+<h3>Glukoneogenéza (5.4.5)</h3>
+<ul>
+  <li>Hlavné regulačné enzýmy: <b>pyruvátkarboxyláza, tandemový enzým, glukóza-6-fosfatáza</b>. <span class="src">Turecký I, s. 106</span></li>
+  <li>Substrátová úroveň: <b>acetyl-CoA</b> aktivuje pyruvátkarboxylázu. <span class="src">Turecký I, s. 106</span></li>
+  <li>Alostericky: AMP silne inhibuje fruktóza-1,6-bisfosfatázu (hypoxia); dôležitejšia je jej inhibícia <b>fruktóza-2,6-bisfosfátom</b> v pečeni. <span class="src">Turecký I, s. 107</span></li>
+  <li>Hormonálne aktivátory: glukagón, katecholamíny (cAMP → PKA → fosforylovaný <b>CREB</b> sa viaže na CRE v promótore génu PEPCK) a <b>glukokortikoidy</b> (komplex kortizol-receptor na GRE indukuje pyruvátkarboxylázu, PEPCK, fruktóza-1,6-bisfosfatázu a glukóza-6-fosfatázu). <b>Inzulín</b> expresiu týchto enzýmov potláča. <span class="src">Turecký I, s. 106–107</span></li>
+  <li>Inzulín stimuluje gény glykolýzy a inhibuje gény glukoneogenézy; cAMP pôsobí opačne. Glukagón fosforyláciou PKA inaktivuje pyruvátkinázu, takže PEP sa „šetrí“ pre glukoneogenézu. <span class="src">Turecký I, s. 89, 107, 209</span></li>
+</ul>
+
+<div class="traps"><h3>Typické chyby v testoch</h3><ul>
+  <li>Glukagón fosforyláciou tandemového enzýmu fruktóza-2,6-bisfosfát <i>znižuje</i> (nie zvyšuje).</li>
+  <li>Inzulín → defosforylácia (PP1) → aktívna pyruvátkináza a PFK-2; glukagón → fosforylácia → neaktívne.</li>
+  <li>Kľúčový regulačný krok glykolýzy je tvorba fruktóza-1,6-bisfosfátu (PFK-1).</li>
+  <li>Glukagón v pečeni glykolýzu (oxidáciu glukózy) inhibuje, nie zvyšuje.</li>
+  <li>Pri hypoglykémii sa v pečeni inhibujú regulačné enzýmy glykolýzy a pečeň využíva ako zdroj energie VKK (Moodle; Turecký I, s. 209).</li>
+</ul></div>
+
+<!-- ============================================================ -->
+<h2 id="dm">5. Diabetes mellitus</h2>
+<h3>Príčiny</h3>
+<ul>
+  <li>DM je podmienený <b>nedostatkom inzulínu alebo jeho zníženou účinnosťou</b>. <span class="src">Ďurfinová I, s. 50</span></li>
+  <li><b>1. typ</b> – nedostatok inzulínu (pacient je odkázaný na podanie inzulínu); <b>2. typ</b> – znížená citlivosť tkanív na inzulín. <span class="src">Turecký I, s. 214</span> V terminológii testov: absolútny (1. typ) a relatívny (2. typ) nedostatok inzulínu.</li>
+  <li>Hyperglykémiu spôsobujú aj choroby pankreasu so zníženým výdajom inzulínu, zvýšená tvorba alebo podávanie glukokortikoidov, hypertyreóza, stres a akútne stavy (mozgový infarkt, infarkt myokardu, úrazy) – pred diagnózou DM ich treba vylúčiť. <span class="src">Ďurfinová I, s. 49</span></li>
+</ul>
+<div class="note"><b>Pozor:</b> Priradené kapitoly (Turecký I, kap. 5, 7.3; Ďurfinová I, kap. 7) neopisujú podrobnú etiológiu 1. a 2. typu DM (napr. autoimunitný zánik β-buniek, inzulínovú rezistenciu pri obezite); uvádzajú len nedostatok inzulínu vs. zníženú citlivosť. Rizikové faktory v diagnostickom algoritme: obezita, fajčenie, osobná a rodinná anamnéza <span class="src">Ďurfinová I, s. 54, obr. 7.3</span>.</div>
+
+<h3>Metabolické následky nedostatku inzulínu</h3>
+<ul>
+  <li>Znížený vstup glukózy do inzulín-dependentných tkanív (sval, tukové tkanivo – GLUT 4) → v bunkách <b>málo glukózy</b>, v krvi <b>hyperglykémia</b>; relatívny nadbytok glukagónu. <span class="src">Turecký I, s. 213</span></li>
+  <li>Energia buniek sa kryje <b>oxidáciou tukov</b>: aktívna HSL (↑ lipolýza, VKK do krvi), aktívna CAT I (málo malonyl-CoA – neaktívna acetyl-CoA-karboxyláza) → ↑ β-oxidácia → nadbytok acetyl-CoA → ↑ <b>ketogenéza</b>. <span class="src">Turecký I, s. 213–214</span></li>
+  <li>Znížené využitie acetyl-CoA v Krebsovom cykle (nedostatok oxalacetátu, ktorý sa v pečeni a obličkách odčerpáva do glukoneogenézy), znížená syntéza VKK (neaktívna ACC, nedostatok NADPH). <span class="src">Turecký I, s. 214</span></li>
+  <li>Glukoneogenéza a glykogenolýza v pečeni sú zvýšené (prevaha glukagónu), syntéza glykogénu, glykolýza a pentózový cyklus utlmené (inzulín ich aktivuje). <span class="src">Turecký I, s. 128–129; Ďurfinová I, s. 46–48</span></li>
+  <li>Pri vysokých VKK (&gt; 2 mmol/l) a ketolátkach (&gt; 20 mmol/l) → <b>metabolická ketoacidóza</b>, kóma až smrť. <span class="src">Turecký I, s. 214</span> Ketonémiu tvorí najmä β-hydroxybutyrát a acetoacetát. <span class="src">Turecký I, s. 213</span></li>
+  <li>DM je príčinou <b>sekundárnych</b> porúch lipoproteínov (hyperlipoproteinémia); pri diabete pretrváva syntéza cholesterolu. <span class="src">Turecký I, s. 181, 201</span></li>
+  <li>Glukóza vstupuje do buniek CNS nezávisle od inzulínu (GLUT 1, GLUT 3). <span class="src">Turecký I, s. 76–77</span></li>
+</ul>
+
+<h3>Klinické prejavy a komplikácie</h3>
+<ul>
+  <li>Klinické príznaky v algoritme: <b>polydipsia, polyúria, chudnutie</b>. <span class="src">Ďurfinová I, s. 54, obr. 7.3</span></li>
+  <li>Hyperglykémia nad obličkovým prahom → <b>glykozúria</b> so stratou vody (osmotická diuréza, polyúria) → hyperosmolárne sérum, dehydratácia, hypovolémia, v krajnom prípade hyperosmolárna kóma. <span class="src">Ďurfinová I, s. 49–50</span></li>
+  <li>Dlhodobá hyperglykémia: mikroangiopatie a makroangiopatie, hlavne v dôsledku <b>neenzýmovej glykácie proteínov</b>. <span class="src">Ďurfinová I, s. 49</span></li>
+  <li>V moči: glukóza a ketolátky; ketonúria s veľkým množstvom glukózy v moči (nad 20 g/l) poukazuje na nedostatok inzulínu, ketonúria bez glykozúrie na hladovanie. <span class="src">Ďurfinová I, s. 59</span></li>
+</ul>
+
+<div class="traps"><h3>Typické chyby v testoch</h3><ul>
+  <li>DM = hyperglykémia (nie znížená glykémia), metabolická (keto)acidóza (nie respiračná), polyúria (nie oligúria), hyperlipoproteinémia (nie hypo-).</li>
+  <li>Relatívny nedostatok inzulínu (znížená citlivosť) je 2. typ, nie 1. typ.</li>
+  <li>Glykozúria nie je pri DM vždy – len nad obličkovým prahom; pri miernych formách je dočasná.</li>
+  <li>Ketoacidózu nepodmieňuje samotná hyperglykémia, ale nedostatok inzulínu (lipolýza, ketogenéza); hyperglykémia osmolalitu séra <i>zvyšuje</i> a sekréciu inzulínu stimuluje.</li>
+  <li>Pri DM: ↑ lipolýza, glykogenolýza a glukoneogenéza v pečeni; ↓ glykogenéza vo svale, pentózový cyklus, ACC, syntéza VKK, citrátový cyklus, glykolýza.</li>
+  <li>Ketonémia pri DM nie je z laktátu, 2-oxoglutarátu, kortizolu ani degradácie hemu.</li>
+  <li>Urobilinogenúria a ikterus k DM nepatria; bilirubín ani glykogén v moči nesvedčia o DM.</li>
+</ul></div>
+
+<!-- ============================================================ -->
+<h2 id="diag">6. Glykémia, glykozúria a oGTT v diagnostike</h2>
+<h3>Stanovenie glykémie</h3>
+<ul>
+  <li>Kapilárna krv (prst), venózna krv, sérum alebo plazma; automatizované enzýmové metódy. V <b>celej krvi je koncentrácia o niečo nižšia ako v plazme/sére</b>; nalačno aj po glukóze je v kapilárnej a arteriálnej krvi <b>vyššia ako vo venóznej</b>. Ak sa nestanovuje nalačno (ráno po 12-h lačnení), treba uviesť čas od jedla. <span class="src">Ďurfinová I, s. 49</span></li>
+  <li><b>Diagnóza DM</b> (s klinickými príznakmi): opakované zistenie glykémie nalačno <b>viac ako 8 mmol/l vo venóznej plazme (sére)</b>, resp. <b>viac ako 7 mmol/l v kapilárnej alebo žilovej krvi</b>, za štandardných podmienok. <span class="src">Ďurfinová I, s. 49</span></li>
+  <li><b>Glykovaný hemoglobín</b> – vzniká naviazaním glukózy na hemoglobín, odráža hyperglykémiu za 6–8 týždňov; slúži na monitorovanie liečby. <b>C-peptid</b> (odštiepený z proinzulínu) odráža endogénnu sekréciu inzulínu. Na komplikácie: funkcia obličiek, triacylglyceroly. <span class="src">Ďurfinová I, s. 48</span></li>
+</ul>
+<div class="note"><b>Pozor – HbA1c:</b> Skriptá neuvádzajú diagnostickú hranicu glykovaného hemoglobínu, len jeho význam pre monitorovanie liečby <span class="src">Ďurfinová I, s. 48</span>. Na sledovanie liečby sa nepoužíva opakovaný oGTT.</div>
+
+<h3>Glykozúria</h3>
+<ul>
+  <li>Fyziologicky sa do moču dostáva len veľmi málo glukózy (0,8 mmol/l), bežnými testami nedokázateľné. <span class="src">Ďurfinová I, s. 50</span></li>
+  <li><b>Obličkový prah</b> = glykémia (koncentrácia v <i>krvi</i>, nie v moči), do ktorej tubuly glukózu spätne resorbujú. <span class="src">Ďurfinová I, s. 59</span></li>
+  <li><b>Glykozúria pri hyperglykémii</b>: prekročenie prahu (v priemere 10 mmol/l) trvajúce viac ako 15 minút. Najčastejšie pri DM (asi 85 % glykozúrií); pri miernejších formách dočasná, pri ťažších 1–300 g/24 h; pri 200 mmol/l glukózy v moči polyúria až 10 l/24 h. Diagnóza DM sa nemôže opierať len o glykozúriu. <span class="src">Ďurfinová I, s. 50</span></li>
+  <li><b>Nediabetická glykozúria</b> (iné poruchy regulácie): zvýšené vylučovanie adrenalínu (nádory drene nadobličiek), zvýšená tvorba ACTH a glukokortikoidov, hypertyreóza, poruchy hypotalamu, zvýšený vnútrolebečný tlak. <span class="src">Ďurfinová I, s. 50</span></li>
+  <li><b>Glykozúria bez hyperglykémie</b> (renálna): poškodenie tubulov – vrodené (poruchy transportérov) alebo získané (lieky, jedy); <b>gravidita</b> (asi 15 %, ↑ glomerulárna filtrácia, ↓ tubulárna reabsorpcia). Nešpecifická metóda môže zachytiť aj laktózu (laktozúria v gravidite je fyziologická). <span class="src">Ďurfinová I, s. 50</span></li>
+</ul>
+<div class="note"><b>Pozor – obličkový prah:</b> Skriptá uvádzajú rôzne hodnoty: „v priemere 10 mmol/l“ <span class="src">Ďurfinová I, s. 50</span>, „glykémia 8,5–11 mmol/l“ <span class="src">Ďurfinová I, s. 59</span>, „8–11 mmol/l“ <span class="src">Turecký I, s. 209</span>. Test ot. 25 berie ako správne „8,5–11 mmol glukózy v litri séra“, nie „v litri moču“. Fanconiho syndróm (Test ot. 49, kľúč „vrodená glykozúria“) je len v staršom vydaní seminárnej časti (2016, s. 73 podľa vysvetlenia); nové vydanie hovorí len o vrodenom a získanom poškodení tubulov – neoverené v aktuálnych skriptách.</div>
+
+<h3>Orálny glukózový tolerančný test (oGTT)</h3>
+<p>oGTT slúži na diagnostiku porúch regulácie glykémie a DM. Robí sa pri podozrení na poruchu regulácie glykémie, najmä pri <b>opakovane zistenej glykémii nalačno 5,6–6,9 mmol/l</b>; pacient nesmie byť v strese, akútnom ochorení ani po úraze. U detí a v gravidite sú postup a kritériá iné. <span class="src">Ďurfinová I, s. 51</span></p>
+<div class="scroll"><table>
+  <tr><th colspan="2">Štandardné podmienky oGTT (tab. 7.2)</th></tr>
+  <tr><td>Príprava</td><td>adekvátna fyzická a psychická aktivita; bežná strava (&gt; 150 g sacharidov/24 h) 3 dni pred vyšetrením; <b>10–12 h lačnenie</b>; 8 h bez alkoholu a nikotínu; 1 h fyzický pokoj; odber ráno</td></tr>
+  <tr><td>Záťaž</td><td>dospelí <b>75 g glukózy v 250 ml perorálne</b> (vypiť do 10 min); deti nad 3 roky <b>1,75 g/kg</b> (max. 75 g)</td></tr>
+  <tr><td>Odbery</td><td>kapilárna, resp. venózna krv v <b>0. minúte</b> (pred vypitím) a <b>120 minút</b> po vypití</td></tr>
+</table></div>
+<p><span class="src">Ďurfinová I, s. 51, tab. 7.2</span> Pri poruche vstrebávania glukózy z GIT sa test robí po intravenóznom podaní (<b>iGTT</b>). <span class="src">Ďurfinová I, s. 51</span></p>
+
+<div class="scroll"><table>
+  <tr><th>Hodnoty oGTT u dospelých (tab. 7.3)</th><th>Venózna plazma (sérum)</th><th>Kapilárna krv</th><th>Venózna krv</th></tr>
+  <tr><td colspan="4"><b>Diabetes mellitus</b></td></tr>
+  <tr><td>nalačno (0. min)</td><td>≥ 8 mmol/l</td><td>≥ 7 mmol/l</td><td>≥ 7 mmol/l</td></tr>
+  <tr><td>120 min po podaní</td><td>&gt; 11,1 mmol/l</td><td>&gt; 11,1 mmol/l</td><td>&gt; 10,1 mmol/l</td></tr>
+  <tr><td colspan="4"><b>Porucha glukózovej tolerancie</b></td></tr>
+  <tr><td>nalačno (0. min)</td><td>do 8 mmol/l</td><td>do 7 mmol/l</td><td>do 7 mmol/l</td></tr>
+  <tr><td>120 min po podaní</td><td>7,8–11 mmol/l</td><td>7,8–11 mmol/l</td><td>7–10 mmol/l</td></tr>
+</table></div>
+<p><span class="src">Ďurfinová I, s. 51, tab. 7.3</span> Ak hodnoty nezapadajú do typov, rozhoduje glykémia nalačno a v 120. minúte; ak sa nedajú zaradiť alebo pacient bez príznakov má hodnoty diabetu, oGTT sa opakuje. <span class="src">Ďurfinová I, s. 51</span></p>
+<div class="note"><b>Pozor – hranice v otázkach:</b> Možnosti v testoch zaokrúhľujú (8 namiesto 7,8; 11 namiesto 11,1 mmol/l) a kľúče sa hodnotia podľa zmyslu. Test ot. 29 má ako správne „opakovane 5–7 mmol/l“ (staršie vydanie), aktuálne skriptá uvádzajú 5,6–6,9 mmol/l. Hranica „nalačno &gt; 8 mmol/l = DM, oGTT sa nerobí“ platí pre venóznu plazmu; diagram obr. 7.3 (kapilárna krv) má ≥ 7 mmol/l a v 120. min ≥ 11,1 (tabuľka &gt; 11,1). <span class="src">Ďurfinová I, s. 51, 54</span></div>
+
+<h3>Glykemická krivka</h3>
+<ul>
+  <li>Časová závislosť glykémie po jednorazovom podaní glukózy = <b>glykemická krivka</b> (glykemický profil = merania počas dňa vo vzťahu k jedlu). Informuje o <b>funkcii regulačných mechanizmov, najmä hormonálnych</b>. <span class="src">Ďurfinová I, s. 52</span></li>
+  <li><b>Zdravý</b>: vrchol za 30–60 min, nižší ako obličkový prah (bez glykozúrie); návrat za 90–120 min s prechodnou <b>hypoglykemickou fázou</b> – inzulín pôsobí ešte po skončení resorpcie z GIT. <span class="src">Ďurfinová I, s. 52</span></li>
+  <li><b>DM</b>: často zvýšené východiskové hodnoty, krivka prekročí obličkový prah a neskôr dosiahne vrchol, pomalý návrat (po viac ako 120 min) <b>bez hypoglykemickej fázy</b>; po záťaži glykozúria. <span class="src">Ďurfinová I, s. 52, obr. 7.2</span></li>
+</ul>
+
+<h3>Hypoglykémia</h3>
+<ul>
+  <li>Príčiny: vyššia hladina inzulínu vzhľadom na prijatú glukózu (predávkovanie inzulínu), znížený príjem sacharidov, nádory pankreasu tvoriace inzulín (inzulinóm), zvýšená fyzická námaha u diabetika; ďalej hladovanie, ťažká fyzická práca, poruchy vstrebávania glukózy. <span class="src">Ďurfinová I, s. 49</span></li>
+  <li>V praktickej časti aj: ťažké akútne ochorenia pečene, <b>hypotyreóza</b>, dlhotrvajúca podvýživa, intenzívna svalová práca. <span class="src">Ďurfinová I, s. 53</span></li>
+</ul>
+<div class="note"><b>Pozor:</b> Zlyhanie kôry nadobličiek ako príčinu hypoglykémie (Test ot. 10 c, 8-možnostný ot. 4 h – kľúč „áno“) skriptá výslovne neuvádzajú; je odvodené z úlohy kortizolu v glukoneogenéze <span class="src">Ďurfinová I, s. 46</span>. Pri renálnej glykozúrii je glykémia normálna; úrazy CNS a hypertyreóza vedú k hyperglykémii <span class="src">Ďurfinová I, s. 49, 53</span>.</div>
+
+<div class="traps"><h3>Typické chyby v testoch</h3><ul>
+  <li>oGTT: 75 g glukózy perorálne <i>nalačno</i> (nie i.v., nie po jedle, nie 100 g, nie inzulín); odbery v 0. a 120. min (nie 60./90./180.); glukóza sa podáva raz; lačnenie 10–12 h (nie 24 h); 3 dni bežná strava (nie redukcia sacharidov); 8 h bez alkoholu; kapilárna aj venózna krv; glukóza v moči nie je súčasťou testu.</li>
+  <li>oGTT sa nerobí každému diabetikovi ani opakovane pri liečbe; robí sa aj v gravidite a u dospelých (iné kritériá); nerobí sa pri glykémii nalačno nad 8 mmol/l (venózna plazma), ale práve pri 5,6–6,9 mmol/l (nie „nesmie pri &gt; 6“).</li>
+  <li>DM v 120. min &gt; 11,1 mmol/l; 7,8–11 mmol/l v 120. min = porucha glukózovej tolerancie; glykémia nalačno &gt; 8 mmol/l nie je PGT, ale DM.</li>
+  <li>oGTT neinformuje o príjme glukózy potravou ani priamo o stave β-buniek (C-peptid); informuje o časových zmenách glykémie a hormonálnej regulácii.</li>
+  <li>Hypoglykemickú fázu spôsobuje inzulín (nie glukagón); je typická pre zdravého a pri DM chýba.</li>
+  <li>Glykozúria: príčinou môže byť ochorenie obličiek, znížený prah aj hyperglykémia – nie aldosterón. Prah sa vzťahuje na krv, nie na moč.</li>
+  <li>Glykémia v plnej krvi je nižšia ako v plazme, vo venóznej krvi nižšia ako v arteriálnej; meria sa aj po jedle (s udaním času).</li>
+</ul></div>
+
+<!-- ============================================================ -->
+<h2 id="prakt">7. Praktická časť a diagnostický algoritmus</h2>
+<p>Cieľ: posúdiť regulačné mechanizmy metabolizmu glukózy po jednorazovom podaní glukózy; podľa rozhodovacieho diagramu posúdiť potrebu oGTT a po teste prípadnú poruchu glukózovej tolerancie, resp. DM. <span class="src">Ďurfinová I, s. 53</span></p>
+<h3>Stanovenie glukózy (Bio-La test oxochróm glukóza)</h3>
+<p>Princíp: <b>glukózaoxidáza</b> oxiduje glukózu kyslíkom na glukonát a peroxid vodíka; H₂O₂ v reakcii katalyzovanej <b>peroxidázou</b> oxidačne kopuluje so substituovaným fenolom (3-metylfenol) a <b>4-aminofenazónom</b> na červený komplex. Sérum z 0. a 120. minúty (1 : 10), štandard 0,5 mmol/l, 15 min inkubácia pri laboratórnej teplote, absorbancia pri <b>500 nm</b> proti blanku. <span class="src">Ďurfinová I, s. 53</span></p>
+<p>Hyperglykémia: DM, stavy so zvýšeným vyplavovaním adrenalínu (stres), hypertyreóza, akútna nekróza pankreasu, úrazy CNS. Hypoglykémia: neadekvátna dávka inzulínu u diabetika, nádory pankreasu (inzulinóm), ťažké akútne ochorenia pečene, hypotyreóza, dlhotrvajúca podvýživa, intenzívna svalová práca. <span class="src">Ďurfinová I, s. 53</span></p>
+
+<h3>Diagnostický algoritmus porúch glukózovej tolerancie (obr. 7.3)</h3>
+<ol>
+  <li>Anamnestické údaje: anamnéza (osobná, rodinná), klinické príznaky (polydipsia, polyúria, chudnutie), rizikové faktory (obezita, fajčenie).</li>
+  <li>Vylúčiť stresovú hyperglykémiu (popáleniny, intoxikácie, úrazy lebky, nádory mozgu, infarkt myokardu, apoplexia).</li>
+  <li><b>Glykémia nalačno + moč (glukóza, ketolátky):</b>
+    <ul>
+      <li>opakovane <b>≥ 7 mmol/l</b> → diabetes mellitus (oGTT sa nerobí);</li>
+      <li>opakovane <b>5,6–6,9 mmol/l</b> → <b>oGTT</b> (kapilárna krv, 120. min): ≥ 11,1 → DM; 7,8–11 → porucha glukózovej tolerancie; &lt; 7,8 → bez poruchy;</li>
+      <li><b>&lt; 5,6 mmol/l</b> → bez poruchy glukózovej tolerancie.</li>
+    </ul></li>
+</ol>
+<p><span class="src">Ďurfinová I, s. 54, obr. 7.3</span></p>
+<p>Pri nejednoznačnej hyperglykémii nalačno možno z tvaru glykemickej krivky po jednorazovom podaní glukózy posúdiť mieru poruchy regulácie glykémie. <span class="src">Ďurfinová I, s. 53</span></p>
+
+<div class="traps"><h3>Typické chyby v testoch</h3><ul>
+  <li>Patologickú zmenu hormonálnej regulácie glykémie odhalí oGTT, t. j. jednorazová vysoká dávka glukózy – nie jednorazová ani opakovaná glykémia po jedle.</li>
+  <li>Indikácia oGTT: <i>opakovaná</i> glykémia nalačno v pásme 5,6–6,9 mmol/l (jednorazový nález nestačí; 5 mmol/l je norma).</li>
+  <li>Diagram pracuje s kapilárnou krvou (≥ 7 mmol/l nalačno), text a tabuľka s venóznou plazmou (≥ 8 mmol/l) – pozri, ktorý materiál otázka uvádza.</li>
+</ul></div>
+
+</main>
+</body>
+</html>
