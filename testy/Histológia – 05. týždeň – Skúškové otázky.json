@@ -1,10 +1,15 @@
 [
   {
-    "title": "Histológia – 05. týždeň – Lymfatický systém – zbierka",
-    "description": "Primárne a sekundárne lymfatické orgány, mandle, uzliny, týmus, slezina a ich vývin. Otázky s výberom viacerých odpovedí zo zbierky Histológia a embryológia v otázkach (Miko, Klein, Juríková, UK 2025); kľúč podľa zbierky.",
+    "title": "Histológia – 05. týždeň – Skúškové otázky",
+    "description": "Lymfatický systém: primárne a sekundárne lymfatické orgány, mandle, uzliny, týmus, slezina a ich vývin. Otázky s výberom viacerých odpovedí zo zbierky Histológia a embryológia v otázkach (Miko, Klein, Juríková, UK 2025); kľúč podľa zbierky.",
     "year": 2,
     "category": "Histológia",
-    "sortOrder": 5.5,
+    "sortOrder": 5.1,
+    "previousTitles": [
+      "Histológia – 05. týždeň – Lymfatický systém – zbierka"
+    ],
+    "sectionLabel": "Týždeň",
+    "section": "05. týždeň",
     "questions": [
       {
         "question": "Ktoré sú primárne lymfatické orgány?",
@@ -918,8 +923,6 @@
           "page": 142
         }
       }
-    ],
-    "sectionLabel": "Týždeň",
-    "section": "05. týždeň"
+    ]
   }
 ]

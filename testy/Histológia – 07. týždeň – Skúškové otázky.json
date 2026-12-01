@@ -1,10 +1,15 @@
 [
   {
-    "title": "Histológia – 07. týždeň – Močový systém – zbierka",
-    "description": "Oblička, glomerul, tubuly, juxtaglomerulárny aparát, močové cesty a vývin. Otázky s výberom viacerých odpovedí zo zbierky Histológia a embryológia v otázkach (Miko, Klein, Juríková, UK 2025); kľúč podľa zbierky.",
+    "title": "Histológia – 07. týždeň – Skúškové otázky",
+    "description": "Močový systém: oblička, glomerul, tubuly, juxtaglomerulárny aparát, močové cesty a vývin. Otázky s výberom viacerých odpovedí zo zbierky Histológia a embryológia v otázkach (Miko, Klein, Juríková, UK 2025); kľúč podľa zbierky.",
     "year": 2,
     "category": "Histológia",
-    "sortOrder": 7.5,
+    "sortOrder": 7.1,
+    "previousTitles": [
+      "Histológia – 07. týždeň – Močový systém – zbierka"
+    ],
+    "sectionLabel": "Týždeň",
+    "section": "07. týždeň",
     "questions": [
       {
         "question": "Aký epitel lemuje distálnu časť ženskej uretry na jej konci alebo blízko neho?",
@@ -984,8 +989,6 @@
           "page": 224
         }
       }
-    ],
-    "sectionLabel": "Týždeň",
-    "section": "07. týždeň"
+    ]
   }
 ]

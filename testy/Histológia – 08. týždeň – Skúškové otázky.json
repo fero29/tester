@@ -1,10 +1,15 @@
 [
   {
-    "title": "Histológia – 08. týždeň – Mužský pohlavný systém",
-    "description": "Semenník, nadsemenník, semenovod, prostata, semenné mechúriky, penis a ich vývin. Otázky s výberom viacerých odpovedí zo zbierky Histológia a embryológia v otázkach (Miko, Klein, Juríková, UK 2025); kľúč podľa zbierky.",
+    "title": "Histológia – 08. týždeň – Skúškové otázky",
+    "description": "Mužský pohlavný systém: semenník, nadsemenník, semenovod, prostata, semenné mechúriky, penis a ich vývin. Otázky s výberom viacerých odpovedí zo zbierky Histológia a embryológia v otázkach (Miko, Klein, Juríková, UK 2025); kľúč podľa zbierky.",
     "year": 2,
     "category": "Histológia",
-    "sortOrder": 8,
+    "sortOrder": 8.1,
+    "previousTitles": [
+      "Histológia – 08. týždeň – Mužský pohlavný systém"
+    ],
+    "sectionLabel": "Týždeň",
+    "section": "08. týždeň",
     "questions": [
       {
         "question": "Ktoré bunky sa nachádzajú v semenotvorných kanálikoch?",
@@ -957,8 +962,6 @@
           "page": 237
         }
       }
-    ],
-    "sectionLabel": "Týždeň",
-    "section": "08. týždeň"
+    ]
   }
 ]

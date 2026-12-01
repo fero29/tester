@@ -1,10 +1,15 @@
 [
   {
-    "title": "Histológia – 03. týždeň – Zub – zbierka pre zubné lekárstvo",
-    "description": "Sklovina, dentín, cement, zubná dreň, závesný aparát a vývin zuba; podrobnejšie ako pre všeobecné lekárstvo. Otázky s výberom viacerých odpovedí zo zbierky Histológia a embryológia v otázkach (Miko, Klein, Juríková, UK 2025); kľúč podľa zbierky.",
+    "title": "Histológia – 03. týždeň – Skúškové otázky – zubné lekárstvo",
+    "description": "Zub: sklovina, dentín, cement, zubná dreň, závesný aparát a vývin zuba; podrobnejšie ako pre všeobecné lekárstvo. Otázky s výberom viacerých odpovedí zo zbierky Histológia a embryológia v otázkach (Miko, Klein, Juríková, UK 2025); kľúč podľa zbierky.",
     "year": 2,
     "category": "Histológia",
-    "sortOrder": 3.6,
+    "sortOrder": 3.15,
+    "previousTitles": [
+      "Histológia – 03. týždeň – Zub – zbierka pre zubné lekárstvo"
+    ],
+    "sectionLabel": "Týždeň",
+    "section": "03. týždeň",
     "questions": [
       {
         "question": "Ktoré zubné tkanivo je najviac mineralizované?",
@@ -982,8 +987,6 @@
           "page": 196
         }
       }
-    ],
-    "sectionLabel": "Týždeň",
-    "section": "03. týždeň"
+    ]
   }
 ]

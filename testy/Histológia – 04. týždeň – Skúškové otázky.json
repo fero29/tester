@@ -1,10 +1,15 @@
 [
   {
-    "title": "Histológia – 04. týždeň – Tráviaci systém 2 – zbierka",
-    "description": "Slinné žľazy, pankreas, pečeň, žlčník, vývody a ich vývin. Otázky s výberom viacerých odpovedí zo zbierky Histológia a embryológia v otázkach (Miko, Klein, Juríková, UK 2025); kľúč podľa zbierky.",
+    "title": "Histológia – 04. týždeň – Skúškové otázky",
+    "description": "Tráviaci systém 2: slinné žľazy, pankreas, pečeň, žlčník, vývody a ich vývin. Otázky s výberom viacerých odpovedí zo zbierky Histológia a embryológia v otázkach (Miko, Klein, Juríková, UK 2025); kľúč podľa zbierky.",
     "year": 2,
     "category": "Histológia",
-    "sortOrder": 4.5,
+    "sortOrder": 4.1,
+    "previousTitles": [
+      "Histológia – 04. týždeň – Tráviaci systém 2 – zbierka"
+    ],
+    "sectionLabel": "Týždeň",
+    "section": "04. týždeň",
     "questions": [
       {
         "question": "Ktoré z nasledujúcich tvrdení o Langerhansových ostrovčekoch sú pravdivé?",
@@ -971,8 +976,6 @@
           "page": 183
         }
       }
-    ],
-    "sectionLabel": "Týždeň",
-    "section": "04. týždeň"
+    ]
   }
 ]

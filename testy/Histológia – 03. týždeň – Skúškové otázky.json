@@ -1,10 +1,15 @@
 [
   {
-    "title": "Histológia – 03. týždeň – Tráviaci systém 1 – zbierka",
-    "description": "Ústna dutina, jazyk, pažerák, žalúdok, tenké a hrubé črevo a vývin tráviacej trubice. Otázky s výberom viacerých odpovedí zo zbierky Histológia a embryológia v otázkach (Miko, Klein, Juríková, UK 2025); kľúč podľa zbierky.",
+    "title": "Histológia – 03. týždeň – Skúškové otázky",
+    "description": "Tráviaci systém 1: ústna dutina, jazyk, pažerák, žalúdok, tenké a hrubé črevo a vývin tráviacej trubice. Otázky s výberom viacerých odpovedí zo zbierky Histológia a embryológia v otázkach (Miko, Klein, Juríková, UK 2025); kľúč podľa zbierky.",
     "year": 2,
     "category": "Histológia",
-    "sortOrder": 3.5,
+    "sortOrder": 3.1,
+    "previousTitles": [
+      "Histológia – 03. týždeň – Tráviaci systém 1 – zbierka"
+    ],
+    "sectionLabel": "Týždeň",
+    "section": "03. týždeň",
     "questions": [
       {
         "question": "Prečo sú pery červené?",
@@ -991,8 +996,6 @@
           "page": 169
         }
       }
-    ],
-    "sectionLabel": "Týždeň",
-    "section": "03. týždeň"
+    ]
   }
 ]

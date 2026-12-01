@@ -1,10 +1,15 @@
 [
   {
-    "title": "Histológia – 02. týždeň – Kardiovaskulárny systém",
-    "description": "Srdce, Purkyňove vlákna, aorta, artérie, vény, kapiláry a iné cievy.",
+    "title": "Histológia – 02. týždeň – Zápočet",
+    "description": "Kardiovaskulárny systém: Srdce, Purkyňove vlákna, aorta, artérie, vény, kapiláry a iné cievy.",
     "year": 2,
     "category": "Histológia",
-    "sortOrder": 2,
+    "sortOrder": 2.2,
+    "previousTitles": [
+      "Histológia – 02. týždeň – Kardiovaskulárny systém"
+    ],
+    "sectionLabel": "Týždeň",
+    "section": "02. týždeň",
     "questions": [
       {
         "question": "Arterioly majú dobre vyvinutú laminu elasticu externu",
@@ -642,8 +647,6 @@
           "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
         }
       }
-    ],
-    "sectionLabel": "Týždeň",
-    "section": "02. týždeň"
+    ]
   }
 ]

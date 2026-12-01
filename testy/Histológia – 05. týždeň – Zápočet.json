@@ -1,13 +1,18 @@
 [
   {
-    "title": "Histológia – 04. týždeň – Tráviaci systém 2",
-    "description": "Príušná, podsánková a podjazyková žľaza, pankreas, pečeň a žlčník.",
+    "title": "Histológia – 05. týždeň – Zápočet",
+    "description": "Lymfatický systém: Appendix, podnebná a jazyková mandľa, lymfatická uzlina, týmus, slezina a MALT.",
     "year": 2,
     "category": "Histológia",
-    "sortOrder": 4,
+    "sortOrder": 5.2,
+    "previousTitles": [
+      "Histológia – 05. týždeň – Lymfatický systém"
+    ],
+    "sectionLabel": "Týždeň",
+    "section": "05. týždeň",
     "questions": [
       {
-        "question": "Centroacinózne bunky pankreatických vývodov upravujú zloženie pankreatického sekrétu pridávaním bikarbonátu",
+        "question": "Slezina je obalená väzivovým puzdrom",
         "answers": [
           "Pravda",
           "Nepravda"
@@ -17,22 +22,24 @@
         ],
         "source": {
           "file": "histológia zápočet 1 Flashcards _ Quizlet.pdf",
-          "card": 21,
+          "card": 4,
           "verifiedIn": "1. zapocet.pdf",
           "images": [
-            "img-010.jpg",
-            "img-161.jpg",
-            "img-189.jpg"
+            "img-002.jpg",
+            "img-162.jpg",
+            "img-166.jpg",
+            "img-193.jpg",
+            "img-194.jpg"
           ]
         },
         "curriculum": {
-          "week": 4,
-          "topic": "Tráviaci systém 2",
+          "week": 5,
+          "topic": "Lymfatický systém",
           "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
         }
       },
       {
-        "question": "Rokitanského-Aschoffove sínusy sú invaginácie sliznice žlčníka, ktoré môžu zasahovať do vrstvy muscularis",
+        "question": "Vnútorná stróma mandlí je tvorená retikulárnym tkanivom",
         "answers": [
           "Pravda",
           "Nepravda"
@@ -42,22 +49,71 @@
         ],
         "source": {
           "file": "histológia zápočet 1 Flashcards _ Quizlet.pdf",
-          "card": 25,
+          "card": 6,
           "verifiedIn": "1. zapocet.pdf",
           "images": [
-            "img-012.jpg",
-            "img-180.jpg",
-            "img-183.jpg"
+            "img-003.jpg",
+            "img-177.jpg"
           ]
         },
         "curriculum": {
-          "week": 4,
-          "topic": "Tráviaci systém 2",
+          "week": 5,
+          "topic": "Lymfatický systém",
           "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
         }
       },
       {
-        "question": "Centrálna véna sa nachádza na okraji každého pečeňového lalôčika",
+        "question": "Lymfatické uzliny sú opuzdrené orgány",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          0
+        ],
+        "source": {
+          "file": "histológia zápočet 1 Flashcards _ Quizlet.pdf",
+          "card": 13,
+          "verifiedIn": "1. zapocet.pdf",
+          "images": [
+            "img-006.jpg",
+            "img-168.jpg",
+            "img-187.jpg"
+          ]
+        },
+        "curriculum": {
+          "week": 5,
+          "topic": "Lymfatický systém",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "question": "Dreň týmusu je pri farbení HE svetlejšia ako kôra",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          0
+        ],
+        "source": {
+          "file": "histológia zápočet 1 Flashcards _ Quizlet.pdf",
+          "card": 14,
+          "verifiedIn": "1. zapocet.pdf",
+          "images": [
+            "img-007.jpg",
+            "img-167.jpg",
+            "img-188.jpg"
+          ]
+        },
+        "curriculum": {
+          "week": 5,
+          "topic": "Lymfatický systém",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "question": "Plazmatické bunky sú prítomné v primárnych lymfatických uzlíkoch",
         "answers": [
           "Pravda",
           "Nepravda"
@@ -67,22 +123,22 @@
         ],
         "source": {
           "file": "histológia zápočet 1 Flashcards _ Quizlet.pdf",
-          "card": 26,
+          "card": 16,
           "verifiedIn": "1. zapocet.pdf",
           "images": [
-            "img-013.jpg",
-            "img-163.jpg",
-            "img-195.jpg"
+            "img-008.jpg",
+            "img-174.jpg",
+            "img-196.jpg"
           ]
         },
         "curriculum": {
-          "week": 4,
-          "topic": "Tráviaci systém 2",
+          "week": 5,
+          "topic": "Lymfatický systém",
           "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
         }
       },
       {
-        "question": "Prúžkované vývody sa vyznačujú výrazným bazálnym prúžkovaním, ktoré je spôsobené záhybmi bazálnej membrány a prítomnosťou početných mitochondrií",
+        "question": "Jemnú strómu lymfatickej uzliny tvoria retikulárne bunky spolu s retikulárnymi vláknami",
         "answers": [
           "Pravda",
           "Nepravda"
@@ -92,20 +148,20 @@
         ],
         "source": {
           "file": "histológia zápočet 1 Flashcards _ Quizlet.pdf",
-          "card": 30,
+          "card": 32,
           "verifiedIn": "1. zapocet.pdf",
           "images": [
-            "img-015.jpg"
+            "img-016.jpg"
           ]
         },
         "curriculum": {
-          "week": 4,
-          "topic": "Tráviaci systém 2",
+          "week": 5,
+          "topic": "Lymfatický systém",
           "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
         }
       },
       {
-        "question": "Pankreas nemá dobre vyvinutú cievnu sieť okolo Langerhansových ostrovčekov",
+        "question": "Mandle majú úplné púzdro, ktoré ich oddeľuje od okolitých tkanív",
         "answers": [
           "Pravda",
           "Nepravda"
@@ -115,117 +171,21 @@
         ],
         "source": {
           "file": "histológia zápočet 1 Flashcards _ Quizlet.pdf",
-          "card": 35,
+          "card": 33,
           "verifiedIn": "1. zapocet.pdf",
           "images": [
-            "img-017.jpg",
-            "img-034.jpg"
-          ]
-        },
-        "curriculum": {
-          "week": 4,
-          "topic": "Tráviaci systém 2",
-          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
-        }
-      },
-      {
-        "question": "Žlčník nemá submukózu",
-        "answers": [
-          "Pravda",
-          "Nepravda"
-        ],
-        "correct": [
-          0
-        ],
-        "source": {
-          "file": "histológia zápočet 1 Flashcards _ Quizlet.pdf",
-          "card": 45,
-          "verifiedIn": "1. zapocet.pdf",
-          "images": [
-            "img-020.jpg",
-            "img-028.jpg",
-            "img-035.jpg",
-            "img-037.jpg"
-          ]
-        },
-        "curriculum": {
-          "week": 4,
-          "topic": "Tráviaci systém 2",
-          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
-        }
-      },
-      {
-        "question": "Steny pečeňových sínusoid sú vystlané endotelovými bunkami a nachádzajú sa tu aj Kupfferove bunky",
-        "answers": [
-          "Pravda",
-          "Nepravda"
-        ],
-        "correct": [
-          0
-        ],
-        "source": {
-          "file": "histológia zápočet 1 Flashcards _ Quizlet.pdf",
-          "card": 49,
-          "verifiedIn": "1. zapocet.pdf",
-          "images": [
-            "img-022.jpg"
-          ]
-        },
-        "curriculum": {
-          "week": 4,
-          "topic": "Tráviaci systém 2",
-          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
-        }
-      },
-      {
-        "question": "Podjazyková žľaza pozostáva prevažne z mucinóznych tubulov",
-        "answers": [
-          "Pravda",
-          "Nepravda"
-        ],
-        "correct": [
-          0
-        ],
-        "source": {
-          "file": "histológia zápočet 1 Flashcards _ Quizlet.pdf",
-          "card": 54,
-          "verifiedIn": "1. zapocet.pdf",
-          "images": [
-            "img-025.jpg",
-            "img-036.jpg"
-          ]
-        },
-        "curriculum": {
-          "week": 4,
-          "topic": "Tráviaci systém 2",
-          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
-        }
-      },
-      {
-        "question": "Dissého priestor je súčasťou intrahepatálnych žlčových ciest",
-        "answers": [
-          "Pravda",
-          "Nepravda"
-        ],
-        "correct": [
-          1
-        ],
-        "source": {
-          "file": "histológia zápočet 1 Flashcards _ Quizlet.pdf",
-          "card": 61,
-          "verifiedIn": "1. zapocet.pdf",
-          "images": [
+            "img-016.jpg",
             "img-027.jpg"
           ]
         },
         "curriculum": {
-          "week": 4,
-          "topic": "Tráviaci systém 2",
+          "week": 5,
+          "topic": "Lymfatický systém",
           "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
         }
       },
       {
-        "question": "Podjazyková žľaza je zmiešaná tubuloacinózna žľaza s prevahou mucinóznych tubulov",
+        "question": "V lymfatických folikuloch sa naivné B bunky aktivujú po stretnutí so svojím špecifickým antigénom",
         "answers": [
           "Pravda",
           "Nepravda"
@@ -235,22 +195,20 @@
         ],
         "source": {
           "file": "histológia zápočet 1 Flashcards _ Quizlet.pdf",
-          "card": 67,
+          "card": 47,
           "verifiedIn": "1. zapocet.pdf",
           "images": [
-            "img-030.jpg",
-            "img-031.jpg",
-            "img-041.jpg"
+            "img-021.jpg"
           ]
         },
         "curriculum": {
-          "week": 4,
-          "topic": "Tráviaci systém 2",
+          "week": 5,
+          "topic": "Lymfatický systém",
           "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
         }
       },
       {
-        "question": "Štruktúry tzv. trias hepatica sú uložené v hustom kolagénovom väzive",
+        "question": "Lymfatické folikuly sa nachádzajú len v lymfatických uzlinách",
         "answers": [
           "Pravda",
           "Nepravda"
@@ -260,23 +218,119 @@
         ],
         "source": {
           "file": "histológia zápočet 1 Flashcards _ Quizlet.pdf",
-          "card": 72,
+          "card": 62,
           "verifiedIn": "1. zapocet.pdf",
           "images": [
-            "img-042.jpg",
+            "img-028.jpg",
+            "img-037.jpg",
+            "img-199.jpg"
+          ]
+        },
+        "curriculum": {
+          "week": 5,
+          "topic": "Lymfatický systém",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "question": "Slezina neobsahuje aferentné lymfatické cievy, preto sa nepodieľa na filtrácii lymfy",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          0
+        ],
+        "source": {
+          "file": "histológia zápočet 1 Flashcards _ Quizlet.pdf",
+          "card": 63,
+          "verifiedIn": "1. zapocet.pdf",
+          "images": [
+            "img-028.jpg",
+            "img-037.jpg"
+          ]
+        },
+        "curriculum": {
+          "week": 5,
+          "topic": "Lymfatický systém",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "question": "Kôra týmusu je v HE tmavšia pre množstvo B-lymfocytov, ktoré ju osídľujú",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          1
+        ],
+        "source": {
+          "file": "histológia zápočet 1 Flashcards _ Quizlet.pdf",
+          "card": 64,
+          "verifiedIn": "1. zapocet.pdf",
+          "images": [
+            "img-029.jpg",
+            "img-155.jpg"
+          ]
+        },
+        "curriculum": {
+          "week": 5,
+          "topic": "Lymfatický systém",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "question": "Hassallove telieska sa nachádzajú v dreni týmusu",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          0
+        ],
+        "source": {
+          "file": "histológia zápočet 1 Flashcards _ Quizlet.pdf",
+          "card": 70,
+          "verifiedIn": "1. zapocet.pdf",
+          "images": [
+            "img-032.jpg",
+            "img-038.jpg"
+          ]
+        },
+        "curriculum": {
+          "week": 5,
+          "topic": "Lymfatický systém",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "question": "Hassallove telieska sú uložené v kôre týmusu",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          1
+        ],
+        "source": {
+          "file": "histológia zápočet 1 Flashcards _ Quizlet.pdf",
+          "card": 73,
+          "verifiedIn": "1. zapocet.pdf",
+          "images": [
             "img-043.jpg",
-            "img-079.jpg",
-            "img-106.jpg"
+            "img-052.jpg",
+            "img-081.jpg"
           ]
         },
         "curriculum": {
-          "week": 4,
-          "topic": "Tráviaci systém 2",
+          "week": 5,
+          "topic": "Lymfatický systém",
           "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
         }
       },
       {
-        "question": "V žlčníku sa na hranici medzi tunica mucosa a tunica submucosa nachádza dobre vyvinutá lamina muscularis mucosae",
+        "question": "Biela pulpa sleziny obsahuje iba B-lymfocyty",
         "answers": [
           "Pravda",
           "Nepravda"
@@ -286,24 +340,23 @@
         ],
         "source": {
           "file": "histológia zápočet 1 Flashcards _ Quizlet.pdf",
-          "card": 83,
+          "card": 76,
           "verifiedIn": "1. zapocet.pdf",
           "images": [
-            "img-048.jpg",
-            "img-049.jpg",
-            "img-103.jpg",
-            "img-104.jpg",
-            "img-106.jpg"
+            "img-045.jpg",
+            "img-060.jpg",
+            "img-075.jpg",
+            "img-082.jpg"
           ]
         },
         "curriculum": {
-          "week": 4,
-          "topic": "Tráviaci systém 2",
+          "week": 5,
+          "topic": "Lymfatický systém",
           "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
         }
       },
       {
-        "question": "Dissého priestor pečene je súčasťou intrahepatálneho žlčového systému",
+        "question": "Appendix vermiformis patrí medzi opuzdrené lymfatické orgány",
         "answers": [
           "Pravda",
           "Nepravda"
@@ -313,334 +366,101 @@
         ],
         "source": {
           "file": "histológia zápočet 1 Flashcards _ Quizlet.pdf",
-          "card": 90,
+          "card": 77,
           "verifiedIn": "1. zapocet.pdf",
           "images": [
-            "img-054.jpg",
-            "img-076.jpg",
-            "img-090.jpg"
-          ]
-        },
-        "curriculum": {
-          "week": 4,
-          "topic": "Tráviaci systém 2",
-          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
-        }
-      },
-      {
-        "question": "Cytoplazma hepatocytu sa dobre farbí eozínom a je acidofilná",
-        "answers": [
-          "Pravda",
-          "Nepravda"
-        ],
-        "correct": [
-          0
-        ],
-        "source": {
-          "file": "histológia zápočet 1 Flashcards _ Quizlet.pdf",
-          "card": 92,
-          "verifiedIn": "1. zapocet.pdf",
-          "images": [
-            "img-055.jpg",
-            "img-085.jpg",
-            "img-087.jpg"
-          ]
-        },
-        "curriculum": {
-          "week": 4,
-          "topic": "Tráviaci systém 2",
-          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
-        }
-      },
-      {
-        "question": "Počiatočným úsekom vývodovej časti veľkých slinných žliaz sú centroacinózne bunky",
-        "answers": [
-          "Pravda",
-          "Nepravda"
-        ],
-        "correct": [
-          1
-        ],
-        "source": {
-          "file": "histológia zápočet 1 Flashcards _ Quizlet.pdf",
-          "card": 93,
-          "verifiedIn": "1. zapocet.pdf",
-          "images": [
-            "img-044.jpg",
-            "img-055.jpg",
-            "img-073.jpg"
-          ]
-        },
-        "curriculum": {
-          "week": 4,
-          "topic": "Tráviaci systém 2",
-          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
-        }
-      },
-      {
-        "question": "Endokrinná časť pankreasu je tvorená seróznymi bunkami",
-        "answers": [
-          "Pravda",
-          "Nepravda"
-        ],
-        "correct": [
-          1
-        ],
-        "source": {
-          "file": "histológia zápočet 1 Flashcards _ Quizlet.pdf",
-          "card": 95,
-          "verifiedIn": "1. zapocet.pdf",
-          "images": [
-            "img-056.jpg",
-            "img-073.jpg"
-          ]
-        },
-        "curriculum": {
-          "week": 4,
-          "topic": "Tráviaci systém 2",
-          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
-        }
-      },
-      {
-        "question": "Glandula sublingualis je zložená, čisto serózna žľaza produkujúca riedky proteínový sekrét",
-        "answers": [
-          "Pravda",
-          "Nepravda"
-        ],
-        "correct": [
-          1
-        ],
-        "source": {
-          "file": "histológia zápočet 1 Flashcards _ Quizlet.pdf",
-          "card": 105,
-          "verifiedIn": "1. zapocet.pdf",
-          "images": [
-            "img-062.jpg",
-            "img-077.jpg",
-            "img-086.jpg"
-          ]
-        },
-        "curriculum": {
-          "week": 4,
-          "topic": "Tráviaci systém 2",
-          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
-        }
-      },
-      {
-        "question": "Najmenšie žlčové kapiláry (canaliculi biliferi) v pečeni nemajú vlastnú stenu, sú ohraničené susediacimi hepatocytmi",
-        "answers": [
-          "Pravda",
-          "Nepravda"
-        ],
-        "correct": [
-          0
-        ],
-        "source": {
-          "file": "histológia zápočet 1 Flashcards _ Quizlet.pdf",
-          "card": 110,
-          "verifiedIn": "1. zapocet.pdf",
-          "images": [
-            "img-066.jpg"
-          ]
-        },
-        "curriculum": {
-          "week": 4,
-          "topic": "Tráviaci systém 2",
-          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
-        }
-      },
-      {
-        "question": "Kupfferove bunky pečene sú deriváty monocytov a nachádzajú sa na vnútornej stene sínusoid",
-        "answers": [
-          "Pravda",
-          "Nepravda"
-        ],
-        "correct": [
-          0
-        ],
-        "source": {
-          "file": "histológia zápočet 1 Flashcards _ Quizlet.pdf",
-          "card": 111,
-          "verifiedIn": "1. zapocet.pdf",
-          "images": [
-            "img-067.jpg"
-          ]
-        },
-        "curriculum": {
-          "week": 4,
-          "topic": "Tráviaci systém 2",
-          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
-        }
-      },
-      {
-        "question": "Glandula submandibularis je seromucinózna žľaza s prevahou seróznej zložky, takže v HE je viac bazofilná",
-        "answers": [
-          "Pravda",
-          "Nepravda"
-        ],
-        "correct": [
-          0
-        ],
-        "source": {
-          "file": "histológia zápočet 1 Flashcards _ Quizlet.pdf",
-          "card": 117,
-          "verifiedIn": "1. zapocet.pdf",
-          "images": [
-            "img-070.jpg",
-            "img-082.jpg",
-            "img-092.jpg"
-          ]
-        },
-        "curriculum": {
-          "week": 4,
-          "topic": "Tráviaci systém 2",
-          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
-        }
-      },
-      {
-        "question": "Perisínusoidový (Dissého) priestor pečene je vymedzený sínusoidových endotelom a hepatocytmi s početnými mikroklkmi",
-        "answers": [
-          "Pravda",
-          "Nepravda"
-        ],
-        "correct": [
-          0
-        ],
-        "source": {
-          "file": "histológia zápočet 1 Flashcards _ Quizlet.pdf",
-          "card": 119,
-          "verifiedIn": "1. zapocet.pdf",
-          "images": [
-            "img-071.jpg"
-          ]
-        },
-        "curriculum": {
-          "week": 4,
-          "topic": "Tráviaci systém 2",
-          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
-        }
-      },
-      {
-        "question": "Serózne acíny a mucinózne tubuly sú súčasťou glandula submandibularis aj glandula sublingualis",
-        "answers": [
-          "Pravda",
-          "Nepravda"
-        ],
-        "correct": [
-          0
-        ],
-        "source": {
-          "file": "histológia zápočet 1 Flashcards _ Quizlet.pdf",
-          "card": 134,
-          "verifiedIn": "1. zapocet.pdf",
-          "images": [
-            "img-098.jpg"
-          ]
-        },
-        "curriculum": {
-          "week": 4,
-          "topic": "Tráviaci systém 2",
-          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
-        }
-      },
-      {
-        "question": "Lamina propria sliznice žlčníka obsahuje charakteristické Itove bunky",
-        "answers": [
-          "Pravda",
-          "Nepravda"
-        ],
-        "correct": [
-          1
-        ],
-        "source": {
-          "file": "histológia zápočet 1 Flashcards _ Quizlet.pdf",
-          "card": 135,
-          "verifiedIn": "1. zapocet.pdf",
-          "images": [
-            "img-098.jpg",
-            "img-101.jpg",
-            "img-120.jpg",
-            "img-124.jpg"
-          ]
-        },
-        "curriculum": {
-          "week": 4,
-          "topic": "Tráviaci systém 2",
-          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
-        }
-      },
-      {
-        "question": "alfa (A) bunky Langerhansových ostrovčekov pankreasu produkujú inzulín a sú uložené v centre ostrovčeka",
-        "answers": [
-          "Pravda",
-          "Nepravda"
-        ],
-        "correct": [
-          1
-        ],
-        "source": {
-          "file": "histológia zápočet 1 Flashcards _ Quizlet.pdf",
-          "card": 138,
-          "verifiedIn": "1. zapocet.pdf",
-          "images": [
-            "img-099.jpg",
-            "img-131.jpg"
-          ]
-        },
-        "curriculum": {
-          "week": 4,
-          "topic": "Tráviaci systém 2",
-          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
-        }
-      },
-      {
-        "question": "Najmenšie žlčovody v pečeni sú uložené medzi hepatocytmi",
-        "answers": [
-          "Pravda",
-          "Nepravda"
-        ],
-        "correct": [
-          0
-        ],
-        "source": {
-          "file": "histológia zápočet 1 Flashcards _ Quizlet.pdf",
-          "card": 142,
-          "verifiedIn": "1. zapocet.pdf",
-          "images": [
-            "img-100.jpg"
-          ]
-        },
-        "curriculum": {
-          "week": 4,
-          "topic": "Tráviaci systém 2",
-          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
-        }
-      },
-      {
-        "question": "Trojica interlobulárna véna, artéria a žlčovod v pečeni sa označuje ako trias hepatica",
-        "answers": [
-          "Pravda",
-          "Nepravda"
-        ],
-        "correct": [
-          0
-        ],
-        "source": {
-          "file": "histológia zápočet 1 Flashcards _ Quizlet.pdf",
-          "card": 144,
-          "verifiedIn": "1. zapocet.pdf",
-          "images": [
+            "img-045.jpg",
+            "img-053.jpg",
+            "img-078.jpg",
             "img-102.jpg"
           ]
         },
         "curriculum": {
-          "week": 4,
-          "topic": "Tráviaci systém 2",
+          "week": 5,
+          "topic": "Lymfatický systém",
           "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
         }
       },
       {
-        "question": "Prúžkované vývody sú typické pre exokrinnú časť pankreasu",
+        "question": "Billrothove povrazce sleziny sa vďaka prítomnosti makrofágov podieľajú na odstraňovaní starých a poškodených červených krviniek v slezine",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          0
+        ],
+        "source": {
+          "file": "histológia zápočet 1 Flashcards _ Quizlet.pdf",
+          "card": 87,
+          "verifiedIn": "1. zapocet.pdf",
+          "images": [
+            "img-051.jpg",
+            "img-055.jpg",
+            "img-081.jpg",
+            "img-085.jpg"
+          ]
+        },
+        "curriculum": {
+          "week": 5,
+          "topic": "Lymfatický systém",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "question": "Nahromadenie lymfatického tkaniva v radix linguae sa označuje ako tonsilla lingualis",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          0
+        ],
+        "source": {
+          "file": "histológia zápočet 1 Flashcards _ Quizlet.pdf",
+          "card": 88,
+          "verifiedIn": "1. zapocet.pdf",
+          "images": [
+            "img-053.jpg",
+            "img-074.jpg",
+            "img-089.jpg"
+          ]
+        },
+        "curriculum": {
+          "week": 5,
+          "topic": "Lymfatický systém",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "question": "MALT (mucose-associated lymphoid tissue) sa nachádza v slizniciach niektorých orgánov tráviaceho, dýchacieho a urogenitálneho systému",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          0
+        ],
+        "source": {
+          "file": "histológia zápočet 1 Flashcards _ Quizlet.pdf",
+          "card": 89,
+          "verifiedIn": "1. zapocet.pdf",
+          "images": [
+            "img-054.jpg",
+            "img-082.jpg",
+            "img-083.jpg",
+            "img-095.jpg",
+            "img-138.jpg"
+          ]
+        },
+        "curriculum": {
+          "week": 5,
+          "topic": "Lymfatický systém",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "question": "Lymfatické uzlíky v appendix vermiformis vytvárajú zhluky - skupiny uzlíkov a sú známe ako Peyerove plaky",
         "answers": [
           "Pravda",
           "Nepravda"
@@ -650,20 +470,169 @@
         ],
         "source": {
           "file": "histológia zápočet 1 Flashcards _ Quizlet.pdf",
-          "card": 150,
+          "card": 94,
           "verifiedIn": "1. zapocet.pdf",
           "images": [
+            "img-042.jpg",
+            "img-056.jpg",
+            "img-059.jpg",
+            "img-078.jpg"
+          ]
+        },
+        "curriculum": {
+          "week": 5,
+          "topic": "Lymfatický systém",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "question": "V primárnych lymfatických uzlíkoch dochádza k aktivácii a diferenciácii B-lymfocytov, čo sa prejaví ako svetlo sa farbiace zárodočné centrum",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          1
+        ],
+        "source": {
+          "file": "histológia zápočet 1 Flashcards _ Quizlet.pdf",
+          "card": 99,
+          "verifiedIn": "1. zapocet.pdf",
+          "images": [
+            "img-059.jpg",
+            "img-065.jpg",
+            "img-074.jpg",
+            "img-084.jpg"
+          ]
+        },
+        "curriculum": {
+          "week": 5,
+          "topic": "Lymfatický systém",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "question": "T-lymfocyty vytvárajú periarteriolárnu lymfatickú pošvu v slezine",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          0
+        ],
+        "source": {
+          "file": "histológia zápočet 1 Flashcards _ Quizlet.pdf",
+          "card": 104,
+          "verifiedIn": "1. zapocet.pdf",
+          "images": [
+            "img-062.jpg",
+            "img-074.jpg",
+            "img-090.jpg"
+          ]
+        },
+        "curriculum": {
+          "week": 5,
+          "topic": "Lymfatický systém",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "question": "Sekundárne lymfatické uzlíky môžeme nájsť v appendixe, lymfatickej uzline, slezine a v podnebnej mandli",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          0
+        ],
+        "source": {
+          "file": "histológia zápočet 1 Flashcards _ Quizlet.pdf",
+          "card": 107,
+          "verifiedIn": "1. zapocet.pdf",
+          "images": [
+            "img-064.jpg"
+          ]
+        },
+        "curriculum": {
+          "week": 5,
+          "topic": "Lymfatický systém",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "question": "Stróma lymfatickej uzliny je tvorená retikulovým epitelom",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          1
+        ],
+        "source": {
+          "file": "histológia zápočet 1 Flashcards _ Quizlet.pdf",
+          "card": 120,
+          "verifiedIn": "1. zapocet.pdf",
+          "images": [
+            "img-071.jpg",
+            "img-072.jpg"
+          ]
+        },
+        "curriculum": {
+          "week": 5,
+          "topic": "Lymfatický systém",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "question": "Kôra lymfatickej uzliny obsahuje lymfatické uzlíky a retikulové väzivo",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          0
+        ],
+        "source": {
+          "file": "histológia zápočet 1 Flashcards _ Quizlet.pdf",
+          "card": 124,
+          "verifiedIn": "1. zapocet.pdf",
+          "images": [
+            "img-096.jpg",
+            "img-099.jpg"
+          ]
+        },
+        "curriculum": {
+          "week": 5,
+          "topic": "Lymfatický systém",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "question": "Väzivové septá rozdeľujú parenchým týmusu na nepravé lalôčiky",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          0
+        ],
+        "source": {
+          "file": "histológia zápočet 1 Flashcards _ Quizlet.pdf",
+          "card": 128,
+          "verifiedIn": "1. zapocet.pdf",
+          "images": [
+            "img-097.jpg",
             "img-104.jpg"
           ]
         },
         "curriculum": {
-          "week": 4,
-          "topic": "Tráviaci systém 2",
+          "week": 5,
+          "topic": "Lymfatický systém",
           "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
         }
       },
       {
-        "question": "Glandula sublingualis je zmiešaná seromucinózna žľaza s prevahou mucinóznych tubulov",
+        "question": "Radix linguae obsahuje množstvo lymfatických uzlíkov a tiež mucinózne Weberove žliazky",
         "answers": [
           "Pravda",
           "Nepravda"
@@ -673,20 +642,20 @@
         ],
         "source": {
           "file": "histológia zápočet 1 Flashcards _ Quizlet.pdf",
-          "card": 155,
+          "card": 137,
           "verifiedIn": "1. zapocet.pdf",
           "images": [
-            "img-108.jpg"
+            "img-099.jpg"
           ]
         },
         "curriculum": {
-          "week": 4,
-          "topic": "Tráviaci systém 2",
+          "week": 5,
+          "topic": "Lymfatický systém",
           "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
         }
       },
       {
-        "question": "Exokrinná časť pankreasu je v HE tmavšia v porovnaní s endokrinnou časťou",
+        "question": "Podnebná mandľa (tonsilla palatina) je pokrytá viacvrstvovým plochým epitelom, jej spodinu tvorí väzivová kapsula",
         "answers": [
           "Pravda",
           "Nepravda"
@@ -696,20 +665,20 @@
         ],
         "source": {
           "file": "histológia zápočet 1 Flashcards _ Quizlet.pdf",
-          "card": 156,
+          "card": 139,
           "verifiedIn": "1. zapocet.pdf",
           "images": [
-            "img-108.jpg"
+            "img-099.jpg"
           ]
         },
         "curriculum": {
-          "week": 4,
-          "topic": "Tráviaci systém 2",
+          "week": 5,
+          "topic": "Lymfatický systém",
           "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
         }
       },
       {
-        "question": "Pre glandula parotis sú okrem seróznych acínov typické aj prúžkované vývody",
+        "question": "Retikuloepitelové bunky tvoria vnútornú strómu týmusu",
         "answers": [
           "Pravda",
           "Nepravda"
@@ -719,22 +688,20 @@
         ],
         "source": {
           "file": "histológia zápočet 1 Flashcards _ Quizlet.pdf",
-          "card": 167,
+          "card": 147,
           "verifiedIn": "1. zapocet.pdf",
           "images": [
-            "img-117.jpg",
-            "img-123.jpg",
-            "img-141.jpg"
+            "img-103.jpg"
           ]
         },
         "curriculum": {
-          "week": 4,
-          "topic": "Tráviaci systém 2",
+          "week": 5,
+          "topic": "Lymfatický systém",
           "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
         }
       },
       {
-        "question": "Centroacinózne bunky pankreasu formujú intraacinóznu časť najmenších vývodov jeho exokrinnej časti",
+        "question": "Parakortex lymfatickej uzliny je sídlom najmä T-lymfocytov",
         "answers": [
           "Pravda",
           "Nepravda"
@@ -744,20 +711,20 @@
         ],
         "source": {
           "file": "histológia zápočet 1 Flashcards _ Quizlet.pdf",
-          "card": 178,
+          "card": 153,
           "verifiedIn": "1. zapocet.pdf",
           "images": [
-            "img-126.jpg"
+            "img-107.jpg"
           ]
         },
         "curriculum": {
-          "week": 4,
-          "topic": "Tráviaci systém 2",
+          "week": 5,
+          "topic": "Lymfatický systém",
           "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
         }
       },
       {
-        "question": "Glandula sublingualis je zmiešanou tubuloalveolárnou žľazou, v ktorej parenchýme prevládajú mucinózne tubuly",
+        "question": "Parenchým týmusu je v dospelosti redukovaný a nahrádzaný tukovým väzivom",
         "answers": [
           "Pravda",
           "Nepravda"
@@ -767,20 +734,22 @@
         ],
         "source": {
           "file": "histológia zápočet 1 Flashcards _ Quizlet.pdf",
-          "card": 186,
+          "card": 157,
           "verifiedIn": "1. zapocet.pdf",
           "images": [
-            "img-130.jpg"
+            "img-109.jpg",
+            "img-120.jpg",
+            "img-121.jpg"
           ]
         },
         "curriculum": {
-          "week": 4,
-          "topic": "Tráviaci systém 2",
+          "week": 5,
+          "topic": "Lymfatický systém",
           "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
         }
       },
       {
-        "question": "Perisínusoidový (Dissého) priestor pečene má významnú úlohu najmä pri výmene tráviacich enzýmov",
+        "question": "Lymfatické uzlíky vo všetkých sekundárnych lymfatických orgánoch sa označuju aj ako Malpighiho telieska",
         "answers": [
           "Pravda",
           "Nepravda"
@@ -790,20 +759,183 @@
         ],
         "source": {
           "file": "histológia zápočet 1 Flashcards _ Quizlet.pdf",
-          "card": 191,
+          "card": 158,
           "verifiedIn": "1. zapocet.pdf",
           "images": [
+            "img-110.jpg"
+          ]
+        },
+        "curriculum": {
+          "week": 5,
+          "topic": "Lymfatický systém",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "question": "Riedke kolagénové väzivo v sliznici appendix vermiformis obsahuje zhluky lymfatického tkaniva",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          0
+        ],
+        "source": {
+          "file": "histológia zápočet 1 Flashcards _ Quizlet.pdf",
+          "card": 161,
+          "verifiedIn": "1. zapocet.pdf",
+          "images": [
+            "img-113.jpg"
+          ]
+        },
+        "curriculum": {
+          "week": 5,
+          "topic": "Lymfatický systém",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "question": "Kortex lymfatickej uzliny obsahuje najmä štruktúry s prevahou B-lymfocytov - lymfatické uzlíky",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          0
+        ],
+        "source": {
+          "file": "histológia zápočet 1 Flashcards _ Quizlet.pdf",
+          "card": 168,
+          "verifiedIn": "1. zapocet.pdf",
+          "images": [
+            "img-117.jpg"
+          ]
+        },
+        "curriculum": {
+          "week": 5,
+          "topic": "Lymfatický systém",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "question": "Súčasťou bielej pulpy v slezine je arteriola centralis",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          0
+        ],
+        "source": {
+          "file": "histológia zápočet 1 Flashcards _ Quizlet.pdf",
+          "card": 171,
+          "verifiedIn": "1. zapocet.pdf",
+          "images": [
+            "img-120.jpg"
+          ]
+        },
+        "curriculum": {
+          "week": 5,
+          "topic": "Lymfatický systém",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "question": "Vnútornú strómu týmusu tvoria retikulové bunky a retikulové vlákna",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          1
+        ],
+        "source": {
+          "file": "histológia zápočet 1 Flashcards _ Quizlet.pdf",
+          "card": 180,
+          "verifiedIn": "1. zapocet.pdf",
+          "images": [
+            "img-127.jpg",
+            "img-128.jpg"
+          ]
+        },
+        "curriculum": {
+          "week": 5,
+          "topic": "Lymfatický systém",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "question": "Marginálna zóna oddeľuje bielu a červenú pulpu sleziny",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          0
+        ],
+        "source": {
+          "file": "histológia zápočet 1 Flashcards _ Quizlet.pdf",
+          "card": 181,
+          "verifiedIn": "1. zapocet.pdf",
+          "images": [
+            "img-128.jpg"
+          ]
+        },
+        "curriculum": {
+          "week": 5,
+          "topic": "Lymfatický systém",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "question": "Výbežky retikuloepitelových buniek spolu s endotelom kapilár v kôre týmusu vytvárajú krvno-týmusovú bariéru dôležitú pre vyvíjajúce sa T-lymfocyty",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          0
+        ],
+        "source": {
+          "file": "histológia zápočet 1 Flashcards _ Quizlet.pdf",
+          "card": 188,
+          "verifiedIn": "1. zapocet.pdf",
+          "images": [
+            "img-132.jpg"
+          ]
+        },
+        "curriculum": {
+          "week": 5,
+          "topic": "Lymfatický systém",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "question": "Periarteriolárna lymfatická pošva (PALS) sa nachádza v lymfatickej uzline",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          1
+        ],
+        "source": {
+          "file": "histológia zápočet 1 Flashcards _ Quizlet.pdf",
+          "card": 190,
+          "verifiedIn": "1. zapocet.pdf",
+          "images": [
+            "img-133.jpg",
             "img-134.jpg"
           ]
         },
         "curriculum": {
-          "week": 4,
-          "topic": "Tráviaci systém 2",
+          "week": 5,
+          "topic": "Lymfatický systém",
           "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
         }
       },
       {
-        "question": "Sínusoidy pečene obsahujú zmiešanú krv vena portae a arteria hepatica",
+        "question": "Súčasťou parenchýmu podnebnej mandle sú lymfatické uzlíky s B-lymfocytmi",
         "answers": [
           "Pravda",
           "Nepravda"
@@ -813,20 +945,44 @@
         ],
         "source": {
           "file": "histológia zápočet 1 Flashcards _ Quizlet.pdf",
-          "card": 193,
+          "card": 194,
           "verifiedIn": "1. zapocet.pdf",
           "images": [
-            "img-135.jpg"
+            "img-141.jpg"
           ]
         },
         "curriculum": {
-          "week": 4,
-          "topic": "Tráviaci systém 2",
+          "week": 5,
+          "topic": "Lymfatický systém",
           "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
         }
       },
       {
-        "question": "Pečeňové sínusoidy sú vystlané mezotelom",
+        "question": "Lymfatické folikuly možno histologicky vizualizovať ako zhluky buniek v lymfatických tkanivách",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          0
+        ],
+        "source": {
+          "file": "histológia zápočet 1 Flashcards _ Quizlet.pdf",
+          "card": 200,
+          "verifiedIn": "1. zapocet.pdf",
+          "images": [
+            "img-154.jpg",
+            "img-155.jpg"
+          ]
+        },
+        "curriculum": {
+          "week": 5,
+          "topic": "Lymfatický systém",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "question": "Lymfatické folikuly neobsahujú žiadne podporné stromálne bunky",
         "answers": [
           "Pravda",
           "Nepravda"
@@ -836,43 +992,20 @@
         ],
         "source": {
           "file": "histológia zápočet 1 Flashcards _ Quizlet.pdf",
-          "card": 206,
+          "card": 203,
           "verifiedIn": "1. zapocet.pdf",
           "images": [
-            "img-157.jpg"
+            "img-155.jpg"
           ]
         },
         "curriculum": {
-          "week": 4,
-          "topic": "Tráviaci systém 2",
+          "week": 5,
+          "topic": "Lymfatický systém",
           "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
         }
       },
       {
-        "question": "Podjazyková žľaza obsahuje vyšší podiel seróznych acínov v porovnaní s príušnou žľazou",
-        "answers": [
-          "Pravda",
-          "Nepravda"
-        ],
-        "correct": [
-          1
-        ],
-        "source": {
-          "file": "histológia zápočet 1 Flashcards _ Quizlet.pdf",
-          "card": 227,
-          "verifiedIn": "1. zapocet.pdf",
-          "images": [
-            "img-205.jpg"
-          ]
-        },
-        "curriculum": {
-          "week": 4,
-          "topic": "Tráviaci systém 2",
-          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
-        }
-      },
-      {
-        "question": "Sekrét exokrinnej časti pankreasu má serózny charakter",
+        "question": "Prítomnosť zárodočných centier v lymfatických uzlíkoch naznačuje aktívnu imunitnú odpoveď",
         "answers": [
           "Pravda",
           "Nepravda"
@@ -882,20 +1015,20 @@
         ],
         "source": {
           "file": "histológia zápočet 1 Flashcards _ Quizlet.pdf",
-          "card": 237,
+          "card": 221,
           "verifiedIn": "1. zapocet.pdf",
           "images": [
-            "img-209.jpg"
+            "img-201.jpg"
           ]
         },
         "curriculum": {
-          "week": 4,
-          "topic": "Tráviaci systém 2",
+          "week": 5,
+          "topic": "Lymfatický systém",
           "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
         }
       },
       {
-        "question": "Itove bunky (pečeňové hviezdicovité bunky) uskladňujú vitamín A",
+        "question": "Mandle sú súčasťou slizničného lymfatického tkaniva (MALT)",
         "answers": [
           "Pravda",
           "Nepravda"
@@ -905,44 +1038,20 @@
         ],
         "source": {
           "file": "histológia zápočet 1 Flashcards _ Quizlet.pdf",
-          "card": 238,
+          "card": 225,
           "verifiedIn": "1. zapocet.pdf",
           "images": [
-            "img-209.jpg",
-            "img-210.jpg"
+            "img-204.jpg"
           ]
         },
         "curriculum": {
-          "week": 4,
-          "topic": "Tráviaci systém 2",
+          "week": 5,
+          "topic": "Lymfatický systém",
           "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
         }
       },
       {
-        "question": "Hepatocyty sú usporiadané do platničiek alebo povrazcov odstupujúcich radiálne od centrálnej vény",
-        "answers": [
-          "Pravda",
-          "Nepravda"
-        ],
-        "correct": [
-          0
-        ],
-        "source": {
-          "file": "histológia zápočet 1 Flashcards _ Quizlet.pdf",
-          "card": 241,
-          "verifiedIn": "1. zapocet.pdf",
-          "images": [
-            "img-211.jpg"
-          ]
-        },
-        "curriculum": {
-          "week": 4,
-          "topic": "Tráviaci systém 2",
-          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
-        }
-      },
-      {
-        "question": "Veľké slinné žľazy obsahujú vsunuté vývody, ktoré sú vystlané cylindrickým epitelom.",
+        "question": "MALT (mucosa-associated lymphoid tissue) je dôležitou súčasťou tunica submucosa niektorých orgánov aj tráviaceho systému.",
         "answers": [
           "Pravda",
           "Nepravda"
@@ -953,18 +1062,60 @@
         "source": {
           "file": "1. zapocet.pdf",
           "images": [
-            "img-157.jpg"
+            "img-103.jpg"
+          ],
+          "keyFrom": "Forms"
+        },
+        "curriculum": {
+          "week": 5,
+          "topic": "Lymfatický systém",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "question": "Podnebná mandľa (tonsilla palatina) je pokrytá viacradovým cylindrickým epitelom s riasinkami a pohárikovými bunkami.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          1
+        ],
+        "source": {
+          "file": "1. zapocet.pdf",
+          "images": [
+            "img-112.jpg"
+          ],
+          "keyFrom": "Forms"
+        },
+        "curriculum": {
+          "week": 5,
+          "topic": "Lymfatický systém",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "question": "Dreň týmusu neobsahuje žiadne zrelé T-lymfocyty, preto je svetlejšia v porovnaní s kôrou vo farbení HE.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          1
+        ],
+        "source": {
+          "file": "1. zapocet.pdf",
+          "images": [
+            "img-205.jpg"
           ],
           "keyFrom": "Moodle"
         },
         "curriculum": {
-          "week": 4,
-          "topic": "Tráviaci systém 2",
+          "week": 5,
+          "topic": "Lymfatický systém",
           "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
         }
       }
-    ],
-    "sectionLabel": "Týždeň",
-    "section": "04. týždeň"
+    ]
   }
 ]

@@ -1,10 +1,15 @@
 [
   {
-    "title": "Histológia – 11. týždeň – Nervový systém",
-    "description": "Miecha, mozgová a mozočková kôra, gangliá, periférny nerv a vývin nervového systému. Otázky s výberom viacerých odpovedí zo zbierky Histológia a embryológia v otázkach (Miko, Klein, Juríková, UK 2025); kľúč podľa zbierky.",
+    "title": "Histológia – 11. týždeň – Skúškové otázky",
+    "description": "Nervový systém: miecha, mozgová a mozočková kôra, gangliá, periférny nerv a vývin nervového systému. Otázky s výberom viacerých odpovedí zo zbierky Histológia a embryológia v otázkach (Miko, Klein, Juríková, UK 2025); kľúč podľa zbierky.",
     "year": 2,
     "category": "Histológia",
-    "sortOrder": 11,
+    "sortOrder": 11.1,
+    "previousTitles": [
+      "Histológia – 11. týždeň – Nervový systém"
+    ],
+    "sectionLabel": "Týždeň",
+    "section": "11. týždeň",
     "questions": [
       {
         "question": "Ktoré gangliá obsahujú bunkové telá senzitívnych neurónov?",
@@ -981,8 +986,6 @@
           "page": 277
         }
       }
-    ],
-    "sectionLabel": "Týždeň",
-    "section": "11. týždeň"
+    ]
   }
 ]

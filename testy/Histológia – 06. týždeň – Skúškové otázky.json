@@ -1,10 +1,15 @@
 [
   {
-    "title": "Histológia – 06. týždeň – Dýchací systém – zbierka",
-    "description": "Dýchacie cesty, priedušnica, bronchy, pľúca, pneumocyty a vývin dýchacieho systému. Otázky s výberom viacerých odpovedí zo zbierky Histológia a embryológia v otázkach (Miko, Klein, Juríková, UK 2025); kľúč podľa zbierky.",
+    "title": "Histológia – 06. týždeň – Skúškové otázky",
+    "description": "Dýchací systém: dýchacie cesty, priedušnica, bronchy, pľúca, pneumocyty a vývin dýchacieho systému. Otázky s výberom viacerých odpovedí zo zbierky Histológia a embryológia v otázkach (Miko, Klein, Juríková, UK 2025); kľúč podľa zbierky.",
     "year": 2,
     "category": "Histológia",
-    "sortOrder": 6.5,
+    "sortOrder": 6.1,
+    "previousTitles": [
+      "Histológia – 06. týždeň – Dýchací systém – zbierka"
+    ],
+    "sectionLabel": "Týždeň",
+    "section": "06. týždeň",
     "questions": [
       {
         "question": "Ktoré zložky dýchacej sústavy patria do jej dýchacej časti?",
@@ -984,8 +989,6 @@
           "page": 210
         }
       }
-    ],
-    "sectionLabel": "Týždeň",
-    "section": "06. týždeň"
+    ]
   }
 ]

@@ -1,10 +1,15 @@
 [
   {
-    "title": "Histológia – 06. týždeň – Dýchací systém",
-    "description": "Epiglottis, hrtan, priedušnica, bronchy, bronchioly a pľúca.",
+    "title": "Histológia – 06. týždeň – Zápočet",
+    "description": "Dýchací systém: Epiglottis, hrtan, priedušnica, bronchy, bronchioly a pľúca.",
     "year": 2,
     "category": "Histológia",
-    "sortOrder": 6,
+    "sortOrder": 6.2,
+    "previousTitles": [
+      "Histológia – 06. týždeň – Dýchací systém"
+    ],
+    "sectionLabel": "Týždeň",
+    "section": "06. týždeň",
     "questions": [
       {
         "question": "Lúmen hrtana je vystlaný viacradovým cylindrickým riasinkovým epitelom s pohárikovými bunkami.",
@@ -1096,8 +1101,6 @@
           "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
         }
       }
-    ],
-    "sectionLabel": "Týždeň",
-    "section": "06. týždeň"
+    ]
   }
 ]

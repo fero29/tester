@@ -1,10 +1,15 @@
 [
   {
-    "title": "Histológia – 02. týždeň – Kardiovaskulárny systém – zbierka",
-    "description": "Stena ciev, artérie, vény, kapiláry, srdce a vývin srdca a ciev. Otázky s výberom viacerých odpovedí zo zbierky Histológia a embryológia v otázkach (Miko, Klein, Juríková, UK 2025); kľúč podľa zbierky.",
+    "title": "Histológia – 02. týždeň – Skúškové otázky",
+    "description": "Kardiovaskulárny systém: stena ciev, artérie, vény, kapiláry, srdce a vývin srdca a ciev. Otázky s výberom viacerých odpovedí zo zbierky Histológia a embryológia v otázkach (Miko, Klein, Juríková, UK 2025); kľúč podľa zbierky.",
     "year": 2,
     "category": "Histológia",
-    "sortOrder": 2.5,
+    "sortOrder": 2.1,
+    "previousTitles": [
+      "Histológia – 02. týždeň – Kardiovaskulárny systém – zbierka"
+    ],
+    "sectionLabel": "Týždeň",
+    "section": "02. týždeň",
     "questions": [
       {
         "question": "Ktoré tkanivo je najviac zastúpené v stenách arteriol?",
@@ -977,8 +982,6 @@
           "page": 130
         }
       }
-    ],
-    "sectionLabel": "Týždeň",
-    "section": "02. týždeň"
+    ]
   }
 ]

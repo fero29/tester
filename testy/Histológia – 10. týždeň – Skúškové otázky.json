@@ -1,10 +1,15 @@
 [
   {
-    "title": "Histológia – 10. týždeň – Žľazy s vnútornou sekréciou",
-    "description": "Hypofýza, epifýza, štítna žľaza, prištítne telieska, nadobličky a ich vývin. Otázky s výberom viacerých odpovedí zo zbierky Histológia a embryológia v otázkach (Miko, Klein, Juríková, UK 2025); kľúč podľa zbierky.",
+    "title": "Histológia – 10. týždeň – Skúškové otázky",
+    "description": "Žľazy s vnútornou sekréciou: hypofýza, epifýza, štítna žľaza, prištítne telieska, nadobličky a ich vývin. Otázky s výberom viacerých odpovedí zo zbierky Histológia a embryológia v otázkach (Miko, Klein, Juríková, UK 2025); kľúč podľa zbierky.",
     "year": 2,
     "category": "Histológia",
-    "sortOrder": 10,
+    "sortOrder": 10.1,
+    "previousTitles": [
+      "Histológia – 10. týždeň – Žľazy s vnútornou sekréciou"
+    ],
+    "sectionLabel": "Týždeň",
+    "section": "10. týždeň",
     "questions": [
       {
         "question": "Ktoré z nasledujúcich endokrinných žliaz majú bunky usporiadané do trámcov",
@@ -989,8 +994,6 @@
           "page": 155
         }
       }
-    ],
-    "sectionLabel": "Týždeň",
-    "section": "10. týždeň"
+    ]
   }
 ]
