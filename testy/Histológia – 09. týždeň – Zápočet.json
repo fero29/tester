@@ -1,0 +1,4315 @@
+[
+  {
+    "title": "Histológia – 09. týždeň – Zápočet",
+    "description": "Ženský pohlavný systém a embryologické štruktúry. Výroky zo zozbieraných zápočtových testov (Moodle, Forms); kľúč overený v učebnici Domoráková: Základy histológie II, pri každom výroku vysvetlenie so stranou. ⚠ označuje výroky na overenie u vyučujúceho.",
+    "year": 2,
+    "category": "Histológia",
+    "sortOrder": 9.2,
+    "generator": "work/histologia-zapocet2/build.py",
+    "sectionLabel": "Týždeň",
+    "section": "09. týždeň",
+    "questions": [
+      {
+        "id": "h2z-073",
+        "question": "Endocervix je vystlaný rovnakým epitelom ako pošva.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          1
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Endocervix (canalis cervicis) je vystlaný vysokým jednovrstvovým cylindrickým epitelom produkujúcim hlien, kým pošvu vystiela viacvrstvový plochý nerohovatejúci epitel. Rovnaký epitel ako pošva má iba exocervix (portio vaginalis) (Miko a kol., kap. 10, ot. 5 a 37; Eroschenko, Atlas, s. 536). ⚠ Na overenie u vyučujúceho: Zdroje si odporujú: h2z-073 (2. zapocet.pdf, z2-034/z2-052) má NEPRAVDA, h2z-074 (Zozbierané testy 1.pdf, z1-29, iba farba) má PRAVDA. Knihy potvrdzujú NEPRAVDA. Možné, že h2z-074 je chybný preklad tvrdenia o exocervixe (Miko kap. 10, ot. 5: „epitel exocervixu je rovnaký ako epitel vagíny“ = pravda).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "2. zapocet.pdf",
+            "Zozbierané testy 1.pdf"
+          ],
+          "images": [
+            "z1-29.png",
+            "z2-032.jpg",
+            "z2-034.jpg",
+            "z2-052.jpg",
+            "z2-054.jpg"
+          ],
+          "testKeys": [
+            "NEPRAVDA",
+            "PRAVDA"
+          ],
+          "textbookRefs": [
+            "Miko a kol., kap. 10, ot. 5",
+            "Miko a kol., kap. 10, ot. 37",
+            "Eroschenko, Atlas of Histology, s. 536",
+            "Domoráková II, s. 233"
+          ],
+          "keyConfidence": "low",
+          "originalTexts": [
+            "Endocervix je vystlaný rovnakým epitelom ako pošva.",
+            "Epitel endocervixu je rovnaký ako epitel vagíny"
+          ]
+        },
+        "curriculum": {
+          "week": 9,
+          "topic": "Ženský pohlavný systém a embryologické štruktúry",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-075",
+        "question": "Epitel exocervixu je rovnaký ako epitel pošvy.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          0
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Exocervix (portio vaginalis) je pokrytý viacvrstvovým plochým nerohovatejúcim epitelom, ktorý plynule prechádza do epitelu pošvy (Miko a kol., kap. 10, ot. 5 a 36; Eroschenko, Atlas, s. 536).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "Zozbierané testy 1.pdf"
+          ],
+          "images": [
+            "z1-17.png"
+          ],
+          "testKeys": [
+            "PRAVDA"
+          ],
+          "textbookRefs": [
+            "Miko a kol., kap. 10, ot. 5",
+            "Miko a kol., kap. 10, ot. 36",
+            "Eroschenko, Atlas of Histology, s. 536"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "Epitelium exocervixu je rovnaké ako vaginálny epitel."
+          ]
+        },
+        "curriculum": {
+          "week": 9,
+          "topic": "Ženský pohlavný systém a embryologické štruktúry",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-076",
+        "question": "Sliznica cervikálneho kanála sa počas menštruácie neodlučuje.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          0
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Na rozdiel od zona functionalis endometria tela maternice sa sliznica krčka mení počas cyklu len minimálne a pri menštruácii sa neodlučuje; cyklické zmeny vykazuje iba sekrécia cervikálnych žliazok (Eroschenko, Atlas, s. 535–536; Miko a kol., kap. 10, ot. 37).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "Zozbierané testy 1.pdf"
+          ],
+          "images": [
+            "z1-15.png"
+          ],
+          "testKeys": [
+            "PRAVDA"
+          ],
+          "textbookRefs": [
+            "Eroschenko, Atlas of Histology, s. 535",
+            "Eroschenko, Atlas of Histology, s. 536",
+            "Miko a kol., kap. 10, ot. 37"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "Sliznica cervikálneho kanála maternice sa počas menštruácie neodvaruje."
+          ]
+        },
+        "curriculum": {
+          "week": 9,
+          "topic": "Ženský pohlavný systém a embryologické štruktúry",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-077",
+        "question": "Sliznica krčka maternice neobsahuje žiadne žľazy.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          1
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Sliznica endocervixu obsahuje početné rozvetvené tubulózne cervikálne žľazy produkujúce hlien; bez žliazok je iba sliznica exocervixu (Miko a kol., kap. 10, ot. 5, 37 a 38; Eroschenko, Atlas, s. 535–536).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "Zozbierané testy 1.pdf"
+          ],
+          "images": [
+            "z1-13.png",
+            "z1-14.png",
+            "z1-22.png"
+          ],
+          "testKeys": [
+            "NEPRAVDA"
+          ],
+          "textbookRefs": [
+            "Miko a kol., kap. 10, ot. 5",
+            "Miko a kol., kap. 10, ot. 37",
+            "Miko a kol., kap. 10, ot. 38",
+            "Eroschenko, Atlas of Histology, s. 535",
+            "Eroschenko, Atlas of Histology, s. 536"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "Sliznica maternicového krčka maternice neobsahuje žiadne žľazy."
+          ]
+        },
+        "curriculum": {
+          "week": 9,
+          "topic": "Ženský pohlavný systém a embryologické štruktúry",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-078",
+        "question": "Stredná vrstva krčka maternice obsahuje v porovnaní so stenou fundu a tela maternice málo hladkej svaloviny a tvorí ju prevažne husté väzivo.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          0
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Svalovina myometria pokračuje do krčka, ale nie je taká kompaktná ako v tele maternice a väzivo krčka je fibróznejšie ako v maternici (Eroschenko, Atlas, s. 536). Poznámka: Domoráková II krčok histologicky neopisuje; atlas potvrdzuje menej svaloviny a fibróznejšie väzivo, ale výslovne neuvádza, že stredná vrstva je „prevažne husté väzivo“. Kľúč ponechaný.",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "Zozbierané testy 1.pdf"
+          ],
+          "images": [
+            "z1-17.png"
+          ],
+          "testKeys": [
+            "PRAVDA"
+          ],
+          "textbookRefs": [
+            "Eroschenko, Atlas of Histology, s. 536"
+          ],
+          "keyConfidence": "medium",
+          "originalTexts": [
+            "Stredná vrstva maternicového krčka maternice má málo hladkého svalstva (v porovnaní so stenou fundusu a tela) a pozostáva hlavne z hustého spojivového tkaniva."
+          ]
+        },
+        "curriculum": {
+          "week": 9,
+          "topic": "Ženský pohlavný systém a embryologické štruktúry",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-079",
+        "question": "Stróma krčka maternice je tvorená väzivom s kolagénovými a elastickými vláknami.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          0
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Väzivo krčka maternice je fibróznejšie ako v tele maternice a svalovina v ňom nie je kompaktná, takže strómu tvorí prevažne vláknité väzivo (Eroschenko, Atlas, s. 536). Poznámka: Knihy výslovne nespomínajú elastické vlákna v stróme krčka; atlas uvádza iba fibróznejšie väzivo. Kľúč ponechaný.",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "2. zapocet.pdf"
+          ],
+          "images": [
+            "z2-026.jpg",
+            "z2-068.jpg"
+          ],
+          "testKeys": [
+            "PRAVDA"
+          ],
+          "textbookRefs": [
+            "Eroschenko, Atlas of Histology, s. 536"
+          ],
+          "keyConfidence": "medium",
+          "originalTexts": [
+            "Stróma krčka maternice je zložená z väziva s kolagénovými a elastickými vláknami."
+          ]
+        },
+        "curriculum": {
+          "week": 9,
+          "topic": "Ženský pohlavný systém a embryologické štruktúry",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-080",
+        "question": "Endocervix je vystlaný jednovrstvovým kubickým epitelom.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          1
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Endocervix je vystlaný vysokým jednovrstvovým cylindrickým epitelom produkujúcim hlien, nie kubickým (Miko a kol., kap. 10, ot. 37; Eroschenko, Atlas, s. 536).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "Zozbierané testy 1.pdf"
+          ],
+          "images": [
+            "z1-23.png"
+          ],
+          "testKeys": [
+            "NEPRAVDA"
+          ],
+          "textbookRefs": [
+            "Miko a kol., kap. 10, ot. 37",
+            "Eroschenko, Atlas of Histology, s. 536"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "endocervix je lemovaný jednoduchým kvádrovým epitelom"
+          ]
+        },
+        "curriculum": {
+          "week": 9,
+          "topic": "Ženský pohlavný systém a embryologické štruktúry",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-081",
+        "question": "Exocervix (časť krčka maternice vyčnievajúca do pošvy) je pokrytý viacvrstvovým plochým epitelom.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          0
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Portio vaginalis krčka (exocervix) pokrýva viacvrstvový plochý nerohovatejúci epitel, ktorý na vonkajšom ústí náhle nahrádza cylindrický epitel cervikálneho kanála (Miko a kol., kap. 10, ot. 36; Eroschenko, Atlas, s. 536).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "Zozbierané testy 1.pdf"
+          ],
+          "images": [
+            "z1-23.png"
+          ],
+          "testKeys": [
+            "PRAVDA"
+          ],
+          "textbookRefs": [
+            "Miko a kol., kap. 10, ot. 36",
+            "Eroschenko, Atlas of Histology, s. 536"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "exocervix je lemovaný stratifikovaným plochým epitelom",
+            "časť krčka maternice, ktorá vyčnieva do vagíny, je pokrytá vrstevnatým plochým epitelom"
+          ]
+        },
+        "curriculum": {
+          "week": 9,
+          "topic": "Ženský pohlavný systém a embryologické štruktúry",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-083",
+        "question": "Hlien produkovaný epitelovými bunkami krčka maternice sa podieľa na zvlhčovaní pošvy.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          0
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Pošva nemá žľazy; jej lúmen zvlhčuje hlien z cervikálnych žliazok a transsudát z vén lamina propria pošvy (Miko a kol., kap. 10, ot. 5; Eroschenko, Atlas, s. 535; Domoráková II, s. 233).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "Zozbierané testy 1.pdf"
+          ],
+          "images": [
+            "z1-19.png",
+            "z1-31.png"
+          ],
+          "testKeys": [
+            "PRAVDA"
+          ],
+          "textbookRefs": [
+            "Miko a kol., kap. 10, ot. 5",
+            "Eroschenko, Atlas of Histology, s. 535",
+            "Domoráková II, s. 233"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "Sliz produkovaný epiteliálnymi bunkami maternicového krčka maternice sa podieľa na zvlhčení vagíny",
+            "Sliz produkovaný epiteliálnymi bunkami sa podieľa na zvlhčení vagíny."
+          ]
+        },
+        "curriculum": {
+          "week": 9,
+          "topic": "Ženský pohlavný systém a embryologické štruktúry",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-084",
+        "question": "Corpus luteum graviditatis môže u človeka dosiahnuť veľkosť až 5 cm.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          0
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Žlté teliesko v gravidite sa výrazne zväčšuje; zbierka fakulty uvádza rozmer 2–5 cm, Domoráková 2–3 cm (Miko a kol., kap. 14, ot. 21; Domoráková II, s. 218).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "2. zapocet.pdf"
+          ],
+          "images": [
+            "z2-011.jpg",
+            "z2-062.jpg",
+            "z2-103.jpg"
+          ],
+          "testKeys": [
+            "PRAVDA"
+          ],
+          "textbookRefs": [
+            "Miko a kol., kap. 14, ot. 21",
+            "Domoráková II, s. 218"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "Corpus luteum graviditatis môže dosahovať u ľudí veľkosť až 5 cm."
+          ]
+        },
+        "curriculum": {
+          "week": 9,
+          "topic": "Ženský pohlavný systém a embryologické štruktúry",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-085",
+        "question": "Granulózoluteínové bunky žltého telieska sú tmavšie a menšie ako tékaluteínové bunky.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          1
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Je to naopak: granulózoluteínové bunky sú veľké (asi 30 µm) a svetlé vďaka lipidovým kvapôčkam, tékaluteínové bunky sú výrazne menšie s malými tmavými jadrami (Domoráková II, s. 218–219; Miko a kol., kap. 14, ot. 18).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "2. zapocet.pdf"
+          ],
+          "images": [
+            "z2-000.jpg",
+            "z2-007.jpg",
+            "z2-023.jpg",
+            "z2-064.jpg"
+          ],
+          "testKeys": [
+            "NEPRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 218",
+            "Domoráková II, s. 219",
+            "Miko a kol., kap. 14, ot. 18",
+            "Miko a kol., kap. 14, ot. 23"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "Granulózo-luteínové bunky žltého telieska sú tmavšie a menšie ako téka-luteínové bunky."
+          ]
+        },
+        "curriculum": {
+          "week": 9,
+          "topic": "Ženský pohlavný systém a embryologické štruktúry",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-086",
+        "question": "Tékaluteínové bunky sú veľké bunky uložené v centrálnej časti žltého telieska.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          1
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Tékaluteínové bunky sú menšie ako granulózoluteínové a ležia na periférii žltého telieska; centrálne sú uložené veľké granulózoluteínové bunky (Domoráková II, s. 218; Miko a kol., kap. 14, ot. 18, 21 a 22).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "Zozbierané testy 1.pdf"
+          ],
+          "images": [
+            "z1-28.png"
+          ],
+          "testKeys": [
+            "NEPRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 218",
+            "Miko a kol., kap. 14, ot. 18",
+            "Miko a kol., kap. 14, ot. 21",
+            "Miko a kol., kap. 14, ot. 22"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "Luteínové bunky Theca sú veľké, centrálne umiestnené bunky žltého telieska"
+          ]
+        },
+        "curriculum": {
+          "week": 9,
+          "topic": "Ženský pohlavný systém a embryologické štruktúry",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-087",
+        "question": "Žlté teliesko vzniká pred ovuláciou z dominantného folikulu.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          1
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Žlté teliesko vzniká až po ovulácii, keď sa stena prasknutého Graafovho folikulu v priebehu 3–4 dní premení na corpus luteum (Domoráková II, s. 218; Miko a kol., kap. 10, ot. 19).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "Zozbierané testy 1.pdf"
+          ],
+          "images": [
+            "z1-23.png"
+          ],
+          "testKeys": [
+            "NEPRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 218",
+            "Miko a kol., kap. 10, ot. 19"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "žlté teliesko sa tvorí pred ovuláciou z pridominálneho folikulu"
+          ]
+        },
+        "curriculum": {
+          "week": 9,
+          "topic": "Ženský pohlavný systém a embryologické štruktúry",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-088",
+        "question": "Žľazy a cievy endometria zostávajú počas deciduálnej reakcie nezmenené v porovnaní s ich štruktúrou v sekrečnej fáze menštruačného cyklu.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          1
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Deciduálna reakcia zahŕňa zvýšenie sekrečnej činnosti žliazok, prestavbu špirálových artérií a zmnoženie ciev s tenkostennými sínusoidnými kapilárami, takže žľazy ani cievy nezostávajú nezmenené (Miko a kol., kap. 14, ot. 20, 25 a 26). ⚠ Na overenie u vyučujúceho: Zdroje si odporujú: h2z-088 (z1-18) a h2z-092 (z1-29) majú NEPRAVDA, h2z-093 (tá istá strana z1-29, iba farba) má PRAVDA. Zbierka Miko podporuje NEPRAVDA; „desatinná reakcia“ = deciduálna reakcia (chyba prekladu).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "Zozbierané testy 1.pdf"
+          ],
+          "images": [
+            "z1-18.png",
+            "z1-29.png"
+          ],
+          "testKeys": [
+            "NEPRAVDA",
+            "PRAVDA"
+          ],
+          "textbookRefs": [
+            "Miko a kol., kap. 14, ot. 20",
+            "Miko a kol., kap. 14, ot. 25",
+            "Miko a kol., kap. 14, ot. 26"
+          ],
+          "keyConfidence": "low",
+          "originalTexts": [
+            "Endometriálne žľazy a cievy zostávajú počas decidálnej reakcie nezmenené v porovnaní s ich štruktúrou počas sekrečnej fázy menštruačného cyklu.",
+            "Žľazy a cievy endometria zostávajú počas desatinnej reakcie nezmenené v porovnaní s ich štruktúrou počas sekrečnej fázy",
+            "Žľazy a cievy endometria zostávajú počas desatinnej reakcie nezmenené v porovnaní s ich štruktúrou počas sekrečnej fázy menštruačného cyklu"
+          ]
+        },
+        "curriculum": {
+          "week": 9,
+          "topic": "Ženský pohlavný systém a embryologické štruktúry",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-089",
+        "question": "Deciduálne bunky sú premenené hladké svalové bunky endometria počas implantácie.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          1
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Deciduálne bunky vznikajú deciduálnou premenou vretenovitých fibroblastov (stromálnych buniek) väziva endometria, nie z hladkých svalových buniek; endometrium hladkú svalovinu neobsahuje (Domoráková II, s. 241; Miko a kol., kap. 14, ot. 24).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "Zozbierané testy 1.pdf"
+          ],
+          "images": [
+            "z1-23.png"
+          ],
+          "testKeys": [
+            "NEPRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 241",
+            "Domoráková II, s. 227",
+            "Miko a kol., kap. 14, ot. 24"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "deciduálne bunky sú transformované bunky hladkého svalstva endometria počas implantácie"
+          ]
+        },
+        "curriculum": {
+          "week": 9,
+          "topic": "Ženský pohlavný systém a embryologické štruktúry",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-090",
+        "question": "Deciduálne bunky sú premenené fibroblasty endometria.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          0
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Deciduálne bunky vznikajú deciduálnou premenou vretenovitých fibroblastov väziva endometria; majú polyedrický tvar a hromadia glykogén a lipidy (Domoráková II, s. 241; Miko a kol., kap. 14, ot. 20 a 24).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "Zozbierané testy 1.pdf"
+          ],
+          "images": [
+            "z1-28.png"
+          ],
+          "testKeys": [
+            "PRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 241",
+            "Miko a kol., kap. 14, ot. 20",
+            "Miko a kol., kap. 14, ot. 24"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "deciduálne bunky sú transformované fibroblasty endometria"
+          ]
+        },
+        "curriculum": {
+          "week": 9,
+          "topic": "Ženský pohlavný systém a embryologické štruktúry",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-091",
+        "question": "Deciduálne bunky sú modifikované fibroblasty, ktoré pozorujeme v endometriu počas gravidity.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          0
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Endometrium počas gravidity (decidua) obsahuje veľké deciduálne bunky vzniknuté premenou fibroblastov väziva endometria (Domoráková II, s. 241; Miko a kol., kap. 14, ot. 24 a 27).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "Zozbierané testy 1.pdf"
+          ],
+          "images": [
+            "z1-23.png"
+          ],
+          "testKeys": [
+            "PRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 241",
+            "Miko a kol., kap. 14, ot. 24",
+            "Miko a kol., kap. 14, ot. 27"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "decidálne bunky sú modifikované fibroblasty pozorované v endometriu počas tehotenstva"
+          ]
+        },
+        "curriculum": {
+          "week": 9,
+          "topic": "Ženský pohlavný systém a embryologické štruktúry",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-094",
+        "question": "Epitel sekrečných alveol prsnej žľazy je viacradový cylindrický.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          1
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Sekrečné tubuly a alveoly laktujúcej mliečnej žľazy vystiela jednovrstvový kubický až jednovrstvový cylindrický epitel (galaktocyty) s myoepitelovými bunkami pod bazálnym pólom, nie viacradový epitel (Domoráková II, s. 255).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "Zozbierané testy 1.pdf"
+          ],
+          "images": [
+            "z1-18.png",
+            "z1-30.png"
+          ],
+          "testKeys": [
+            "NEPRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 255",
+            "Domoráková II, s. 260"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "Epitel sekrečných alveol prsnej žľazy je pseudo stratifikovaný stĺpcovitý",
+            "Epithelium sekrečných alveol prsnej žľazy je pseudostratifikované stĺpcové."
+          ]
+        },
+        "curriculum": {
+          "week": 9,
+          "topic": "Ženský pohlavný systém a embryologické štruktúry",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-096",
+        "question": "Myoepitelové bunky sa nachádzajú okolo sekrečných jednotiek mliečnej žľazy.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          0
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Hviezdicovité myoepitelové bunky ležia pod bazálnym pólom sekrečných buniek tubulov a alveol (aj okolo vývodov) a ich kontrakcia pomáha vypudzovať mlieko (Domoráková II, s. 255; Miko a kol., kap. 14, ot. 29 a 30).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "Zozbierané testy 1.pdf"
+          ],
+          "images": [
+            "z1-16.png",
+            "z1-20.png"
+          ],
+          "testKeys": [
+            "PRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 255",
+            "Miko a kol., kap. 14, ot. 29",
+            "Miko a kol., kap. 14, ot. 30"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "Myoepiteliálne bunky sa nachádzajú okolo sekrečných jednotiek mliečnej žľazy.",
+            "Myoepiteliálne bunky sú umiestnené okolo sekrečných jednotiek mliečnej žľazy."
+          ]
+        },
+        "curriculum": {
+          "week": 9,
+          "topic": "Ženský pohlavný systém a embryologické štruktúry",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-098",
+        "question": "Cytotrofoblast a syncytiotrofoblast sú základné štruktúry primárnych choriových klkov.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          0
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Primárny choriový klk tvorí jadro z cytotrofoblastu pokryté syncytiotrofoblastom; mezenchým pribúda v sekundárnom a cievy v terciárnom klku (Miko a kol., kap. 14, ot. 31 a 34; Domoráková II, s. 240).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "Zozbierané testy 1.pdf"
+          ],
+          "images": [
+            "z1-28.png"
+          ],
+          "testKeys": [
+            "PRAVDA"
+          ],
+          "textbookRefs": [
+            "Miko a kol., kap. 14, ot. 31",
+            "Miko a kol., kap. 14, ot. 34",
+            "Domoráková II, s. 240"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "Cytotrofoblast a syncytiotrofoblast sú základné štruktúry primárnych choriových klkov"
+          ]
+        },
+        "curriculum": {
+          "week": 9,
+          "topic": "Ženský pohlavný systém a embryologické štruktúry",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-099",
+        "question": "Primárne choriové klky sú pokryté iba cytotrofoblastom.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          1
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Všetky typy choriových klkov sú na povrchu pokryté syncytiotrofoblastom; cytotrofoblast tvorí jadro primárneho klku pod ním (Miko a kol., kap. 14, ot. 31; Domoráková II, s. 242).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "Zozbierané testy 1.pdf"
+          ],
+          "images": [
+            "z1-31.png"
+          ],
+          "testKeys": [
+            "NEPRAVDA"
+          ],
+          "textbookRefs": [
+            "Miko a kol., kap. 14, ot. 31",
+            "Domoráková II, s. 242"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "Primárne choriové klky sú pokryté iba cytotrofoblastmi"
+          ]
+        },
+        "curriculum": {
+          "week": 9,
+          "topic": "Ženský pohlavný systém a embryologické štruktúry",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-100",
+        "question": "Sekundárne choriové klky obsahujú mezenchým a aj krvné cievy.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          1
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Sekundárne klky obsahujú mezenchým, ale ešte nie krvné cievy; fetálne cievy obsahujú až terciárne klky (Miko a kol., kap. 14, ot. 31 a 34; Domoráková II, s. 240).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "Zozbierané testy 1.pdf"
+          ],
+          "images": [
+            "z1-17.png"
+          ],
+          "testKeys": [
+            "NEPRAVDA"
+          ],
+          "textbookRefs": [
+            "Miko a kol., kap. 14, ot. 31",
+            "Miko a kol., kap. 14, ot. 34",
+            "Domoráková II, s. 240"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "Sekundárne choriové klky obsahujú mezenchým a tiež krvné cievy."
+          ]
+        },
+        "curriculum": {
+          "week": 9,
+          "topic": "Ženský pohlavný systém a embryologické štruktúry",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-101",
+        "question": "Sekundárne choriové klky obsahujú aj krvné cievy plodu.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          1
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Krvné cievy plodu sa objavujú až v mezenchýme terciárnych choriových klkov; sekundárny klk tvorí trofoblast a mezenchým (Domoráková II, s. 240; Miko a kol., kap. 14, ot. 34).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "Zozbierané testy 1.pdf"
+          ],
+          "images": [
+            "z1-29.png"
+          ],
+          "testKeys": [
+            "NEPRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 240",
+            "Miko a kol., kap. 14, ot. 34"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "Sekundárne choriové klky zahŕňajú tiež krvné cievy plodu"
+          ]
+        },
+        "curriculum": {
+          "week": 9,
+          "topic": "Ženský pohlavný systém a embryologické štruktúry",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-102",
+        "question": "Krvné cievy v choriových klkoch obsahujú materskú krv.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          1
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Cievy v choriových klkoch sú vetvy umbilikálnych ciev a obsahujú krv plodu; materská krv omýva klky v intervilóznych priestoroch a s krvou plodu sa nemieša (Domoráková II, s. 241–242).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "Zozbierané testy 1.pdf"
+          ],
+          "images": [
+            "z1-28.png"
+          ],
+          "testKeys": [
+            "NEPRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 241",
+            "Domoráková II, s. 242"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "krvné cievy v choriových klkoch obsahujú materskú krv"
+          ]
+        },
+        "curriculum": {
+          "week": 9,
+          "topic": "Ženský pohlavný systém a embryologické štruktúry",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-103",
+        "question": "Mezodermové (mezenchýmové) bunky spolu s cytotrofoblastom a syncytiotrofoblastom tvoria sekundárne choriové klky.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          0
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Sekundárny choriový klk vzniká vrastaním extraembryonálneho mezenchýmu do jadra primárneho klku, takže ho tvorí mezenchým, cytotrofoblast a syncytiotrofoblast (Miko a kol., kap. 14, ot. 31 a 34).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "Zozbierané testy 1.pdf"
+          ],
+          "images": [
+            "z1-28.png"
+          ],
+          "testKeys": [
+            "PRAVDA"
+          ],
+          "textbookRefs": [
+            "Miko a kol., kap. 14, ot. 31",
+            "Miko a kol., kap. 14, ot. 34"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "mezodermálne bunky tvoria spolu s cyto- a syncytiotrofoblastom sekundárne choriové klky"
+          ]
+        },
+        "curriculum": {
+          "week": 9,
+          "topic": "Ženský pohlavný systém a embryologické štruktúry",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-105",
+        "question": "Biele teliesko vzniká hneď po prasknutí Graafovho folikulu a uvoľnení sekundárneho oocytu.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          1
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Po ovulácii vzniká najprv žlté teliesko (za 3–4 dni); corpus albicans je až konečná väzivová jazva po jeho involúcii (Domoráková II, s. 218; Miko a kol., kap. 14, ot. 22).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "2. zapocet.pdf"
+          ],
+          "images": [
+            "z2-091.jpg"
+          ],
+          "testKeys": [
+            "NEPRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 218",
+            "Miko a kol., kap. 14, ot. 22"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "Biele teliesko vzniká hneď následne po prasknutí Graafovho folikulu a uvoľnení sekundárneho oocytu."
+          ]
+        },
+        "curriculum": {
+          "week": 9,
+          "topic": "Ženský pohlavný systém a embryologické štruktúry",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-106",
+        "question": "Dreň vaječníka obsahuje vyvíjajúce sa folikuly v rôznych štádiách zrenia.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          1
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Folikuly vo všetkých štádiách sú uložené vo väzivovej stróme kôry; dreň tvorí hustejšie väzivo s cievami, nervami a hilovými bunkami, bez folikulov (Domoráková II, s. 211; Miko a kol., kap. 10, ot. 2 a 24).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "2. zapocet.pdf",
+            "Zozbierané testy 1.pdf"
+          ],
+          "images": [
+            "z1-23.png",
+            "z2-032.jpg",
+            "z2-054.jpg"
+          ],
+          "testKeys": [
+            "NEPRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 211",
+            "Miko a kol., kap. 10, ot. 2",
+            "Miko a kol., kap. 10, ot. 21",
+            "Miko a kol., kap. 10, ot. 24"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "Dreň vaječníkov obsahuje vyvíjajúce sa folikuly v rôznych štádiách dozrievania.",
+            "vyvíjajúce sa folikuly sa nachádzajú v dreni"
+          ]
+        },
+        "curriculum": {
+          "week": 9,
+          "topic": "Ženský pohlavný systém a embryologické štruktúry",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-107",
+        "question": "Ovariálne folikuly sú viacbunkové štruktúry obsahujúce primárny alebo sekundárny oocyt podľa štádia zrenia folikulu.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          0
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Folikul tvorí oocyt a okolité folikulárne (granulózové) bunky, neskôr aj théka; všetky štádiá obsahujú primárny oocyt, iba zrelý Graafov folikul tesne pred ovuláciou obsahuje sekundárny oocyt (Miko a kol., kap. 10, ot. 1 a 22; Domoráková II, s. 212 a 218).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "2. zapocet.pdf",
+            "Zozbierané testy 1.pdf"
+          ],
+          "images": [
+            "z1-13.png",
+            "z1-14.png",
+            "z1-22.png",
+            "z2-017.jpg",
+            "z2-066.jpg"
+          ],
+          "testKeys": [
+            "PRAVDA"
+          ],
+          "textbookRefs": [
+            "Miko a kol., kap. 10, ot. 1",
+            "Miko a kol., kap. 10, ot. 22",
+            "Domoráková II, s. 212",
+            "Domoráková II, s. 218"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "Folikuly vo vaječníkoch sú mnohobunkové štruktúry s primárnym alebo sekundárnym oocytom.",
+            "Ovariálne folikuly sú mnohobunkové štruktúry obsahujúce primárny alebo sekundárny oocyt - podľa štádia dozrievania folikulov.",
+            "Ovariálne folikuly sú mnohobunkové štruktúry obsahujúce primárny alebo sekundárny oocyt - podľa štádium dozrievania folikulov."
+          ]
+        },
+        "curriculum": {
+          "week": 9,
+          "topic": "Ženský pohlavný systém a embryologické štruktúry",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-108",
+        "question": "Graafov folikul je zrelý folikul obsahujúci primárny oocyt.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          1
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Tesne pred prasknutím zrelého Graafovho folikulu sa dokončí 1. meiotické delenie a vznikne sekundárny oocyt; preto sa zrelý Graafov folikul spája so sekundárnym oocytom (Domoráková II, s. 218; Miko a kol., kap. 10, ot. 22).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "Zozbierané testy 1.pdf"
+          ],
+          "images": [
+            "z1-23.png"
+          ],
+          "testKeys": [
+            "NEPRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 218",
+            "Miko a kol., kap. 10, ot. 22"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "Graafiánsky folikul je zrelý folikul obsahujúci primárny oocyt"
+          ]
+        },
+        "curriculum": {
+          "week": 9,
+          "topic": "Ženský pohlavný systém a embryologické štruktúry",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-109",
+        "question": "Graafov folikul je zrelý folikul obsahujúci sekundárny oocyt.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          0
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "V zrelom Graafovom folikule sa tesne pred ovuláciou dokončí 1. meiotické delenie, vznikne sekundárny oocyt a prvé pólové teliesko (Domoráková II, s. 218; Miko a kol., kap. 10, ot. 22).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "Zozbierané testy 1.pdf"
+          ],
+          "images": [
+            "z1-23.png"
+          ],
+          "testKeys": [
+            "PRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 218",
+            "Miko a kol., kap. 10, ot. 22"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "Graffiánsky folikul je zrelý folikul obsahujúci sekundárny oocyt"
+          ]
+        },
+        "curriculum": {
+          "week": 9,
+          "topic": "Ženský pohlavný systém a embryologické štruktúry",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-110",
+        "question": "Graafov folikul je zrelý folikul pripravený na ovuláciu.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          0
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Graafov folikul je zrelá forma dominantného terciárneho folikulu; vyklenuje sa nad povrch vaječníka (stigma) a pri ovulácii praská (Domoráková II, s. 217–218; Miko a kol., kap. 10, ot. 23).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "Zozbierané testy 1.pdf"
+          ],
+          "images": [
+            "z1-23.png"
+          ],
+          "testKeys": [
+            "PRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 217",
+            "Domoráková II, s. 218",
+            "Miko a kol., kap. 10, ot. 23"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "Graffiánsky folikul je zrelý folikul pripravený na ovuláciu"
+          ]
+        },
+        "curriculum": {
+          "week": 9,
+          "topic": "Ženský pohlavný systém a embryologické štruktúry",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-111",
+        "question": "Kôra aj dreň vaječníka obsahujú ovariálne folikuly.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          1
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Folikuly sa nachádzajú iba v kôre vaječníka; dreň obsahuje cievy, nervy, lymfatické cievy a hilové bunky, ale žiadne folikuly (Domoráková II, s. 211; Miko a kol., kap. 10, ot. 1 a 24).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "Zozbierané testy 1.pdf"
+          ],
+          "images": [
+            "z1-13.png",
+            "z1-14.png",
+            "z1-18.png",
+            "z1-22.png",
+            "z1-30.png"
+          ],
+          "testKeys": [
+            "NEPRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 211",
+            "Miko a kol., kap. 10, ot. 1",
+            "Miko a kol., kap. 10, ot. 24"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "Kôra vaječníkov aj drene obsahujú ovariálne folikuly.",
+            "Kôra vaječníkov aj miecha obsahujú ovariálne folikuly"
+          ]
+        },
+        "curriculum": {
+          "week": 9,
+          "topic": "Ženský pohlavný systém a embryologické štruktúry",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-115",
+        "question": "Primordiálne ovariálne folikuly sú tvorené folikulárnymi bunkami cylindrického tvaru a primárnym oocytom.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          1
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Primordiálny folikul tvorí primárny oocyt obklopený jednou vrstvou plochých folikulárnych buniek; kubické bunky má primárny unilaminárny folikul a cylindrické bunky sa objavujú až v multilaminárnom folikule (Domoráková II, s. 212; Miko a kol., kap. 10, ot. 1 a 21).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "Zozbierané testy 1.pdf"
+          ],
+          "images": [
+            "z1-18.png",
+            "z1-30.png"
+          ],
+          "testKeys": [
+            "NEPRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 212",
+            "Miko a kol., kap. 10, ot. 1",
+            "Miko a kol., kap. 10, ot. 21"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "Primordiálne ovariálne folikuly zahŕňajú folikulárne bunky stĺpcového tvaru a primárny oocyt.",
+            "Prvotné ovariálne folikuly pozostávajú z folikulárnych buniek stĺpcovitého tvaru a primárny oocyt"
+          ]
+        },
+        "curriculum": {
+          "week": 9,
+          "topic": "Ženský pohlavný systém a embryologické štruktúry",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-116",
+        "question": "Primárne oocyty sú až do puberty zastavené v metafáze 2. meiotického delenia.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          1
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Primárne oocyty sú zastavené v profáze (diploténe) 1. meiotického delenia; v metafáze 2. delenia sa zastaví až sekundárny oocyt po ovulácii (Domoráková II, s. 211; Miko a kol., kap. 10, ot. 14 a 22).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "2. zapocet.pdf"
+          ],
+          "images": [
+            "z2-078.jpg"
+          ],
+          "testKeys": [
+            "NEPRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 211",
+            "Miko a kol., kap. 10, ot. 14",
+            "Miko a kol., kap. 10, ot. 22"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "Primárne oocyty sú zastavené v metafáze 2. meiotického delenia až do puberty."
+          ]
+        },
+        "curriculum": {
+          "week": 9,
+          "topic": "Ženský pohlavný systém a embryologické štruktúry",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-118",
+        "question": "Sekundárny ovariálny folikul obsahuje sekundárny oocyt.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          1
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Sekundárny (antrálny) folikul obsahuje ešte primárny oocyt; sekundárny oocyt vzniká až tesne pred ovuláciou v zrelom Graafovom folikule (Miko a kol., kap. 10, ot. 1, 21 a 22; Domoráková II, s. 218). ⚠ Na overenie u vyučujúceho: Kľúč testu (z1-17, farba) je PRAVDA, ale zbierka fakulty Miko toto tvrdenie dvakrát označuje ako nesprávne (kap. 10, ot. 1 a 21) a Domoráková II (s. 218) uvádza vznik sekundárneho oocytu až tesne pred prasknutím Graafovho folikulu. Navrhovaná zmena na NEPRAVDA.",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "Zozbierané testy 1.pdf"
+          ],
+          "images": [
+            "z1-17.png"
+          ],
+          "testKeys": [
+            "PRAVDA"
+          ],
+          "textbookRefs": [
+            "Miko a kol., kap. 10, ot. 1",
+            "Miko a kol., kap. 10, ot. 21",
+            "Miko a kol., kap. 10, ot. 22",
+            "Domoráková II, s. 218"
+          ],
+          "keyConfidence": "low",
+          "originalTexts": [
+            "Sekundárny ovariálny folikul zahŕňa sekundárny oocyt."
+          ]
+        },
+        "curriculum": {
+          "week": 9,
+          "topic": "Ženský pohlavný systém a embryologické štruktúry",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-119",
+        "question": "Stróma kôry vaječníka je tvorená riedkym väzivom bohatým na bunky s početnými fibroblastmi.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          0
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Kôru vaječníka tvorí riedke kolagénové väzivo veľmi bohaté na fibroblasty (špecializované stromálne bunky) so sieťou jemných kolagénových vlákien (Domoráková II, s. 211 a 214; Miko a kol., kap. 10, ot. 22).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "2. zapocet.pdf",
+            "Zozbierané testy 1.pdf"
+          ],
+          "images": [
+            "z1-15.png",
+            "z1-16.png",
+            "z1-20.png",
+            "z2-027.jpg",
+            "z2-072.jpg"
+          ],
+          "testKeys": [
+            "PRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 211",
+            "Domoráková II, s. 214",
+            "Miko a kol., kap. 10, ot. 22"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "Stroma ovariálnej kôry je vyrobená z vysoko bunkového voľného spojivového tkaniva.",
+            "Stróma kôry vaječníkov je tvorená riedkym väzivom s početnými fibroblastmi.",
+            "Vnútorný strom ovariálnej kôry je tvorený bunkovými typmi tenkých buniek s početnými b broblastmi.",
+            "Vnútorný strom ovariálnej kôry je tvorený bunkovými typmi tenkých buniek s početnými fibroblastmi."
+          ]
+        },
+        "curriculum": {
+          "week": 9,
+          "topic": "Ženský pohlavný systém a embryologické štruktúry",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-121",
+        "question": "Vaječník sa skladá z kôry a drene.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          0
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Na priereze vaječníka rozlišujeme periférne uloženú kôru (cortex ovarii) a centrálne uloženú dreň (medulla ovarii) (Domoráková II, s. 211).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "2. zapocet.pdf"
+          ],
+          "images": [
+            "z2-001.jpg"
+          ],
+          "testKeys": [
+            "PRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 211",
+            "Domoráková II, s. 213"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "Vaječníky sa skladajú z kôry a drene."
+          ]
+        },
+        "curriculum": {
+          "week": 9,
+          "topic": "Ženský pohlavný systém a embryologické štruktúry",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-124",
+        "question": "Povrch vaječníka pokrýva tunica albuginea.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          1
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Povrch vaječníka pokrýva jednovrstvový plochý až kubický povrchový (zárodočný) epitel; tunica albuginea je zahustené väzivo uložené až pod ním (Domoráková II, s. 211; Miko a kol., kap. 10, ot. 24).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "Zozbierané testy 1.pdf"
+          ],
+          "images": [
+            "z1-23.png"
+          ],
+          "testKeys": [
+            "NEPRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 211",
+            "Miko a kol., kap. 10, ot. 24"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "povrch vaječníka pokrýva tunica albuginea"
+          ]
+        },
+        "curriculum": {
+          "week": 9,
+          "topic": "Ženský pohlavný systém a embryologické štruktúry",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-125",
+        "question": "Povrch vaječníka je pokrytý jednovrstvovým kubickým, miestami plochým epitelom.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          0
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Povrch vaječníka pokrýva jednovrstvový plochý až kubický epitel (zárodočný epitel), ktorý prechádza do mezotelu mezovária (Domoráková II, s. 211; Miko a kol., kap. 10, ot. 16).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "Zozbierané testy 1.pdf"
+          ],
+          "images": [
+            "z1-23.png"
+          ],
+          "testKeys": [
+            "PRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 211",
+            "Miko a kol., kap. 10, ot. 16"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "povrch vaječníkov je pokrytý jednoduchým kvádrovým a v niektorých častiach plochým epitelom",
+            "vaječník je pokrytý jednou vrstvou kvádrových a v niektorých častiach dlaždicových buniek"
+          ]
+        },
+        "curriculum": {
+          "week": 9,
+          "topic": "Ženský pohlavný systém a embryologické štruktúry",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-126",
+        "question": "Primordiálny folikul sa skladá z primárneho oocytu a jednej vrstvy folikulárnych buniek.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          0
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Primordiálny folikul tvorí primárny oocyt obklopený jednou vrstvou plochých folikulárnych buniek na bazálnej lamine (Domoráková II, s. 212; Miko a kol., kap. 10, ot. 21).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "Zozbierané testy 1.pdf"
+          ],
+          "images": [
+            "z1-23.png"
+          ],
+          "testKeys": [
+            "PRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 212",
+            "Miko a kol., kap. 10, ot. 21"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "primordiálny folikul sa skladá z primárneho oocytu a jednej vrstvy folikulárnych buniek"
+          ]
+        },
+        "curriculum": {
+          "week": 9,
+          "topic": "Ženský pohlavný systém a embryologické štruktúry",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-127",
+        "question": "Sekundárny folikul je charakterizovaný antrom vyplneným tekutinou.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          0
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "V sekundárnom folikule vznikajú medzi folikulárnymi bunkami dutinky s tekutinou, ktoré splývajú do antrum folliculi vyplneného liquor folliculi (Domoráková II, s. 212; Miko a kol., kap. 10, ot. 26).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "Zozbierané testy 1.pdf"
+          ],
+          "images": [
+            "z1-22.png"
+          ],
+          "testKeys": [
+            "PRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 212",
+            "Miko a kol., kap. 10, ot. 26"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "sekundárny folikul je charakterizovaný antrom obsahujúcim tekutinu"
+          ]
+        },
+        "curriculum": {
+          "week": 9,
+          "topic": "Ženský pohlavný systém a embryologické štruktúry",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-128",
+        "question": "V sekundárnom folikule sa obal zo stromálnych buniek diferencuje na theca folliculi interna a theca folliculi externa.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          0
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Základ théky vzniká zahustením strómy okolo multilaminárneho folikulu a v sekundárnom folikule sa theca folliculi diferencuje na vnútornú (vaskularizovanú, sekrečnú) a vonkajšiu (väzivovo-svalovú) vrstvu (Domoráková II, s. 212; Miko a kol., kap. 10, ot. 23).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "Zozbierané testy 1.pdf"
+          ],
+          "images": [
+            "z1-23.png"
+          ],
+          "testKeys": [
+            "PRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 212",
+            "Miko a kol., kap. 10, ot. 23"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "v sekundárnom folikule sa stromálne bunky diferencujú na theca folliculi interna a theca folliculi externa"
+          ]
+        },
+        "curriculum": {
+          "week": 9,
+          "topic": "Ženský pohlavný systém a embryologické štruktúry",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-131",
+        "question": "Všetky oocyty vo vyvíjajúcich sa folikuloch sú sekundárne oocyty.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          1
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Vyvíjajúce sa folikuly obsahujú primárne oocyty zastavené v profáze 1. meiotického delenia; sekundárny oocyt vzniká až tesne pred ovuláciou (Miko a kol., kap. 10, ot. 22 a 23; Domoráková II, s. 218).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "Zozbierané testy 1.pdf"
+          ],
+          "images": [
+            "z1-23.png"
+          ],
+          "testKeys": [
+            "NEPRAVDA"
+          ],
+          "textbookRefs": [
+            "Miko a kol., kap. 10, ot. 22",
+            "Miko a kol., kap. 10, ot. 23",
+            "Domoráková II, s. 218"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "všetky oocyty vo vyvíjajúcich sa folikuloch sú sekundárne oocyty"
+          ]
+        },
+        "curriculum": {
+          "week": 9,
+          "topic": "Ženský pohlavný systém a embryologické štruktúry",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-132",
+        "question": "Zona pellucida tvorí obal medzi oocytom a priľahlými folikulárnymi bunkami.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          0
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Zona pellucida je homogénna eozinofilná glykoproteínová vrstva okolo oocytu, na tvorbe ktorej sa podieľa oocyt aj folikulárne bunky; oddeľuje oocyt od corona radiata (Domoráková II, s. 212 a 217).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "Zozbierané testy 1.pdf"
+          ],
+          "images": [
+            "z1-23.png"
+          ],
+          "testKeys": [
+            "PRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 212",
+            "Domoráková II, s. 217"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "zona pellucida vytvára plášť medzi oocytom a susednými bunkami folikulu"
+          ]
+        },
+        "curriculum": {
+          "week": 9,
+          "topic": "Ženský pohlavný systém a embryologické štruktúry",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-133",
+        "question": "Sekrečné bunky povrchového epitelu vaječníka majú na apikálnom povrchu pohyblivé riasinky.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          1
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Knihy pohyblivé riasinky na sekrečných bunkách neopisujú: povrch vaječníka kryje jednoduchý plochý až kubický epitel bez sekrečných buniek s riasinkami a vo vajíčkovode sú sekrečné bunky bez riasiniek, riasinky majú iba cylindrické bunky s cíliami (Domoráková II, s. 211 a 221; Eroschenko, Atlas, s. 522). ⚠ Na overenie u vyučujúceho: Kľúč PRAVDA (z1-13, z1-14, z1-22, iba farba). Tvrdenie je pravdepodobne chybný preklad; to isté tvrdenie o vajíčkovode (h2z-162, z1-15) má kľúč NEPRAVDA. Domoráková II s. 221: „sekrečné bunky bez riasiniek“. Ak by pôvodné znenie bolo o bunkách s riasinkami, platil by kľúč PRAVDA – treba overiť originál.",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "Zozbierané testy 1.pdf"
+          ],
+          "images": [
+            "z1-13.png",
+            "z1-14.png",
+            "z1-22.png"
+          ],
+          "testKeys": [
+            "PRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 211",
+            "Domoráková II, s. 221",
+            "Eroschenko, Atlas of Histology, s. 522"
+          ],
+          "keyConfidence": "low",
+          "originalTexts": [
+            "Sekrečné bunky ovariálneho epitelu majú na apikálnom povrchu pohyblivé mihalnice."
+          ]
+        },
+        "curriculum": {
+          "week": 9,
+          "topic": "Ženský pohlavný systém a embryologické štruktúry",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-134",
+        "question": "Oocyt vo folikule nie je obklopený bazálnou membránou.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          0
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Bazálna lamina folikulu leží na vonkajšom povrchu vrstvy folikulárnych buniek a oddeľuje ich od théky; samotný oocyt obklopuje zona pellucida, nie bazálna membrána (Domoráková II, s. 212 a 217). ⚠ Na overenie u vyučujúceho: V zdroji (z2-008) kľúč nebol viditeľný (študent zvolil Pravda). Návrh podľa Domoráková II.",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "2. zapocet.pdf"
+          ],
+          "images": [
+            "z2-008.jpg"
+          ],
+          "testKeys": [],
+          "textbookRefs": [
+            "Domoráková II, s. 212",
+            "Domoráková II, s. 217"
+          ],
+          "keyConfidence": "low"
+        },
+        "curriculum": {
+          "week": 9,
+          "topic": "Ženský pohlavný systém a embryologické štruktúry",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-135",
+        "question": "Zona pellucida je prítomná v štádiu primárneho multilaminárneho folikulu.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          0
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Zona pellucida sa vytvára už v primárnom unilaminárnom folikule, takže v primárnom multilaminárnom folikule je prítomná (nie však v primordiálnom folikule) (Domoráková II, s. 212 a 215; Miko a kol., kap. 10, ot. 23). ⚠ Na overenie u vyučujúceho: V zdrojoch (z2-036, z2-044) kľúč nebol viditeľný (študent zvolil Pravda). Návrh podľa Domoráková II.",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "2. zapocet.pdf"
+          ],
+          "images": [
+            "z2-036.jpg",
+            "z2-044.jpg"
+          ],
+          "testKeys": [],
+          "textbookRefs": [
+            "Domoráková II, s. 212",
+            "Domoráková II, s. 215",
+            "Miko a kol., kap. 10, ot. 23"
+          ],
+          "keyConfidence": "low",
+          "originalTexts": [
+            "Zona pellucida je prítomná v štádiu primárneho multilamelárneho folikulu."
+          ]
+        },
+        "curriculum": {
+          "week": 9,
+          "topic": "Ženský pohlavný systém a embryologické štruktúry",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-136",
+        "question": "Deciduálne bunky sú prítomné v materskej časti placenty.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          0
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Materskú časť placenty tvorí bazálna platnička (decidua basalis), ktorá obsahuje veľké deciduálne bunky vzniknuté z fibroblastov endometria (Domoráková II, s. 241 a 243).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "Zozbierané testy 1.pdf"
+          ],
+          "images": [
+            "z1-29.png"
+          ],
+          "testKeys": [
+            "PRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 241",
+            "Domoráková II, s. 243"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "Decidálne bunky sú prítomné v materskej časti placenty"
+          ]
+        },
+        "curriculum": {
+          "week": 9,
+          "topic": "Ženský pohlavný systém a embryologické štruktúry",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-137",
+        "question": "Materská krv cirkuluje v intervilóznych priestoroch placenty.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          0
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Zo špirálových artérií bazálnej platničky prúdi materská krv do intervilóznych priestorov a omýva choriové klky (Domoráková II, s. 241; Miko a kol., kap. 14, ot. 34).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "Zozbierané testy 1.pdf"
+          ],
+          "images": [
+            "z1-17.png"
+          ],
+          "testKeys": [
+            "PRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 241",
+            "Miko a kol., kap. 14, ot. 34"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "Matkina krv cirkuluje v intervenčných priestoroch placenty."
+          ]
+        },
+        "curriculum": {
+          "week": 9,
+          "topic": "Ženský pohlavný systém a embryologické štruktúry",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-138",
+        "question": "Od 4. mesiaca vnútromaternicového vývinu je placentárna membrána tvorená syncytiotrofoblastom a endotelom fetálnych kapilár.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          0
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Cytotrofoblast je pod syncytiotrofoblastom súvisle prítomný iba v prvom trimestri, potom sa vyskytuje už len ojedinele; placentárnu bariéru potom tvorí syncytiotrofoblast, endotel kapilár plodu a ich bazálne laminy (Domoráková II, s. 242; Miko a kol., kap. 14, ot. 33 a 35).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "2. zapocet.pdf"
+          ],
+          "images": [
+            "z2-000.jpg",
+            "z2-007.jpg"
+          ],
+          "testKeys": [
+            "PRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 242",
+            "Miko a kol., kap. 14, ot. 33",
+            "Miko a kol., kap. 14, ot. 35"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "Od 4. mesiaca vnútromaternicového vývinu je placentárna membrána tvorená syncýtiotrofoblastom a endotelom fetálnych kapilár."
+          ]
+        },
+        "curriculum": {
+          "week": 9,
+          "topic": "Ženský pohlavný systém a embryologické štruktúry",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-139",
+        "question": "Placentárne septá vyrastajú z choriovej platničky a rozdeľujú placentu na kotyledóny.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          1
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Placentárne septá vyrastajú z bazálnej platničky (materskej časti) smerom k choriovej platničke, s ktorou nikdy nezrastajú; vytvárajú 15–25 kotyledónov (Domoráková II, s. 241; Miko a kol., kap. 14, ot. 32 a 34).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "Zozbierané testy 1.pdf"
+          ],
+          "images": [
+            "z1-31.png"
+          ],
+          "testKeys": [
+            "NEPRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 241",
+            "Miko a kol., kap. 14, ot. 32",
+            "Miko a kol., kap. 14, ot. 34"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "Placenta septa rastie z choriovej platničky, ktorá rozdeľuje placentu na kotylodendóny"
+          ]
+        },
+        "curriculum": {
+          "week": 9,
+          "topic": "Ženský pohlavný systém a embryologické štruktúry",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-140",
+        "question": "Placentárna membrána oddeľujúca materskú a fetálnu krv je spočiatku tvorená štyrmi vrstvami: endotelom fetálnych kapilár, mezenchýmom klku, cytotrofoblastom a syncytiotrofoblastom.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          0
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "V prvom trimestri je pod syncytiotrofoblastom súvislá vrstva cytotrofoblastu a medzi trofoblastom a endotelom kapilár plodu leží mezenchým klku, takže bariéru tvoria štyri vrstvy (Domoráková II, s. 242; Miko a kol., kap. 14, ot. 9 a 33).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "2. zapocet.pdf"
+          ],
+          "images": [
+            "z2-036.jpg",
+            "z2-044.jpg"
+          ],
+          "testKeys": [
+            "PRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 242",
+            "Miko a kol., kap. 14, ot. 9",
+            "Miko a kol., kap. 14, ot. 33"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "Placentárna membrána, ktorá oddeľuje materskú a fetálnu krv, je spočiatku tvorená 4 vrstvami: endotelom fetálnych kapilár, mezenchýmom choriónového klku, cytotrofoblastom a syncýtiotrofoblastom."
+          ]
+        },
+        "curriculum": {
+          "week": 9,
+          "topic": "Ženský pohlavný systém a embryologické štruktúry",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-141",
+        "question": "Syncytiotrofoblast je vnútorná mnohojadrová vrstva choriových klkov.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          1
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Mnohojadrový syncytiotrofoblast je vonkajšia vrstva pokrývajúca choriové klky; pod ním leží cytotrofoblast (Langhansove bunky) (Domoráková II, s. 242).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "2. zapocet.pdf"
+          ],
+          "images": [
+            "z2-025.jpg",
+            "z2-076.jpg"
+          ],
+          "testKeys": [
+            "NEPRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 242"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "Syncýtiotrofoblast je vnútorná mnohojadrová vrstva choriónových klkov."
+          ]
+        },
+        "curriculum": {
+          "week": 9,
+          "topic": "Ženský pohlavný systém a embryologické štruktúry",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-142",
+        "question": "Deciduálne bunky a placentárne septá sú súčasťou pars materna placenty.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          0
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Pars materna (decidua basalis) obsahuje deciduálne bunky a vyrastajú z nej placentárne septá (Domoráková II, s. 241; Miko a kol., kap. 14, ot. 34).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "Zozbierané testy 1.pdf"
+          ],
+          "images": [
+            "z1-28.png"
+          ],
+          "testKeys": [
+            "PRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 241",
+            "Miko a kol., kap. 14, ot. 34"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "deciduálne bunky a placentárne septy sú súčasťou pars materna placenty"
+          ]
+        },
+        "curriculum": {
+          "week": 9,
+          "topic": "Ženský pohlavný systém a embryologické štruktúry",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-143",
+        "question": "Fetálna časť placenty pozostáva z choriovej platničky a choriových klkov.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          0
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Pars fetalis placenty vzniká z chorion frondosum a skladá sa z choriovej platničky a choriových klkov s vetvami umbilikálnych ciev (Domoráková II, s. 241; Eroschenko, Atlas, s. 535).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "Zozbierané testy 1.pdf"
+          ],
+          "images": [
+            "z1-28.png"
+          ],
+          "testKeys": [
+            "PRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 241",
+            "Eroschenko, Atlas of Histology, s. 535"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "fetálna časť placenty pozostáva z chrionickej platničky a klkov"
+          ]
+        },
+        "curriculum": {
+          "week": 9,
+          "topic": "Ženský pohlavný systém a embryologické štruktúry",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-144",
+        "question": "Fetálna časť placenty pochádza z embryoblastu.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          1
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Fetálna časť placenty vzniká z chorionu (chorion frondosum), t. j. z trofoblastu a extraembryonálneho mezenchýmu, nie z embryoblastu (Domoráková II, s. 240–241; Miko a kol., kap. 14, ot. 35).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "Zozbierané testy 1.pdf"
+          ],
+          "images": [
+            "z1-28.png"
+          ],
+          "testKeys": [
+            "NEPRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 240",
+            "Domoráková II, s. 241",
+            "Miko a kol., kap. 14, ot. 35"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "fetálna časť pochádza z embryoblastu"
+          ]
+        },
+        "curriculum": {
+          "week": 9,
+          "topic": "Ženský pohlavný systém a embryologické štruktúry",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-145",
+        "question": "Materská časť placenty je tvorená decidua parietalis.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          1
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Materskú časť placenty tvorí decidua basalis (bazálna platnička); decidua parietalis sa na tvorbe placenty nepodieľa (Domoráková II, s. 241; Miko a kol., kap. 14, ot. 24).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "Zozbierané testy 1.pdf"
+          ],
+          "images": [
+            "z1-28.png"
+          ],
+          "testKeys": [
+            "NEPRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 241",
+            "Miko a kol., kap. 14, ot. 24"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "materská časť je tvorená decidua parietalis"
+          ]
+        },
+        "curriculum": {
+          "week": 9,
+          "topic": "Ženský pohlavný systém a embryologické štruktúry",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-146",
+        "question": "Z choriovej platničky vyrastajú choriové klky pokryté vrstvou syncytiotrofoblastu, pod ktorou je vrstva cytotrofoblastu.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          0
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Z plochy choriovej platničky smerujúcej k decidua basalis vyrastajú úponové klky; klky pokrýva syncytiotrofoblast, pod ktorým je (najmä v prvom trimestri) cytotrofoblast (Domoráková II, s. 242; Miko a kol., kap. 14, ot. 31).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "2. zapocet.pdf"
+          ],
+          "images": [
+            "z2-028.jpg",
+            "z2-067.jpg"
+          ],
+          "testKeys": [
+            "PRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 242",
+            "Miko a kol., kap. 14, ot. 31"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "Z choriónovej platničky vyrastajú choriónové klky, ktoré sú kryté vrstvou syncýtiotrofoblastu, pod ktorým je vrstva cytotrofoblastu."
+          ]
+        },
+        "curriculum": {
+          "week": 9,
+          "topic": "Ženský pohlavný systém a embryologické štruktúry",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-147",
+        "question": "Amniochorion je pokrytý jednovrstvovým plochým až nízkym kubickým epitelom.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          0
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Choriovú platničku aj pupočník pokrýva amniový epitel, ktorý je jednovrstvový kubický až plochý (Domoráková II, s. 241 a 251).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "Zozbierané testy 1.pdf"
+          ],
+          "images": [
+            "z1-28.png"
+          ],
+          "testKeys": [
+            "PRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 241",
+            "Domoráková II, s. 251"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "amniochorion je lemovaný jednoduchým plochým až nízkym kvádrovým epitelom"
+          ]
+        },
+        "curriculum": {
+          "week": 9,
+          "topic": "Ženský pohlavný systém a embryologické štruktúry",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-148",
+        "question": "Ductus allantoideus sa nezúčastňuje na počiatočných štádiách vývinu pupočníka.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          1
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Ductus allantoicus je variabilnou súčasťou pupočníka najmä v začiatkoch jeho vývinu a z alantoických ciev vznikajú umbilikálne cievy (Miko a kol., kap. 14, ot. 37 a 40).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "Zozbierané testy 1.pdf"
+          ],
+          "images": [
+            "z1-15.png",
+            "z1-17.png",
+            "z1-20.png"
+          ],
+          "testKeys": [
+            "NEPRAVDA"
+          ],
+          "textbookRefs": [
+            "Miko a kol., kap. 14, ot. 37",
+            "Miko a kol., kap. 14, ot. 40"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "Alantoidné potrubie sa nezúčastňuje v počiatočných štádiách vývoja pupočnej šnúry.",
+            "Ductus allantoideus nie je súčasťou raného štádia vývoja pupočnej šnúry."
+          ]
+        },
+        "curriculum": {
+          "week": 9,
+          "topic": "Ženský pohlavný systém a embryologické štruktúry",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-150",
+        "question": "Počas vývinu pupočníka sa vitelínové cievy diferencujú na pupočníkové cievy.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          1
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Umbilikálne (pupočníkové) cievy sa vyvíjajú z alantoických ciev, nie z vitelínových ciev žĺtkového vaku (Miko a kol., kap. 14, ot. 37).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "Zozbierané testy 1.pdf"
+          ],
+          "images": [
+            "z1-19.png",
+            "z1-31.png"
+          ],
+          "testKeys": [
+            "NEPRAVDA"
+          ],
+          "textbookRefs": [
+            "Miko a kol., kap. 14, ot. 37"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "Počas pupočníkového vývoja sa vitellínové cievy diferencujú na pupočné cievy.",
+            "V priebehu pupočného vývoja sa vitelínové cievy diferencujú na pupočné."
+          ]
+        },
+        "curriculum": {
+          "week": 9,
+          "topic": "Ženský pohlavný systém a embryologické štruktúry",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-151",
+        "question": "Pupočník obsahuje 2 vény, 2 artérie, elastické väzivo a amniový epitel.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          1
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Pupočník obsahuje jednu v. umbilicalis a dve aa. umbilicales uložené v rôsolovitom väzive (Whartonov rôsol), povrch kryje amniový epitel (Domoráková II, s. 251; Miko a kol., kap. 14, ot. 36).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "Zozbierané testy 1.pdf"
+          ],
+          "images": [
+            "z1-29.png"
+          ],
+          "testKeys": [
+            "NEPRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 251",
+            "Miko a kol., kap. 14, ot. 36"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "Pupok sa skladá z 2 žíl, 2 tepien, elastického spojivového tkaniva a amniotického epitelu"
+          ]
+        },
+        "curriculum": {
+          "week": 9,
+          "topic": "Ženský pohlavný systém a embryologické štruktúry",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-152",
+        "question": "Pupočník je na povrchu pokrytý amniovým epitelom.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          0
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Povrch pupočníka pokrýva jednovrstvový kubický až plochý amniový epitel, ktorý pri kožnom pupku prechádza do viacvrstvového plochého epitelu (Domoráková II, s. 251; Miko a kol., kap. 14, ot. 37).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "Zozbierané testy 1.pdf"
+          ],
+          "images": [
+            "z1-17.png",
+            "z1-28.png",
+            "z1-29.png"
+          ],
+          "testKeys": [
+            "PRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 251",
+            "Miko a kol., kap. 14, ot. 37"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "Pupočník je pokrytý plodovým epitelom",
+            "Pupočníková šnúra je pokrytá plodovým epitelom.",
+            "pupočná šnúra: na jeho povrchu je plodový epitel"
+          ]
+        },
+        "curriculum": {
+          "week": 9,
+          "topic": "Ženský pohlavný systém a embryologické štruktúry",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-156",
+        "question": "Väzivo pupočníka je rôsolovité väzivo nazývané Whartonov rôsol.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          0
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Strómu pupočníka tvorí rôsolovité (mukózne) väzivo bohaté na amorfnú hmotu s kyselinou hyalurónovou – Whartonov rôsol (Domoráková II, s. 251; Miko a kol., kap. 14, ot. 36).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "Zozbierané testy 1.pdf"
+          ],
+          "images": [
+            "z1-28.png"
+          ],
+          "testKeys": [
+            "PRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 251",
+            "Miko a kol., kap. 14, ot. 36"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "pupočná šnúra: jeho spojivové tkanivo je slizničné tkanivo nazývané Whartonovo želé"
+          ]
+        },
+        "curriculum": {
+          "week": 9,
+          "topic": "Ženský pohlavný systém a embryologické štruktúry",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-158",
+        "question": "Pupočník obsahuje ductus allantoideus.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          0
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Ductus allantoicus je variabilnou súčasťou pupočníka, pozorovanou najmä v začiatkoch jeho vývinu (Miko a kol., kap. 14, ot. 40).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "Zozbierané testy 1.pdf"
+          ],
+          "images": [
+            "z1-28.png"
+          ],
+          "testKeys": [
+            "PRAVDA"
+          ],
+          "textbookRefs": [
+            "Miko a kol., kap. 14, ot. 40"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "pupočná šnúra: zahŕňajú ductus allantoideus"
+          ]
+        },
+        "curriculum": {
+          "week": 9,
+          "topic": "Ženský pohlavný systém a embryologické štruktúry",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-159",
+        "question": "Pupočník je tvorený hustým pravidelným väzivom.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          1
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Strómu pupočníka tvorí rôsolovité väzivo (Whartonov rôsol) s tenkými kolagénovými vláknami, nie husté väzivo (Domoráková II, s. 251; Miko a kol., kap. 14, ot. 40).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "Zozbierané testy 1.pdf"
+          ],
+          "images": [
+            "z1-28.png"
+          ],
+          "testKeys": [
+            "NEPRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 251",
+            "Miko a kol., kap. 14, ot. 40"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "umbická šnúra sa skladá z hustého pravidelného spojivového tkaniva"
+          ]
+        },
+        "curriculum": {
+          "week": 9,
+          "topic": "Ženský pohlavný systém a embryologické štruktúry",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-160",
+        "question": "V. umbilicalis v pupočníku vedie odkysličenú krv z plodu do placenty.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          1
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "V. umbilicalis privádza okysličenú krv bohatú na živiny z placenty k plodu; odkysličenú krv odvádzajú dve aa. umbilicales (Domoráková II, s. 251; Miko a kol., kap. 14, ot. 37).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "Zozbierané testy 1.pdf"
+          ],
+          "images": [
+            "z1-28.png"
+          ],
+          "testKeys": [
+            "NEPRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 251",
+            "Miko a kol., kap. 14, ot. 37"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "vena umbilicalis nachádzajúca sa v pupočníku plodu vedie odkysličenú krv z plodu do placenty"
+          ]
+        },
+        "curriculum": {
+          "week": 9,
+          "topic": "Ženský pohlavný systém a embryologické štruktúry",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-161",
+        "question": "Ampula vajíčkovodu je širšia a má zložitejšie riasy sliznice ako istmus.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          0
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Ampula je laterálna rozšírená časť vajíčkovodu s vysokými, bohato sa vetviacimi riasami sliznice; smerom k istmu sa riasy skracujú (Domoráková II, s. 220–221; Miko a kol., kap. 10, ot. 7).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "2. zapocet.pdf"
+          ],
+          "images": [
+            "z2-021.jpg",
+            "z2-073.jpg"
+          ],
+          "testKeys": [
+            "PRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 220",
+            "Domoráková II, s. 221",
+            "Miko a kol., kap. 10, ot. 7"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "Ampula je širšia a viac zložená ako istmus."
+          ]
+        },
+        "curriculum": {
+          "week": 9,
+          "topic": "Ženský pohlavný systém a embryologické štruktúry",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-162",
+        "question": "Sekrečné bunky epitelu vajíčkovodu majú na apikálnom povrchu pohyblivé riasinky.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          1
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Epitel vajíčkovodu tvoria cylindrické bunky s riasinkami a sekrečné bunky bez riasiniek (peg cells); sekrečné bunky riasinky nemajú (Domoráková II, s. 221; Eroschenko, Atlas, s. 522).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "Zozbierané testy 1.pdf"
+          ],
+          "images": [
+            "z1-15.png"
+          ],
+          "testKeys": [
+            "NEPRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 221",
+            "Eroschenko, Atlas of Histology, s. 522",
+            "Miko a kol., kap. 10, ot. 29"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "Sekrečné bunky výstelkového epitelu vajcovodov majú na svojom vrcholovom povrchu pohyblivé mihalnice."
+          ]
+        },
+        "curriculum": {
+          "week": 9,
+          "topic": "Ženský pohlavný systém a embryologické štruktúry",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-163",
+        "question": "Sliznica vajíčkovodu je vystlaná jednovrstvovým cylindrickým epitelom tvoreným dvoma typmi buniek.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          0
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Sliznicu vajíčkovodu pokrýva jednovrstvový cylindrický epitel z dvoch typov buniek: cylindrických buniek s riasinkami a sekrečných buniek bez riasiniek (Domoráková II, s. 221; Miko a kol., kap. 10, ot. 30).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "Zozbierané testy 1.pdf"
+          ],
+          "images": [
+            "z1-13.png",
+            "z1-14.png",
+            "z1-22.png",
+            "z1-31.png"
+          ],
+          "testKeys": [
+            "PRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 221",
+            "Miko a kol., kap. 10, ot. 30"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "Sliznica vajcovodov (trubice maternice) je lemovaná jednoduchým stĺpcom epitel obsahujúci dva typy buniek.",
+            "Sliznica vajcovodov (trubice maternice) je lemovaná jednoduchým stĺpcovitým epitelom pozostávajúcim z dvoch typov buniek.",
+            "Sliznica vajcovodov je lemovaná jednoduchým stĺpcovým epitelom pozostávajúcim z dvoch typov buniek."
+          ]
+        },
+        "curriculum": {
+          "week": 9,
+          "topic": "Ženský pohlavný systém a embryologické štruktúry",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-166",
+        "question": "Sliznica vajíčkovodu je veľmi zriasená, najmä v ampule.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          0
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Sliznica tvorí vetviace sa riasy vytvárajúce labyrintový priestor, najvýraznejšie v ampule (Domoráková II, s. 221; Miko a kol., kap. 10, ot. 31).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "2. zapocet.pdf"
+          ],
+          "images": [
+            "z2-004.jpg"
+          ],
+          "testKeys": [
+            "PRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 221",
+            "Miko a kol., kap. 10, ot. 31"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "Sliznica vajíčkovodu je veľmi zvrásnená, najmä v ampule."
+          ]
+        },
+        "curriculum": {
+          "week": 9,
+          "topic": "Ženský pohlavný systém a embryologické štruktúry",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-167",
+        "question": "Svalová vrstva vajíčkovodu z hladkej svaloviny sa smerom k maternici stenčuje.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          1
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Je to naopak: svalová vrstva je v abdominálnej časti (ampula) tenká a smerom k maternici hrubne; najhrubšia je v pars uterina (Domoráková II, s. 220–221; Miko a kol., kap. 10, ot. 31).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "2. zapocet.pdf"
+          ],
+          "images": [
+            "z2-014.jpg",
+            "z2-058.jpg",
+            "z2-104.jpg"
+          ],
+          "testKeys": [
+            "NEPRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 220",
+            "Domoráková II, s. 221",
+            "Miko a kol., kap. 10, ot. 31"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "Svalová vrstva vajíčkovodov, ktorá pozostáva z hladkej svaloviny, zmenšuje svoju hrúbku smerom k maternici."
+          ]
+        },
+        "curriculum": {
+          "week": 9,
+          "topic": "Ženský pohlavný systém a embryologické štruktúry",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-168",
+        "question": "Ampula vajíčkovodu, vystlaná jednovrstvovým cylindrickým epitelom, je miestom oplodnenia.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          0
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Ampula je locus fecundationis – miesto, kde najčastejšie dochádza k oplodneniu; vystiela ju jednovrstvový cylindrický epitel (Miko a kol., kap. 10, ot. 30; kap. 14, ot. 13; Domoráková II, s. 221).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "Zozbierané testy 1.pdf"
+          ],
+          "images": [
+            "z1-22.png"
+          ],
+          "testKeys": [
+            "PRAVDA"
+          ],
+          "textbookRefs": [
+            "Miko a kol., kap. 10, ot. 30",
+            "Miko a kol., kap. 14, ot. 13",
+            "Domoráková II, s. 221"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "ampula tubulárnej maternice, pokrytá jednoduchým stĺpcovým epitelom, je miestom oplodnenia"
+          ]
+        },
+        "curriculum": {
+          "week": 9,
+          "topic": "Ženský pohlavný systém a embryologické štruktúry",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-169",
+        "question": "Epitel vajíčkovodu tvoria bunky s riasinkami a sekrečné bunky bez riasiniek.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          0
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Epitel vajíčkovodu obsahuje cylindrické bunky s riasinkami kmitajúcimi prevažne k maternici a sekrečné bunky bez riasiniek, ktorých sekrét vyživuje vajíčko (Domoráková II, s. 221; Eroschenko, Atlas, s. 522).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "Zozbierané testy 1.pdf"
+          ],
+          "images": [
+            "z1-23.png"
+          ],
+          "testKeys": [
+            "PRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 221",
+            "Eroschenko, Atlas of Histology, s. 522"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "epitel tuba uterina je tvorený ciliálnymi a neciliovanými bunkami",
+            "epitel tuba uterina obsahuje riasinkové a neciliované sekrečné bunky"
+          ]
+        },
+        "curriculum": {
+          "week": 9,
+          "topic": "Ženský pohlavný systém a embryologické štruktúry",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-171",
+        "question": "Endometrium obsahuje veľa hladkých svalových buniek.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          1
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Endometrium tvorí epitel a riedke väzivo s mnohými vretenovitými fibroblastmi a jednoduchými tubulóznymi žliazkami; hladká svalovina tvorí myometrium (Domoráková II, s. 225 a 227).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "2. zapocet.pdf"
+          ],
+          "images": [
+            "z2-008.jpg"
+          ],
+          "testKeys": [
+            "NEPRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 225",
+            "Domoráková II, s. 227"
+          ],
+          "keyConfidence": "high"
+        },
+        "curriculum": {
+          "week": 9,
+          "topic": "Ženský pohlavný systém a embryologické štruktúry",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-172",
+        "question": "Jednoduché tubulózne žliazky endometria majú v sekrečnej fáze menštruačného cyklu priamy priebeh a úzky lúmen.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          1
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Priame štíhle žliazky s úzkym lúmenom sú typické pre proliferačnú fázu; v sekrečnej fáze sa žliazky naplnené sekrétom špirálovito stáčajú a majú pílovitý vzhľad (Domoráková II, s. 229; Miko a kol., kap. 10, ot. 34).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "Zozbierané testy 1.pdf"
+          ],
+          "images": [
+            "z1-13.png",
+            "z1-14.png",
+            "z1-22.png",
+            "z1-23.png"
+          ],
+          "testKeys": [
+            "NEPRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 229",
+            "Domoráková II, s. 232",
+            "Miko a kol., kap. 10, ot. 34"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "Jednoduché rúrkové žľazy endometria majú priamy priebeh sekrečnú fázu menštruačného cyklu a sú úzke.",
+            "Jednoduché rúrkové žľazy endometrium majú priamy priebeh v sekrečnej fáze menštruačného cyklu cyklu a sú úzke.",
+            "Jednoduché tubulárne žľazy endometria majú priamy priebeh v sekrečnej fáze menštruačného cyklu a sú úzke.",
+            "počas sekrečnej fázy mentálneho cyklu sú maternicové žľazy rovné tubuly s úzkymi lúmenmi"
+          ]
+        },
+        "curriculum": {
+          "week": 9,
+          "topic": "Ženský pohlavný systém a embryologické štruktúry",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-175",
+        "question": "Lamina propria endometria obsahuje mnoho fibroblastov.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          0
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Riedke väzivo sliznice maternice obsahuje veľa vretenovitých fibroblastov citlivo reagujúcich na hormóny (Domoráková II, s. 227; Miko a kol., kap. 10, ot. 4).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "Zozbierané testy 1.pdf"
+          ],
+          "images": [
+            "z1-19.png",
+            "z1-31.png"
+          ],
+          "testKeys": [
+            "PRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 227",
+            "Miko a kol., kap. 10, ot. 4"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "Lamina propria endometria obsahuje mnoho bbroblastov",
+            "Lamina propria endometria obsahuje mnoho fibroblastov."
+          ]
+        },
+        "curriculum": {
+          "week": 9,
+          "topic": "Ženský pohlavný systém a embryologické štruktúry",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-177",
+        "question": "Myometrium, tvorené mnohými vrstvami priečne pruhovanej svaloviny, je najhrubšou vrstvou steny maternice.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          1
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Myometrium je síce najhrubšou vrstvou steny maternice, ale je tvorené hladkými svalovými bunkami, nie priečne pruhovanou svalovinou (Domoráková II, s. 225; Miko a kol., kap. 10, ot. 4 a 33).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "2. zapocet.pdf"
+          ],
+          "images": [
+            "z2-012.jpg",
+            "z2-060.jpg",
+            "z2-105.jpg"
+          ],
+          "testKeys": [
+            "NEPRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 225",
+            "Miko a kol., kap. 10, ot. 4",
+            "Miko a kol., kap. 10, ot. 33"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "Myometrium, ktoré pozostáva z mnohých vrstiev priečne pruhovaného svalstva, je najhrubšou vrstvou steny maternice."
+          ]
+        },
+        "curriculum": {
+          "week": 9,
+          "topic": "Ženský pohlavný systém a embryologické štruktúry",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-178",
+        "question": "Myometrium, tvorené viacerými vrstvami hladkej svaloviny, je najhrubšou vrstvou steny maternice.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          0
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Myometrium tvoria štyri nezreteľne ohraničené vrstvy hladkých svalových buniek a je najhrubšou vrstvou steny maternice (Domoráková II, s. 225; Miko a kol., kap. 10, ot. 4 a 33).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "Zozbierané testy 1.pdf"
+          ],
+          "images": [
+            "z1-19.png",
+            "z1-30.png"
+          ],
+          "testKeys": [
+            "PRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 225",
+            "Miko a kol., kap. 10, ot. 4",
+            "Miko a kol., kap. 10, ot. 33"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "Myometrium, ktoré sa skladá z viacerých vrstiev hladkého svalstva, je najhrubšou vrstvou steny maternice."
+          ]
+        },
+        "curriculum": {
+          "week": 9,
+          "topic": "Ženský pohlavný systém a embryologické štruktúry",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-179",
+        "question": "Počas menštruačného krvácania zostáva stratum basale endometria zachované.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          0
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Pri menštruácii sa odplavuje iba zona functionalis; zona basalis s bázami žliazok sa neodlučuje a z nej sa endometrium regeneruje (Domoráková II, s. 227 a 229; Miko a kol., kap. 10, ot. 13).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "Zozbierané testy 1.pdf"
+          ],
+          "images": [
+            "z1-13.png",
+            "z1-14.png",
+            "z1-22.png",
+            "z1-31.png"
+          ],
+          "testKeys": [
+            "PRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 227",
+            "Domoráková II, s. 229",
+            "Miko a kol., kap. 10, ot. 13"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "Počas menštruačného krvácania zostáva stratum basale endometria neporušené.",
+            "Počas menštruačného krvácania zostáva stratum basale endometria neporušený."
+          ]
+        },
+        "curriculum": {
+          "week": 9,
+          "topic": "Ženský pohlavný systém a embryologické štruktúry",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-181",
+        "question": "Počas proliferačnej fázy menštruačného cyklu sa obnovuje stratum functionale endometria, v ktorom sú štíhle tubulózne žliazky s úzkym lúmenom.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          0
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "V proliferačnej fáze sa pod vplyvom estrogénov obnovuje hrúbka zona functionalis a sú pre ňu typické štíhle tubulózne žliazky s úzkym lúmenom bez známok sekrécie (Domoráková II, s. 229).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "Zozbierané testy 1.pdf"
+          ],
+          "images": [
+            "z1-16.png",
+            "z1-20.png"
+          ],
+          "testKeys": [
+            "PRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 229",
+            "Domoráková II, s. 228"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "Počas proliferačnej fázy menštruačného cyklu sa obnovuje stratum fuctionale endometria, v ktorom sú úzke sekrečné tubulárne zväzky."
+          ]
+        },
+        "curriculum": {
+          "week": 9,
+          "topic": "Ženský pohlavný systém a embryologické štruktúry",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-182",
+        "question": "Počas proliferačnej fázy sú žliazky endometria priame a nevylučujú sekrét.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          0
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Pre proliferačnú fázu sú charakteristické štíhle priame tubulózne žliazky s úzkym lúmenom bez známok sekrécie (Domoráková II, s. 229; Miko a kol., kap. 10, ot. 34).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "2. zapocet.pdf"
+          ],
+          "images": [
+            "z2-034.jpg",
+            "z2-052.jpg"
+          ],
+          "testKeys": [
+            "PRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 229",
+            "Miko a kol., kap. 10, ot. 34"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "Počas proliferačnej fázy sú žľazy endometria rovné a nevylučujú tekutinu."
+          ]
+        },
+        "curriculum": {
+          "week": 9,
+          "topic": "Ženský pohlavný systém a embryologické štruktúry",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-183",
+        "question": "Sliznica maternice je vystlaná jednovrstvovým cylindrickým epitelom s lamina propria bohatou na fibroblasty.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          0
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Endometrium pokrýva jednovrstvový cylindrický epitel na bazálnej membráne a jeho väzivo obsahuje veľa vretenovitých fibroblastov (Domoráková II, s. 227; Miko a kol., kap. 10, ot. 4 a 32).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "Zozbierané testy 1.pdf"
+          ],
+          "images": [
+            "z1-18.png",
+            "z1-29.png"
+          ],
+          "testKeys": [
+            "PRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 227",
+            "Miko a kol., kap. 10, ot. 4",
+            "Miko a kol., kap. 10, ot. 32"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "Sliznica maternice Tunica je lemovaná jednoduchým stĺpcovitým epitelom s podložnou lamina propria bohatou na fibroblasty.",
+            "Sliznica maternice Tunica je lemovaná jednoduchým stĺpcovým epitelom s podložnou lamina propria bohatou na b broblasty"
+          ]
+        },
+        "curriculum": {
+          "week": 9,
+          "topic": "Ženský pohlavný systém a embryologické štruktúry",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-185",
+        "question": "Endometrium maternice obsahuje jednoduché tubulózne žliazky a artérie uložené vo väzive.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          0
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "V endometriu sú jednoduché tubulózne maternicové žliazky a artérie (aa. rectae v zona basalis, aa. spirales v zona functionalis) uložené v riedkom väzive (Domoráková II, s. 227).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "Zozbierané testy 1.pdf"
+          ],
+          "images": [
+            "z1-22.png"
+          ],
+          "testKeys": [
+            "PRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 227"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "endometrium maternice obsahuje jednoduché rúrkovité žľazy a tepny uložené v spojivovom tkanive"
+          ]
+        },
+        "curriculum": {
+          "week": 9,
+          "topic": "Ženský pohlavný systém a embryologické štruktúry",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-186",
+        "question": "Maternicové žliazky nadobúdajú v sekrečnej fáze menštruačného cyklu tvar vývrtky.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          0
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "V sekrečnej fáze sa žliazky naplnené sekrétom špirálovito stáčajú a v rezoch majú pílovitý (vývrtkovitý) vzhľad (Domoráková II, s. 229–230).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "Zozbierané testy 1.pdf"
+          ],
+          "images": [
+            "z1-23.png"
+          ],
+          "testKeys": [
+            "PRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 229",
+            "Domoráková II, s. 230"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "maternicové žľazy nadobúdajú tvar vývrtky v sekrečnej fáze menštruačného cyklu"
+          ]
+        },
+        "curriculum": {
+          "week": 9,
+          "topic": "Ženský pohlavný systém a embryologické štruktúry",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-187",
+        "question": "Myometrium sa skladá zo zväzkov hladkej svaloviny.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          0
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Myometrium je tvorené špirálovito orientovanými hladkými svalovými bunkami pospájanými riedkym kolagénovým väzivom (Domoráková II, s. 225).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "Zozbierané testy 1.pdf"
+          ],
+          "images": [
+            "z1-23.png"
+          ],
+          "testKeys": [
+            "PRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 225"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "myometrium sa skladá zo zväzkov hladkého svalstva"
+          ]
+        },
+        "curriculum": {
+          "week": 9,
+          "topic": "Ženský pohlavný systém a embryologické štruktúry",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-188",
+        "question": "Perimetrium obsahuje maternicové žliazky.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          1
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Perimetrium je seróza (kolagénové väzivo s mezotelom) bez žliazok; maternicové žliazky sú v endometriu (Domoráková II, s. 224 a 227).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "Zozbierané testy 1.pdf"
+          ],
+          "images": [
+            "z1-23.png"
+          ],
+          "testKeys": [
+            "NEPRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 224",
+            "Domoráková II, s. 227"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "perimetrium obsahuje maternicové žľazy"
+          ]
+        },
+        "curriculum": {
+          "week": 9,
+          "topic": "Ženský pohlavný systém a embryologické štruktúry",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-189",
+        "question": "Počas proliferačnej fázy menštruačného cyklu sú maternicové žliazky priame tubuly s úzkym lúmenom.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          0
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Proliferačnú fázu charakterizujú štíhle priame tubulózne žliazky s úzkym lúmenom bez sekrécie (Domoráková II, s. 229; Miko a kol., kap. 10, ot. 34).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "Zozbierané testy 1.pdf"
+          ],
+          "images": [
+            "z1-23.png"
+          ],
+          "testKeys": [
+            "PRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 229",
+            "Miko a kol., kap. 10, ot. 34"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "počas proliferačnej fázy menštruačného cyklu sú maternicové žľazy rovné tubuly s úzkymi lúmenmi"
+          ]
+        },
+        "curriculum": {
+          "week": 9,
+          "topic": "Ženský pohlavný systém a embryologické štruktúry",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-191",
+        "question": "Sliznica endometria je vystlaná jednovrstvovým cylindrickým epitelom.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          0
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Endometrium je pokryté jednovrstvovým cylindrickým epitelom so sekrečnými a menej početnými bunkami s riasinkami (Domoráková II, s. 227; Miko a kol., kap. 10, ot. 32).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "Zozbierané testy 1.pdf"
+          ],
+          "images": [
+            "z1-23.png"
+          ],
+          "testKeys": [
+            "PRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 227",
+            "Miko a kol., kap. 10, ot. 32"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "sliznica endometria je lemovaná jednoduchým stĺpcovým epitelom"
+          ]
+        },
+        "curriculum": {
+          "week": 9,
+          "topic": "Ženský pohlavný systém a embryologické štruktúry",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-192",
+        "question": "Stratum basale je hrubá časť endometria, ktorá sa počas menštruačného cyklu množí a degeneruje.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          1
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Zona basalis je tenká vrstva (0,5–1,5 mm) priliehajúca k myometriu, ktorá sa pri menštruácii neodlučuje; cyklickým zmenám a degenerácii podlieha hrubšia zona functionalis (Domoráková II, s. 227; Miko a kol., kap. 10, ot. 33).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "Zozbierané testy 1.pdf"
+          ],
+          "images": [
+            "z1-23.png"
+          ],
+          "testKeys": [
+            "NEPRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 227",
+            "Miko a kol., kap. 10, ot. 33"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "stratum basale je hrubá časť endometria, ktorá sa počas menštruačného cyklu množí a degeneruje"
+          ]
+        },
+        "curriculum": {
+          "week": 9,
+          "topic": "Ženský pohlavný systém a embryologické štruktúry",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-193",
+        "question": "Stratum functionale endometria sa pri menštruácii odlučuje.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          0
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Zona functionalis degeneruje a odplavuje sa s menštruačnou krvou (Domoráková II, s. 227 a 229).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "Zozbierané testy 1.pdf"
+          ],
+          "images": [
+            "z1-23.png"
+          ],
+          "testKeys": [
+            "PRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 227",
+            "Domoráková II, s. 229"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "stratum functionale endometria sa odbúrava pri menštruácii"
+          ]
+        },
+        "curriculum": {
+          "week": 9,
+          "topic": "Ženský pohlavný systém a embryologické štruktúry",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-194",
+        "question": "Špirálové artérie zásobujú funkčnú vrstvu endometria.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          0
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Zona functionalis je zásobovaná špirálovito stočenými artériami (aa. spirales), kým zona basalis má vlastné priame artérie (aa. rectae) (Domoráková II, s. 227).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "2. zapocet.pdf"
+          ],
+          "images": [
+            "z2-021.jpg",
+            "z2-073.jpg"
+          ],
+          "testKeys": [
+            "PRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 227",
+            "Miko a kol., kap. 10, ot. 13"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "Špirálovité artérie zásobujú funkčnú vrstvu endometria."
+          ]
+        },
+        "curriculum": {
+          "week": 9,
+          "topic": "Ženský pohlavný systém a embryologické štruktúry",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-195",
+        "question": "Žliazky endometria maternice sú jednoduché tubulózne.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          0
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "V endometriu sú prítomné jednoduché tubulózne maternicové žliazky (glandulae uterinae) vystlané jednovrstvovým cylindrickým epitelom (Domoráková II, s. 227; Miko a kol., kap. 10, ot. 36).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "2. zapocet.pdf"
+          ],
+          "images": [
+            "z2-035.jpg",
+            "z2-050.jpg"
+          ],
+          "testKeys": [
+            "PRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 227",
+            "Miko a kol., kap. 10, ot. 36"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "Žľazy v endometriu maternice sú jednoduché tubulózne."
+          ]
+        },
+        "curriculum": {
+          "week": 9,
+          "topic": "Ženský pohlavný systém a embryologické štruktúry",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-197",
+        "question": "Sliznica pošvy tvorí priečne riasy a je vystlaná jednovrstvovým cylindrickým epitelom.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          1
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Sliznica pošvy síce tvorí priečne riasy (rugae vaginales), ale je vystlaná viacvrstvovým plochým nerohovatejúcim epitelom, nie jednovrstvovým cylindrickým (Domoráková II, s. 233; Miko a kol., kap. 10, ot. 39).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "Zozbierané testy 1.pdf"
+          ],
+          "images": [
+            "z1-19.png",
+            "z1-30.png"
+          ],
+          "testKeys": [
+            "NEPRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 233",
+            "Miko a kol., kap. 10, ot. 39"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "Sliznica pošvy vytvára priečne záhyby a je lemovaná jednoduchým stĺpcovitým epitelom.",
+            "sliznice vagíny vytvára priečne záhyby a je lemovaný jednoduchým stĺpcovým epitelom."
+          ]
+        },
+        "curriculum": {
+          "week": 9,
+          "topic": "Ženský pohlavný systém a embryologické štruktúry",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-198",
+        "question": "Sliznica pošvy je vystlaná viacvrstvovým plochým nerohovatejúcim epitelom.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          0
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Lamina epithelialis pošvy tvorí relatívne hrubý (150–200 µm) viacvrstvový plochý nerohovatejúci epitel (Domoráková II, s. 233; Miko a kol., kap. 10, ot. 6 a 40).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "Zozbierané testy 1.pdf"
+          ],
+          "images": [
+            "z1-13.png",
+            "z1-14.png",
+            "z1-22.png"
+          ],
+          "testKeys": [
+            "PRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 233",
+            "Miko a kol., kap. 10, ot. 6",
+            "Miko a kol., kap. 10, ot. 40"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "Slizničná výstelka vagíny je stratifikovaná plochá, niekeratinizovaná epitel",
+            "Slizničná výstelka vagíny je stratifikovaný dlaždicový nekeratinizovaný epitel"
+          ]
+        },
+        "curriculum": {
+          "week": 9,
+          "topic": "Ženský pohlavný systém a embryologické štruktúry",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-200",
+        "question": "Stena pošvy obsahuje bohatú sieť tenkostenných žíl.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          0
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Lamina propria pošvy obsahuje početné tenkostenné vény vytvárajúce splete; transsudát z nich zvlhčuje sliznicu (Domoráková II, s. 233 a 235; Miko a kol., kap. 10, ot. 6).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "Zozbierané testy 1.pdf"
+          ],
+          "images": [
+            "z1-15.png"
+          ],
+          "testKeys": [
+            "PRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 233",
+            "Domoráková II, s. 235",
+            "Miko a kol., kap. 10, ot. 6"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "Stena vagíny obsahuje bohatú sieť tenkostenných žíl."
+          ]
+        },
+        "curriculum": {
+          "week": 9,
+          "topic": "Ženský pohlavný systém a embryologické štruktúry",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-201",
+        "question": "Sliznica pošvy je pokrytá viacvrstvovým plochým nerohovatejúcim epitelom, ktorý je pokračovaním epitelu exocervixu.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          0
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Pošvu vystiela viacvrstvový plochý nerohovatejúci epitel, ktorý na klenbe pošvy plynule nadväzuje na rovnaký epitel portio vaginalis krčka (exocervixu) (Domoráková II, s. 233; Eroschenko, Atlas, s. 536; Miko a kol., kap. 10, ot. 5).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "Zozbierané testy 1.pdf"
+          ],
+          "images": [
+            "z1-13.png",
+            "z1-14.png",
+            "z1-22.png"
+          ],
+          "testKeys": [
+            "PRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 233",
+            "Eroschenko, Atlas of Histology, s. 536",
+            "Miko a kol., kap. 10, ot. 5"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "Vaginálna sliznica je pokrytá a viacvrstvový plochý nehrozí epitelu, ktorý je pokračovaním epitel v oblasti Zloženie: 100% bavlna. ectocervix.",
+            "Vaginálna sliznica je pokrytá viacvrstvovým plochým nehatým epitel, ktorý je pokračovaním epitelu v oblasti Zloženie: 100% bavlna. the ectocervix.",
+            "Vaginálna sliznica je pokrytá viacvrstvovým plochým neohroteným epitelom, ktorý je pokračovaním epitelu v oblasti ektocervixu."
+          ]
+        },
+        "curriculum": {
+          "week": 9,
+          "topic": "Ženský pohlavný systém a embryologické štruktúry",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-204",
+        "question": "Lamina propria pošvy je bohatá na žľazy.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          1
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Sliznica pošvy neobsahuje žľazy; lamina propria je riedke väzivo bohaté na elastické vlákna a tenkostenné vény (Domoráková II, s. 233; Miko a kol., kap. 10, ot. 11 a 18).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "Zozbierané testy 1.pdf"
+          ],
+          "images": [
+            "z1-23.png"
+          ],
+          "testKeys": [
+            "NEPRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 233",
+            "Miko a kol., kap. 10, ot. 11",
+            "Miko a kol., kap. 10, ot. 18"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "lamina propria vagíny je bohatá na žľazy"
+          ]
+        },
+        "curriculum": {
+          "week": 9,
+          "topic": "Ženský pohlavný systém a embryologické štruktúry",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-206",
+        "question": "V pošve chýbajú žľazy.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          0
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Sliznica pošvy žľazy neobsahuje; zvlhčuje ju transsudát z vén a hlien z krčka maternice (Domoráková II, s. 233; Eroschenko, Atlas, s. 535; Miko a kol., kap. 10, ot. 11).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "Zozbierané testy 1.pdf"
+          ],
+          "images": [
+            "z1-22.png",
+            "z1-23.png"
+          ],
+          "testKeys": [
+            "PRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 233",
+            "Eroschenko, Atlas of Histology, s. 535",
+            "Miko a kol., kap. 10, ot. 11"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "vo vagíne chýbajú žľazy"
+          ]
+        },
+        "curriculum": {
+          "week": 9,
+          "topic": "Ženský pohlavný systém a embryologické štruktúry",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      }
+    ]
+  }
+]

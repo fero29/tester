@@ -1,0 +1,4304 @@
+[
+  {
+    "title": "Histológia – 12. týždeň – Zápočet",
+    "description": "Oko, ucho a koža. Výroky zo zozbieraných zápočtových testov (Moodle, Forms); kľúč overený v učebnici Domoráková: Základy histológie II, pri každom výroku vysvetlenie so stranou. ⚠ označuje výroky na overenie u vyučujúceho.",
+    "year": 2,
+    "category": "Histológia",
+    "sortOrder": 12.2,
+    "generator": "work/histologia-zapocet2/build.py",
+    "sectionLabel": "Týždeň",
+    "section": "12. týždeň",
+    "questions": [
+      {
+        "id": "h2z-427",
+        "question": "Stratum papillare corii je vrstva dermis tvorená hustým neusporiadaným kolagénovým väzivom.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          1
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Stratum papillare je tenká vrstva riedkeho kolagénového väziva bohatá na kapiláry a nervové zakončenia; husté neusporiadané kolagénové väzivo tvorí stratum reticulare (Domoráková II, s. 329; Miko a kol., kap. Koža, ot. 28).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "2. zapocet.pdf"
+          ],
+          "images": [
+            "z2-095.jpg",
+            "z2-099.jpg"
+          ],
+          "testKeys": [
+            "NEPRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 329",
+            "Miko a kol., kap. Koža, ot. 28"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "Stratum papillare corii je jednou z vrstiev dermis, ktorá je zložená z hustého neusporiadaného kolagénového väziva."
+          ]
+        },
+        "curriculum": {
+          "week": 12,
+          "topic": "Oko, ucho a koža",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-428",
+        "question": "Holokrinné mazové žľazy chýbajú v koži dlaní a chodidiel.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          0
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Mazové žľazy sú prítomné takmer na celom povrchu tela s výnimkou hrubého typu kože na dlaniach a chodidlách (Domoráková II, s. 341; Miko a kol., kap. Koža, ot. 19).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "2. zapocet.pdf"
+          ],
+          "images": [
+            "z2-001.jpg",
+            "z2-010.jpg",
+            "z2-012.jpg",
+            "z2-057.jpg",
+            "z2-060.jpg",
+            "z2-101.jpg",
+            "z2-105.jpg"
+          ],
+          "testKeys": [
+            "PRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 341",
+            "Miko a kol., kap. Koža, ot. 19"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "Holokrinné mazové žliazky chýbajú v koži dlaní a chodidiel."
+          ]
+        },
+        "curriculum": {
+          "week": 12,
+          "topic": "Oko, ucho a koža",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-520",
+        "question": "Holokrinné mazové žľazy sú bohato zastúpené v koži dlaní a chodidiel.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          1
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "V hrubej koži dlaní a chodidiel mazové žľazy chýbajú, rovnako ako vlasy (Domoráková II, s. 341 a 333).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "2. zapocet.pdf"
+          ],
+          "images": [
+            "z2-093.jpg"
+          ],
+          "testKeys": [
+            "NEPRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 341",
+            "Domoráková II, s. 333"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "Holokrinné mazové žliazky sú bohato zastúpené v koži dlaní a chodidiel."
+          ]
+        },
+        "curriculum": {
+          "week": 12,
+          "topic": "Oko, ucho a koža",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-429",
+        "question": "Hrubý typ kože má v epidermis viac vrstiev buniek a navyše stratum lucidum v porovnaní s tenkým typom kože.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          0
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Epidermis hrubej kože (dlane, chodidlá) má hrúbku 400–600 μm oproti 75–150 μm v tenkej koži a stratum lucidum je prítomné len v hrubom type kože (Domoráková II, s. 324–325).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "2. zapocet.pdf"
+          ],
+          "images": [
+            "z2-019.jpg",
+            "z2-069.jpg"
+          ],
+          "testKeys": [
+            "PRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 324",
+            "Domoráková II, s. 325"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "Hrubý typ kože obsahuje viac vrstiev epitelových buniek a naviac stratum lucidum v porovnaní s tenkou kožou."
+          ]
+        },
+        "curriculum": {
+          "week": 12,
+          "topic": "Oko, ucho a koža",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-430",
+        "question": "Hrubý typ kože nemá vlasové folikuly a je pokrytý hrubším epitelom v porovnaní s tenkým typom kože.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          0
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Vlasy chýbajú na dlaniach a chodidlách, kde je hrubý typ kože; jeho epidermis je výrazne hrubšia (400–600 μm) ako v tenkej koži (75–150 μm) (Domoráková II, s. 333 a 324; Miko a kol., kap. Koža, ot. 39).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "Zozbierané testy 1.pdf"
+          ],
+          "images": [
+            "z1-13.png",
+            "z1-14.png",
+            "z1-26.png"
+          ],
+          "testKeys": [
+            "PRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 333",
+            "Domoráková II, s. 324",
+            "Miko a kol., kap. Koža, ot. 39"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "Hustá pokožka nemá žiadne vlasy folikulov a je pokrytý vyšším typom epitelu v porovnaní s koža.",
+            "Silná pokožka neobsahuje žiadne vlasové folikuly a je pokrytá tým vyšším typ epitelu v porovnaní s pokožkou."
+          ]
+        },
+        "curriculum": {
+          "week": 12,
+          "topic": "Oko, ucho a koža",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-431",
+        "question": "Koža nemá vlasové folikuly.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          1
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Vlasové folikuly sú prítomné v koži takmer celého tela; chýbajú len napr. na dlaniach, chodidlách, červeni pier či glans penis (Domoráková II, s. 333).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "Zozbierané testy 1.pdf"
+          ],
+          "images": [
+            "z1-19.png"
+          ],
+          "testKeys": [
+            "NEPRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 333"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "Koža nemá žiadne vlasové folikuly."
+          ]
+        },
+        "curriculum": {
+          "week": 12,
+          "topic": "Oko, ucho a koža",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-434",
+        "question": "Tenký typ kože neobsahuje vlasové folikuly.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          1
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Tenká koža pokrýva takmer celé telo a obsahuje vlasy aj mazové žľazy; vlasy chýbajú len v hrubej koži dlaní a chodidiel a na niekoľkých ďalších miestach (Domoráková II, s. 333).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "Zozbierané testy 1.pdf"
+          ],
+          "images": [
+            "z1-30.png"
+          ],
+          "testKeys": [
+            "NEPRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 333",
+            "Domoráková II, s. 324"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "Tenká pokožka neobsahuje žiadne vlasové folikuly."
+          ]
+        },
+        "curriculum": {
+          "week": 12,
+          "topic": "Oko, ucho a koža",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-432",
+        "question": "Pod dermis leží hypodermis bohatá na tukové bunky (adipocyty).",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          0
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Pod dermis je podkožné väzivo (tela subcutanea) z riedkeho kolagénového väziva a v mnohých oblastiach z bieleho tukového väziva (Domoráková II, s. 324; Miko a kol., kap. Koža, ot. 30–31).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "Zozbierané testy 1.pdf"
+          ],
+          "images": [
+            "z1-31.png"
+          ],
+          "testKeys": [
+            "PRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 324",
+            "Miko a kol., kap. Koža, ot. 30",
+            "Miko a kol., kap. Koža, ot. 31"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "Pod dermou leží hypodermikum bohaté na adipocyty."
+          ]
+        },
+        "curriculum": {
+          "week": 12,
+          "topic": "Oko, ucho a koža",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-435",
+        "question": "Koža je pokrytá jednovrstvovým plochým epitelom.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          1
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Pokožka (epidermis) je tvorená viacvrstvovým plochým rohovatejúcim epitelom (Domoráková II, s. 324).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "Zozbierané testy 1.pdf"
+          ],
+          "images": [
+            "z1-28.png"
+          ],
+          "testKeys": [
+            "NEPRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 324"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "pokožka: je pokrytý jednoduchým plochým epitelom"
+          ]
+        },
+        "curriculum": {
+          "week": 12,
+          "topic": "Oko, ucho a koža",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-436",
+        "question": "Koža sa skladá z epidermis, dermis a hypodermis.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          0
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Kožu tvorí epidermis a dermis, pod ktorými leží podkožné väzivo (hypodermis, tela subcutanea) spájajúce kožu s hlbšími štruktúrami; v širšom zmysle sa hypodermis uvádza ako tretia vrstva (Domoráková II, s. 324; Miko a kol., kap. Koža, ot. 2). Poznámka: Domoráková (s. 324) píše, že koža je tvorená dvomi podvrstvami (epidermis, dermis) a hypodermis leží pod ňou; Miko ot. 2 počíta tukové väzivo podkožia medzi tkanivá kože. Kľúč PRAVDA ponechaný.",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "Zozbierané testy 1.pdf"
+          ],
+          "images": [
+            "z1-28.png"
+          ],
+          "testKeys": [
+            "PRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 324",
+            "Miko a kol., kap. Koža, ot. 2"
+          ],
+          "keyConfidence": "medium",
+          "originalTexts": [
+            "pokožka: sa skladá z epidermis, dermis a hypodermis"
+          ]
+        },
+        "curriculum": {
+          "week": 12,
+          "topic": "Oko, ucho a koža",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-437",
+        "question": "Vrstva dermis tvorená hustým neusporiadaným kolagénovým väzivom je stratum reticulare corii.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          0
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Stratum reticulare je hrubšia a hlbšie uložená vrstva dermis z hustého neusporiadaného kolagénového väziva (Domoráková II, s. 329; Miko a kol., kap. Koža, ot. 29).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "Zozbierané testy 1.pdf"
+          ],
+          "images": [
+            "z1-13.png",
+            "z1-14.png",
+            "z1-15.png",
+            "z1-27.png"
+          ],
+          "testKeys": [
+            "PRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 329",
+            "Miko a kol., kap. Koža, ot. 29"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "Dermálna vrstva kože, tvorená hustým neusporiadaným kolagénovým väzivom, tvorí stratum reticulare corii",
+            "Dermálna vrstva kože, zložená z hustej neusporiadanej kolagénové väzivo, tvorí stratum reticulare corii",
+            "Dermálna vrstva kože, zložený z hustého neusporiadaného kolagénového väziva, vytvára vrstvu reticulare corii.",
+            "Vrstva hustého nepravidelného kolagénneho spojivového tkaniva tvorí stratetikulárne jadro."
+          ]
+        },
+        "curriculum": {
+          "week": 12,
+          "topic": "Oko, ucho a koža",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-440",
+        "question": "Stratum papillare dermis je tvorené riedkym kolagénovým väzivom bohatým na kapilárne siete a voľné nervové zakončenia.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          0
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Stratum papillare je tenká vrstva riedkeho kolagénového väziva bohatá na krvné kapiláry a nervové zakončenia (Domoráková II, s. 329; Miko a kol., kap. Koža, ot. 29).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "2. zapocet.pdf",
+            "Zozbierané testy 1.pdf"
+          ],
+          "images": [
+            "z1-15.png",
+            "z2-014.jpg",
+            "z2-015.jpg",
+            "z2-058.jpg",
+            "z2-059.jpg",
+            "z2-102.jpg",
+            "z2-104.jpg"
+          ],
+          "testKeys": [
+            "PRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 329",
+            "Miko a kol., kap. Koža, ot. 29"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "Papilárna vrstva dermy je tvorená voľným kolagénnym spojivovým tkanivom, ktoré je bohaté na kapilárne siete a voľné nervové zakončenia.",
+            "Stratum papillare corii je tvorené riedkym kolagénovým väzivom, bohatým na kapilárne siete a voľné nervové zakončenia."
+          ]
+        },
+        "curriculum": {
+          "week": 12,
+          "topic": "Oko, ucho a koža",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-441",
+        "question": "Stratum reticulare dermis je tvorené hustým kolagénovým väzivom so sieťovito usporiadanými hrubými vláknami kolagénu typu I.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          0
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Stratum reticulare tvorí husté neusporiadané kolagénové väzivo so zväzkami kolagénových vlákien; trichrómové farbenie v ňom znázorňuje kolagén typu I (Domoráková II, s. 329–330).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "2. zapocet.pdf",
+            "Zozbierané testy 1.pdf"
+          ],
+          "images": [
+            "z1-13.png",
+            "z1-14.png",
+            "z1-26.png",
+            "z1-27.png",
+            "z2-030.jpg",
+            "z2-065.jpg"
+          ],
+          "testKeys": [
+            "PRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 329",
+            "Domoráková II, s. 330"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "Retikulárna vrstva dermy je tvorená hustým kolagénnym spojivovým tkanivom so sieťovanými hrubými vláknami vyrobenými z kolagénu typu I",
+            "Retikulárna vrstva dermy je tvorená hustým kolagénnym väzivom so sieťovanými hrubými vláknami vyrobenými z kolagénu typu I.",
+            "Retikulárna vrstva dermy je zložená z hustého kolagénu spojivové tkanivo so sieťovanými hrubými vláknami vyrobenými z kolagénu typu I",
+            "Retikulárna vrstva dermy je zložený z hustého kolagénového spojivového tkaniva so sieťovým hrubým vlákna vyrobená z kolagénu typu I.",
+            "Stratum reticulare corii je tvorené hustým kolagénovým väzivom so sieťovito usporiadanými hrubými vláknami z kolagénu typu I."
+          ]
+        },
+        "curriculum": {
+          "week": 12,
+          "topic": "Oko, ucho a koža",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-443",
+        "question": "Stratum reticulare dermis je tvorené retikulárnym väzivom.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          1
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Názov vrstvy pochádza zo sieťovitého usporiadania zväzkov kolagénu, nie z retikulárneho väziva; stratum reticulare tvorí husté neusporiadané kolagénové väzivo (Domoráková II, s. 329; Miko a kol., kap. Koža, ot. 5).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "Zozbierané testy 1.pdf"
+          ],
+          "images": [
+            "z1-29.png"
+          ],
+          "testKeys": [
+            "NEPRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 329",
+            "Miko a kol., kap. Koža, ot. 5"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "Retikulárna vrstva dermy je tvorená retikulárnym spojivovým tkanivom"
+          ]
+        },
+        "curriculum": {
+          "week": 12,
+          "topic": "Oko, ucho a koža",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-449",
+        "question": "Dermis je bohatá na kolagénové a elastické vlákna.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          0
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Väzivo dermis obsahuje kolagénové vlákna a najmä stratum reticulare je bohaté na elastické vlákna (Domoráková II, s. 329; Miko a kol., kap. Koža, ot. 31).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "Zozbierané testy 1.pdf"
+          ],
+          "images": [
+            "z1-28.png"
+          ],
+          "testKeys": [
+            "PRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 329",
+            "Miko a kol., kap. Koža, ot. 31"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "dermis je bohatá na kolagénové a elastické vlákna"
+          ]
+        },
+        "curriculum": {
+          "week": 12,
+          "topic": "Oko, ucho a koža",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-450",
+        "question": "Dermis je bohatá na tukové bunky.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          1
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Tukové väzivo je typické pre podkožie (hypodermis), nie pre dermis, ktorú tvorí riedke a husté kolagénové väzivo (Domoráková II, s. 324 a 329).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "Zozbierané testy 1.pdf"
+          ],
+          "images": [
+            "z1-27.png"
+          ],
+          "testKeys": [
+            "NEPRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 324",
+            "Domoráková II, s. 329"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "dermis je bohatá na tukové bunky"
+          ]
+        },
+        "curriculum": {
+          "week": 12,
+          "topic": "Oko, ucho a koža",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-451",
+        "question": "Stratum reticulare dermis je tvorené hustým väzivom.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          0
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Stratum reticulare tvorí husté neusporiadané kolagénové väzivo (Domoráková II, s. 329).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "Zozbierané testy 1.pdf"
+          ],
+          "images": [
+            "z1-27.png"
+          ],
+          "testKeys": [
+            "PRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 329"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "retikulárna vrstva dermy je tvorená hustým spojivovým tkanivom"
+          ]
+        },
+        "curriculum": {
+          "week": 12,
+          "topic": "Oko, ucho a koža",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-452",
+        "question": "Stratum reticulare dermis je tvorené riedkym väzivom.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          1
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Riedke kolagénové väzivo tvorí stratum papillare; stratum reticulare je z hustého neusporiadaného kolagénového väziva (Domoráková II, s. 329; Miko a kol., kap. Koža, ot. 28).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "Zozbierané testy 1.pdf"
+          ],
+          "images": [
+            "z1-27.png",
+            "z1-28.png"
+          ],
+          "testKeys": [
+            "NEPRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 329",
+            "Miko a kol., kap. Koža, ot. 28"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "retikulárna vrstva dermy je tvorená voľným spojivovým tkanivom",
+            "stratum reticulare of dermis sa skladá z voľného spojivového tkaniva"
+          ]
+        },
+        "curriculum": {
+          "week": 12,
+          "topic": "Oko, ucho a koža",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-453",
+        "question": "Stratum papillare dermis obsahuje predovšetkým kolagénové vlákna.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          1
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Stratum papillare je riedke kolagénové väzivo s jemnými kolagénovými, retikulárnymi aj elastickými vláknami, množstvom buniek a amorfnej hmoty; vrstvou s prevahou hrubých kolagénových zväzkov je stratum reticulare (Domoráková II, s. 329). Poznámka: Kniha výslovne neuvádza, že kolagénové vlákna v stratum papillare neprevažujú; nepravdivosť tvrdenia vyplýva len z kontrastu so stratum reticulare. Kľúč NEPRAVDA ponechaný.",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "Zozbierané testy 1.pdf"
+          ],
+          "images": [
+            "z1-28.png"
+          ],
+          "testKeys": [
+            "NEPRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 329"
+          ],
+          "keyConfidence": "medium",
+          "originalTexts": [
+            "stratum papilare dermis obsahuje predovšetkým kolagénové vlákna"
+          ]
+        },
+        "curriculum": {
+          "week": 12,
+          "topic": "Oko, ucho a koža",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-455",
+        "question": "Stratum basale epidermis sa skladá z mnohých vrstiev plochých buniek ležiacich na bazálnej membráne.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          1
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Stratum basale tvorí jedna vrstva kubických až nízkych cylindrických buniek na bazálnej membráne (Domoráková II, s. 324; Miko a kol., kap. Koža, ot. 26).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "Zozbierané testy 1.pdf"
+          ],
+          "images": [
+            "z1-28.png"
+          ],
+          "testKeys": [
+            "NEPRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 324",
+            "Miko a kol., kap. Koža, ot. 26"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "Bazálna vrstva epidermis sa skladá z mnohých vrstiev plochých buniek a leží pri bazálnej lamine"
+          ]
+        },
+        "curriculum": {
+          "week": 12,
+          "topic": "Oko, ucho a koža",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-456",
+        "question": "Epidermis je tvorená viacvrstvovým plochým rohovatejúcim epitelom, v ktorom sú hlavným bunkovým typom keratinocyty.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          0
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Pokožka je viacvrstvový plochý rohovatejúci epitel z keratinocytov; okrem nich obsahuje melanocyty, Langerhansove a Merkelove bunky (Domoráková II, s. 324).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "Zozbierané testy 1.pdf"
+          ],
+          "images": [
+            "z1-18.png",
+            "z1-29.png"
+          ],
+          "testKeys": [
+            "PRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 324"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "Epiderma kože sa porovnáva so stratifikovaným dlaždicovým keratinizovaným epitelom s keratinocytmi ako hlavným bunkovým typom.",
+            "Epiderma kože sa skladá zo stratifikovaného plochého keratinizovaného epitelu s keratinocytmi ako hlavným bunkovým typom."
+          ]
+        },
+        "curriculum": {
+          "week": 12,
+          "topic": "Oko, ucho a koža",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-458",
+        "question": "Keratinocyty stratum corneum stratili jadro a bunkové organely.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          0
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Stratum corneum tvorí 15–20 vrstiev plochých bezjadrových keratinizovaných buniek bez organel (Domoráková II, s. 325; Miko a kol., kap. Koža, ot. 25).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "Zozbierané testy 1.pdf"
+          ],
+          "images": [
+            "z1-27.png"
+          ],
+          "testKeys": [
+            "PRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 325",
+            "Miko a kol., kap. Koža, ot. 25"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "Keratinocyty stratum corneum stratili svoje jadro a cytoplazmatické organely"
+          ]
+        },
+        "curriculum": {
+          "week": 12,
+          "topic": "Oko, ucho a koža",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-459",
+        "question": "Keratinocyty stratum granulosum s keratohyalínovými granulami majú eozinofilnú cytoplazmu.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          1
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Keratohyalínové granuly sú po farbení HE bazofilné a dávajú celej vrstve tmavší bazofilný vzhľad (Domoráková II, s. 325; Miko a kol., kap. Koža, ot. 20).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "Zozbierané testy 1.pdf"
+          ],
+          "images": [
+            "z1-16.png",
+            "z1-20.png"
+          ],
+          "testKeys": [
+            "NEPRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 325",
+            "Miko a kol., kap. Koža, ot. 20"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "Keratinocyty stratum granulosum epidermis obsahujúce granule keratohyalínu majú eozinofilnú cytoplazmu.",
+            "Keratinocyty stratum granulosum epidermis obsahujúce granáty keratohyalínu majú eozinofilnú cytoplazmu."
+          ]
+        },
+        "curriculum": {
+          "week": 12,
+          "topic": "Oko, ucho a koža",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-473",
+        "question": "Stratum granulosum epidermis sa skladá z bazofilných buniek obsahujúcich v cytoplazme keratohyalínové granuly.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          0
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Bunky stratum granulosum obsahujú bazofilné keratohyalínové granuly, ktoré dávajú vrstve bazofilný vzhľad (Domoráková II, s. 325; Miko a kol., kap. Koža, ot. 20).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "Zozbierané testy 1.pdf"
+          ],
+          "images": [
+            "z1-13.png",
+            "z1-14.png",
+            "z1-27.png"
+          ],
+          "testKeys": [
+            "PRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 325",
+            "Miko a kol., kap. Koža, ot. 20"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "Stratum granulosum epidermis je zložený z bazofilných buniek obsahujúce keratohyalínové granule v ich cytoplazme.",
+            "Stratum granulosum epidermis sa skladá z bazofilných buniek obsahujúce keratohyalínové granule v ich cytoplazme.",
+            "Stratum granulosum epidermis sa skladá z bazofilných buniek obsahujúcich vo svojej cytoplazme granule keratohyalínu."
+          ]
+        },
+        "curriculum": {
+          "week": 12,
+          "topic": "Oko, ucho a koža",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-461",
+        "question": "Langerhansove bunky sú antigén prezentujúce bunky uložené v stratum basale a stratum spinosum.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          1
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Langerhansove bunky sú antigén prezentujúce bunky uložené medzi keratinocytmi stratum spinosum; v stratum basale ležia melanocyty a Merkelove bunky (Domoráková II, s. 326).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "Zozbierané testy 1.pdf"
+          ],
+          "images": [
+            "z1-27.png"
+          ],
+          "testKeys": [
+            "NEPRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 326"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "Langerhansove bunky sú antigén prezentujúce bunky umiestnené v stratum basale a spinale"
+          ]
+        },
+        "curriculum": {
+          "week": 12,
+          "topic": "Oko, ucho a koža",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-462",
+        "question": "Langerhansove bunky sú antigén prezentujúce bunky, ktoré sa nachádzajú iba v epidermis tenkej kože.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          1
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Langerhansove bunky patria medzi bežné bunky epidermis (v stratum spinosum) bez obmedzenia na tenký typ kože (Domoráková II, s. 325–326; Miko a kol., kap. Koža, ot. 25).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "Zozbierané testy 1.pdf"
+          ],
+          "images": [
+            "z1-27.png"
+          ],
+          "testKeys": [
+            "NEPRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 325",
+            "Domoráková II, s. 326",
+            "Miko a kol., kap. Koža, ot. 25"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "Langerhansove bunky sú bunky prezentujúce antigén, ktoré sa nachádzajú iba v epidermis tenkej kože"
+          ]
+        },
+        "curriculum": {
+          "week": 12,
+          "topic": "Oko, ucho a koža",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-463",
+        "question": "Melanocyty sa nachádzajú v bazálnej vrstve epidermis a aj vo vlasovej cibuľke.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          0
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Melanocyty ležia jednotlivo v stratum basale a vo vlasovej cibuľke spolu s keratinocytmi pokrývajú väzivovú papilu (Domoráková II, s. 326 a 333).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "Zozbierané testy 1.pdf"
+          ],
+          "images": [
+            "z1-28.png"
+          ],
+          "testKeys": [
+            "PRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 326",
+            "Domoráková II, s. 333"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "Melanocyty sú lokalizované v bazálnej vrstve epidermis a tiež vo vlasovej cibuľke"
+          ]
+        },
+        "curriculum": {
+          "week": 12,
+          "topic": "Oko, ucho a koža",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-464",
+        "question": "Melanocyty sú najpočetnejším bunkovým typom v stratum basale epidermis.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          1
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Melanocyty sú v stratum basale jednotlivo roztrúsené medzi keratinocytmi; najpočetnejšie sú keratinocyty (Domoráková II, s. 324 a 326).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "Zozbierané testy 1.pdf"
+          ],
+          "images": [
+            "z1-19.png",
+            "z1-30.png"
+          ],
+          "testKeys": [
+            "NEPRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 326",
+            "Domoráková II, s. 324"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "Melanocyty sú najpočetnejším bunkovým typom v stratum basale epidermis.",
+            "Melanocyty sú najpočetnejším typom buniek v stratum basale epidermis."
+          ]
+        },
+        "curriculum": {
+          "week": 12,
+          "topic": "Oko, ucho a koža",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-466",
+        "question": "Povrchové bunky epidermis majú ploché jadrá a sú bohaté na bunkové organely.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          1
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Povrchovú vrstvu (stratum corneum) tvoria bezjadrové keratinizované bunky bez organel (Domoráková II, s. 325).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "Zozbierané testy 1.pdf"
+          ],
+          "images": [
+            "z1-19.png"
+          ],
+          "testKeys": [
+            "NEPRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 325"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "Povrchové bunky epidermy majú ploché jadrá a sú bohaté na bunkové organely."
+          ]
+        },
+        "curriculum": {
+          "week": 12,
+          "topic": "Oko, ucho a koža",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-484",
+        "question": "Povrchové bunky epidermis majú jadrá a sú bohaté na bunkové organely.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          1
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Bunky stratum corneum sú bezjadrové, bez organel a vyplnené keratínom (Domoráková II, s. 325; Miko a kol., kap. Koža, ot. 25).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "Zozbierané testy 1.pdf"
+          ],
+          "images": [
+            "z1-30.png"
+          ],
+          "testKeys": [
+            "NEPRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 325",
+            "Miko a kol., kap. Koža, ot. 25"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "Superficiálne bunky epidermis majú jadrá a sú bohaté na organely."
+          ]
+        },
+        "curriculum": {
+          "week": 12,
+          "topic": "Oko, ucho a koža",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-467",
+        "question": "Najhlbšia vrstva epidermis, ležiaca na bazálnej membráne, je tvorená jednou vrstvou cylindrických buniek.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          0
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Stratum basale tvorí jedna vrstva kubických až nízkych cylindrických buniek nasadajúcich na bazálnu membránu (Domoráková II, s. 324; Miko a kol., kap. Koža, ot. 7 a 26).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "Zozbierané testy 1.pdf"
+          ],
+          "images": [
+            "z1-15.png",
+            "z1-17.png"
+          ],
+          "testKeys": [
+            "PRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 324",
+            "Miko a kol., kap. Koža, ot. 7",
+            "Miko a kol., kap. Koža, ot. 26"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "Prvá vrstva epidermis ležiaca na bazálnej vrstve je zložená z jednej vrstvy stĺpcových buniek.",
+            "Prvá vrstva epidermy ležiaca na bazálnej vrstve je zložená z jednej vrstvy stĺpcových buniek."
+          ]
+        },
+        "curriculum": {
+          "week": 12,
+          "topic": "Oko, ucho a koža",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-469",
+        "question": "Stratum basale epidermis je zdrojom nových keratinocytov.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          0
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Bunky stratum basale sú vysoko mitoticky aktívne a zabezpečujú regeneráciu epitelu (Domoráková II, s. 324).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "Zozbierané testy 1.pdf"
+          ],
+          "images": [
+            "z1-15.png"
+          ],
+          "testKeys": [
+            "PRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 324"
+          ],
+          "keyConfidence": "high"
+        },
+        "curriculum": {
+          "week": 12,
+          "topic": "Oko, ucho a koža",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-470",
+        "question": "Stratum basale epidermis je tvorená vrstvou kubických buniek s početnými keratohyalínovými granulami v cytoplazme.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          1
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Keratohyalínové granuly sú typické pre stratum granulosum, nie pre stratum basale (Domoráková II, s. 324–325; Miko a kol., kap. Koža, ot. 7 a 24).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "2. zapocet.pdf"
+          ],
+          "images": [
+            "z2-002.jpg",
+            "z2-006.jpg"
+          ],
+          "testKeys": [
+            "NEPRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 324",
+            "Domoráková II, s. 325",
+            "Miko a kol., kap. Koža, ot. 7",
+            "Miko a kol., kap. Koža, ot. 24"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "Stratum basale epidermis je zložená z vrstvy kubických buniek s početnými keratohyalínovými granulami v ich cytoplazme."
+          ]
+        },
+        "curriculum": {
+          "week": 12,
+          "topic": "Oko, ucho a koža",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-471",
+        "question": "V tenkom type kože chýba stratum corneum epidermis.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          1
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Tenký typ kože má stratum corneum; chýba mu stratum lucidum (Domoráková II, s. 326, obr. 12.1; Miko a kol., kap. Koža, ot. 6 a 40).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "2. zapocet.pdf",
+            "Zozbierané testy 1.pdf"
+          ],
+          "images": [
+            "z1-13.png",
+            "z1-14.png",
+            "z1-27.png",
+            "z2-040.jpg",
+            "z2-048.jpg"
+          ],
+          "testKeys": [
+            "NEPRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 326",
+            "Miko a kol., kap. Koža, ot. 6",
+            "Miko a kol., kap. Koža, ot. 40"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "Stratum corneum epidermis chýba v tenkom type kože.",
+            "Stratum corneum epidermis u tenkého typu kože chýba"
+          ]
+        },
+        "curriculum": {
+          "week": 12,
+          "topic": "Oko, ucho a koža",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-476",
+        "question": "Stratum lucidum je priesvitná tenká vrstva extrémne sploštených bazofilných buniek, prítomná iba v hrubom type kože.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          1
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Stratum lucidum je prítomné len v hrubej koži, ale jeho bezjadrové keratinocyty s eleidínom sú eozinofilné, nie bazofilné (Domoráková II, s. 325; Miko a kol., kap. Koža, ot. 24).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "2. zapocet.pdf",
+            "Zozbierané testy 1.pdf"
+          ],
+          "images": [
+            "z1-16.png",
+            "z1-20.png",
+            "z1-29.png",
+            "z2-014.jpg",
+            "z2-058.jpg",
+            "z2-104.jpg"
+          ],
+          "testKeys": [
+            "NEPRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 325",
+            "Miko a kol., kap. Koža, ot. 24"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "Stratum lucid je priesvitná tenká vrstva extrémne oslabených bazofilných buniek, ktoré sa nachádzajú iba v hrubej pokožke.",
+            "Stratum lucidum je priehľadná tenká vrstva extrémne fl bazofilných buniek prítomných v hrubom type kože.",
+            "Stratum lucidum je priehľadná tenká vrstva extrémne plochých bazofilných buniek prítomných v hrubom type kože.",
+            "Stratum lucidum je transparentná tenká vrstva odumretých, extrémne plochých bazofilných buniek, prítomných v hrubom type kože."
+          ]
+        },
+        "curriculum": {
+          "week": 12,
+          "topic": "Oko, ucho a koža",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-480",
+        "question": "Stratum lucidum je priesvitná tenká vrstva extrémne sploštených bazofilných buniek, prítomná iba v tenkom type kože.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          1
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Stratum lucidum je prítomné iba v hrubom type kože a jeho bunky sú eozinofilné (Domoráková II, s. 325; Miko a kol., kap. Koža, ot. 22 a 24).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "Zozbierané testy 1.pdf"
+          ],
+          "images": [
+            "z1-18.png"
+          ],
+          "testKeys": [
+            "NEPRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 325",
+            "Miko a kol., kap. Koža, ot. 22",
+            "Miko a kol., kap. Koža, ot. 24"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "Stratum lucindum je priesvitná tenká vrstva extrémne sploštených bazofilných buniek, ktoré sa nachádzajú iba v tenkej šupke."
+          ]
+        },
+        "curriculum": {
+          "week": 12,
+          "topic": "Oko, ucho a koža",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-481",
+        "question": "Keratinocyty stratum spinosum sú navzájom spojené medzerovými spojmi (nexusmi), ktoré vo svetelnom mikroskope vytvárajú obraz tŕňov.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          1
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Bunky stratum spinosum sú spojené dezmozómami; tŕne sú výbežky v miestach dezmozómov, nie medzerové spoje (Domoráková II, s. 325; Miko a kol., kap. Koža, ot. 23).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "Zozbierané testy 1.pdf"
+          ],
+          "images": [
+            "z1-17.png"
+          ],
+          "testKeys": [
+            "NEPRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 325",
+            "Miko a kol., kap. Koža, ot. 23"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "Stratum spinosum epidermis obsahuje viac vrstiev keratinocytov, vzájomne prepojených medzerovými spojmi, ktoré vo svetelnom mikroskope vytvárajú obraz hrotov (tŕňov) v medzibunkových priestoroch."
+          ]
+        },
+        "curriculum": {
+          "week": 12,
+          "topic": "Oko, ucho a koža",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-482",
+        "question": "Stratum spinosum epidermis sa skladá z niekoľkých vrstiev keratinocytov navzájom spojených dezmozómami.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          0
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Stratum spinosum je najhrubšia vrstva pokožky z viacerých vrstiev polygonálnych buniek spojených dezmozómami (Domoráková II, s. 324–325; Miko a kol., kap. Koža, ot. 3).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "Zozbierané testy 1.pdf"
+          ],
+          "images": [
+            "z1-19.png",
+            "z1-31.png"
+          ],
+          "testKeys": [
+            "PRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 325",
+            "Miko a kol., kap. Koža, ot. 3"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "Stratum spinosum epidermis sa skladá z niekoľkých vrstiev keratinocytov, ktoré sú navzájom prepojené desmosómami",
+            "Stratum spinosum epidermis sa skladá z určitej vrstvy keratinocytov, ktoré sú navzájom prepojené desmosómami."
+          ]
+        },
+        "curriculum": {
+          "week": 12,
+          "topic": "Oko, ucho a koža",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-485",
+        "question": "Viacvrstvový plochý rohovatejúci epitel hrubej kože je tvorený vrstvami stratum basale, spinosum, granulosum a corneum.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          1
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "V hrubej koži má epidermis aj stratum lucidum medzi stratum granulosum a corneum; uvedené štyri vrstvy zodpovedajú tenkej koži (Domoráková II, s. 324–325, obr. 12.3 na s. 327). ⚠ Na overenie u vyučujúceho: Zdroje (z2-029, z2-075) neukazujú kľúč. Kniha: hrubá koža má 5 vrstiev vrátane stratum lucidum; výpočet bez neho je pre hrubú kožu neúplný, preto NEPRAVDA.",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "2. zapocet.pdf"
+          ],
+          "images": [
+            "z2-029.jpg",
+            "z2-075.jpg"
+          ],
+          "testKeys": [],
+          "textbookRefs": [
+            "Domoráková II, s. 324",
+            "Domoráková II, s. 325",
+            "Domoráková II, s. 327"
+          ],
+          "keyConfidence": "low",
+          "originalTexts": [
+            "Viacvrstvový plochý rohovatejúci epitel v koži hrubého typu je tvorený vrstvami: stratum basale, spinosum, granulosum a corneum."
+          ]
+        },
+        "curriculum": {
+          "week": 12,
+          "topic": "Oko, ucho a koža",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-486",
+        "question": "Cytoplazma keratinocytov stratum spinosum obsahuje zväzky tonofilamentov.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          0
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Cytokeratínové intermediárne filamenty v stratum spinosum agregujú do zväzkov (tonofibríl), preto je cytoplazma eozinofilnejšia (Domoráková II, s. 325).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "Zozbierané testy 1.pdf"
+          ],
+          "images": [
+            "z1-27.png"
+          ],
+          "testKeys": [
+            "PRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 325"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "cytoplazma keratinocytov stratum spinosum obsahuje zväzky tonofilamentov"
+          ]
+        },
+        "curriculum": {
+          "week": 12,
+          "topic": "Oko, ucho a koža",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-487",
+        "question": "Keratinocyty stratum granulosum sú mitoticky aktívne.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          1
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Mitoticky aktívne sú bunky stratum basale a najhlbšie vrstvy stratum spinosum (stratum germinativum); stratum granulosum sa už nedelí (Domoráková II, s. 324–325).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "Zozbierané testy 1.pdf"
+          ],
+          "images": [
+            "z1-27.png"
+          ],
+          "testKeys": [
+            "NEPRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 324",
+            "Domoráková II, s. 325"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "keratinocyty stratum granulosum sú mitoticky aktívne"
+          ]
+        },
+        "curriculum": {
+          "week": 12,
+          "topic": "Oko, ucho a koža",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-488",
+        "question": "Melanín je produkovaný Langerhansovými bunkami.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          1
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Melanín tvoria melanocyty v melanozómoch; Langerhansove bunky sú antigén prezentujúce bunky (Domoráková II, s. 326).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "Zozbierané testy 1.pdf"
+          ],
+          "images": [
+            "z1-27.png"
+          ],
+          "testKeys": [
+            "NEPRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 326"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "melanín je produkovaný Langerhansovými bunkami"
+          ]
+        },
+        "curriculum": {
+          "week": 12,
+          "topic": "Oko, ucho a koža",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-489",
+        "question": "Melanín sa tvorí v melanozómoch.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          0
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Melanocyty syntetizujú melanín v špecializovaných organelách – melanozómoch (Domoráková II, s. 326).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "Zozbierané testy 1.pdf"
+          ],
+          "images": [
+            "z1-27.png"
+          ],
+          "testKeys": [
+            "PRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 326"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "melanín sa produkuje v melanozómoch"
+          ]
+        },
+        "curriculum": {
+          "week": 12,
+          "topic": "Oko, ucho a koža",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-490",
+        "question": "Hypodermis (podkožné väzivo) obsahuje predovšetkým riedke kolagénové a tukové väzivo a poskytuje skôr izoláciu, odpruženie a zásobu energie než štrukturálnu pevnosť.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          0
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Podkožie tvorí riedke kolagénové a v mnohých oblastiach biele tukové väzivo; za pevnosť kože zodpovedá dermis (Domoráková II, s. 324; Miko a kol., kap. Koža, ot. 30–31).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "2. zapocet.pdf"
+          ],
+          "images": [
+            "z2-003.jpg"
+          ],
+          "testKeys": [
+            "PRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 324",
+            "Miko a kol., kap. Koža, ot. 30",
+            "Miko a kol., kap. Koža, ot. 31"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "Hypoderma (alebo podkožné väzivo) obsahuje predovšetkým riedke kolagénové väzivo a tukové väzivo a poskytuje skôr izoláciu, odpruženie a uskladnenie energie než štrukturálnu pevnosť."
+          ]
+        },
+        "curriculum": {
+          "week": 12,
+          "topic": "Oko, ucho a koža",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-491",
+        "question": "Mazové žľazy sú exokrinné žľazy s apokrinnou sekréciou a ich sekrečné časti sú uložené v podkoží.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          1
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Mazové žľazy vylučujú holokrinne a ležia v dermis pri vlasových folikuloch, do ktorých ústia (Domoráková II, s. 329 a 341; Miko a kol., kap. Koža, ot. 27).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "Zozbierané testy 1.pdf"
+          ],
+          "images": [
+            "z1-13.png",
+            "z1-14.png",
+            "z1-19.png",
+            "z1-26.png"
+          ],
+          "testKeys": [
+            "NEPRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 341",
+            "Domoráková II, s. 329",
+            "Miko a kol., kap. Koža, ot. 27"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "Exokrinné sú mazové žľazy žľazy s apokrinnou sekréciou a ich sekrečné časti sú umiestnené v podkožie.",
+            "Mastné žľazy sú exokrinné žľazy s apokrinnou sekréciou a ich sekrečné časti sú umiestnené v podkoží.",
+            "Mazové žľazy sú exokrinné žľazy s apokrinnou sekréciou a ich sekrečné časti sú situované v podkoži.",
+            "Mazové žľazy sú exokrinné žľazy s apokrinnou sekréciou a ich sekrečné časti sú umiestnené v podkoží."
+          ]
+        },
+        "curriculum": {
+          "week": 12,
+          "topic": "Oko, ucho a koža",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-493",
+        "question": "Mazové žľazy sú exokrinné stočené tubulárne žľazy s dlhým vývodom.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          1
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Mazové žľazy sú rozvetvené alveolárne žľazy, ktoré väčšinou ústia krátkym vývodom do vlasového folikulu; stočené tubulárne sú potné žľazy (Domoráková II, s. 341 a 338).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "Zozbierané testy 1.pdf"
+          ],
+          "images": [
+            "z1-28.png"
+          ],
+          "testKeys": [
+            "NEPRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 341",
+            "Domoráková II, s. 338"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "Mazové žľazy sú exokrinné rúrkovité stočené žľazy s dlhým potrubím"
+          ]
+        },
+        "curriculum": {
+          "week": 12,
+          "topic": "Oko, ucho a koža",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-496",
+        "question": "Mazové žľazy sú exokrinné žľazy s holokrinnou sekréciou, ktorých sekrečná časť je uložená v dermis.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          0
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Mazové žľazy vylučujú kožný maz holokrinne a ako kožné adnexá ležia v dermis (Domoráková II, s. 329 a 341; Miko a kol., kap. Koža, ot. 4 a 27).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "Zozbierané testy 1.pdf"
+          ],
+          "images": [
+            "z1-15.png"
+          ],
+          "testKeys": [
+            "PRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 341",
+            "Domoráková II, s. 329",
+            "Miko a kol., kap. Koža, ot. 4",
+            "Miko a kol., kap. Koža, ot. 27"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "Mazové žľazy sú exokrinné žľazy so sekréciou holokrínu so sekrečnou časťou nachádzajúcou sa v dermis."
+          ]
+        },
+        "curriculum": {
+          "week": 12,
+          "topic": "Oko, ucho a koža",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-497",
+        "question": "Kožný maz vzniká apokrinnou sekréciou.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          1
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Kožný maz (sebum) vzniká holokrinnou sekréciou – rozpadom celých sebocytov (Domoráková II, s. 341).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "Zozbierané testy 1.pdf"
+          ],
+          "images": [
+            "z1-27.png"
+          ],
+          "testKeys": [
+            "NEPRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 341"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "kožný maz je produkovaný apokrinnou sekréciou"
+          ]
+        },
+        "curriculum": {
+          "week": 12,
+          "topic": "Oko, ucho a koža",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-498",
+        "question": "Kožný maz vzniká holokrinnou sekréciou.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          0
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Sebocyty sa po nahromadení lipidov rozpadnú a ich obsah sa vylúči ako kožný maz – holokrinná sekrécia (Domoráková II, s. 341; Miko a kol., kap. Koža, ot. 11).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "Zozbierané testy 1.pdf"
+          ],
+          "images": [
+            "z1-27.png"
+          ],
+          "testKeys": [
+            "PRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 341",
+            "Miko a kol., kap. Koža, ot. 11"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "kožný maz je produkovaný sekréciou holokrínu"
+          ]
+        },
+        "curriculum": {
+          "week": 12,
+          "topic": "Oko, ucho a koža",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-499",
+        "question": "Mazové žľazy sú rozvetvené tubulárne žľazy s holokrinným mechanizmom sekrécie.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          1
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Mazové žľazy sú síce holokrinné, ale sú to rozvetvené alveolárne, nie tubulárne žľazy (Domoráková II, s. 341).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "Zozbierané testy 1.pdf"
+          ],
+          "images": [
+            "z1-27.png"
+          ],
+          "testKeys": [
+            "NEPRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 341"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "mazové žľazy sú rozvetvené tubulárne žľazy s holokrinným mechanizmom sekrécie"
+          ]
+        },
+        "curriculum": {
+          "week": 12,
+          "topic": "Oko, ucho a koža",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-500",
+        "question": "Apokrinné potné žľazy kože majú stočenú tubulárnu sekrečnú časť a priamy vývod ústiaci do vlasového folikulu.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          0
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Apokrinné (aromatické) potné žľazy sú tubulózne žľazy uložené hlboko v dermis až podkoží a svoj sekrét vylučujú do hornej časti vlasového folikulu (Domoráková II, s. 338; Miko a kol., kap. Koža, ot. 36).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "Zozbierané testy 1.pdf"
+          ],
+          "images": [
+            "z1-13.png",
+            "z1-14.png",
+            "z1-27.png"
+          ],
+          "testKeys": [
+            "PRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 338",
+            "Miko a kol., kap. Koža, ot. 36"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "Apokrinné potné žľazy kože majú stočenú tubulárnu sekrečnú časť a priamy vývod vedúci k vlasom folikul.",
+            "Apokrinné potné žľazy kože majú stočenú tubulárnu sekrečnú časť a priamy vývod vedúci k vlasovému folikulu."
+          ]
+        },
+        "curriculum": {
+          "week": 12,
+          "topic": "Oko, ucho a koža",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-502",
+        "question": "Ekrinné potné žľazy sú stočené tubulárne žľazy, ktorých vývod ústi na povrch kože.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          0
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Merokrinné (ekrinné) potné žľazy sú jednoduché tubulózne žľazy s klbkovito stočeným sekrečným oddielom; ich vývody ústia na povrch epidermis (Domoráková II, s. 338; Miko a kol., kap. Koža, ot. 4 a 15).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "2. zapocet.pdf",
+            "Zozbierané testy 1.pdf"
+          ],
+          "images": [
+            "z1-15.png",
+            "z2-037.jpg",
+            "z2-051.jpg"
+          ],
+          "testKeys": [
+            "PRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 338",
+            "Miko a kol., kap. Koža, ot. 4",
+            "Miko a kol., kap. Koža, ot. 15"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "Ekrinné potné žliazky sú stočené tubulárne žliazky s vývodom ústiacim na povrch pokožky.",
+            "Ekrinné potné žľazy sú rúrkovité stočené žľazy a ich kanálik sa otvára na povrchu kože."
+          ]
+        },
+        "curriculum": {
+          "week": 12,
+          "topic": "Oko, ucho a koža",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-503",
+        "question": "Potné žľazy tvoria sekrečné bunky holokrinného typu.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          1
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Potné žľazy vylučujú merokrinne (aj apokrinné sa podľa súčasných poznatkov vylučujú merokrinne); holokrinné sú mazové žľazy (Domoráková II, s. 338 a 341; Miko a kol., kap. Koža, ot. 4).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "Zozbierané testy 1.pdf"
+          ],
+          "images": [
+            "z1-28.png"
+          ],
+          "testKeys": [
+            "NEPRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 338",
+            "Domoráková II, s. 341",
+            "Miko a kol., kap. Koža, ot. 4"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "Potné žľazy tvoria vylučovacie bunky holokrinného typu"
+          ]
+        },
+        "curriculum": {
+          "week": 12,
+          "topic": "Oko, ucho a koža",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-504",
+        "question": "Apokrinné potné žľazy sú tubuloalveolárne žľazy, ktoré nie sú spojené s vlasovým folikulom.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          1
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Apokrinné potné žľazy sú tubulózne žľazy, ktoré vylučujú sekrét do hornej časti vlasového folikulu (Domoráková II, s. 338; Miko a kol., kap. Koža, ot. 36).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "Zozbierané testy 1.pdf"
+          ],
+          "images": [
+            "z1-27.png"
+          ],
+          "testKeys": [
+            "NEPRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 338",
+            "Miko a kol., kap. Koža, ot. 36"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "apokrinné žľazy sú tubuloalveolárne žľazy, ktoré nie sú spojené s vlasovým folikulom"
+          ]
+        },
+        "curriculum": {
+          "week": 12,
+          "topic": "Oko, ucho a koža",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-505",
+        "question": "Ekrinné potné žľazy sú rozvetvené holokrinné žľazy.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          1
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Ekrinné (merokrinné) potné žľazy sú jednoduché stočené tubulózne žľazy s merokrinnou sekréciou (Domoráková II, s. 338; Miko a kol., kap. Koža, ot. 15).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "Zozbierané testy 1.pdf"
+          ],
+          "images": [
+            "z1-27.png",
+            "z1-28.png"
+          ],
+          "testKeys": [
+            "NEPRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 338",
+            "Miko a kol., kap. Koža, ot. 15"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "ekrinné potné žľazy sú rozvetvené holokrinné žľazy"
+          ]
+        },
+        "curriculum": {
+          "week": 12,
+          "topic": "Oko, ucho a koža",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-506",
+        "question": "Myoepitelové bunky sa nachádzajú medzi sekrečnými bunkami a bazálnou membránou apokrinných aj ekrinných potných žliaz.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          0
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Sekrečné oddiely merokrinných aj apokrinných potných žliaz obklopujú myoepitelové bunky na bazálnej membráne (Domoráková II, s. 338).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "Zozbierané testy 1.pdf"
+          ],
+          "images": [
+            "z1-27.png"
+          ],
+          "testKeys": [
+            "PRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 338"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "myoepiteliálne bunky sa nachádzajú medzi sekrečnými bunkami potných apokrinných a ekrinných žliaz"
+          ]
+        },
+        "curriculum": {
+          "week": 12,
+          "topic": "Oko, ucho a koža",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-507",
+        "question": "Sekrečná časť ekrinných potných žliaz obsahuje myoepitelové bunky.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          0
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Na bazálnej membráne sekrečného oddielu merokrinných potných žliaz sú myoepitelové bunky, ktoré pomáhajú vypudzovať sekrét (Domoráková II, s. 338; Miko a kol., kap. Koža, ot. 15).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "Zozbierané testy 1.pdf"
+          ],
+          "images": [
+            "z1-27.png"
+          ],
+          "testKeys": [
+            "PRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 338",
+            "Miko a kol., kap. Koža, ot. 15"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "myoepiteliálne bunky sú prítomné v sekrečnej časti ekrinných žliaz"
+          ]
+        },
+        "curriculum": {
+          "week": 12,
+          "topic": "Oko, ucho a koža",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-508",
+        "question": "Sekrečná časť apokrinných potných žliaz obsahuje myoepitelové bunky.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          0
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Okolo sekrečných oddielov apokrinných potných žliaz sú prítomné myoepitelové bunky (Domoráková II, s. 338).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "Zozbierané testy 1.pdf"
+          ],
+          "images": [
+            "z1-27.png",
+            "z1-28.png"
+          ],
+          "testKeys": [
+            "PRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 338"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "sekrečná časť apokrinných žliaz obsahuje myoepiteliálne bunky",
+            "sekrečná časť myoepiteliálnych buniek apokrinných žliaz"
+          ]
+        },
+        "curriculum": {
+          "week": 12,
+          "topic": "Oko, ucho a koža",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-510",
+        "question": "Merkelove bunky sú antigén prezentujúce bunky uložené v podkoží.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          1
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Merkelove bunky sú mechanoreceptory medzi keratinocytmi stratum basale epidermis; antigén prezentujúce sú Langerhansove bunky (Domoráková II, s. 326; Miko a kol., kap. Koža, ot. 23).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "Zozbierané testy 1.pdf"
+          ],
+          "images": [
+            "z1-28.png"
+          ],
+          "testKeys": [
+            "NEPRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 326",
+            "Miko a kol., kap. Koža, ot. 23"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "Bunky Merkelovej bunky sú antigén prezentujúce bunky umiestnené v podkoží"
+          ]
+        },
+        "curriculum": {
+          "week": 12,
+          "topic": "Oko, ucho a koža",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-511",
+        "question": "Meissnerove a Vater-Paciniho telieska sa nachádzajú medzi keratinocytmi stratum basale epidermis.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          1
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Tieto opuzdrené nervové zakončenia ležia vo väzive: Meissnerove v papilách dermis, Vater-Paciniho v dermis a hypodermis; medzi keratinocytmi stratum basale sú Merkelove bunky (Domoráková II, s. 326, 329 a 331; Miko a kol., kap. Koža, ot. 16).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "2. zapocet.pdf"
+          ],
+          "images": [
+            "z2-043.jpg",
+            "z2-045.jpg"
+          ],
+          "testKeys": [
+            "NEPRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 329",
+            "Domoráková II, s. 331",
+            "Domoráková II, s. 326",
+            "Miko a kol., kap. Koža, ot. 16"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "Senzorické štruktúry, ako sú Meissnerove a Vater-Paciniho telieska, sa nachádzajú medzi keratinocytmi stratum basale epidermis."
+          ]
+        },
+        "curriculum": {
+          "week": 12,
+          "topic": "Oko, ucho a koža",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-543",
+        "question": "Dermis obsahuje špecializované zmyslové štruktúry, napríklad Meissnerove a Vater-Paciniho telieska.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          0
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "V dermis sú podľa lokality rôzne opuzdrené nervové zakončenia, napr. Vater-Paciniho telieska; Meissnerove telieska ležia v papilách dermis (Domoráková II, s. 329; Miko a kol., kap. Koža, ot. 16).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "2. zapocet.pdf"
+          ],
+          "images": [
+            "z2-078.jpg"
+          ],
+          "testKeys": [
+            "PRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 329",
+            "Miko a kol., kap. Koža, ot. 16"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "Derma obsahuje špecializované senzorické štruktúry, ako sú Meissnerove a Vater-Paciniho telieska."
+          ]
+        },
+        "curriculum": {
+          "week": 12,
+          "topic": "Oko, ucho a koža",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-512",
+        "question": "Bunky vlasového stvolu sú odumreté a úplne zrohovatené, takže stvol vlasu je neživá štruktúra.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          0
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "V bunkách vlasu zanikli organely aj jadro a nahromadil sa keratín; voľná časť vlasu (scapus) je tvorená keratinizovanými bunkami (Domoráková II, s. 332–333).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "2. zapocet.pdf"
+          ],
+          "images": [
+            "z2-015.jpg",
+            "z2-059.jpg",
+            "z2-102.jpg"
+          ],
+          "testKeys": [
+            "PRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 332",
+            "Domoráková II, s. 333"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "Bunky vlasového stvolu sú odumreté a úplne zrohovatené, takže vlasový stvol je neživá štruktúra."
+          ]
+        },
+        "curriculum": {
+          "week": 12,
+          "topic": "Oko, ucho a koža",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-513",
+        "question": "Stvol vlasu sa skladá z keratinizovaných buniek usporiadaných do troch koncentrických vrstiev: kutikuly, kôry a drene.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          0
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Vlas má centrálnu dreň (medulla), periférnu kôru (cortex) a na povrchu kutikulu (Domoráková II, s. 333).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "2. zapocet.pdf"
+          ],
+          "images": [
+            "z2-020.jpg",
+            "z2-074.jpg"
+          ],
+          "testKeys": [
+            "PRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 333"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "Stvol vlasu (voľná časť) sa skladá z keratinizovaných buniek usporiadaných do troch koncentrických vrstiev: kutikuly, kôry a drene."
+          ]
+        },
+        "curriculum": {
+          "week": 12,
+          "topic": "Oko, ucho a koža",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-514",
+        "question": "Výživu vlasu zabezpečuje bohato vaskularizovaná väzivová papila.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          0
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Väzivová vlasová papila obsahuje krvné kapiláry, ktoré vyživujú rastúci vlas (Domoráková II, s. 333).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "2. zapocet.pdf"
+          ],
+          "images": [
+            "z2-038.jpg",
+            "z2-039.jpg",
+            "z2-049.jpg",
+            "z2-055.jpg"
+          ],
+          "testKeys": [
+            "PRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 333"
+          ],
+          "keyConfidence": "high"
+        },
+        "curriculum": {
+          "week": 12,
+          "topic": "Oko, ucho a koža",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-515",
+        "question": "Vlasový folikul vzniká invagináciou epidermis.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          0
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Vlasové folikuly vznikajú vrastaním (invagináciou) viacvrstvového epitelu pokožky do mezenchýmu budúcej dermis (Domoráková II, s. 332).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "Zozbierané testy 1.pdf"
+          ],
+          "images": [
+            "z1-27.png"
+          ],
+          "testKeys": [
+            "PRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 332"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "vlasový folikul predstavuje invagináciu epidermy"
+          ]
+        },
+        "curriculum": {
+          "week": 12,
+          "topic": "Oko, ucho a koža",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-516",
+        "question": "Vlasová cibuľka obsahuje mitoticky aktívne bunky (bunky matrix).",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          0
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Keratinocyty vlasovej cibuľky nad väzivovou papilou proliferujú a diferencujú sa na bunky vlasu (Domoráková II, s. 333; Miko a kol., kap. Koža, ot. 34).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "Zozbierané testy 1.pdf"
+          ],
+          "images": [
+            "z1-27.png"
+          ],
+          "testKeys": [
+            "PRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 333",
+            "Miko a kol., kap. Koža, ot. 34"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "žiarovka obsahuje mitoticky aktívne bunky (maticové bunky)"
+          ]
+        },
+        "curriculum": {
+          "week": 12,
+          "topic": "Oko, ucho a koža",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-518",
+        "question": "Potné žľazy kože sú jednoduché rozvetvené alveolárne žľazy.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          1
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Potné žľazy sú tubulózne (ekrinné jednoduché stočené, apokrinné rozvetvené tubulózne); rozvetvené alveolárne sú mazové žľazy (Domoráková II, s. 338 a 341; Miko a kol., kap. Koža, ot. 4).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "2. zapocet.pdf"
+          ],
+          "images": [
+            "z2-018.jpg",
+            "z2-070.jpg"
+          ],
+          "testKeys": [
+            "NEPRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 338",
+            "Domoráková II, s. 341",
+            "Miko a kol., kap. Koža, ot. 4"
+          ],
+          "keyConfidence": "high"
+        },
+        "curriculum": {
+          "week": 12,
+          "topic": "Oko, ucho a koža",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-519",
+        "question": "Potné žľazy podpazušia, dvorca prsníka a análnej oblasti (aromatické potné žľazy) sú stočené tubulárne žľazy s apokrinným typom sekrécie.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          0
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Aromatické (apokrinné) potné žľazy sa nachádzajú v axile, perineálnej oblasti a okolo bradaviek a sú to tubulózne žľazy; tradične sa označujú ako apokrinné, hoci podľa novších poznatkov vylučujú merokrinne (Domoráková II, s. 338; Miko a kol., kap. Koža, ot. 35). Poznámka: Domoráková (s. 338) uvádza, že aj apokrinné žľazy podľa súčasných poznatkov vylučujú merokrinne, a opisuje ich ako rozvetvené tubulózne; Miko ot. 35 však označuje „v aromatických žľazách prevažuje merokrinný mechanizmus“ za nesprávne. Kľúč PRAVDA ponechaný.",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "2. zapocet.pdf"
+          ],
+          "images": [
+            "z2-006.jpg"
+          ],
+          "testKeys": [
+            "PRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 338",
+            "Miko a kol., kap. Koža, ot. 35"
+          ],
+          "keyConfidence": "medium",
+          "originalTexts": [
+            "Potné žľazy podpazušnej, areolárnej a análnej oblasti kože (tzv. aromatické potné žľazy) sú stočené tubulárne žliazky s apokrinným typom sekrécie."
+          ]
+        },
+        "curriculum": {
+          "week": 12,
+          "topic": "Oko, ucho a koža",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-521",
+        "question": "Amakrinné bunky sú typické pre pars caeca retinae.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          1
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Amakrinné bunky ležia vo vnútornej jadrovej vrstve pars optica retinae; pars caeca je redukovaná na dve vrstvy epitelových buniek (Domoráková II, s. 404 a 408).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "Zozbierané testy 1.pdf"
+          ],
+          "images": [
+            "z1-19.png",
+            "z1-30.png"
+          ],
+          "testKeys": [
+            "NEPRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 408",
+            "Domoráková II, s. 404"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "Amakrínové bunky sú typické pre pars caeca retinae",
+            "Makrínové bunky sú typické pre pars ceaca retinae"
+          ]
+        },
+        "curriculum": {
+          "week": 12,
+          "topic": "Oko, ucho a koža",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-522",
+        "question": "Cievovka tvorí strednú vrstvu v zadných 5/6 očnej gule.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          0
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Tunica vasculosa je v zadnom segmente (zadné 5/6 steny) tvorená cievovkou (Domoráková II, s. 396, 400 a 403; Miko a kol., kap. Zmysly – oko a ucho, ot. 4).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "Zozbierané testy 1.pdf"
+          ],
+          "images": [
+            "z1-15.png",
+            "z1-20.png"
+          ],
+          "testKeys": [
+            "PRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 403",
+            "Domoráková II, s. 400",
+            "Miko a kol., kap. Zmysly – oko a ucho, ot. 4"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "Cievnatka vytvára strednú vrstvu v zadnej 5/6 očnej gule."
+          ]
+        },
+        "curriculum": {
+          "week": 12,
+          "topic": "Oko, ucho a koža",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-524",
+        "question": "Optický disk (slepá škvrna) je oblasť sietnice bez fotoreceptorov.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          0
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "V mieste výstupu n. opticus (papilla nervi optici) nie sú fotoreceptory, preto sa nazýva slepá škvrna (Domoráková II, s. 408).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "2. zapocet.pdf"
+          ],
+          "images": [
+            "z2-013.jpg",
+            "z2-061.jpg",
+            "z2-100.jpg"
+          ],
+          "testKeys": [
+            "PRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 408"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "Optický disk, známy aj ako slepá škvrna, je oblasť sietnice, kde sa nenachádzajú žiadne fotoreceptory."
+          ]
+        },
+        "curriculum": {
+          "week": 12,
+          "topic": "Oko, ucho a koža",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-525",
+        "question": "Skléra je nepriehľadná štruktúra tvorená hustým kolagénovým väzivom.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          0
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Bielko tvorí zadných 5/6 vonkajšej vrstvy oka a skladá sa z tuhého (hustého) kolagénového väziva; na rozdiel od rohovky je nepriehľadné (Domoráková II, s. 400; Miko a kol., kap. Zmysly – oko a ucho, ot. 16).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "Zozbierané testy 1.pdf"
+          ],
+          "images": [
+            "z1-18.png",
+            "z1-30.png",
+            "z1-31.png"
+          ],
+          "testKeys": [
+            "PRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 400",
+            "Miko a kol., kap. Zmysly – oko a ucho, ot. 16"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "Sclera je nepriehľadná štruktúra zložená z hustého kolagénneho spojivového tkaniva.",
+            "Sclera je nepriehľadná štruktúra zložená z hustého kolagénového spojivového tkaniva.",
+            "Sclera je nepriehľadná štruktúra. Skladá sa z hustého kolagénneho spojivového tkaniva."
+          ]
+        },
+        "curriculum": {
+          "week": 12,
+          "topic": "Oko, ucho a koža",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-528",
+        "question": "Skléra je hrubšia ako rohovka.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          0
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Kľúč PRAVDA; učebnice hrúbku skléry a rohovky priamo neporovnávajú (Domoráková II, s. 400). Poznámka: Knihy hrúbky neporovnávajú; zo všeobecných znalostí je skléra vzadu hrubá ~1 mm a rohovka v strede ~0,5 mm, ale skléra je pri úponoch svalov tenšia (~0,3 mm). Kľúč ponechaný.",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "2. zapocet.pdf"
+          ],
+          "images": [
+            "z2-106.jpg"
+          ],
+          "testKeys": [
+            "PRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 400"
+          ],
+          "keyConfidence": "medium"
+        },
+        "curriculum": {
+          "week": 12,
+          "topic": "Oko, ucho a koža",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-529",
+        "question": "Skléra je nepriehľadná časť väzivového obalu oka.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          0
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Tunica fibrosa sa skladá z nepriehľadnej skléry (zadné 5/6) a priehľadnej rohovky vpredu (Domoráková II, s. 396 a 400).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "2. zapocet.pdf"
+          ],
+          "images": [
+            "z2-093.jpg"
+          ],
+          "testKeys": [
+            "PRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 400",
+            "Domoráková II, s. 396"
+          ],
+          "keyConfidence": "high"
+        },
+        "curriculum": {
+          "week": 12,
+          "topic": "Oko, ucho a koža",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-530",
+        "question": "Skléra je priehľadná časť väzivového obalu oka.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          1
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Priehľadnou časťou tunica fibrosa je rohovka; skléra je nepriehľadná (Domoráková II, s. 400 a 414).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "2. zapocet.pdf"
+          ],
+          "images": [
+            "z2-017.jpg",
+            "z2-021.jpg",
+            "z2-066.jpg",
+            "z2-073.jpg"
+          ],
+          "testKeys": [
+            "NEPRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 400",
+            "Domoráková II, s. 414"
+          ],
+          "keyConfidence": "high"
+        },
+        "curriculum": {
+          "week": 12,
+          "topic": "Oko, ucho a koža",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-531",
+        "question": "Väzivová stróma corpus ciliare obsahuje početné pigmentové bunky a krvné cievy.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          0
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Riedke kolagénové väzivo vráskovca obsahuje pigmentové bunky a krvné cievy (Domoráková II, s. 406, obr. 14.14–14.15).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "Zozbierané testy 1.pdf"
+          ],
+          "images": [
+            "z1-17.png",
+            "z1-31.png"
+          ],
+          "testKeys": [
+            "PRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 406"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "Stroma spojivového tkaniva corpus ciliare obsahuje početné pigmentové bunky a krvné cievy."
+          ]
+        },
+        "curriculum": {
+          "week": 12,
+          "topic": "Oko, ucho a koža",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-532",
+        "question": "M. sphincter pupillae je súčasťou väzivovej strómy dúhovky.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          0
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "M. sphincter pupillae leží v stróme dúhovky pri jej pupilárnom okraji; m. dilatator pupillae je naopak v zadnej hraničnej vrstve (Domoráková II, s. 404). ⚠ Na overenie u vyučujúceho: Rovnaké tvrdenie má v zdrojoch opačné kľúče: z1-19 (h2z-532) PRAVDA, z1-29 (h2z-533) NEPRAVDA. Domoráková s. 404: sphincter pupillae sa nachádza v stróme dúhovky → PRAVDA.",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "Zozbierané testy 1.pdf"
+          ],
+          "images": [
+            "z1-19.png",
+            "z1-29.png"
+          ],
+          "testKeys": [
+            "NEPRAVDA",
+            "PRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 404"
+          ],
+          "keyConfidence": "low",
+          "originalTexts": [
+            "Sval zvierača papily je súčasťou strómy spojivového tkaniva dúhovky.",
+            "Sval zvierača zrenice je súčasťou strómy spojivového tkaniva dúhovky"
+          ]
+        },
+        "curriculum": {
+          "week": 12,
+          "topic": "Oko, ucho a koža",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-534",
+        "question": "Vnútorná hraničná membrána sietnice susedí so sklovcom.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          0
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Stratum limitans internum tvoria výbežky Müllerových buniek, ktoré ohraničujú sietnicu oproti sklovcu (Domoráková II, s. 409).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "2. zapocet.pdf"
+          ],
+          "images": [
+            "z2-023.jpg",
+            "z2-064.jpg"
+          ],
+          "testKeys": [
+            "PRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 409"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "Vnútorná ohraničujúca membrána sietnice susedí so sklovcom."
+          ]
+        },
+        "curriculum": {
+          "week": 12,
+          "topic": "Oko, ucho a koža",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-535",
+        "question": "Vonkajšia hraničná membrána je najvonkajšou vrstvou sietnice.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          1
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Stratum limitans externum je až 3. vrstva sietnice; najvonkajšou vrstvou je pigmentový epitel, za ním vrstva výbežkov tyčiniek a čapíkov (Domoráková II, s. 408). ⚠ Na overenie u vyučujúceho: Zdroje (z2-033, z2-053) neukazujú kľúč; návrh podľa knihy. „najvrchnejšia“ chápané ako najvonkajšia.",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "2. zapocet.pdf"
+          ],
+          "images": [
+            "z2-033.jpg",
+            "z2-053.jpg"
+          ],
+          "testKeys": [],
+          "textbookRefs": [
+            "Domoráková II, s. 408"
+          ],
+          "keyConfidence": "low",
+          "originalTexts": [
+            "Vonkajšia ohraničujúca membrána sietnice je najvrchnejšia vrstva sietnice."
+          ]
+        },
+        "curriculum": {
+          "week": 12,
+          "topic": "Oko, ucho a koža",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-536",
+        "question": "Vonkajšia hraničná membrána sietnice je pravá membrána oddeľujúca vrstvu fotoreceptorov od vonkajšej jadrovej vrstvy.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          1
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Stratum limitans externum leží síce medzi vrstvou výbežkov tyčiniek a čapíkov a vonkajšou jadrovou vrstvou, ale nie je pravou membránou – tvoria ju výbežky Müllerových buniek a fotoreceptorov (Domoráková II, s. 408).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "2. zapocet.pdf"
+          ],
+          "images": [
+            "z2-095.jpg",
+            "z2-099.jpg"
+          ],
+          "testKeys": [
+            "NEPRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 408"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "Vonkajšia ohraničujúca membrána sietnice je pravá membrána, ktorá oddeľuje vrstvu fotoreceptorov od vonkajšej jadrovej vrstvy."
+          ]
+        },
+        "curriculum": {
+          "week": 12,
+          "topic": "Oko, ucho a koža",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-537",
+        "question": "Vonkajšia vrstva epitelu na povrchu vráskovca je pigmentovaná a vnútorná vrstva je nepigmentovaná.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          0
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Pars ciliaris retinae tvorí vrstva silne pigmentovaných buniek nasadajúca na corpus ciliare a vnútorná vrstva nepigmentovaných buniek, ktoré tvoria komorový mok (Domoráková II, s. 404).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "2. zapocet.pdf"
+          ],
+          "images": [
+            "z2-094.jpg",
+            "z2-098.jpg"
+          ],
+          "testKeys": [
+            "PRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 404"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "Vonkajšia vrstva prednej časti vráskovca je pigmentovaná a vnútorná vrstva je nepigmentovaná."
+          ]
+        },
+        "curriculum": {
+          "week": 12,
+          "topic": "Oko, ucho a koža",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-538",
+        "question": "Vráskovec obsahuje hladké svalové bunky, ktoré menia tvar šošovky.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          0
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "M. ciliaris z hladkej svaloviny slúži na akomodáciu šošovky prostredníctvom zonula ciliaris (Domoráková II, s. 404; Miko a kol., kap. Zmysly – oko a ucho, ot. 11).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "2. zapocet.pdf"
+          ],
+          "images": [
+            "z2-037.jpg",
+            "z2-038.jpg",
+            "z2-049.jpg",
+            "z2-051.jpg"
+          ],
+          "testKeys": [
+            "PRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 404",
+            "Miko a kol., kap. Zmysly – oko a ucho, ot. 11"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "Vráskovec obsahuje hladké svalové vlákna, ktoré kontrolujú tvar šošovky."
+          ]
+        },
+        "curriculum": {
+          "week": 12,
+          "topic": "Oko, ucho a koža",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-539",
+        "question": "Zadný pigmentový epitel dúhovky susedí so sklovcom.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          1
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Zadná plocha dúhovky je obrátená do zadnej očnej komory a k šošovke, nie k sklovcu (Domoráková II, s. 405, obr. 14.12; s. 397, obr. 14.1). ⚠ Na overenie u vyučujúceho: Zdroj (z2-005) neukazuje kľúč; návrh podľa knihy.",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "2. zapocet.pdf"
+          ],
+          "images": [
+            "z2-005.jpg"
+          ],
+          "testKeys": [],
+          "textbookRefs": [
+            "Domoráková II, s. 405",
+            "Domoráková II, s. 397"
+          ],
+          "keyConfidence": "low",
+          "originalTexts": [
+            "Zadný pigmentový epitel zadnej plochy dúhovky susedí so sklovcom."
+          ]
+        },
+        "curriculum": {
+          "week": 12,
+          "topic": "Oko, ucho a koža",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-540",
+        "question": "Zadný pigmentový epitel dúhovky obsahuje pigmentované myoepitelové bunky, ktoré tvoria m. dilatator pupillae.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          0
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "M. dilatator pupillae tvoria pigmentované myoepitelové bunky ektodermového pôvodu na zadnej strane dúhovky, priliehajúce k zadnému pigmentovému epitelu (Domoráková II, s. 404–405; Miko a kol., kap. Zmysly – oko a ucho, ot. 21). Poznámka: Domoráková opisuje dilatator ako samostatnú zadnú hraničnú vrstvu (4) pred zadným epitelom (5), nie ako súčasť epitelu; v iných učebniciach je to predná vrstva dvojvrstvového zadného epitelu. Kľúč PRAVDA ponechaný.",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "2. zapocet.pdf"
+          ],
+          "images": [
+            "z2-029.jpg",
+            "z2-075.jpg"
+          ],
+          "testKeys": [
+            "PRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 404",
+            "Domoráková II, s. 405",
+            "Miko a kol., kap. Zmysly – oko a ucho, ot. 21"
+          ],
+          "keyConfidence": "medium",
+          "originalTexts": [
+            "Zadný pigmentový epitel zadného povrchu dúhovky obsahuje pigmentované myoepitelové bunky, ktoré tvoria rozširovač zrenice."
+          ]
+        },
+        "curriculum": {
+          "week": 12,
+          "topic": "Oko, ucho a koža",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-541",
+        "question": "Šošovka je tvorená zrohovatenými (keratinizovanými) bunkami.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          1
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Šošovku tvoria šošovkové vlákna – predĺžené bunky epitelu šošovky, ktoré stratili jadro a organely, ale nekeratinizujú (Domoráková II, s. 414).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "Zozbierané testy 1.pdf"
+          ],
+          "images": [
+            "z1-19.png",
+            "z1-30.png"
+          ],
+          "testKeys": [
+            "NEPRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 414"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "Šošovka je tvorená zrohovatenými bunkami.",
+            "Šošovka je vyrobená z keratinizovaných buniek."
+          ]
+        },
+        "curriculum": {
+          "week": 12,
+          "topic": "Oko, ucho a koža",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-544",
+        "question": "Bubienok sa skladá z dvoch epitelových vrstiev a vrstvy väziva medzi nimi.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          0
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Bubienok má stratum cutaneum (viacvrstvový plochý rohovatejúci epitel), stratum fibrosum (husté kolagénové väzivo) a stratum mucosum (jednovrstvový kubický až plochý epitel) (Domoráková II, s. 424).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "2. zapocet.pdf"
+          ],
+          "images": [
+            "z2-040.jpg",
+            "z2-048.jpg"
+          ],
+          "testKeys": [
+            "PRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 424"
+          ],
+          "keyConfidence": "high"
+        },
+        "curriculum": {
+          "week": 12,
+          "topic": "Oko, ucho a koža",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-545",
+        "question": "Cortiho orgán leží na bazilárnej membráne slimáka a obsahuje vláskové bunky.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          0
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Cortiho orgán z vláskových a podporných buniek nasadá na membrana basilaris ductus cochlearis (Domoráková II, s. 426–427; Miko a kol., kap. Zmysly – oko a ucho, ot. 3).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "2. zapocet.pdf"
+          ],
+          "images": [
+            "z2-022.jpg",
+            "z2-063.jpg"
+          ],
+          "testKeys": [
+            "PRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 426",
+            "Domoráková II, s. 427",
+            "Miko a kol., kap. Zmysly – oko a ucho, ot. 3"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "Cortiho orgán sa nachádza na bazilárnej membráne v kochley a obsahuje vláskové bunky."
+          ]
+        },
+        "curriculum": {
+          "week": 12,
+          "topic": "Oko, ucho a koža",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-546",
+        "question": "Cortiho orgán sa nachádza v slimáku, konkrétne v scala media.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          0
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Cortiho orgán leží na bazilárnej membráne v ductus cochlearis, ktorý zodpovedá scala media (Domoráková II, s. 426).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "2. zapocet.pdf"
+          ],
+          "images": [
+            "z2-009.jpg"
+          ],
+          "testKeys": [
+            "PRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 426"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "Cortiho orgán sa nachádza v kochley, konkrétne v scala media."
+          ]
+        },
+        "curriculum": {
+          "week": 12,
+          "topic": "Oko, ucho a koža",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-547",
+        "question": "Sluchová (Eustachova) trubica je v blízkosti stredného ucha vystlaná viacradovým cylindrickým epitelom s riasinkami.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          0
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Domoráková uvádza, že kostná časť pri ústí do stredoušnej dutiny aj chrupkovitá časť trubice sú pokryté sliznicou s viacradovým cylindrickým epitelom s riasinkami (Domoráková II, s. 425; Miko a kol., kap. Zmysly – oko a ucho, ot. 5). ⚠ Na overenie u vyučujúceho: Zdroj (z2-000) neukazuje kľúč. Domoráková s. 425 uvádza viacradový cylindrický epitel s riasinkami pre celú trubicu, ale v tom istom odseku píše, že jednovrstvový kubický až plochý epitel stredoušnej dutiny pokračuje do tuba auditiva; iné učebnice uvádzajú pri strednom uchu nízky epitel. Treba overiť zámer otázky.",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "2. zapocet.pdf"
+          ],
+          "images": [
+            "z2-000.jpg"
+          ],
+          "testKeys": [],
+          "textbookRefs": [
+            "Domoráková II, s. 425",
+            "Miko a kol., kap. Zmysly – oko a ucho, ot. 5"
+          ],
+          "keyConfidence": "low",
+          "originalTexts": [
+            "Eustachova trubica je v blízkosti stredného ucha vystlaná viacradovým cylindrickým epitelom s riasinkami."
+          ]
+        },
+        "curriculum": {
+          "week": 12,
+          "topic": "Oko, ucho a koža",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-548",
+        "question": "Kostný labyrint obklopuje blanitý labyrint, ktorý obsahuje zmyslové štruktúry.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          0
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Blanitý labyrint prebieha v dutinkách kostného labyrintu a obsahuje makuly, cristae ampullares a Cortiho orgán (Domoráková II, s. 425).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "2. zapocet.pdf"
+          ],
+          "images": [
+            "z2-033.jpg",
+            "z2-053.jpg"
+          ],
+          "testKeys": [
+            "PRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 425"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "Kostný labyrint obklopuje membránový labyrint, ktorý obsahuje zmyslové štruktúry."
+          ]
+        },
+        "curriculum": {
+          "week": 12,
+          "topic": "Oko, ucho a koža",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-549",
+        "question": "Kostná a blanitá časť slimáka tvoria tri priestory: scala vestibuli, scala tympani a scala media.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          0
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Ductus cochlearis rozdeľuje kostný slimák na scala vestibuli, scala media (vlastný ductus cochlearis) a scala tympani (Domoráková II, s. 426).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "Zozbierané testy 1.pdf"
+          ],
+          "images": [
+            "z1-30.png"
+          ],
+          "testKeys": [
+            "PRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 426"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "Kosť a membránová časť kochley vnútorného ucha obsahujú tri dutiny: Scala vestibuli, Scala tympani a Scala media"
+          ]
+        },
+        "curriculum": {
+          "week": 12,
+          "topic": "Oko, ucho a koža",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-550",
+        "question": "Kostná a blanitá časť slimáka tvoria tri priestory: scala vestibuli a scala tympani vyplnené perilymfou a scala media vyplnenú endolymfou.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          0
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Scala vestibuli a scala tympani obsahujú perilymfu a komunikujú cez helicotrema; ductus cochlearis (scala media) je vyplnený endolymfou (Domoráková II, s. 426).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "Zozbierané testy 1.pdf"
+          ],
+          "images": [
+            "z1-18.png"
+          ],
+          "testKeys": [
+            "PRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 426"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "Kosť a membránová časť slimáka vnútorného ucha obsahujú tri dutiny: scala vestibuli a scala tymphani (vyplnená perilymfou) a scala media (vyplnená endolymfou)"
+          ]
+        },
+        "curriculum": {
+          "week": 12,
+          "topic": "Oko, ucho a koža",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-551",
+        "question": "Cortiho orgán leží na bazilárnej membráne.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          0
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Cortiho orgán nasadá na membrana basilaris, ktorá tvorí spodnú stenu ductus cochlearis (Domoráková II, s. 426–427; Miko a kol., kap. Zmysly – oko a ucho, ot. 27).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "Zozbierané testy 1.pdf"
+          ],
+          "images": [
+            "z1-18.png",
+            "z1-30.png"
+          ],
+          "testKeys": [
+            "PRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 426",
+            "Domoráková II, s. 427",
+            "Miko a kol., kap. Zmysly – oko a ucho, ot. 27"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "Orgán Corti leží na bazilárnej membráne",
+            "Súdny orgán leží na bazilárnej membráne"
+          ]
+        },
+        "curriculum": {
+          "week": 12,
+          "topic": "Oko, ucho a koža",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-552",
+        "question": "Scala media (ductus cochlearis) je vyplnená perilymfou.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          1
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Ductus cochlearis je vyplnený endolymfou; perilymfu obsahujú scala vestibuli a scala tympani (Domoráková II, s. 426).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "2. zapocet.pdf"
+          ],
+          "images": [
+            "z2-011.jpg",
+            "z2-062.jpg",
+            "z2-103.jpg"
+          ],
+          "testKeys": [
+            "NEPRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 426"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "Scala media (kochleárny kanál) je naplnený perilymfou."
+          ]
+        },
+        "curriculum": {
+          "week": 12,
+          "topic": "Oko, ucho a koža",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-553",
+        "question": "Stredné ucho je vyplnené perilymfou.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          1
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Stredoušná dutina je vzdušná, prevzdušňuje ju sluchová trubica; perilymfa je medzi kostným a blanitým labyrintom vnútorného ucha (Domoráková II, s. 425; Miko a kol., kap. Zmysly – oko a ucho, ot. 2).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "Zozbierané testy 1.pdf"
+          ],
+          "images": [
+            "z1-18.png",
+            "z1-30.png"
+          ],
+          "testKeys": [
+            "NEPRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 425",
+            "Miko a kol., kap. Zmysly – oko a ucho, ot. 2"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "Stredné ucho je naplnené perilymfou"
+          ]
+        },
+        "curriculum": {
+          "week": 12,
+          "topic": "Oko, ucho a koža",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-554",
+        "question": "Stredné ucho sa nachádza v spánkovej kosti medzi bubienkom a vnútorným uchom.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          0
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Bubienok oddeľuje vonkajšie a stredné ucho; stredoušná dutina s kostičkami prenáša kmity na fenestra ovalis vnútorného ucha a je súčasťou spánkovej kosti (Domoráková II, s. 424–425; Eroschenko, Atlas, s. 574).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "2. zapocet.pdf"
+          ],
+          "images": [
+            "z2-023.jpg",
+            "z2-064.jpg"
+          ],
+          "testKeys": [
+            "PRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 424",
+            "Domoráková II, s. 425",
+            "Eroschenko, Atlas of Histology, s. 574"
+          ],
+          "keyConfidence": "high"
+        },
+        "curriculum": {
+          "week": 12,
+          "topic": "Oko, ucho a koža",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-556",
+        "question": "Utriculus je priestor blanitého labyrintu vnútorného ucha.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          0
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Blanitý labyrint tvoria dva membranózne vačky – sacculus a utriculus – a z nich odstupujúce kanáliky (Domoráková II, s. 425).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "Zozbierané testy 1.pdf"
+          ],
+          "images": [
+            "z1-19.png",
+            "z1-30.png"
+          ],
+          "testKeys": [
+            "PRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 425"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "Utriculus je priestor membránového labyrintu vnútorného ucha"
+          ]
+        },
+        "curriculum": {
+          "week": 12,
+          "topic": "Oko, ucho a koža",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-557",
+        "question": "Vestibulárny labyrint sa skladá z utriculu, sacculu a polkruhovitých kanálikov.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          0
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Rovnovážne zmyslové štruktúry sú v utrikule a sakule (makuly) a v polkruhovitých kanálikoch (cristae ampullares) (Domoráková II, s. 425–426).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "Zozbierané testy 1.pdf"
+          ],
+          "images": [
+            "z1-17.png"
+          ],
+          "testKeys": [
+            "PRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 425",
+            "Domoráková II, s. 426"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "Vestibulárny labyrint ucha sa skladá z utriculus, sacculus a polkruhových kanálov."
+          ]
+        },
+        "curriculum": {
+          "week": 12,
+          "topic": "Oko, ucho a koža",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-558",
+        "question": "Vestibulárny labyrint vnútorného ucha sa skladá z utriculu, sacculu a ductus cochlearis.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          1
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Ductus cochlearis patrí k sluchovej časti (Cortiho orgán); vestibulárny aparát tvoria utriculus, sacculus a polkruhovité kanáliky (Domoráková II, s. 425–426).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "Zozbierané testy 1.pdf"
+          ],
+          "images": [
+            "z1-16.png",
+            "z1-20.png"
+          ],
+          "testKeys": [
+            "NEPRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 425",
+            "Domoráková II, s. 426"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "Vestibulárny labyrint vnútorného ucha sa skladá z utricula, sacrum a ductus cochlearis.",
+            "Vestibulárny labyrint vnútorného ucha sa skladá z učebného plánu, krížovej kosti a ductus cochlearis."
+          ]
+        },
+        "curriculum": {
+          "week": 12,
+          "topic": "Oko, ucho a koža",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-560",
+        "question": "Vláskové bunky Cortiho orgánu majú na povrchu početné kinocílie.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          1
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Vláskové bunky Cortiho orgánu majú na apikálnom povrchu rady stereocílií; jedinú kinocíliu majú vláskové bunky makúl (Domoráková II, s. 426–427; Miko a kol., kap. Zmysly – oko a ucho, ot. 29).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "Zozbierané testy 1.pdf"
+          ],
+          "images": [
+            "z1-18.png",
+            "z1-29.png"
+          ],
+          "testKeys": [
+            "NEPRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 427",
+            "Domoráková II, s. 426",
+            "Miko a kol., kap. Zmysly – oko a ucho, ot. 29"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "Vlasové bunky orgánu Corti majú na svojom povrchu početné kinocílie.",
+            "Vlasové bunky orgánu corgi majú na povrchu početné kinocílie."
+          ]
+        },
+        "curriculum": {
+          "week": 12,
+          "topic": "Oko, ucho a koža",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      }
+    ]
+  }
+]

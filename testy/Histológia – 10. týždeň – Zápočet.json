@@ -1,0 +1,3043 @@
+[
+  {
+    "title": "Histológia – 10. týždeň – Zápočet",
+    "description": "Žľazy s vnútornou sekréciou. Výroky zo zozbieraných zápočtových testov (Moodle, Forms); kľúč overený v učebnici Domoráková: Základy histológie II, pri každom výroku vysvetlenie so stranou. ⚠ označuje výroky na overenie u vyučujúceho.",
+    "year": 2,
+    "category": "Histológia",
+    "sortOrder": 10.2,
+    "generator": "work/histologia-zapocet2/build.py",
+    "sectionLabel": "Týždeň",
+    "section": "10. týždeň",
+    "questions": [
+      {
+        "id": "h2z-207",
+        "question": "Astrocyty v glandula pinealis poskytujú pinealocytom štrukturálnu a metabolickú podporu.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          0
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Popri pinealocytoch sú druhou hlavnou populáciou buniek epifýzy astrocyty (intersticiálne gliové bunky) (Miko a kol., kap. Endokrinný systém, ot. 28). Astrocyty plnia podpornú funkciu a podieľajú sa na udržiavaní homeostázy a výžive nervového tkaniva (Domoráková I, s. 189).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "2. zapocet.pdf"
+          ],
+          "images": [
+            "z2-024.jpg",
+            "z2-071.jpg"
+          ],
+          "testKeys": [
+            "PRAVDA"
+          ],
+          "textbookRefs": [
+            "Miko a kol., kap. Endokrinný systém, ot. 28",
+            "Domoráková I, s. 189"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "Astrocyty v glandula pinealis poskytujú štrukturálnu a metabolickú podporu pinealocytom."
+          ]
+        },
+        "curriculum": {
+          "week": 10,
+          "topic": "Žľazy s vnútornou sekréciou",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-208",
+        "question": "Intersticiálne gliové bunky glandula pinealis sú modifikované astrocyty.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          0
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Intersticiálne bunky epifýzy sú gliové bunky typu astrocytov. Astrocyty a pinealocyty sú dve hlavné populácie buniek epifýzy a dajú sa rozlíšiť podľa tvaru jadra (Miko a kol., kap. Endokrinný systém, ot. 7, 28, 29).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "Zozbierané testy 1.pdf",
+            "Zozbierané testy.pdf"
+          ],
+          "images": [
+            "text p. 10",
+            "zt-018.jpg",
+            "zt-069.jpg",
+            "zt-089.jpg"
+          ],
+          "testKeys": [
+            "PRAVDA"
+          ],
+          "textbookRefs": [
+            "Miko a kol., kap. Endokrinný systém, ot. 7",
+            "Miko a kol., kap. Endokrinný systém, ot. 28",
+            "Miko a kol., kap. Endokrinný systém, ot. 29"
+          ],
+          "keyConfidence": "high"
+        },
+        "curriculum": {
+          "week": 10,
+          "topic": "Žľazy s vnútornou sekréciou",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-209",
+        "question": "V epifýze môže byť prítomný mozgový piesok.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          0
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Súčasťou glandula pinealis sú extracelulárne kalcifikované telieska – corpora arenacea (mozgový piesok, acervulus cerebri) (Miko a kol., kap. Endokrinný systém, ot. 7, 29).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "Zozbierané testy 1.pdf"
+          ],
+          "images": [
+            "z1-21.png"
+          ],
+          "testKeys": [
+            "PRAVDA"
+          ],
+          "textbookRefs": [
+            "Miko a kol., kap. Endokrinný systém, ot. 7",
+            "Miko a kol., kap. Endokrinný systém, ot. 29"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "Mozogový piesok môže byť prítomný v epifýze."
+          ]
+        },
+        "curriculum": {
+          "week": 10,
+          "topic": "Žľazy s vnútornou sekréciou",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-210",
+        "question": "Parenchým glandula pinealis obsahuje pinealocyty, intersticiálne gliové bunky a početné nemyelinizované axóny.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          0
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Parenchým epifýzy tvoria pinealocyty a intersticiálne gliové bunky (astrocyty); okolo nich nie je veľké množstvo myelinizovaných axónov, nervové vlákna v epifýze sú nemyelinizované (Miko a kol., kap. Endokrinný systém, ot. 7, 28, 30). Poznámka: Pinealocyty a gliové bunky knihy potvrdzujú; prítomnosť „početných nemyelinizovaných axónov“ výslovne neuvádzajú (Miko ot. 30 iba označuje „veľké množstvo myelinizovaných axónov“ za nesprávne). Ponechaný kľúč testu.",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "2. zapocet.pdf"
+          ],
+          "images": [
+            "z2-013.jpg",
+            "z2-061.jpg",
+            "z2-100.jpg"
+          ],
+          "testKeys": [
+            "PRAVDA"
+          ],
+          "textbookRefs": [
+            "Miko a kol., kap. Endokrinný systém, ot. 7",
+            "Miko a kol., kap. Endokrinný systém, ot. 28",
+            "Miko a kol., kap. Endokrinný systém, ot. 30"
+          ],
+          "keyConfidence": "medium"
+        },
+        "curriculum": {
+          "week": 10,
+          "topic": "Žľazy s vnútornou sekréciou",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-211",
+        "question": "Parenchým šuškovitej žľazy (glandula pinealis) tvoria pituicyty, intersticiálne gliové bunky a nemyelinizované axóny.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          1
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Nepravda: pituicyty sú gliové bunky neurohypofýzy, nie epifýzy. Parenchým epifýzy tvoria pinealocyty a intersticiálne gliové bunky (astrocyty) (Miko a kol., kap. Endokrinný systém, ot. 7, 28; Domoráková II, s. 310).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "Zozbierané testy.pdf"
+          ],
+          "images": [
+            "zt-010.jpg",
+            "zt-074.jpg",
+            "zt-085.jpg"
+          ],
+          "testKeys": [
+            "NEPRAVDA"
+          ],
+          "textbookRefs": [
+            "Miko a kol., kap. Endokrinný systém, ot. 7",
+            "Miko a kol., kap. Endokrinný systém, ot. 28",
+            "Domoráková II, s. 310"
+          ],
+          "keyConfidence": "high"
+        },
+        "curriculum": {
+          "week": 10,
+          "topic": "Žľazy s vnútornou sekréciou",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-212",
+        "question": "Pinealocyty sú hlavné bunky glandula pinealis a sú zodpovedné za produkciu serotonínu.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          1
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Nepravda: hlavným produktom pinealocytov je melatonín, ktorý reguluje cirkadiánne rytmy (Miko a kol., kap. Endokrinný systém, ot. 28).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "2. zapocet.pdf"
+          ],
+          "images": [
+            "z2-032.jpg",
+            "z2-054.jpg"
+          ],
+          "testKeys": [
+            "NEPRAVDA"
+          ],
+          "textbookRefs": [
+            "Miko a kol., kap. Endokrinný systém, ot. 28"
+          ],
+          "keyConfidence": "high"
+        },
+        "curriculum": {
+          "week": 10,
+          "topic": "Žľazy s vnútornou sekréciou",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-213",
+        "question": "Corpora arenacea (mozgový piesok) predstavujú extracelulárne bielkovinové usadeniny v neurohypofýze.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          1
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Nepravda: corpora arenacea sú extracelulárne kalcifikované telieska v epifýze (glandula pinealis), nie bielkovinové usadeniny v neurohypofýze (Miko a kol., kap. Endokrinný systém, ot. 29). Neurohypofýza obsahuje Herringove telieska (Domoráková II, s. 310).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "Zozbierané testy 1.pdf"
+          ],
+          "images": [
+            "z1-12.png"
+          ],
+          "testKeys": [
+            "NEPRAVDA"
+          ],
+          "textbookRefs": [
+            "Miko a kol., kap. Endokrinný systém, ot. 29",
+            "Domoráková II, s. 310"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "Corpora arenacea alebo mozgový piesok predstavujú extracelulárne bielkovinové usadeniny v neurohypofýze."
+          ]
+        },
+        "curriculum": {
+          "week": 10,
+          "topic": "Žľazy s vnútornou sekréciou",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-235",
+        "question": "Mozgový piesok môže byť prítomný v hypofýze.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          1
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Nepravda: mozgový piesok (corpora arenacea) je typický pre epifýzu (Miko a kol., kap. Endokrinný systém, ot. 7, 29). V opise hypofýzy sa neuvádza (Domoráková II, s. 304 – 310).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "Zozbierané testy 1.pdf"
+          ],
+          "images": [
+            "z1-21.png"
+          ],
+          "testKeys": [
+            "NEPRAVDA"
+          ],
+          "textbookRefs": [
+            "Miko a kol., kap. Endokrinný systém, ot. 7",
+            "Miko a kol., kap. Endokrinný systém, ot. 29",
+            "Domoráková II, s. 304",
+            "Domoráková II, s. 310"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "Mozgový piesok môže byť prítomný v hypofýze"
+          ]
+        },
+        "curriculum": {
+          "week": 10,
+          "topic": "Žľazy s vnútornou sekréciou",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-214",
+        "question": "Adenohypofýza obsahuje dva typy acidofilných buniek a tri typy bazofilných buniek.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          0
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Acidofilné bunky sú somatotropné a mamotropné, bazofilné bunky kortikotropné, tyreotropné a gonadotropné (Domoráková II, s. 306).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "2. zapocet.pdf"
+          ],
+          "images": [
+            "z2-004.jpg"
+          ],
+          "testKeys": [
+            "PRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 306"
+          ],
+          "keyConfidence": "high"
+        },
+        "curriculum": {
+          "week": 10,
+          "topic": "Žľazy s vnútornou sekréciou",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-215",
+        "question": "Bunky adenohypofýzy sú uložené do nepravidelných trámcov a sú obklopené sínusoidnými kapilárami.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          0
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Endokrinné bunky adenohypofýzy sú usporiadané do trámcov obklopených retikulárnymi vláknami a dobre vyvinutou sieťou kapilár sínusoidného (fenestrovaného) typu (Domoráková II, s. 305, 309; Miko a kol., kap. Endokrinný systém, ot. 25, 27).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "Zozbierané testy 1.pdf"
+          ],
+          "images": [
+            "text p. 5",
+            "text p. 8"
+          ],
+          "testKeys": [
+            "PRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 305",
+            "Domoráková II, s. 309",
+            "Miko a kol., kap. Endokrinný systém, ot. 25",
+            "Miko a kol., kap. Endokrinný systém, ot. 27"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "Bunky adenohypofýzy sú uložené do nepravidelných trámcov a sú obklopené sínusoidnými kapilárami"
+          ]
+        },
+        "curriculum": {
+          "week": 10,
+          "topic": "Žľazy s vnútornou sekréciou",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-216",
+        "question": "Chromofóbne bunky adenohypofýzy nemajú zafarbenú cytoplazmu, lebo mucín, ktorý produkujú, sa počas spracovania tkaniva vyplavil.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          1
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Nepravda: chromofóbne bunky nemajú afinitu k farbivám, pretože ide o folikulárne hviezdicovité bunky, neaktívne degranulované a nediferencované bunky bez sekrečných granúl; mucín neprodukujú (Domoráková II, s. 305).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "Zozbierané testy.pdf"
+          ],
+          "images": [
+            "zt-029.jpg"
+          ],
+          "testKeys": [
+            "NEPRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 305"
+          ],
+          "keyConfidence": "high"
+        },
+        "curriculum": {
+          "week": 10,
+          "topic": "Žľazy s vnútornou sekréciou",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-217",
+        "question": "Gömöriho metóda v adenohypofýze umožňuje rozlíšenie bazofilných, acidofilných a chromofóbnych buniek podľa farbiteľnosti ich cytoplazmy.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          0
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Bazofilné, acidofilné a chromofóbne bunky adenohypofýzy sa rozlišujú špecifickými farbeniami podľa farbiteľnosti cytoplazmy (Domoráková II, s. 307 – Dominici, PAS-Orange G). Gömöriho farbenie (chróm-kamencový hematoxylín a floxín) farebne odlišuje endokrinné bunky, napr. v Langerhansových ostrovčekoch (Eroschenko, Atlas of Histology, s. 380). Poznámka: Domoráková pre adenohypofýzu Gömöriho metódu neuvádza (špecifické farbenie robí Dominiciho a PAS-Orange G metódou) a „Gömöriho metódu“ opisuje ako impregnáciu retikulárnych vlákien (Domoráková I, s. 24; II, s. 57). Kľúč testu PRAVDA ponechaný, treba overiť, ktorú Gömöriho metódu fakulta myslí.",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "Zozbierané testy.pdf"
+          ],
+          "images": [
+            "zt-046.jpg"
+          ],
+          "testKeys": [
+            "PRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 307",
+            "Eroschenko, Atlas of Histology, s. 380",
+            "Domoráková I, s. 24"
+          ],
+          "keyConfidence": "medium"
+        },
+        "curriculum": {
+          "week": 10,
+          "topic": "Žľazy s vnútornou sekréciou",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-218",
+        "question": "Herringove telieska predstavujú akumuláciu sekrečných granúl v axoplazme nemyelinizovaných axónov v neurohypofýze.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          0
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Akumulácia hormónov (vazopresínu, oxytocínu) v priebehu nemyelinizovaných axónov a ich zakončení v pars nervosa vytvára eozinofilné Herringove telieska (Domoráková II, s. 310; Miko a kol., kap. Endokrinný systém, ot. 23).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "Zozbierané testy 1.pdf",
+            "Zozbierané testy.pdf"
+          ],
+          "images": [
+            "text p. 10",
+            "text p. 2",
+            "text p. 3",
+            "zt-017.jpg",
+            "zt-043.jpg",
+            "zt-068.jpg",
+            "zt-081.jpg"
+          ],
+          "testKeys": [
+            "PRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 310",
+            "Miko a kol., kap. Endokrinný systém, ot. 23"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "Herringove telieska predstavujú akumuláciu sekrečných granúl v axoplazme nemyelinizovaných axónov v neurohypofýze.",
+            "Herringove telieska predstavujú akumuláciu sekrečných granúl v nemyelinizovaných axónoch v neurohypofýze."
+          ]
+        },
+        "curriculum": {
+          "week": 10,
+          "topic": "Žľazy s vnútornou sekréciou",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-220",
+        "question": "Herringove telieska sa vyskytujú v pars distalis adenohypofýzy.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          1
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Nepravda: Herringove telieska sú v neurohypofýze (pars nervosa), v axónoch neurosekrečných neurónov, nie v pars distalis (Domoráková II, s. 310; Miko a kol., kap. Endokrinný systém, ot. 21).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "Zozbierané testy 1.pdf"
+          ],
+          "images": [
+            "text p. 1",
+            "text p. 4"
+          ],
+          "testKeys": [
+            "NEPRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 310",
+            "Miko a kol., kap. Endokrinný systém, ot. 21"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "Herringove telieska sa vyskytujú v pars distalis adenohypofýzy"
+          ]
+        },
+        "curriculum": {
+          "week": 10,
+          "topic": "Žľazy s vnútornou sekréciou",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-221",
+        "question": "Pituicyty sú gliové bunky neurohypofýzy.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          0
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Pituicyty sú podporné gliové bunky pars nervosa neurohypofýzy (Domoráková II, s. 310; Miko a kol., kap. Endokrinný systém, ot. 25).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "Zozbierané testy 1.pdf"
+          ],
+          "images": [
+            "z1-21.png"
+          ],
+          "testKeys": [
+            "PRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 310",
+            "Miko a kol., kap. Endokrinný systém, ot. 25"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "Hypofyty sú gliové bunky neurohypofýzy"
+          ]
+        },
+        "curriculum": {
+          "week": 10,
+          "topic": "Žľazy s vnútornou sekréciou",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-222",
+        "question": "V neurohypofýze sa nachádzajú nemyelinizované axóny neurosekrečných neurónov spolu s podpornými bunkami – pituicytmi.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          0
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Pars nervosa je tvorená nemyelinizovanými axónmi neurosekrečných neurónov hypotalamu, ich zakončeniami, pituicytmi a fenestrovanými kapilárami (Domoráková II, s. 310).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "Zozbierané testy.pdf"
+          ],
+          "images": [
+            "zt-010.jpg",
+            "zt-067.jpg",
+            "zt-085.jpg"
+          ],
+          "testKeys": [
+            "PRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 310"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "Nemyelinizované axóny neurosekrečných neurónov sa nachádzajú v neurohypofýze spolu s podpornými bunkami - pituicytmi.",
+            "…myelinizované axóny neurosekrečných neurónov sa nachádzajú v neurohypofýze …olu s podpornými bunkami - pituicytmi."
+          ]
+        },
+        "curriculum": {
+          "week": 10,
+          "topic": "Žľazy s vnútornou sekréciou",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-223",
+        "question": "Neurohypofýza je typické žľazové tkanivo s endokrinnými bunkami usporiadanými do trámcov.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          1
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Nepravda: neurohypofýza svojou štruktúrou pripomína nervové tkanivo – tvoria ju nemyelinizované axóny, pituicyty a kapiláry, žľazový epitel neobsahuje. Trámce endokrinných buniek má adenohypofýza (Domoráková II, s. 304, 305, 310; Miko a kol., kap. Endokrinný systém, ot. 21, 22).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "2. zapocet.pdf",
+            "Zozbierané testy 1.pdf",
+            "Zozbierané testy.pdf"
+          ],
+          "images": [
+            "text p. 11",
+            "z2-024.jpg",
+            "z2-071.jpg",
+            "z2-092.jpg",
+            "zt-028.jpg"
+          ],
+          "testKeys": [
+            "NEPRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 304",
+            "Domoráková II, s. 305",
+            "Domoráková II, s. 310",
+            "Miko a kol., kap. Endokrinný systém, ot. 21",
+            "Miko a kol., kap. Endokrinný systém, ot. 22"
+          ],
+          "keyConfidence": "high"
+        },
+        "curriculum": {
+          "week": 10,
+          "topic": "Žľazy s vnútornou sekréciou",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-224",
+        "question": "Neurohypofýza má vláknitý vzhľad vďaka prítomnosti nemyelinizovaných axónov.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          0
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Neurohypofýza pripomína nervové tkanivo; pars nervosa tvorí sieť nemyelinizovaných axónov, ktoré jej dávajú vláknitý vzhľad (Domoráková II, s. 304, 310).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "Zozbierané testy 1.pdf"
+          ],
+          "images": [
+            "text p. 7"
+          ],
+          "testKeys": [
+            "PRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 304",
+            "Domoráková II, s. 310"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "Neurohypofýza má vláknitý vzhľad vďaka prítomnosti nemyelinizovaných axonom"
+          ]
+        },
+        "curriculum": {
+          "week": 10,
+          "topic": "Žľazy s vnútornou sekréciou",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-225",
+        "question": "Pituicyty sú podporné bunky hviezdicovitého tvaru v pars nervosa neurohypofýzy.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          0
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Pituicyty sú svetlo sa farbiace rozvetvené gliové bunky hviezdicovitého tvaru s podpornou funkciou v pars nervosa (Domoráková II, s. 310).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "2. zapocet.pdf",
+            "Zozbierané testy 1.pdf",
+            "Zozbierané testy.pdf"
+          ],
+          "images": [
+            "text p. 10",
+            "z2-010.jpg",
+            "z2-015.jpg",
+            "z2-057.jpg",
+            "z2-059.jpg",
+            "z2-101.jpg",
+            "z2-102.jpg",
+            "zt-026.jpg"
+          ],
+          "testKeys": [
+            "PRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 310"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "Piruicyty sú podporne bunky hviezdicovitého tvaru v pars nervosa neurohypofýzy",
+            "Pituicyty sú podporné bunky hviezdicovitého tvaru v pars nervosa neurohypofýzy."
+          ]
+        },
+        "curriculum": {
+          "week": 10,
+          "topic": "Žľazy s vnútornou sekréciou",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-226",
+        "question": "Pituicyty sú bunky lokalizované v neurohypofýze.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          0
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Pituicyty sú gliové bunky pars nervosa neurohypofýzy (Domoráková II, s. 310; Miko a kol., kap. Endokrinný systém, ot. 23, 25).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "Zozbierané testy 1.pdf"
+          ],
+          "images": [
+            "text p. 9"
+          ],
+          "testKeys": [
+            "PRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 310",
+            "Miko a kol., kap. Endokrinný systém, ot. 23",
+            "Miko a kol., kap. Endokrinný systém, ot. 25"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "Pituicyty sú bunky bunky lokalizované v neurohypofýze"
+          ]
+        },
+        "curriculum": {
+          "week": 10,
+          "topic": "Žľazy s vnútornou sekréciou",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-228",
+        "question": "Sínusoidné kapiláry sú typické aj pre pars distalis adenohypofýzy.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          0
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Endokrinné bunky adenohypofýzy sú obklopené dobre vyvinutou sieťou fenestrovaných sínusoidných kapilár (Domoráková II, s. 305, 309; Miko a kol., kap. Endokrinný systém, ot. 27).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "Zozbierané testy.pdf"
+          ],
+          "images": [
+            "zt-030.jpg"
+          ],
+          "testKeys": [
+            "PRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 305",
+            "Domoráková II, s. 309",
+            "Miko a kol., kap. Endokrinný systém, ot. 27"
+          ],
+          "keyConfidence": "high"
+        },
+        "curriculum": {
+          "week": 10,
+          "topic": "Žľazy s vnútornou sekréciou",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-229",
+        "question": "Telá neurosekrečných neurónov sa nachádzajú v neurohypofýze a v preparáte ich spoznáme podľa bazofilnej cytoplazmy.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          1
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Nepravda: telá neurosekrečných neurónov sú v hypotalame (nuclei supraoptici et paraventriculares); do neurohypofýzy vedú len ich nemyelinizované axóny (Domoráková II, s. 310).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "2. zapocet.pdf",
+            "Zozbierané testy 1.pdf"
+          ],
+          "images": [
+            "text p. 10",
+            "text p. 6",
+            "z2-041.jpg",
+            "z2-047.jpg"
+          ],
+          "testKeys": [
+            "NEPRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 310"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "Telá neurosekrečných neuronov sa nachádzajú v neurohypofýze, v preparáte ich .......",
+            "Telá neurosekrečných neurónov sa nachádzajú v neurohypofýze, v preparáte ich spoznáme podľa bazofilnej cytoplazmy."
+          ]
+        },
+        "curriculum": {
+          "week": 10,
+          "topic": "Žľazy s vnútornou sekréciou",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-231",
+        "question": "V neurohypofýze nie sú prítomné telá neurosekrečných neurónov.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          0
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Telá neurosekrečných neurónov ležia v jadrách hypotalamu; neurohypofýza obsahuje iba ich axóny a zakončenia (Domoráková II, s. 310).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "2. zapocet.pdf",
+            "Zozbierané testy 1.pdf"
+          ],
+          "images": [
+            "text p. 4",
+            "z2-009.jpg"
+          ],
+          "testKeys": [
+            "PRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 310"
+          ],
+          "keyConfidence": "high"
+        },
+        "curriculum": {
+          "week": 10,
+          "topic": "Žľazy s vnútornou sekréciou",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-232",
+        "question": "Retikulárne vlákna v pars distalis adenohypofýzy vieme znázorniť bežnou histologickou metódou HE.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          1
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Nepravda: retikulárne vlákna sa farbením HE neznázornia; zobrazujú sa impregnáciou solami striebra alebo PAS reakciou (Domoráková I, s. 24, 82; Domoráková II, s. 307).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "Zozbierané testy 1.pdf"
+          ],
+          "images": [
+            "text p. 5",
+            "text p. 9"
+          ],
+          "testKeys": [
+            "NEPRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková I, s. 24",
+            "Domoráková I, s. 82",
+            "Domoráková II, s. 307"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "V pars distalis adenohypofýzy vieme znázorniť retikulárne vlákna pomocou bežnej histologickej metody HE"
+          ]
+        },
+        "curriculum": {
+          "week": 10,
+          "topic": "Žľazy s vnútornou sekréciou",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-233",
+        "question": "Zadný lalok hypofýzy (neurohypofýza) sa skladá z pars nervosa a infundibula, ktoré ho spája s hypotalamom.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          0
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Neurohypofýza sa skladá z infundibula a pars nervosa; infundibulum ju spája s hypotalamom (Domoráková II, s. 310; Miko a kol., kap. Endokrinný systém, ot. 8).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "2. zapocet.pdf"
+          ],
+          "images": [
+            "z2-022.jpg",
+            "z2-063.jpg"
+          ],
+          "testKeys": [
+            "PRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 310",
+            "Miko a kol., kap. Endokrinný systém, ot. 8"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "Zadný lalok hypofýzy, známy aj ako neurohypofýza, sa skladá z pars nervosa a infundibula, ktoré ho spája s hypotalamom."
+          ]
+        },
+        "curriculum": {
+          "week": 10,
+          "topic": "Žľazy s vnútornou sekréciou",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-236",
+        "question": "Chromafinné bunky sa nachádzajú v kôre nadobličky v zona fasciculata.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          1
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Nepravda: chromafinné bunky tvoria dreň nadobličky; zona fasciculata kôry obsahuje spongiocyty produkujúce glukokortikoidy (Domoráková II, s. 318, 320; Miko a kol., kap. Endokrinný systém, ot. 36).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "Zozbierané testy 1.pdf",
+            "Zozbierané testy.pdf"
+          ],
+          "images": [
+            "text p. 2",
+            "text p. 3",
+            "zt-059.jpg"
+          ],
+          "testKeys": [
+            "NEPRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 318",
+            "Domoráková II, s. 320",
+            "Miko a kol., kap. Endokrinný systém, ot. 36"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "Chromafínne bunky sa nachádzajú v kôre nadobličky v zona fasciculata."
+          ]
+        },
+        "curriculum": {
+          "week": 10,
+          "topic": "Žľazy s vnútornou sekréciou",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-237",
+        "question": "Cytoplazma buniek zona fasciculata je bohatá na tukové kvapôčky, ktoré pri bežných farbiacich metódach dávajú bunkám špongiózny (penovitý) vzhľad.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          0
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Lipidové kvapôčky dodávajú bunkám zona fasciculata špongiózny vzhľad, preto sa nazývajú spongiocyty (Domoráková II, s. 318; Miko a kol., kap. Endokrinný systém, ot. 20, 38).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "Zozbierané testy.pdf"
+          ],
+          "images": [
+            "zt-056.jpg"
+          ],
+          "testKeys": [
+            "PRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 318",
+            "Miko a kol., kap. Endokrinný systém, ot. 20",
+            "Miko a kol., kap. Endokrinný systém, ot. 38"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "Cytoplazma buniek zona fasciculata je bohatá na tukové kvapôčky, ktoré pri bežných farbiacich metódach dávajú bunkám špongiózny/penovitý vzhľad."
+          ]
+        },
+        "curriculum": {
+          "week": 10,
+          "topic": "Žľazy s vnútornou sekréciou",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-238",
+        "question": "Bunky kôry nadobličiek majú charakteristické znaky buniek vylučujúcich proteíny.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          1
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Nepravda: bunky kôry nadobličky majú charakter buniek syntetizujúcich steroidy – hladké ER, mitochondrie tubulárneho typu a lipidové kvapôčky (Domoráková II, s. 317; Miko a kol., kap. Endokrinný systém, ot. 20).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "Zozbierané testy 1.pdf"
+          ],
+          "images": [
+            "text p. 11"
+          ],
+          "testKeys": [
+            "NEPRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 317",
+            "Miko a kol., kap. Endokrinný systém, ot. 20"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "Bunky kôry nadobličiek majú charakteristické znaky buniek vylučujúcich proteíny"
+          ]
+        },
+        "curriculum": {
+          "week": 10,
+          "topic": "Žľazy s vnútornou sekréciou",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-239",
+        "question": "Chromafinné bunky kôry nadobličky produkujú katecholamíny.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          1
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Nepravda: chromafinné bunky nie sú v kôre, ale v dreni nadobličky; katecholamíny (adrenalín, noradrenalín) produkuje dreň, kôra produkuje steroidné hormóny (Domoráková II, s. 317, 320; Miko a kol., kap. Endokrinný systém, ot. 15, 36).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "Zozbierané testy 1.pdf",
+            "Zozbierané testy.pdf"
+          ],
+          "images": [
+            "text p. 5",
+            "text p. 8",
+            "zt-026.jpg"
+          ],
+          "testKeys": [
+            "NEPRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 317",
+            "Domoráková II, s. 320",
+            "Miko a kol., kap. Endokrinný systém, ot. 15",
+            "Miko a kol., kap. Endokrinný systém, ot. 36"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "Chromafinné bunky kôry nadobličky produkujú katecholaminy",
+            "Chromafínne bunky v kôre nadobličky produkujú katecholamíny."
+          ]
+        },
+        "curriculum": {
+          "week": 10,
+          "topic": "Žľazy s vnútornou sekréciou",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-241",
+        "question": "Dreň nadobličiek obsahuje chromafinné bunky, ktoré sú modifikované postgangliové neuróny sympatika.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          0
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Chromafinné bunky drene sú modifikované sympatikové postgangliové neuróny produkujúce katecholamíny; dreň je vývinovo modifikované sympatikové ganglion (Miko a kol., kap. Endokrinný systém, ot. 18, 37, 38; Domoráková II, s. 320).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "Zozbierané testy 1.pdf"
+          ],
+          "images": [
+            "text p. 4"
+          ],
+          "testKeys": [
+            "PRAVDA"
+          ],
+          "textbookRefs": [
+            "Miko a kol., kap. Endokrinný systém, ot. 18",
+            "Miko a kol., kap. Endokrinný systém, ot. 37",
+            "Miko a kol., kap. Endokrinný systém, ot. 38",
+            "Domoráková II, s. 320"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "Dreň nadobličiek obsahuje chromafínne bunky, ktoré sú modifikované postgangliové neurony sympatika"
+          ]
+        },
+        "curriculum": {
+          "week": 10,
+          "topic": "Žľazy s vnútornou sekréciou",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-242",
+        "question": "Dreň nadobličiek obsahuje chromafinné bunky, ktoré sú modifikované postgangliové neuróny.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          0
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Chromafinné bunky drene nadobličky sú modifikované (sympatikové) postgangliové neuróny (Miko a kol., kap. Endokrinný systém, ot. 18, 38; Domoráková II, s. 320).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "Zozbierané testy.pdf"
+          ],
+          "images": [
+            "zt-007.jpg",
+            "zt-065.jpg",
+            "zt-079.jpg"
+          ],
+          "testKeys": [
+            "PRAVDA"
+          ],
+          "textbookRefs": [
+            "Miko a kol., kap. Endokrinný systém, ot. 18",
+            "Miko a kol., kap. Endokrinný systém, ot. 38",
+            "Domoráková II, s. 320"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "Dreň nadobličiek obsahuje chromafínne bunky, ktoré sú modifikované postgangliové neuróny."
+          ]
+        },
+        "curriculum": {
+          "week": 10,
+          "topic": "Žľazy s vnútornou sekréciou",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-243",
+        "question": "Kôra nadobličiek sa delí na tri vrstvy: zona glomerulosa, zona fasciculata a zona reticularis.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          0
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Podľa usporiadania bunkových trámcov sa v kôre nadobličky rozlišujú tri zóny: zona glomerulosa, zona fasciculata a zona reticularis (Domoráková II, s. 318). ⚠ Na overenie u vyučujúceho: Zdroj (2. zapocet.pdf) kľúč neukázal (answer null); návrh PRAVDA podľa Domorákovej II, s. 318.",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "2. zapocet.pdf"
+          ],
+          "images": [
+            "z2-009.jpg"
+          ],
+          "testKeys": [],
+          "textbookRefs": [
+            "Domoráková II, s. 318"
+          ],
+          "keyConfidence": "low"
+        },
+        "curriculum": {
+          "week": 10,
+          "topic": "Žľazy s vnútornou sekréciou",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-244",
+        "question": "Nadobličky sú pokryté hustým kolagénovým väzivom, z ktorého odstupujú do parenchýmu trabekuly, v ktorých sa nachádzajú cievy a nervy.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          0
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Nadoblička má puzdro z kolagénového väziva (capsula fibrosa), z ktorého vybiehajú do parenchýmu tenké väzivové septá s krvnými cievami (Domoráková II, s. 317).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "2. zapocet.pdf"
+          ],
+          "images": [
+            "z2-089.jpg",
+            "z2-090.jpg"
+          ],
+          "testKeys": [
+            "PRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 317"
+          ],
+          "keyConfidence": "high"
+        },
+        "curriculum": {
+          "week": 10,
+          "topic": "Žľazy s vnútornou sekréciou",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-245",
+        "question": "Okolo trámcov buniek zona fasciculata nadobličky sa nachádza hustá sieť fenestrovaných kapilár.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          0
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Medzi trámcami buniek zona fasciculata sú fenestrované sínusoidné kapiláry (Domoráková II, s. 318; Miko a kol., kap. Endokrinný systém, ot. 38).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "Zozbierané testy 1.pdf"
+          ],
+          "images": [
+            "text p. 1"
+          ],
+          "testKeys": [
+            "PRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 318",
+            "Miko a kol., kap. Endokrinný systém, ot. 38"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "Okolo trámcov buniek zona fasciculata nadobličky sa nachádza hustá sieť fenestrovaných kapilár"
+          ]
+        },
+        "curriculum": {
+          "week": 10,
+          "topic": "Žľazy s vnútornou sekréciou",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-246",
+        "question": "Zona fasciculata kôry nadobličky je tvorená stočenými povrazcami buniek pyramídového tvaru.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          1
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Nepravda: oblúkovité trámce nízkych cylindrických až pyramídových buniek má zona glomerulosa; zona fasciculata má dlhé paralelné trámce polyedrických buniek kolmo na povrch (Domoráková II, s. 318).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "Zozbierané testy.pdf"
+          ],
+          "images": [
+            "zt-011.jpg",
+            "zt-067.jpg",
+            "zt-084.jpg"
+          ],
+          "testKeys": [
+            "NEPRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 318"
+          ],
+          "keyConfidence": "high"
+        },
+        "curriculum": {
+          "week": 10,
+          "topic": "Žľazy s vnútornou sekréciou",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-247",
+        "question": "Zona glomerulosa a zona fasciculata sú súčasťou kôry nadobličiek.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          0
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Kôra nadobličky sa skladá zo zona glomerulosa, zona fasciculata a zona reticularis (Domoráková II, s. 318).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "Zozbierané testy 1.pdf"
+          ],
+          "images": [
+            "text p. 9"
+          ],
+          "testKeys": [
+            "PRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 318"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "Zona glomerulosa a zona fasciculata sú súčasťou kôry nadobličiek"
+          ]
+        },
+        "curriculum": {
+          "week": 10,
+          "topic": "Žľazy s vnútornou sekréciou",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-248",
+        "question": "Zona glomerulosa kôry nadobličiek produkuje mineralokortikoidy, napríklad aldosterón.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          0
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Produktom buniek zona glomerulosa sú mineralokortikoidy, hlavne aldosterón (Domoráková II, s. 318).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "2. zapocet.pdf"
+          ],
+          "images": [
+            "z2-009.jpg",
+            "z2-028.jpg",
+            "z2-067.jpg"
+          ],
+          "testKeys": [
+            "PRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 318"
+          ],
+          "keyConfidence": "high"
+        },
+        "curriculum": {
+          "week": 10,
+          "topic": "Žľazy s vnútornou sekréciou",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-249",
+        "question": "Zona glomerulosa kôry nadobličky je tvorená menšími bunkami usporiadanými do nepravidelných povrazcov a sietí.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          1
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Nepravda: zona glomerulosa má oblúkovité (stočené) trámce nízkych cylindrických až pyramídových buniek; vzájomne anastomozujúce trámce (siete) má zona reticularis (Domoráková II, s. 318).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "2. zapocet.pdf"
+          ],
+          "images": [
+            "z2-042.jpg",
+            "z2-046.jpg"
+          ],
+          "testKeys": [
+            "NEPRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 318"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "Zona glomerulosa kôry nadobličky je tvorená menšími bunkami, usporiadanými do nepravidelných povrazcov a sietí."
+          ]
+        },
+        "curriculum": {
+          "week": 10,
+          "topic": "Žľazy s vnútornou sekréciou",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-250",
+        "question": "Zona glomerulosa kôry nadobličky je tvorená stočenými povrazcami endokrinných buniek.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          0
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Žľazové bunky zona glomerulosa sú usporiadané do oblúkovitých (stočených) trámcov (Domoráková II, s. 318).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "2. zapocet.pdf"
+          ],
+          "images": [
+            "z2-022.jpg",
+            "z2-063.jpg"
+          ],
+          "testKeys": [
+            "PRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 318"
+          ],
+          "keyConfidence": "high"
+        },
+        "curriculum": {
+          "week": 10,
+          "topic": "Žľazy s vnútornou sekréciou",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-251",
+        "question": "Zona glomerulosa nadobličky je tvorená stočenými povrazcami buniek pyramídového tvaru.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          0
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Bunky zona glomerulosa sú nízke cylindrické alebo pyramídové a sú usporiadané do oblúkovitých trámcov (Domoráková II, s. 318).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "Zozbierané testy 1.pdf"
+          ],
+          "images": [
+            "text p. 11"
+          ],
+          "testKeys": [
+            "PRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 318"
+          ],
+          "keyConfidence": "high"
+        },
+        "curriculum": {
+          "week": 10,
+          "topic": "Žľazy s vnútornou sekréciou",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-252",
+        "question": "Zona reticularis kôry nadobličky je tvorená stočenými povrazcami endokrinných buniek.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          1
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Nepravda: stočené (oblúkovité) trámce sú typické pre zona glomerulosa; v zona reticularis tvoria bunky vzájomne anastomozujúce trámce (Domoráková II, s. 318).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "2. zapocet.pdf"
+          ],
+          "images": [
+            "z2-078.jpg"
+          ],
+          "testKeys": [
+            "NEPRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 318"
+          ],
+          "keyConfidence": "high"
+        },
+        "curriculum": {
+          "week": 10,
+          "topic": "Žľazy s vnútornou sekréciou",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-253",
+        "question": "Exokrinná časť pankreasu je pri farbení HE tmavšia v porovnaní s endokrinnou časťou.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          0
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Pri farbení HE sa Langerhansove ostrovčeky javia ako svetlé ostrovčeky v tmavšej, bazofilnej exokrinnej časti (Domoráková II, s. 154, 158; Miko a kol., kap. Gastrointestinálny systém II, ot. 30).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "Zozbierané testy 1.pdf",
+            "Zozbierané testy.pdf"
+          ],
+          "images": [
+            "text p. 7",
+            "zt-050.jpg"
+          ],
+          "testKeys": [
+            "PRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 154",
+            "Domoráková II, s. 158",
+            "Miko a kol., kap. Gastrointestinálny systém II, ot. 30"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "Exokrinná časť pankreasu je v HE tmavšia v porovnaní s endokrinnou časťou.",
+            "Exokrinná časť pankreasu je vo farbení HE tmavšia v porovnaní s endokrinnou"
+          ]
+        },
+        "curriculum": {
+          "week": 10,
+          "topic": "Žľazy s vnútornou sekréciou",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-254",
+        "question": "Alfa (A) bunky Langerhansových ostrovčekov pankreasu produkujú inzulín a sú uložené v centre ostrovčeka.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          1
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Nepravda: A bunky produkujú glukagón a ležia prevažne na periférii ostrovčeka; inzulín produkujú B bunky uložené prevažne v centre (Domoráková II, s. 158; Miko a kol., kap. Gastrointestinálny systém II, ot. 27, 28).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "Zozbierané testy 1.pdf",
+            "Zozbierané testy.pdf"
+          ],
+          "images": [
+            "text p. 10",
+            "text p. 11",
+            "zt-028.jpg",
+            "zt-110.jpg"
+          ],
+          "testKeys": [
+            "NEPRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 158",
+            "Miko a kol., kap. Gastrointestinálny systém II, ot. 27",
+            "Miko a kol., kap. Gastrointestinálny systém II, ot. 28"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "Alfa bunky Langerhansových ostrovčekov pankreasu produkujú inzulín a sú uložené v centre ostrovčeka.",
+            "α (A) bunky Langerhansových ostrovčekov pankreasu produkujú inzulín a sú uložené v centre ostrovčeka."
+          ]
+        },
+        "curriculum": {
+          "week": 10,
+          "topic": "Žľazy s vnútornou sekréciou",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-255",
+        "question": "Beta bunky Langerhansových ostrovčekov pankreasu produkujú inzulín a sú rovnomerne rozložené v ostrovčekoch.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          1
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "B bunky produkujú inzulín (Domoráková II, s. 158), ale nie sú rozložené rovnomerne – ležia prevažne v centre ostrovčeka, kým A bunky na periférii (Miko a kol., kap. Gastrointestinálny systém II, ot. 27, 28; Eroschenko, Atlas of Histology, s. 380). ⚠ Na overenie u vyučujúceho: Kľúč testu (Zozbierané testy.pdf) je PRAVDA, ale Miko a kol. (ot. 27: „B bunky sú umiestnené prevažne v centre“) aj Eroschenko (s. 380) uvádzajú centrálne uloženie B buniek. Domoráková II (s. 158) rozloženie neopisuje. Navrhnutá NEPRAVDA; overiť, či test nemal na mysli roztrúsenie B buniek v celom ostrovčeku u človeka.",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "Zozbierané testy 1.pdf"
+          ],
+          "images": [
+            "text p. 10"
+          ],
+          "testKeys": [
+            "PRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 158",
+            "Miko a kol., kap. Gastrointestinálny systém II, ot. 27",
+            "Miko a kol., kap. Gastrointestinálny systém II, ot. 28",
+            "Eroschenko, Atlas of Histology, s. 380"
+          ],
+          "keyConfidence": "low",
+          "originalTexts": [
+            "Beta bunky langerhansových ostrovčekov pankreasu produkujú inzulín a sú rovnomerne rozložené v ostrovčekoch"
+          ]
+        },
+        "curriculum": {
+          "week": 10,
+          "topic": "Žľazy s vnútornou sekréciou",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-256",
+        "question": "Endokrinná časť pankreasu je tvorená seróznymi bunkami.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          1
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Nepravda: serózne aciny tvoria exokrinnú časť; endokrinnú časť tvoria Langerhansove ostrovčeky s trámcami endokrinných buniek (A, B, C, D, F/PP) (Domoráková II, s. 154, 158).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "Zozbierané testy.pdf"
+          ],
+          "images": [
+            "zt-015.jpg",
+            "zt-070.jpg",
+            "zt-079.jpg"
+          ],
+          "testKeys": [
+            "NEPRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 154",
+            "Domoráková II, s. 158"
+          ],
+          "keyConfidence": "high"
+        },
+        "curriculum": {
+          "week": 10,
+          "topic": "Žľazy s vnútornou sekréciou",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-257",
+        "question": "Endokrinná časť pankreasu má bunky uložené do nepravidelných trámcov pretkaných fenestrovanými kapilárami.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          0
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Langerhansove ostrovčeky sú tvorené trámcami endokrinných buniek obklopenými fenestrovanými krvnými kapilárami a retikulárnymi vláknami (Domoráková II, s. 158).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "Zozbierané testy 1.pdf"
+          ],
+          "images": [
+            "text p. 4"
+          ],
+          "testKeys": [
+            "PRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 158"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "Endokrinná časť pankreasu má bunky uložené do nepravidelných trámcov, pretkané fenestrovanými kapilárami"
+          ]
+        },
+        "curriculum": {
+          "week": 10,
+          "topic": "Žľazy s vnútornou sekréciou",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-258",
+        "question": "Endokrinná časť pankreasu obsahuje 4 – 5 typov buniek bohato pretkaných fenestrovanými kapilárami.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          0
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "V Langerhansových ostrovčekoch sa rozlišuje 5 typov buniek (A, B, C, D, F/PP), resp. 4 hlavné typy, a trámce sú obklopené fenestrovanými kapilárami (Domoráková II, s. 158; Miko a kol., kap. Gastrointestinálny systém II, ot. 30).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "Zozbierané testy 1.pdf"
+          ],
+          "images": [
+            "text p. 11"
+          ],
+          "testKeys": [
+            "PRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 158",
+            "Miko a kol., kap. Gastrointestinálny systém II, ot. 30"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "Endokrinná časť pankreasu obsahuje 4-5 typov buniek bohato pretkaných fenestrovanými kapilárami"
+          ]
+        },
+        "curriculum": {
+          "week": 10,
+          "topic": "Žľazy s vnútornou sekréciou",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-259",
+        "question": "Endokrinná časť pankreasu obsahuje 5 typov buniek s vývodmi.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          1
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Nepravda: Langerhansove ostrovčeky obsahujú 5 typov buniek, ale ako endokrinné tkanivo nemajú vývody – hormóny sa vylučujú do fenestrovaných kapilár (Domoráková II, s. 158; Miko a kol., kap. Endokrinný systém, ot. 5).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "Zozbierané testy 1.pdf"
+          ],
+          "images": [
+            "text p. 6"
+          ],
+          "testKeys": [
+            "NEPRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 158",
+            "Miko a kol., kap. Endokrinný systém, ot. 5"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "Endokrinná časť pankreasu obsahuje 5 typov buniek s vývodmi"
+          ]
+        },
+        "curriculum": {
+          "week": 10,
+          "topic": "Žľazy s vnútornou sekréciou",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-262",
+        "question": "Hlavné bunky prištítnych teliesok majú výrazne eozinofilnú (acidofilnú) cytoplazmu.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          1
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Nepravda: hlavné bunky majú redukovanú, skôr bazofilnú cytoplazmu; výrazne eozinofilnú cytoplazmu majú oxyfilné bunky (Domoráková II, s. 316; Miko a kol., kap. Endokrinný systém, ot. 32, 33).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "Zozbierané testy 1.pdf"
+          ],
+          "images": [
+            "text p. 11"
+          ],
+          "testKeys": [
+            "NEPRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 316",
+            "Miko a kol., kap. Endokrinný systém, ot. 32",
+            "Miko a kol., kap. Endokrinný systém, ot. 33"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "Hlavné bunky prištítnych teliesok majú výrazne eozinofilnú/acidofilnú cytoplazmu."
+          ]
+        },
+        "curriculum": {
+          "week": 10,
+          "topic": "Žľazy s vnútornou sekréciou",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-263",
+        "question": "Hlavné bunky prištítnych teliesok sú početnejšie a menšie ako oxyfilné bunky.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          0
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Hlavné bunky sú drobné (5 – 10 μm) a v parenchýme najviac zastúpené; oxyfilné bunky sú veľké a menej početné (Domoráková II, s. 316; Miko a kol., kap. Endokrinný systém, ot. 32).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "Zozbierané testy 1.pdf",
+            "Zozbierané testy.pdf"
+          ],
+          "images": [
+            "text p. 7",
+            "zt-027.jpg"
+          ],
+          "testKeys": [
+            "PRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 316",
+            "Miko a kol., kap. Endokrinný systém, ot. 32"
+          ],
+          "keyConfidence": "high"
+        },
+        "curriculum": {
+          "week": 10,
+          "topic": "Žľazy s vnútornou sekréciou",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-264",
+        "question": "Medzi endokrinnými bunkami prištítnych teliesok sa nachádzajú početné kontinuálne kapiláry.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          1
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Nepravda: kapiláry v prištítnych telieskach nie sú kontinuálne, ale fenestrované, ako v ostatných endokrinných žľazách (Miko a kol., kap. Endokrinný systém, ot. 5, 13, 33; Domoráková II, s. 315).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "Zozbierané testy.pdf"
+          ],
+          "images": [
+            "zt-049.jpg"
+          ],
+          "testKeys": [
+            "NEPRAVDA"
+          ],
+          "textbookRefs": [
+            "Miko a kol., kap. Endokrinný systém, ot. 5",
+            "Miko a kol., kap. Endokrinný systém, ot. 13",
+            "Miko a kol., kap. Endokrinný systém, ot. 33",
+            "Domoráková II, s. 315"
+          ],
+          "keyConfidence": "high"
+        },
+        "curriculum": {
+          "week": 10,
+          "topic": "Žľazy s vnútornou sekréciou",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-265",
+        "question": "Najpočetnejšie bunky prištítnych teliesok, ktoré vylučujú parathormón, sa nazývajú hlavné bunky.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          0
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Hlavné bunky sú v parenchýme prištítnych teliesok najviac zastúpené a produkujú parathormón (Domoráková II, s. 315, 316).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "Zozbierané testy 1.pdf"
+          ],
+          "images": [
+            "z1-12.png"
+          ],
+          "testKeys": [
+            "PRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 315",
+            "Domoráková II, s. 316"
+          ],
+          "keyConfidence": "high"
+        },
+        "curriculum": {
+          "week": 10,
+          "topic": "Žľazy s vnútornou sekréciou",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-266",
+        "question": "Oxyfilné bunky prištítnych teliesok sú väčšie ako hlavné bunky, majú polygonálny tvar a výrazne acidofilnú cytoplazmu.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          0
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Oxyfilné bunky sú veľké bunky polygonálneho tvaru s výrazne eozinofilnou cytoplazmou bez sekrečných granúl (Domoráková II, s. 316).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "Zozbierané testy.pdf"
+          ],
+          "images": [
+            "zt-030.jpg"
+          ],
+          "testKeys": [
+            "PRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 316"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "Oxyfilné bunky príštitnych teliesok sú väčšie ako hlavné bunky, majú polygonálny tvar a výrazne acidofilnú cytoplazmu."
+          ]
+        },
+        "curriculum": {
+          "week": 10,
+          "topic": "Žľazy s vnútornou sekréciou",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-267",
+        "question": "Oxyfilné bunky tvoria podstatnú časť parenchýmu prištítnych teliesok.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          1
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Nepravda: prevládajúcim typom buniek sú hlavné bunky; oxyfilné bunky sú menej početné a pribúdajú až po 10. roku života (Domoráková II, s. 315, 316; Miko a kol., kap. Endokrinný systém, ot. 13, 32).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "Zozbierané testy 1.pdf"
+          ],
+          "images": [
+            "text p. 4"
+          ],
+          "testKeys": [
+            "NEPRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 315",
+            "Domoráková II, s. 316",
+            "Miko a kol., kap. Endokrinný systém, ot. 13",
+            "Miko a kol., kap. Endokrinný systém, ot. 32"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "Oxyfilné bunky tvoria podstatnú časť parenchýmu prištítnych teliesok"
+          ]
+        },
+        "curriculum": {
+          "week": 10,
+          "topic": "Žľazy s vnútornou sekréciou",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-268",
+        "question": "Oxyfilné bunky tvoria väčšiu časť parenchýmu prištítnych teliesok.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          1
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Nepravda: väčšinu parenchýmu tvoria hlavné bunky; oxyfilné bunky sú menej početné (Domoráková II, s. 316; Miko a kol., kap. Endokrinný systém, ot. 13, 32).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "Zozbierané testy 1.pdf"
+          ],
+          "images": [
+            "text p. 9"
+          ],
+          "testKeys": [
+            "NEPRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 316",
+            "Miko a kol., kap. Endokrinný systém, ot. 13",
+            "Miko a kol., kap. Endokrinný systém, ot. 32"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "Oxyfilné bunky tvoria väčšiu časť parenchýmu prištítnych teliesok"
+          ]
+        },
+        "curriculum": {
+          "week": 10,
+          "topic": "Žľazy s vnútornou sekréciou",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-269",
+        "question": "Parenchým prištítnych teliesok je tvorený endokrinnými bunkami uloženými do folikulov.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          1
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Nepravda: bunky prištítnych teliesok sú usporiadané do trámcov – trabekulárny typ endokrinnej žľazy; folikuly má štítna žľaza (Domoráková II, s. 315; Miko a kol., kap. Endokrinný systém, ot. 13).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "Zozbierané testy 1.pdf"
+          ],
+          "images": [
+            "text p. 7"
+          ],
+          "testKeys": [
+            "NEPRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 315",
+            "Miko a kol., kap. Endokrinný systém, ot. 13"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "Parenchým prištítnych teliesok je tvorený endokrinnými bunkami uloženými do folikulov"
+          ]
+        },
+        "curriculum": {
+          "week": 10,
+          "topic": "Žľazy s vnútornou sekréciou",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-270",
+        "question": "Prištítne telieska predstavujú trabekulárny typ endokrinnej žľazy.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          0
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Bunky žľazového epitelu prištítnych teliesok sú usporiadané do trámcov – trabekulárny typ endokrinnej žľazy (Domoráková II, s. 315).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "2. zapocet.pdf"
+          ],
+          "images": [
+            "z2-090.jpg"
+          ],
+          "testKeys": [
+            "PRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 315"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "Prištítne telieska predstavujú tzv. trabekulový typ endokrinnej žľazy."
+          ]
+        },
+        "curriculum": {
+          "week": 10,
+          "topic": "Žľazy s vnútornou sekréciou",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-271",
+        "question": "V prištítnych telieskach rozlišujeme dva hlavné typy parenchýmových buniek – hlavné bunky a oxyfilné bunky.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          0
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "V parenchýme prištítnych teliesok sa rozlišujú dva základné typy buniek: hlavné a oxyfilné (Domoráková II, s. 315; Miko a kol., kap. Endokrinný systém, ot. 13).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "Zozbierané testy 1.pdf",
+            "Zozbierané testy.pdf"
+          ],
+          "images": [
+            "text p. 1",
+            "text p. 2",
+            "text p. 3",
+            "zt-051.jpg"
+          ],
+          "testKeys": [
+            "PRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 315",
+            "Miko a kol., kap. Endokrinný systém, ot. 13"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "V prištítnych telieskach rozlišujeme dva hlavné typy parenchýmových buniek – hlavné bunky a oxyfilné bunky.",
+            "V príštitnych telieskach rozlišujeme dva hlavne typy buniek – hlavné bunky a oxyfilne bunky"
+          ]
+        },
+        "curriculum": {
+          "week": 10,
+          "topic": "Žľazy s vnútornou sekréciou",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-272",
+        "question": "V prištítnych telieskach sa bežne vyskytujú tukové bunky a ich počet sa s vekom zvyšuje.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          0
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "S vekom pribúdajú v parenchýme prištítnych teliesok tukové bunky (Domoráková II, s. 315; Miko a kol., kap. Endokrinný systém, ot. 32).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "2. zapocet.pdf"
+          ],
+          "images": [
+            "z2-020.jpg",
+            "z2-074.jpg"
+          ],
+          "testKeys": [
+            "PRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 315",
+            "Miko a kol., kap. Endokrinný systém, ot. 32"
+          ],
+          "keyConfidence": "high"
+        },
+        "curriculum": {
+          "week": 10,
+          "topic": "Žľazy s vnútornou sekréciou",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-274",
+        "question": "Endokrinné bunky štítnej žľazy a prištítnych teliesok sú obklopené bohato rozvetvenou sieťou fenestrovaných kapilár.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          0
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Folikuly štítnej žľazy obklopuje sieť anastomozujúcich kapilár a medzi trámcami prištítnych teliesok je bohato sa vetviaca kapilárna sieť; kapiláry endokrinných žliaz sú fenestrované (Domoráková II, s. 312, 315; Miko a kol., kap. Endokrinný systém, ot. 5, 31, 33).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "2. zapocet.pdf",
+            "Zozbierané testy 1.pdf",
+            "Zozbierané testy.pdf"
+          ],
+          "images": [
+            "text p. 2",
+            "text p. 3",
+            "z2-081.jpg",
+            "zt-052.jpg"
+          ],
+          "testKeys": [
+            "PRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 312",
+            "Domoráková II, s. 315",
+            "Miko a kol., kap. Endokrinný systém, ot. 5",
+            "Miko a kol., kap. Endokrinný systém, ot. 31",
+            "Miko a kol., kap. Endokrinný systém, ot. 33"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "Endokrinné bunky štítnej žľazy a prištítnych teliesok sú obklopené bohato rozvetvenou sieťou fenestrovaných kapilár.",
+            "Endokrinné bunky štítnej žľazy a prištítnych teliesok sú obklopené mimoriadne bohato rozvetvenou sieťou fenestrovaných kapilár.",
+            "Endokrinné bunky štítnej žľazy a prištítnych teliesok sú obklopované bohato rozvetvenou sieťou fenestrovaných kapilár"
+          ]
+        },
+        "curriculum": {
+          "week": 10,
+          "topic": "Žľazy s vnútornou sekréciou",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-276",
+        "question": "Epitel, ktorý vystiela folikuly štítnej žľazy, je jednovrstvový plochý až kubický alebo cylindrický v závislosti od aktivity štítnej žľazy.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          0
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Výška folikulárnych buniek závisí od aktivity: pri nízkej aktivite sú ploché, s rastúcou aktivitou kubické až nízke cylindrické (Domoráková II, s. 312).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "2. zapocet.pdf"
+          ],
+          "images": [
+            "z2-016.jpg",
+            "z2-077.jpg"
+          ],
+          "testKeys": [
+            "PRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 312"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "Epitel, ktorý vystiela folikuly štítnej žľazy, je jednoduchý plochý až kubický alebo cylindrický, v závislosti od aktivity štítnej žľazy."
+          ]
+        },
+        "curriculum": {
+          "week": 10,
+          "topic": "Žľazy s vnútornou sekréciou",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-277",
+        "question": "Folikulové bunky štítnej žľazy môžu mať len kubický tvar.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          1
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Nepravda: podľa aktivity môžu byť folikulárne bunky ploché, kubické až nízke cylindrické (Domoráková II, s. 312).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "Zozbierané testy.pdf"
+          ],
+          "images": [
+            "zt-015.jpg",
+            "zt-070.jpg",
+            "zt-078.jpg"
+          ],
+          "testKeys": [
+            "NEPRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 312"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "Folikulové bunky štítnej žľazy sú bunky, ktoré môžu mať len kubický tvar."
+          ]
+        },
+        "curriculum": {
+          "week": 10,
+          "topic": "Žľazy s vnútornou sekréciou",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-278",
+        "question": "Folikuly štítnej žľazy sú guľovité uzatvorené vačky, ktorých dutina je vyplnená koloidom.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          0
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Štítna žľaza je tvorená sférickými folikulmi vyplnenými koloidom – viskóznou homogénnou tekutinou (Domoráková II, s. 312, 313).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "Zozbierané testy 1.pdf",
+            "Zozbierané testy.pdf"
+          ],
+          "images": [
+            "text p. 5",
+            "text p. 8",
+            "text p. 9",
+            "zt-029.jpg"
+          ],
+          "testKeys": [
+            "PRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 312",
+            "Domoráková II, s. 313"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "Folikuly štítnej žľazy guľovité, uzatvorené vačky, pričom ich dutina je vyplnené koloidom",
+            "Folikuly štítnej žľazy su guľovité uzatvorené vačky pričom ich dutina je vyplnená polotekutou hmotou zvanou koloid",
+            "Folikuly štítnej žľazy sú guľovité, uzatvorené vačky, pričom ich dutina je vyplnená koloidom."
+          ]
+        },
+        "curriculum": {
+          "week": 10,
+          "topic": "Žľazy s vnútornou sekréciou",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-280",
+        "question": "Folikuly štítnej žľazy sú guľovité útvary vystlané jednou vrstvou folikulových buniek nasadajúcich na dobre vytvorenú bazálnu membránu.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          0
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Folikuly sú vystlané jednou vrstvou folikulárnych buniek, ktoré nasadajú na kontinuálnu bazálnu membránu (Domoráková II, s. 312).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "Zozbierané testy 1.pdf"
+          ],
+          "images": [
+            "text p. 10"
+          ],
+          "testKeys": [
+            "PRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 312"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "Folikuly štítnej žľazy sú guľovité útvary vystlané jednou vrstvou folikulových buniek nasadajúcou na dobre vytvorenú bazálnu membránu"
+          ]
+        },
+        "curriculum": {
+          "week": 10,
+          "topic": "Žľazy s vnútornou sekréciou",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-282",
+        "question": "Folikuly štítnej žľazy obsahujú aj menšie a bledšie parafolikulové (C) bunky, ktoré produkujú polypeptidový hormón tyroxín.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          1
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Nepravda: parafolikulárne bunky sú väčšie ako folikulárne a produkujú kalcitonín; tyroxín (T4) a T3 tvoria folikulárne bunky (Domoráková II, s. 313, 314).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "Zozbierané testy 1.pdf"
+          ],
+          "images": [
+            "text p. 1",
+            "text p. 8"
+          ],
+          "testKeys": [
+            "NEPRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 313",
+            "Domoráková II, s. 314"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "Folikuly štítnej žľazy tiež obsahujú niekoľko menších a bledších buniek – parafolikulových alebo C buniek, ktoré produkujú polypeptidový hormón tyroxín",
+            "Folikuly štítnej žľazy tiež obsahujú niekoľko menších a bledších buniek- parafolikulové bunky bunky alebo C bunky, ktoré produkujú polypeptidový hormón tyroxín"
+          ]
+        },
+        "curriculum": {
+          "week": 10,
+          "topic": "Žľazy s vnútornou sekréciou",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-284",
+        "question": "Na histologických rezoch sú parafolikulové bunky odlíšiteľné od folikulových buniek vďaka ich umiestneniu a väčšej veľkosti.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          0
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Parafolikulárne bunky sú väčšie, so svetlou cytoplazmou a ležia jednotlivo alebo v skupinkách pod bazálnou membránou, bez kontaktu s koloidom (Domoráková II, s. 314; Miko a kol., kap. Endokrinný systém, ot. 35).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "2. zapocet.pdf"
+          ],
+          "images": [
+            "z2-106.jpg"
+          ],
+          "testKeys": [
+            "PRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 314",
+            "Miko a kol., kap. Endokrinný systém, ot. 35"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "Na histologických rezoch sú parafolikulárne bunky odlíšiteľné od folikulárnych buniek vďaka ich umiestneniu a väčšej veľkosti."
+          ]
+        },
+        "curriculum": {
+          "week": 10,
+          "topic": "Žľazy s vnútornou sekréciou",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-285",
+        "question": "Parafolikulové bunky sa môžu v štítnej žľaze vyskytovať aj medzi folikulovými bunkami, ale na rozdiel od nich nikdy nie sú v kontakte s koloidom.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          0
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Parafolikulárne bunky môžu byť súčasťou výstelky folikulu, ale nikdy neprichádzajú do styku s koloidom (Domoráková II, s. 314).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "Zozbierané testy 1.pdf",
+            "Zozbierané testy.pdf"
+          ],
+          "images": [
+            "text p. 6",
+            "zt-048.jpg"
+          ],
+          "testKeys": [
+            "PRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 314"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "Parafolikulové bunky sa môžu v štítnej žľaze vyskytovať aj medzi folikulovými bunkami ale narozdiel od nich nikdy nie su v kontakte s koloidom",
+            "Parafolikulové bunky sa môžu v štítnej žľaze vyskytovať aj medzi folikulovými bunkami, ale na rozdiel od nich nikdy nie sú v kontakte s koloidom."
+          ]
+        },
+        "curriculum": {
+          "week": 10,
+          "topic": "Žľazy s vnútornou sekréciou",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-287",
+        "question": "Tvar a výška folikulových buniek nezávisí od aktivity štítnej žľazy.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          1
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Nepravda: výška folikulárnych buniek závisí od aktivity – ploché pri nízkej, kubické až cylindrické pri vyššej aktivite (Domoráková II, s. 312; Miko a kol., kap. Endokrinný systém, ot. 2).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "Zozbierané testy 1.pdf"
+          ],
+          "images": [
+            "text p. 10",
+            "text p. 6"
+          ],
+          "testKeys": [
+            "NEPRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 312",
+            "Miko a kol., kap. Endokrinný systém, ot. 2"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "Tvar a výška folikulových buniek nezávisí od aktivity štítnej žlazy"
+          ]
+        },
+        "curriculum": {
+          "week": 10,
+          "topic": "Žľazy s vnútornou sekréciou",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-288",
+        "question": "Štítna žľaza je zložená zo sférických folikulov, okolo ktorých je veľmi hustá sieť fenestrovaných krvných kapilár.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          0
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Folikuly štítnej žľazy obklopuje sieť anastomozujúcich krvných kapilár; stróma obsahuje veľké množstvo fenestrovaných kapilár (Domoráková II, s. 312; Miko a kol., kap. Endokrinný systém, ot. 31).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "Zozbierané testy.pdf"
+          ],
+          "images": [
+            "zt-004.jpg",
+            "zt-066.jpg",
+            "zt-088.jpg"
+          ],
+          "testKeys": [
+            "PRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 312",
+            "Miko a kol., kap. Endokrinný systém, ot. 31"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "Štítna žľaza je zložená zo sférických folikulov, okolo ktorých je vytvorená veľmi hustá sieť fenestrovaných krvných kapilár."
+          ]
+        },
+        "curriculum": {
+          "week": 10,
+          "topic": "Žľazy s vnútornou sekréciou",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-289",
+        "question": "Štítna žľaza na základe mikroskopickej štruktúry patrí k trabekulárnemu typu endokrinných žliaz.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          1
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Nepravda: štítna žľaza je folikulárny typ endokrinnej žľazy a jediná endokrinná žľaza uskladňujúca produkt v dutine folikulov (Domoráková II, s. 312; Miko a kol., kap. Endokrinný systém, ot. 2, 18).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "Zozbierané testy 1.pdf"
+          ],
+          "images": [
+            "text p. 11"
+          ],
+          "testKeys": [
+            "NEPRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 312",
+            "Miko a kol., kap. Endokrinný systém, ot. 2",
+            "Miko a kol., kap. Endokrinný systém, ot. 18"
+          ],
+          "keyConfidence": "high"
+        },
+        "curriculum": {
+          "week": 10,
+          "topic": "Žľazy s vnútornou sekréciou",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-290",
+        "question": "Štítnu žľazu obklopuje puzdro, z ktorého odstupujú do žľazy septá a rozdeľujú ju na lalôčiky.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          0
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Z väzivového puzdra štítnej žľazy odstupujú septá, ktoré rozdeľujú orgán na lalôčiky (Domoráková II, s. 312).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "2. zapocet.pdf"
+          ],
+          "images": [
+            "z2-041.jpg",
+            "z2-047.jpg"
+          ],
+          "testKeys": [
+            "PRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 312"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "Štítnu žľazu obklopuje puzdro, z ktorého odstupujú septá do žľazy a rozdeľujú ju na lalôčiky."
+          ]
+        },
+        "curriculum": {
+          "week": 10,
+          "topic": "Žľazy s vnútornou sekréciou",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      }
+    ]
+  }
+]

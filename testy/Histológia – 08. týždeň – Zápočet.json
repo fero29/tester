@@ -1,0 +1,2153 @@
+[
+  {
+    "title": "Histológia – 08. týždeň – Zápočet",
+    "description": "Mužský pohlavný systém. Výroky zo zozbieraných zápočtových testov (Moodle, Forms); kľúč overený v učebnici Domoráková: Základy histológie II, pri každom výroku vysvetlenie so stranou. ⚠ označuje výroky na overenie u vyučujúceho.",
+    "year": 2,
+    "category": "Histológia",
+    "sortOrder": 8.2,
+    "generator": "work/histologia-zapocet2/build.py",
+    "sectionLabel": "Týždeň",
+    "section": "08. týždeň",
+    "questions": [
+      {
+        "id": "h2z-001",
+        "question": "Adventícia ductus deferens je tvorená hustým kolagénovým väzivom s krvnými a lymfatickými cievami a nervami.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          1
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Tunica adventitia semenovodu je tvorená riedkym kolagénovým väzivom, ktoré plynule prechádza do okolitého väziva funiculus spermaticus, nie hustým (Domoráková II, s. 282).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "2. zapocet.pdf"
+          ],
+          "images": [
+            "z2-012.jpg",
+            "z2-060.jpg",
+            "z2-105.jpg"
+          ],
+          "testKeys": [
+            "NEPRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 282"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "Adventícia ductus deferens je zložená z hustého kolagénového väziva s krvnými a lymfatickými cievami a nervami."
+          ]
+        },
+        "curriculum": {
+          "week": 8,
+          "topic": "Mužský pohlavný systém",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-002",
+        "question": "Ductus deferens je vystlaný viacradovým (dvojradovým) cylindrickým epitelom so stereocíliami.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          0
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Sliznicu semenovodu tvorí dvojradový cylindrický epitel, v počiatočnom úseku so stereocíliami (Domoráková II, s. 282). Rovnako to uvádza aj fakultná zbierka (Miko a kol., kap. Mužský pohlavný systém, ot. 8 a 10).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "2. zapocet.pdf"
+          ],
+          "images": [
+            "z2-020.jpg",
+            "z2-074.jpg"
+          ],
+          "testKeys": [
+            "PRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 282",
+            "Miko a kol., kap. Mužský pohlavný systém (ot. 8, 10)"
+          ],
+          "keyConfidence": "high"
+        },
+        "curriculum": {
+          "week": 8,
+          "topic": "Mužský pohlavný systém",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-003",
+        "question": "Epitel ductus deferens je viacvrstvový cylindrický so stereocíliami.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          1
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Epitel semenovodu nie je viacvrstvový, ale dvojradový (viacradový) cylindrický, v počiatočnom úseku so stereocíliami (Domoráková II, s. 282).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "2. zapocet.pdf"
+          ],
+          "images": [
+            "z2-079.jpg"
+          ],
+          "testKeys": [
+            "NEPRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 282"
+          ],
+          "keyConfidence": "high"
+        },
+        "curriculum": {
+          "week": 8,
+          "topic": "Mužský pohlavný systém",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-004",
+        "question": "Kinocílie v epiteli ductus deferens sa podieľajú na absorpcii testikulárnej tekutiny.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          1
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Epitel ductus deferens nemá kinocílie, ale stereocílie (Domoráková II, s. 282). Absorpcii slúžia nepohyblivé stereocílie, kinocílie zabezpečujú pohyb/transport (Domoráková I, s. 54).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "2. zapocet.pdf"
+          ],
+          "images": [
+            "z2-039.jpg",
+            "z2-055.jpg"
+          ],
+          "testKeys": [
+            "NEPRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 282",
+            "Domoráková I, s. 54"
+          ],
+          "keyConfidence": "high"
+        },
+        "curriculum": {
+          "week": 8,
+          "topic": "Mužský pohlavný systém",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-005",
+        "question": "Najhrubšou vrstvou steny ductus deferens v celom jeho priebehu je sliznica (tunica mucosa).",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          1
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Najhrubšou vrstvou steny semenovodu je veľmi silne vytvorená tunica muscularis z troch podvrstiev hladkej svaloviny, nie sliznica (Domoráková II, s. 282; Miko a kol., kap. Mužský pohlavný systém, ot. 26).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "Zozbierané testy 1.pdf"
+          ],
+          "images": [
+            "z1-18.png",
+            "z1-30.png"
+          ],
+          "testKeys": [
+            "NEPRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 282",
+            "Miko a kol., kap. Mužský pohlavný systém (ot. 26)"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "Najhrubšou vrstvou v celom priebehu ductus deferens je sliznica tunica.",
+            "Najhrubšou vrstvou v celom priebehu ductus deferent je sliznica tunica"
+          ]
+        },
+        "curriculum": {
+          "week": 8,
+          "topic": "Mužský pohlavný systém",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-007",
+        "question": "Stena ductus deferens obsahuje väčšinou len dve vrstvy hladkej svaloviny: vnútornú pozdĺžnu a vonkajšiu cirkulárnu.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          1
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Tunica muscularis semenovodu má tri podvrstvy hladkej svaloviny: vnútornú a vonkajšiu pozdĺžnu a strednú cirkulárnu (Domoráková II, s. 282; Miko a kol., kap. Mužský pohlavný systém, ot. 10).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "2. zapocet.pdf"
+          ],
+          "images": [
+            "z2-001.jpg"
+          ],
+          "testKeys": [
+            "NEPRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 282",
+            "Domoráková II, s. 287",
+            "Miko a kol., kap. Mužský pohlavný systém (ot. 10, 29)"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "Stena ductus deferens pozostáva väčšinou len z dvoch vrstiev hladkej svaloviny: vnútornej pozdĺžnej a vonkajšej cirkulárnej vrstvy."
+          ]
+        },
+        "curriculum": {
+          "week": 8,
+          "topic": "Mužský pohlavný systém",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-008",
+        "question": "Epitel vystielajúci odvodné kanáliky semenníka (ductuli efferentes) v nadsemenníku je jednovrstvový kubický až jednovrstvový alebo viacradový (dvojradový) cylindrický.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          0
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "V ductuli efferentes sa striedajú vyššie cylindrické bunky s kinocíliami a nižšie kubické sekrečné bunky; epitel je jednovrstvový kubický až dvojradový cylindrický, preto je lúmen hviezdicovitý (Domoráková II, s. 275).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "2. zapocet.pdf",
+            "Zozbierané testy 1.pdf"
+          ],
+          "images": [
+            "z1-17.png",
+            "z1-30.png",
+            "z2-024.jpg",
+            "z2-031.jpg",
+            "z2-056.jpg",
+            "z2-071.jpg"
+          ],
+          "testKeys": [
+            "PRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 275"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "Epitel vystielajúci eferentné kanáliky v nadsemenníku je jednovrstvový kubický až jednovrstvový alebo viacradový (dvojradový) cylindrický.",
+            "Epithelium lemujúce ductuli efferentes in epididymis je jednoduché kvádrové až jednoduché alebo pseudostratifikované stĺpovité.",
+            "Výstelka epitelu tvárna eferentná v nadsemenníku je jednoduchý kvádrový až jednoduchý pseudo stratifikovaný stĺpcový"
+          ]
+        },
+        "curriculum": {
+          "week": 8,
+          "topic": "Mužský pohlavný systém",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-010",
+        "question": "Spermie sa pri prechode nadsemenníkom stávajú plne pohyblivé.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          0
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Spermie vstupujú do nadsemenníka nepohyblivé a počas prechodu vývodom nadsemenníka dozrievajú a získavajú schopnosť pohybu a oplodnenia (Eroschenko, s. 490; Domoráková II, s. 278). Mierne kyslé prostredie nadsemenníka však ich pohyb v ňom spomaľuje (Domoráková II, s. 278). Poznámka: Domoráková uvádza len dozrievanie spermií a to, že kyslé prostredie spomaľuje ich pohyblivosť; získanie pohyblivosti uvádza iba Eroschenko. Formulácia „plne pohyblivé“ je diskutabilná, kľúč PRAVDA ponechaný.",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "2. zapocet.pdf"
+          ],
+          "images": [
+            "z2-002.jpg"
+          ],
+          "testKeys": [
+            "PRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 278",
+            "Eroschenko, s. 490"
+          ],
+          "keyConfidence": "medium"
+        },
+        "curriculum": {
+          "week": 8,
+          "topic": "Mužský pohlavný systém",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-011",
+        "question": "Svalovú vrstvu vývodu nadsemenníka (ductus epididymidis) tvorí cirkulárne orientovaná priečne pruhovaná svalovina.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          1
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Tunica fibromuscularis vývodu nadsemenníka tvoria 2–3 vrstvy cirkulárne uložených hladkých svalových buniek, príp. myofibroblastov, nie priečne pruhovaná svalovina (Domoráková II, s. 278).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "Zozbierané testy 1.pdf"
+          ],
+          "images": [
+            "z1-16.png",
+            "z1-20.png"
+          ],
+          "testKeys": [
+            "NEPRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 278"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "Stratum musculare ductus epididymis je tvorený cirkulárne orientovaným priečnym pruhovaným svalom.",
+            "Stratum musculare ductus epididymis je tvorený priečne pruhovaným svalom obehovo orientovaným."
+          ]
+        },
+        "curriculum": {
+          "week": 8,
+          "topic": "Mužský pohlavný systém",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-014",
+        "question": "Epitel vývodu nadsemenníka je viacradový s kinocíliami.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          1
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Vývod nadsemenníka vystiela dvojradový cylindrický epitel so stereocíliami, nie s kinocíliami; kinocílie majú bunky ductuli efferentes (Domoráková II, s. 275, 278). ⚠ Na overenie u vyučujúceho: Zdroj bez jednoznačného kľúča (z1-24: predpona „F:“ a väčšina riadku červená, posledné slovo zelené). „potrubia“ = ductus, „k inochilia“ = kinocílie. Kniha jasne: stereocílie, teda NEPRAVDA.",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "Zozbierané testy 1.pdf"
+          ],
+          "images": [
+            "z1-24.png"
+          ],
+          "testKeys": [],
+          "textbookRefs": [
+            "Domoráková II, s. 275",
+            "Domoráková II, s. 278"
+          ],
+          "keyConfidence": "low",
+          "originalTexts": [
+            "epitel potrubia nadsemenníka je pseudostratifikovaný s k inochilia"
+          ]
+        },
+        "curriculum": {
+          "week": 8,
+          "topic": "Mužský pohlavný systém",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-015",
+        "question": "Hlavné bunky viacradového epitelu nadsemenníka sú charakteristické pohyblivými stereocíliami.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          1
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Hlavné bunky vývodu nadsemenníka sú vysoké cylindrické bunky so stereocíliami (Domoráková II, s. 278), ale stereocílie sú nepohyblivé a slúžia na absorpciu (Domoráková I, s. 54; Eroschenko, s. 487). ⚠ Na overenie u vyučujúceho: Kľúč testu je PRAVDA, ale text hovorí o „pohyblivých“ stereocíliách, kým knihy ich uvádzajú ako nepohyblivé. Možný artefakt strojového prekladu (napr. z „long stereocilia“); ak by išlo len o prítomnosť stereocílií, tvrdenie by bolo pravdivé. Overiť pôvodné znenie.",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "Zozbierané testy 1.pdf"
+          ],
+          "images": [
+            "z1-24.png"
+          ],
+          "testKeys": [
+            "PRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 278",
+            "Domoráková I, s. 54",
+            "Eroschenko, s. 487"
+          ],
+          "keyConfidence": "low",
+          "originalTexts": [
+            "hlavné bunky v pseudostratifikovanom epiteli nadsemenníka sú charakterizované pohyblivou sterocíliou"
+          ]
+        },
+        "curriculum": {
+          "week": 8,
+          "topic": "Mužský pohlavný systém",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-016",
+        "question": "Bunky hladkej svaloviny v erektilnom tkanive sa počas erekcie kontrahujú, aby umožnili prietok krvi do kaverien.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          1
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Počas erekcie sa hladká svalovina trabekúl a artérií (vrátane Ebnerových vankúšikov, ktoré regulujú prítok krvi do kaverien) uvoľňuje, nie kontrahuje, čím sa kaverny naplnia krvou (Domoráková II, s. 299). Poznámka: Knihy mechanizmus erekcie (relaxácia hladkej svaloviny) výslovne neopisujú; Domoráková uvádza len, že Ebnerove vankúšiky regulujú prítok krvi. Kľúč NEPRAVDA ponechaný.",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "2. zapocet.pdf"
+          ],
+          "images": [
+            "z2-082.jpg"
+          ],
+          "testKeys": [
+            "NEPRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 299"
+          ],
+          "keyConfidence": "medium"
+        },
+        "curriculum": {
+          "week": 8,
+          "topic": "Mužský pohlavný systém",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-017",
+        "question": "Bunky hladkej svaloviny v erektilnom tkanive sa počas erekcie relaxujú, aby umožnili prietok krvi do kaverien.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          0
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Uvoľnenie hladkej svaloviny trabekúl a slimákovito stočených artérií s Ebnerovými vankúšikmi (ktoré regulujú prítok krvi) umožní naplnenie venóznych kaverien krvou (Domoráková II, s. 299). Poznámka: Knihy mechanizmus erekcie (relaxácia hladkej svaloviny) výslovne neopisujú; Domoráková uvádza len, že Ebnerove vankúšiky regulujú prítok krvi. Kľúč PRAVDA ponechaný.",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "2. zapocet.pdf"
+          ],
+          "images": [
+            "z2-018.jpg",
+            "z2-035.jpg",
+            "z2-036.jpg",
+            "z2-044.jpg",
+            "z2-050.jpg",
+            "z2-070.jpg"
+          ],
+          "testKeys": [
+            "PRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 299"
+          ],
+          "keyConfidence": "medium",
+          "originalTexts": [
+            "Bunky hladkej svaloviny v erektilnom tkanive sa počas erekcie relaxujú, aby umožnili prietok krvi do kaverien.",
+            "Bunky hladkej svaloviny v erektilnom tkanive sa počas erekcie relaxujú, … umožnili prietok krvi do kaverien."
+          ]
+        },
+        "curriculum": {
+          "week": 8,
+          "topic": "Mužský pohlavný systém",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-019",
+        "question": "Corpus spongiosum penis neobsahuje žiadne venózne kavernózne priestory a v porovnaní s corpus cavernosum penis obsahuje viac buniek hladkej svaloviny.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          1
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Aj corpus spongiosum obsahuje venózne krvné kaverny vystlané endotelom (cavernae corporis spongiosi) a jeho stavba je podobná corpora cavernosa (Domoráková II, s. 299–300; Eroschenko, s. 500).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "Zozbierané testy 1.pdf"
+          ],
+          "images": [
+            "z1-15.png",
+            "z1-30.png"
+          ],
+          "testKeys": [
+            "NEPRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 299",
+            "Domoráková II, s. 300",
+            "Eroschenko, s. 500"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "Corpus spongiosum penis neobsahuje žiadne venózne kavernózne priestory a obsahuje viac buniek hladkého svalstva v porovnaní s penisom corpus cavernous.",
+            "Corpus spongiosum penis neobsahuje žiadne venózne priestory venóznych automobilov a obsahuje viac buniek hladkého svalstva v porovnaní s corpus carvesnosum penis."
+          ]
+        },
+        "curriculum": {
+          "week": 8,
+          "topic": "Mužský pohlavný systém",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-021",
+        "question": "Corpus spongiosum penis obsahuje aj elastické vlákna.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          0
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Erektilné telesá vrátane corpus spongiosum obklopuje tunica albuginea s bohatou sieťou elastických vlákien a ich trabekuly obsahujú kolagénové a elastické vlákna a hladkú svalovinu (Domoráková II, s. 299; Eroschenko, s. 500).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "2. zapocet.pdf"
+          ],
+          "images": [
+            "z2-025.jpg",
+            "z2-076.jpg"
+          ],
+          "testKeys": [
+            "PRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 299",
+            "Eroschenko, s. 500"
+          ],
+          "keyConfidence": "high"
+        },
+        "curriculum": {
+          "week": 8,
+          "topic": "Mužský pohlavný systém",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-022",
+        "question": "Erektilné telesá penisu obsahujú venózne kavernózne priestory vystlané endotelovými bunkami.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          0
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Erektilné tkanivo tvorí hubovitý systém štrbinovitých venóznych krvných kaverien (lakún) vystlaných endotelom (Domoráková II, s. 299).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "Zozbierané testy 1.pdf"
+          ],
+          "images": [
+            "z1-13.png",
+            "z1-14.png",
+            "z1-15.png",
+            "z1-24.png",
+            "z1-31.png"
+          ],
+          "testKeys": [
+            "PRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 299"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "Erektilné telieska penisu zahŕňajú venózne kavernózne priestory lemované endotelovými bunkami.",
+            "Erektilné telieska penisu zahŕňajú venózne priestory venózneho automobilu lemované endotelovými bunkami",
+            "Erektilné telá penisu zahŕňajú venózne kavernózne priestory lemované endotelové bunky.",
+            "Červené priestory ako súčasť erektilných telies penisu sú lemované endotelom."
+          ]
+        },
+        "curriculum": {
+          "week": 8,
+          "topic": "Mužský pohlavný systém",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-025",
+        "question": "Erektilné tkanivo corpus spongiosum penis sa v porovnaní s corpus cavernosum vyznačuje rovnomernou stavbou, vyšším obsahom elastických vlákien, nižším obsahom hladkej svaloviny a je obalené tenšou tunica albuginea.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          0
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Corpus spongiosum obaľuje tenšia tunica albuginea s elastickými vláknami a hladkou svalovinou (Eroschenko, s. 500; Miko a kol., kap. Mužský pohlavný systém, ot. 37); vnútorná stavba je podobná corpora cavernosa (Domoráková II, s. 299). Poznámka: Strojový preklad: „zabalený v napätí tunica albuginea“ je interpretované ako „tenšou“ tunica albuginea (podľa zbierky Miko ot. 37); „Zloženie: 100% bavlna“ je šum. Vyšší obsah elastických vlákien a nižší hladkej svaloviny knihy výslovne neporovnávajú. Kľúč PRAVDA ponechaný.",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "Zozbierané testy 1.pdf"
+          ],
+          "images": [
+            "z1-13.png",
+            "z1-14.png",
+            "z1-24.png"
+          ],
+          "testKeys": [
+            "PRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 299",
+            "Eroschenko, s. 500",
+            "Miko a kol., kap. Mužský pohlavný systém (ot. 37)"
+          ],
+          "keyConfidence": "medium",
+          "originalTexts": [
+            "Erektilné tkanivo corpus spongiosum penisu sa v porovnaní s corpus cavernosum vyznačuje jednotným tvarom, vyšším obsah elastických vlákien, menší obsah hladkého svalstva a je zabalený v napätí tunica albuginea Zloženie: 100% bavlna. .",
+            "Erektilné tkanivo corpus spongiosum penisu sa v porovnaní s corpus cavernosum vyznačuje jednotným tvarom, vyšším obsahom elastických vlákien, menším obsahom hladkého svalstva a je zabalený v napätí tunica albuginea",
+            "Erektilné tkanivo corpus spongiosum penisu sa v porovnaní s corpus cavernosum vyznačuje jednotným tvarom, vyšším obsahom elastických vlákien, menšími obsah hladkého svalstva a je zabalený do napätia tunica albuginea ."
+          ]
+        },
+        "curriculum": {
+          "week": 8,
+          "topic": "Mužský pohlavný systém",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-028",
+        "question": "Penis je pokrytý mezotelom.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          1
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Penis je na povrchu pokrytý jemnou, ľahko pohyblivou pigmentovanou kožou (viacvrstvový plochý rohovatejúci epitel); mezotel pokrýva serózne blany (Domoráková II, s. 297).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "2. zapocet.pdf"
+          ],
+          "images": [
+            "z2-085.jpg",
+            "z2-086.jpg",
+            "z2-087.jpg",
+            "z2-088.jpg"
+          ],
+          "testKeys": [
+            "NEPRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 297"
+          ],
+          "keyConfidence": "high"
+        },
+        "curriculum": {
+          "week": 8,
+          "topic": "Mužský pohlavný systém",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-029",
+        "question": "Penis obsahuje tri erektilné telesá: dve corpora cavernosa a jedno corpus spongiosum.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          0
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Penis tvoria tri valcovité erektilné telesá: dorzálne párové corpora cavernosa penis a ventrálne corpus spongiosum penis (Domoráková II, s. 297; Miko a kol., kap. Mužský pohlavný systém, ot. 35).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "2. zapocet.pdf"
+          ],
+          "images": [
+            "z2-035.jpg",
+            "z2-050.jpg"
+          ],
+          "testKeys": [
+            "PRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 297",
+            "Miko a kol., kap. Mužský pohlavný systém (ot. 35)"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "Penis obsahuje tri erektilné telieska: dve corpora cavernosa a jedno corpus spongiosum."
+          ]
+        },
+        "curriculum": {
+          "week": 8,
+          "topic": "Mužský pohlavný systém",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-030",
+        "question": "Penis obsahuje tri erektilné telesá: jedno corpus cavernosum a dve corpora spongiosa.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          1
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Je to naopak: penis má dve corpora cavernosa a jedno corpus spongiosum (Domoráková II, s. 297; Miko a kol., kap. Mužský pohlavný systém, ot. 37). ⚠ Na overenie u vyučujúceho: Kľúč v zdroji chýba (rámček nie je viditeľný; poznámka uvádza zvolenú „Nepravda“ so značkou správnosti). Kniha jednoznačne: NEPRAVDA.",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "2. zapocet.pdf"
+          ],
+          "images": [
+            "z2-003.jpg"
+          ],
+          "testKeys": [],
+          "textbookRefs": [
+            "Domoráková II, s. 297",
+            "Miko a kol., kap. Mužský pohlavný systém (ot. 37)"
+          ],
+          "keyConfidence": "low",
+          "originalTexts": [
+            "Penis obsahuje tri erektilné telieska: jedno corpus cavernosum a dve corpora spongiosa."
+          ]
+        },
+        "curriculum": {
+          "week": 8,
+          "topic": "Mužský pohlavný systém",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-031",
+        "question": "Močová rúra prechádza stredom corpus spongiosum penis.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          0
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Corpus spongiosum obklopuje mužskú močovú rúru (pars spongiosa urethrae) (Domoráková II, s. 297, 300; Miko a kol., kap. Mužský pohlavný systém, ot. 36).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "2. zapocet.pdf"
+          ],
+          "images": [
+            "z2-002.jpg"
+          ],
+          "testKeys": [
+            "PRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 297",
+            "Domoráková II, s. 300",
+            "Miko a kol., kap. Mužský pohlavný systém (ot. 36)"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "Uretra prechádza stredom corpus spongiosum penisu."
+          ]
+        },
+        "curriculum": {
+          "week": 8,
+          "topic": "Mužský pohlavný systém",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-033",
+        "question": "Corpora amylacea sa nachádzajú vo fibromuskulárnej stróme prostaty.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          1
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Prostatické konkrementy (corpora amylacea) sa nachádzajú v lúmene prostatických žliazok, nie v stróme (Domoráková II, s. 292; Miko a kol., kap. Mužský pohlavný systém, ot. 31, 32).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "2. zapocet.pdf"
+          ],
+          "images": [
+            "z2-083.jpg"
+          ],
+          "testKeys": [
+            "NEPRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 292",
+            "Miko a kol., kap. Mužský pohlavný systém (ot. 31, 32)"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "Corpora amylacea sú prítomné vo fibromuskulárnej stróme prostaty."
+          ]
+        },
+        "curriculum": {
+          "week": 8,
+          "topic": "Mužský pohlavný systém",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-034",
+        "question": "Epitel prostatických žliazok je viacradový cylindrický so stereocíliami.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          1
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Prostatické žliazky vystiela jednovrstvový až dvojradový cylindrický epitel bez stereocílií; stereocílie má epitel nadsemenníka a semenovodu (Domoráková II, s. 292; s. 278, 282).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "2. zapocet.pdf",
+            "Zozbierané testy 1.pdf"
+          ],
+          "images": [
+            "z1-13.png",
+            "z1-14.png",
+            "z1-24.png",
+            "z2-042.jpg",
+            "z2-043.jpg",
+            "z2-045.jpg",
+            "z2-046.jpg"
+          ],
+          "testKeys": [
+            "NEPRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 292",
+            "Domoráková II, s. 278",
+            "Domoráková II, s. 282"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "Epitel prostatických žliaz je pseudostratifikovaný stĺpovitý so stereocilií.",
+            "Epitel prostaty je viacradový cylindrický so stereocíliami."
+          ]
+        },
+        "curriculum": {
+          "week": 8,
+          "topic": "Mužský pohlavný systém",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-035",
+        "question": "Epitel prostatických žliazok je viacradový (dvojradový) cylindrický a strieda sa s jednovrstvovým kubickým.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          0
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Prostatické žliazky vystiela jednovrstvový až dvojradový cylindrický epitel s vysokými cylindrickými a nižšími bazálnymi bunkami (Domoráková II, s. 292); epitel je variabilný, miestami kubický (Eroschenko, s. 496).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "2. zapocet.pdf"
+          ],
+          "images": [
+            "z2-094.jpg",
+            "z2-098.jpg"
+          ],
+          "testKeys": [
+            "PRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 292",
+            "Eroschenko, s. 496"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "Epitel prostatických žliazok je viacradový (dvojradový) cylindrický, ktorý sa strieda s jednovrstvovým kubickým."
+          ]
+        },
+        "curriculum": {
+          "week": 8,
+          "topic": "Mužský pohlavný systém",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-037",
+        "question": "Fibromuskulárna stróma prostaty obsahuje bunky hladkej svaloviny a kolagénové väzivo s elastickými vláknami.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          0
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Väzivovosvalová stróma prostaty (stroma myoelasticum) obsahuje hladkú svalovinu, kolagénové a elastické vlákna (Domoráková II, s. 291; Miko a kol., kap. Mužský pohlavný systém, ot. 31).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "Zozbierané testy 1.pdf"
+          ],
+          "images": [
+            "z1-17.png"
+          ],
+          "testKeys": [
+            "PRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 291",
+            "Miko a kol., kap. Mužský pohlavný systém (ot. 31)",
+            "Eroschenko, s. 494"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "Fibromuskulárna strómy prostaty zahŕňajú bunky hladkého svalstva a kolagénne spojivové tkanivo s elastickými vláknami."
+          ]
+        },
+        "curriculum": {
+          "week": 8,
+          "topic": "Mužský pohlavný systém",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-038",
+        "question": "Parenchým prostaty je tvorený tenkým kolagénovým väzivom s prímesou retikulárnych vlákien a priečne pruhovanej svaloviny.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          1
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Parenchým prostaty tvoria tubuloalveolárne žliazky uložené vo fibromuskulárnej stróme, ktorá obsahuje hladkú (nie priečne pruhovanú) svalovinu (Domoráková II, s. 291; Miko a kol., kap. Mužský pohlavný systém, ot. 32).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "Zozbierané testy 1.pdf"
+          ],
+          "images": [
+            "z1-16.png",
+            "z1-20.png"
+          ],
+          "testKeys": [
+            "NEPRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 291",
+            "Miko a kol., kap. Mužský pohlavný systém (ot. 32)"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "Parenchým prostaty je tvorený tenkým kolagénovým väzivom s prímesou vlákien retikula a priečne pruhovaných vlákien ostrovného svalu."
+          ]
+        },
+        "curriculum": {
+          "week": 8,
+          "topic": "Mužský pohlavný systém",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-039",
+        "question": "Pre prostatu je typická fibromuskulárna stróma.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          0
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Žliazky prostaty sú uložené vo väzivovosvalovej (fibromuskulárnej) stróme, ktorá je pre prostatu charakteristická (Domoráková II, s. 291; Eroschenko, s. 496).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "Zozbierané testy 1.pdf"
+          ],
+          "images": [
+            "z1-18.png",
+            "z1-30.png"
+          ],
+          "testKeys": [
+            "PRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 291",
+            "Eroschenko, s. 496"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "Prostata je typická pre fibrómuskulárnu strómu",
+            "Prostata je typická pre svoju fibromuskulárnu strómu."
+          ]
+        },
+        "curriculum": {
+          "week": 8,
+          "topic": "Mužský pohlavný systém",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-041",
+        "question": "Prostata obsahuje početné tubuloalveolárne žliazky usporiadané do troch zón.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          0
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Prostatu tvorí 30–50 rozvetvených tubuloalveolárnych žliaz usporiadaných okolo močovej rúry do 3 koncentrických vrstiev: sliznicové, podsliznicové a hlavné (Domoráková II, s. 291).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "Zozbierané testy 1.pdf"
+          ],
+          "images": [
+            "z1-13.png",
+            "z1-14.png",
+            "z1-24.png"
+          ],
+          "testKeys": [
+            "PRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 291"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "Prostata obsahuje početné tubuloalveolárne žľazy, ktoré sú usporiadané do troch zón"
+          ]
+        },
+        "curriculum": {
+          "week": 8,
+          "topic": "Mužský pohlavný systém",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-042",
+        "question": "Väzivový obal prostaty sa označuje ako tunica albuginea.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          1
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Povrch prostaty pokrýva väzivové puzdro capsula prostatae z fibroelastického väziva s hladkou svalovinou; tunica albuginea je obal semenníka a erektilných telies penisu (Domoráková II, s. 291, 263, 299).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "2. zapocet.pdf"
+          ],
+          "images": [
+            "z2-018.jpg",
+            "z2-070.jpg"
+          ],
+          "testKeys": [
+            "NEPRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 291",
+            "Domoráková II, s. 263",
+            "Domoráková II, s. 299"
+          ],
+          "keyConfidence": "high"
+        },
+        "curriculum": {
+          "week": 8,
+          "topic": "Mužský pohlavný systém",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-043",
+        "question": "Lúmen prostatických žliazok často obsahuje konkrementy.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          0
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "V lúmene žliazok mužov starších ako 20 rokov sa často vyskytujú prostatické konkrementy (corpora amylacea), ktoré môžu kalcifikovať (Domoráková II, s. 292).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "Zozbierané testy 1.pdf"
+          ],
+          "images": [
+            "z1-24.png"
+          ],
+          "testKeys": [
+            "PRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 292"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "lumen prostatických žliaz často obsahuje konkrementy"
+          ]
+        },
+        "curriculum": {
+          "week": 8,
+          "topic": "Mužský pohlavný systém",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-045",
+        "question": "Bazálny oddiel semenotvorných kanálikov obsahuje spermatogónie a bazálnu časť Sertoliho buniek.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          0
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Spermatogónie nasadajú spolu so Sertoliho bunkami na bazálnu membránu (Domoráková II, s. 271); bariéra zo spojení Sertoliho buniek oddeľuje spermatogónie v bazálnom oddiele od ďalších štádií v adluminálnom oddiele (Eroschenko, s. 479).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "2. zapocet.pdf"
+          ],
+          "images": [
+            "z2-003.jpg"
+          ],
+          "testKeys": [
+            "PRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 271",
+            "Eroschenko, s. 479"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "Bazálny oddiel semenotvorných kanálikov semenníkov obsahuje spermatogónie a bazálnu časť Sertoliho buniek."
+          ]
+        },
+        "curriculum": {
+          "week": 8,
+          "topic": "Mužský pohlavný systém",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-046",
+        "question": "Hematotestikulárna bariéra je tvorená tesnými spojeniami medzi Sertoliho bunkami.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          0
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Hematotestikulárnu bariéru tvoria tesné spojenia (zonulae occludentes) medzi susednými Sertoliho bunkami (Miko a kol., kap. Mužský pohlavný systém, ot. 2, 21; Eroschenko, s. 479). ⚠ Na overenie u vyučujúceho: Kľúč v zdroji chýba (možnosti a rámček odrezané). Zbierka aj atlas jednoznačne potvrdzujú PRAVDA.",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "2. zapocet.pdf"
+          ],
+          "images": [
+            "z2-043.jpg",
+            "z2-045.jpg"
+          ],
+          "testKeys": [],
+          "textbookRefs": [
+            "Miko a kol., kap. Mužský pohlavný systém (ot. 2, 21)",
+            "Eroschenko, s. 479"
+          ],
+          "keyConfidence": "low",
+          "originalTexts": [
+            "Hemato-testikulárna bariéra je tvorená tesnými spojeniami medzi Sertoliho bunkami."
+          ]
+        },
+        "curriculum": {
+          "week": 8,
+          "topic": "Mužský pohlavný systém",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-047",
+        "question": "Leydigove bunky sa nachádzajú vo vnútri semenotvorných kanálikov semenníka a produkujú testosterón.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          1
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Leydigove bunky produkujú testosterón, ale nachádzajú sa v intersticiálnom väzive medzi semenotvornými kanálikmi, nie v nich (Domoráková II, s. 273; Miko a kol., kap. Mužský pohlavný systém, ot. 19).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "Zozbierané testy 1.pdf"
+          ],
+          "images": [
+            "z1-13.png",
+            "z1-14.png",
+            "z1-24.png"
+          ],
+          "testKeys": [
+            "NEPRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 273",
+            "Miko a kol., kap. Mužský pohlavný systém (ot. 19)"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "Leidigove bunky sa nachádzajú vo vnútri semenného tubulu semenníkov a produkujú testosterón."
+          ]
+        },
+        "curriculum": {
+          "week": 8,
+          "topic": "Mužský pohlavný systém",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-048",
+        "question": "Leydigove bunky sa nachádzajú v semenotvornom epiteli.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          1
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Leydigove bunky sú súčasťou intersticiálneho väziva semenníka; semenotvorný epitel tvoria Sertoliho a spermiogénne bunky (Domoráková II, s. 269, 273).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "Zozbierané testy 1.pdf"
+          ],
+          "images": [
+            "z1-24.png"
+          ],
+          "testKeys": [
+            "NEPRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 269",
+            "Domoráková II, s. 273"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "Leydigove bunky sa nachádzajú v epiteli"
+          ]
+        },
+        "curriculum": {
+          "week": 8,
+          "topic": "Mužský pohlavný systém",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-049",
+        "question": "Sekundárne spermatocyty sú najväčšie bunky semenotvorného epitelu.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          1
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Najväčšie spermiogénne bunky sú primárne spermatocyty (asi 18 µm); sekundárne spermatocyty sú menšie (asi 12 µm) (Domoráková II, s. 272; Miko a kol., kap. Mužský pohlavný systém, ot. 14).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "2. zapocet.pdf"
+          ],
+          "images": [
+            "z2-026.jpg",
+            "z2-068.jpg"
+          ],
+          "testKeys": [
+            "NEPRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 272",
+            "Miko a kol., kap. Mužský pohlavný systém (ot. 14, 22)"
+          ],
+          "keyConfidence": "high"
+        },
+        "curriculum": {
+          "week": 8,
+          "topic": "Mužský pohlavný systém",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-050",
+        "question": "Semenotvorné kanáliky sú miestom tvorby spermií v semenníkoch.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          0
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Stočené semenotvorné kanáliky sú vystlané semenotvorným epitelom, v ktorom sa spermiogénne bunky vyvíjajú až na spermie uvoľňované do lúmenu (Domoráková II, s. 266, 272).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "2. zapocet.pdf"
+          ],
+          "images": [
+            "z2-025.jpg",
+            "z2-076.jpg"
+          ],
+          "testKeys": [
+            "PRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 266",
+            "Domoráková II, s. 272"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "Semenotvorné kanáliky sú miestom produkcie spermií v semenníkoch."
+          ]
+        },
+        "curriculum": {
+          "week": 8,
+          "topic": "Mužský pohlavný systém",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-051",
+        "question": "Semenotvorné kanáliky sú vystlané jednovrstvovým cylindrickým epitelom.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          1
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Tubuli seminiferi contorti sú vystlané viacvrstvovým semenotvorným epitelom (epithelium spermatogenicum) zo Sertoliho a spermiogénnych buniek (Domoráková II, s. 266, 269).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "2. zapocet.pdf"
+          ],
+          "images": [
+            "z2-093.jpg"
+          ],
+          "testKeys": [
+            "NEPRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 266",
+            "Domoráková II, s. 269"
+          ],
+          "keyConfidence": "high"
+        },
+        "curriculum": {
+          "week": 8,
+          "topic": "Mužský pohlavný systém",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-052",
+        "question": "Sertoliho bunky obsahujú lipidové kvapôčky na tvorbu testosterónu.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          1
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Testosterón tvoria Leydigove bunky v interstíciu, ktorých cytoplazma obsahuje početné lipidové kvapôčky; Sertoliho bunky androgény netvoria (Domoráková II, s. 273; Miko a kol., kap. Mužský pohlavný systém, ot. 2).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "Zozbierané testy 1.pdf"
+          ],
+          "images": [
+            "z1-24.png"
+          ],
+          "testKeys": [
+            "NEPRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 273",
+            "Miko a kol., kap. Mužský pohlavný systém (ot. 2)"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "Sertoliho bunky obsahujú lipidové kvapôčky na produkciu testosterónu"
+          ]
+        },
+        "curriculum": {
+          "week": 8,
+          "topic": "Mužský pohlavný systém",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-053",
+        "question": "Sertoliho bunky sa nachádzajú v intersticiálnych priestoroch medzi semenotvornými kanálikmi a produkujú testosterón.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          1
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Sertoliho bunky sú súčasťou semenotvorného epitelu a testosterón neprodukujú; v interstíciu sú Leydigove bunky, ktoré tvoria testosterón (Domoráková II, s. 270, 273).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "Zozbierané testy 1.pdf"
+          ],
+          "images": [
+            "z1-15.png",
+            "z1-31.png"
+          ],
+          "testKeys": [
+            "NEPRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 270",
+            "Domoráková II, s. 273"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "Sertoliho bunky sa nachádzajú v intersticiálnych priestoroch semenných tubulov semenníkov a produkujú testosterón.",
+            "Sertoriho bunky sa nachádzajú v intersticiálnych priestoroch semenných tubulov semenníkov a produkujú testosterón"
+          ]
+        },
+        "curriculum": {
+          "week": 8,
+          "topic": "Mužský pohlavný systém",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-054",
+        "question": "Sertoliho bunky sú vysoké cylindrické až pyramídové bunky so svetlým trojuholníkovým jadrom a výrazným jadierkom.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          0
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Sertoliho bunky sú vysoké štíhle bunky pyramídového tvaru so svetlým euchromatickým oválnym až trojuholníkovým jadrom, v ktorom sa výrazne vyníma jadierko (Domoráková II, s. 270).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "Zozbierané testy 1.pdf"
+          ],
+          "images": [
+            "z1-18.png",
+            "z1-29.png"
+          ],
+          "testKeys": [
+            "PRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 270"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "Sertoliho bunky sú stĺpcovité / pyramídové bunky s bledým trojuholníkovým jadrom a dominantným jadrom.",
+            "Sertoriho bunky sú stĺpovité / pyramídové bunky s bledým trojuholníkovým jadrom a dominantným jadrom"
+          ]
+        },
+        "curriculum": {
+          "week": 8,
+          "topic": "Mužský pohlavný systém",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-057",
+        "question": "Zárodočný (semenotvorný) epitel semenníka obsahuje Leydigove bunky, ktoré produkujú testosterón.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          1
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Leydigove bunky produkujú testosterón, ale ležia v intersticiálnom väzive, nie v semenotvornom epiteli; ten tvoria Sertoliho a spermiogénne bunky (Domoráková II, s. 269, 273; Miko a kol., kap. Mužský pohlavný systém, ot. 1).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "Zozbierané testy 1.pdf"
+          ],
+          "images": [
+            "z1-16.png",
+            "z1-20.png"
+          ],
+          "testKeys": [
+            "NEPRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 269",
+            "Domoráková II, s. 273",
+            "Miko a kol., kap. Mužský pohlavný systém (ot. 1)"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "Srdcový semenný epitel semenníka obsahuje Leydigove bunky, ktoré produkujú testosterón.",
+            "Zárodočný semenný epitel semenníka obsahuje Leydigove bunky, ktoré produkujú testosterón."
+          ]
+        },
+        "curriculum": {
+          "week": 8,
+          "topic": "Mužský pohlavný systém",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-058",
+        "question": "Stočené semenotvorné kanáliky sú vystlané viacvrstvovým semenotvorným (zárodočným) epitelom s podpornými Sertoliho bunkami a spermiogénnymi bunkami.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          0
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Tubuli seminiferi contorti vystiela viacvrstvový semenotvorný epitel z podporných Sertoliho buniek a spermiogénnych buniek (Domoráková II, s. 266, 269).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "Zozbierané testy 1.pdf"
+          ],
+          "images": [
+            "z1-18.png",
+            "z1-24.png",
+            "z1-30.png"
+          ],
+          "testKeys": [
+            "PRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 266",
+            "Domoráková II, s. 269"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "Tubuli seminfermi contori sú lemované stratifikovaným germiinálnym epitelom s podpornými / sustentakulárnymi bunkami sentori",
+            "Tubuli seminiferi contorti sú lemované stratifikovaným germinálnym epitelom s podpornými / sustentakulárnymi bunkami Sertoli",
+            "semenotvorné tubuly sú lemované stratifikovaným epitelom zloženým z podporných a spermatogénnych buniek"
+          ]
+        },
+        "curriculum": {
+          "week": 8,
+          "topic": "Mužský pohlavný systém",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-060",
+        "question": "Výbežky cytoplazmatickej membrány Leydigových buniek spojené dezmozómami tvoria hematotestikulárnu bariéru.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          1
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Hematotestikulárnu bariéru tvoria tesné spojenia medzi Sertoliho bunkami; Leydigove bunky ležia v interstíciu a na bariére sa nepodieľajú (Miko a kol., kap. Mužský pohlavný systém, ot. 21, 39; Eroschenko, s. 479; Domoráková II, s. 273).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "Zozbierané testy 1.pdf"
+          ],
+          "images": [
+            "z1-13.png",
+            "z1-14.png",
+            "z1-24.png"
+          ],
+          "testKeys": [
+            "NEPRAVDA"
+          ],
+          "textbookRefs": [
+            "Miko a kol., kap. Mužský pohlavný systém (ot. 21, 39)",
+            "Eroschenko, s. 479",
+            "Domoráková II, s. 273"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "Výčnelky cytoplazmatickej membrány Leydigových buniek spojené desmozómami tvoria a bariéra krvného testu.",
+            "Výčnelky cytoplazmatickej membrány Leydigových buniek, spojené desmozómami tvoria bariéru krvného testu."
+          ]
+        },
+        "curriculum": {
+          "week": 8,
+          "topic": "Mužský pohlavný systém",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-063",
+        "question": "Sertoliho bunky produkujú testosterón.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          1
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Testosterón produkujú Leydigove bunky v interstíciu semenníka; Sertoliho bunky tvoria proteín viažuci androgény, nie androgény (Domoráková II, s. 273; Miko a kol., kap. Mužský pohlavný systém, ot. 2, 20).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "Zozbierané testy 1.pdf"
+          ],
+          "images": [
+            "z1-24.png"
+          ],
+          "testKeys": [
+            "NEPRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 273",
+            "Miko a kol., kap. Mužský pohlavný systém (ot. 2, 20)"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "bunky sertoli produkujú testosterón"
+          ]
+        },
+        "curriculum": {
+          "week": 8,
+          "topic": "Mužský pohlavný systém",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-065",
+        "question": "Vývoj spermií prebieha v semenotvornom epiteli.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          0
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Spermiogénne bunky semenotvorného epitelu predstavujú jednotlivé vývojové štádiá spermií (spermatogónie, spermatocyty, spermatídy), ktoré sa menia na spermie (Domoráková II, s. 269, 272).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "Zozbierané testy 1.pdf"
+          ],
+          "images": [
+            "z1-24.png"
+          ],
+          "testKeys": [
+            "PRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 269",
+            "Domoráková II, s. 272"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "vývoj spermií prebieha v semenoplodnom epiteli"
+          ]
+        },
+        "curriculum": {
+          "week": 8,
+          "topic": "Mužský pohlavný systém",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-066",
+        "question": "Rete testis je časť nadsemenníka vystlaná viacradovým cylindrickým epitelom.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          1
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Rete testis je sieť kanálikov v mediastinum testis (intratestikulárne cesty), vystlaná jednovrstvovým kubickým epitelom; viacradový cylindrický epitel má vývod nadsemenníka (Domoráková II, s. 266, 263, 278).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "Zozbierané testy 1.pdf"
+          ],
+          "images": [
+            "z1-18.png",
+            "z1-29.png"
+          ],
+          "testKeys": [
+            "NEPRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 266",
+            "Domoráková II, s. 263",
+            "Domoráková II, s. 278"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "Rete semenník je súčasťou nadsemenníka lemovaného pseudostratifikovaným stĺpcovým epitelom.",
+            "Rete testis je časť nadsemenníka lemovaná pseudo stratifikovaným stĺpcovým epitelom"
+          ]
+        },
+        "curriculum": {
+          "week": 8,
+          "topic": "Mužský pohlavný systém",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-068",
+        "question": "Hladká svalovina v stene semenných vačkov má dve vrstvy: vnútornú pozdĺžnu a vonkajšiu cirkulárnu.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          1
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Svalovina semenných vačkov je usporiadaná opačne: vnútorná cirkulárna a vonkajšia pozdĺžna (longitudinálna) podvrstva (Domoráková II, s. 289; Miko a kol., kap. Mužský pohlavný systém, ot. 34).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "2. zapocet.pdf"
+          ],
+          "images": [
+            "z2-027.jpg",
+            "z2-028.jpg",
+            "z2-067.jpg",
+            "z2-072.jpg"
+          ],
+          "testKeys": [
+            "NEPRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 289",
+            "Miko a kol., kap. Mužský pohlavný systém (ot. 34)"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "Hladká svalovina v stenách semenných vačkov pozostáva z dvoch vrstiev: vnútornej pozdĺžnej a vonkajšej cirkulárnej vrstvy."
+          ]
+        },
+        "curriculum": {
+          "week": 8,
+          "topic": "Mužský pohlavný systém",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-069",
+        "question": "Semenné vačky sú vystlané jednovrstvovým až dvojradovým cylindrickým epitelom.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          0
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Aktívnu žľazu semenného vačku vystiela jednovrstvový až dvojradový cylindrický epitel (Domoráková II, s. 289; Miko a kol., kap. Mužský pohlavný systém, ot. 30).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "2. zapocet.pdf"
+          ],
+          "images": [
+            "z2-031.jpg",
+            "z2-056.jpg"
+          ],
+          "testKeys": [
+            "PRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 289",
+            "Miko a kol., kap. Mužský pohlavný systém (ot. 30)"
+          ],
+          "keyConfidence": "high"
+        },
+        "curriculum": {
+          "week": 8,
+          "topic": "Mužský pohlavný systém",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-070",
+        "question": "Semenné vačky sú zložené alveolárne žľazy, ktoré tvoria až 70–75 % objemu ejakulátu.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          1
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Semenné vačky sú párové jednoduché (stočené) tubulózne žľazy, nie zložené alveolárne; ich sekrét tvorí až 70 % ejakulátu (Domoráková II, s. 288–289; Miko a kol., kap. Mužský pohlavný systém, ot. 11).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "Zozbierané testy 1.pdf"
+          ],
+          "images": [
+            "z1-19.png",
+            "z1-31.png"
+          ],
+          "testKeys": [
+            "NEPRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 288",
+            "Domoráková II, s. 289",
+            "Miko a kol., kap. Mužský pohlavný systém (ot. 11)"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "Semenné vezikuly sú zložené alveolárne žľazy, ktoré prispievajú až k 70-75% objemu ejakulátu",
+            "Semikálne vezikuly sú zložené alveolárne žľazy, ktoré prispievajú až k 70-75% objemu ejakulátu."
+          ]
+        },
+        "curriculum": {
+          "week": 8,
+          "topic": "Mužský pohlavný systém",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-072",
+        "question": "Sliznica semenných vačkov je vystlaná jednovrstvovým plochým epitelom.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          1
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Sliznicu semenných vačkov vystiela jednovrstvový až dvojradový cylindrický epitel, nie plochý (Domoráková II, s. 289).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "2. zapocet.pdf"
+          ],
+          "images": [
+            "z2-106.jpg"
+          ],
+          "testKeys": [
+            "NEPRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 289"
+          ],
+          "keyConfidence": "high"
+        },
+        "curriculum": {
+          "week": 8,
+          "topic": "Mužský pohlavný systém",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      }
+    ]
+  }
+]

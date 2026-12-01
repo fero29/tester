@@ -1,0 +1,4516 @@
+[
+  {
+    "title": "Histológia – 11. týždeň – Zápočet",
+    "description": "Nervový systém. Výroky zo zozbieraných zápočtových testov (Moodle, Forms); kľúč overený v učebnici Domoráková: Základy histológie II, pri každom výroku vysvetlenie so stranou. ⚠ označuje výroky na overenie u vyučujúceho.",
+    "year": 2,
+    "category": "Histológia",
+    "sortOrder": 11.2,
+    "generator": "work/histologia-zapocet2/build.py",
+    "sectionLabel": "Týždeň",
+    "section": "11. týždeň",
+    "questions": [
+      {
+        "id": "h2z-292",
+        "question": "Biela hmota CNS obsahuje aj nemyelinizované axóny, protoplazmatické astrocyty a mikrogliu.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          1
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Biela hmota CNS obsahuje myelinizované axóny, vláknité (fibrilárne) astrocyty, oligodendrocyty a mikrogliu; protoplazmatické astrocyty a nemyelinizované počiatočné úseky axónov patria do sivej hmoty (Domoráková II, s. 345; Domoráková I, s. 189).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "Zozbierané testy.pdf"
+          ],
+          "images": [
+            "zt-039.jpg"
+          ],
+          "testKeys": [
+            "NEPRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 345",
+            "Domoráková I, s. 189"
+          ],
+          "keyConfidence": "high"
+        },
+        "curriculum": {
+          "week": 11,
+          "topic": "Nervový systém",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-293",
+        "question": "Oligodendrocyty sa nachádzajú v spinálnych gangliách, lebo tvoria myelínové pošvy okolo axónov neurónov.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          1
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Oligodendrocyty sú gliové bunky CNS (myelín v CNS); v PNS vrátane spinálnych ganglií sú gliou Schwannove a satelitové bunky (Domoráková I, s. 182, 189).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "2. zapocet.pdf"
+          ],
+          "images": [
+            "z2-026.jpg",
+            "z2-068.jpg"
+          ],
+          "testKeys": [
+            "NEPRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková I, s. 182",
+            "Domoráková I, s. 189"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "Oligodendrocyty sa nachádzajú v spinálnych gangliách, lebo sú zodpovedné za formovanie myelínových pošiev okolo axónov neurónov."
+          ]
+        },
+        "curriculum": {
+          "week": 11,
+          "topic": "Nervový systém",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-294",
+        "question": "Vláknité astrocyty sú neurogliové bunky nachádzajúce sa v mozgovej kôre.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          1
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Vláknité (fibrilárne) astrocyty sa nachádzajú v bielej hmote; v sivej hmote, teda aj v mozgovej kôre, sú protoplazmatické astrocyty (Domoráková I, s. 189; Domoráková II, s. 345).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "2. zapocet.pdf"
+          ],
+          "images": [
+            "z2-005.jpg"
+          ],
+          "testKeys": [
+            "NEPRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková I, s. 189",
+            "Domoráková II, s. 345"
+          ],
+          "keyConfidence": "high"
+        },
+        "curriculum": {
+          "week": 11,
+          "topic": "Nervový systém",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-295",
+        "question": "Satelitové bunky sú zodpovedné za tvorbu myelínovej pošvy (myelinizáciu axónov) v periférnom nervovom systéme.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          1
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Myelín v PNS tvoria Schwannove bunky; satelitové bunky (amficyty) obklopujú telá neurónov v gangliách ako plášť a myelín netvoria (Domoráková I, s. 19, 41, 182).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "Zozbierané testy 1.pdf",
+            "Zozbierané testy.pdf"
+          ],
+          "images": [
+            "z1-13.png",
+            "z1-14.png",
+            "z1-18.png",
+            "z1-20.png",
+            "z1-29.png",
+            "zt-042.jpg"
+          ],
+          "testKeys": [
+            "NEPRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková I, s. 19",
+            "Domoráková I, s. 41",
+            "Domoráková I, s. 182"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "Bunky satelitu sú zodpovedné za tvorbu myelínovej vrstvy v periférnom nervovom systéme.",
+            "Satelitné bunky sú zodpovedné za tvorba myelínového obalu v periférnom nervovom systéme.",
+            "Satelitné bunky sú zodpovedné za tvorbu myelínovej vrstvy v periférnom nervovom systéme.",
+            "Satelitné bunky sú zodpovedné za tvorbu myelínového obalu v periférnom nervovom systéme.",
+            "Satelitné bunky sú zodpovedné za tvorbu myelínového plášťa v periférny nervový systém."
+          ]
+        },
+        "curriculum": {
+          "week": 11,
+          "topic": "Nervový systém",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-300",
+        "question": "Hematoencefalickú bariéru tvorí kapilárny endotel s tesnými spojmi obalený perivaskulárnymi výbežkami oligodendrocytov.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          1
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Perivaskulárne nožičky na kapilárach (membrana limitans gliae perivascularis) tvoria astrocyty, nie oligodendrocyty (Domoráková I, s. 189; Miko a kol., kap. Centrálny a periférny nervový systém).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "Zozbierané testy 1.pdf"
+          ],
+          "images": [
+            "z1-22.png"
+          ],
+          "testKeys": [
+            "NEPRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková I, s. 189",
+            "Miko a kol., kap. Centrálny a periférny nervový systém"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "Krvno-mozgová bariéra je tvorená kapilárnym endotelom s tesnými spojmi obalenými perivaskulárnymi výbežkami oligodendrocytov."
+          ]
+        },
+        "curriculum": {
+          "week": 11,
+          "topic": "Nervový systém",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-301",
+        "question": "Myelínové pošvy v CNS tvoria oligodendrocyty.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          0
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "V CNS tvoria myelínovú pošvu výbežky oligodendrocytov, v PNS Schwannove bunky (Domoráková I, s. 19, 189; Domoráková II, s. 345).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "Zozbierané testy 1.pdf"
+          ],
+          "images": [
+            "z1-22.png"
+          ],
+          "testKeys": [
+            "PRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková I, s. 19",
+            "Domoráková I, s. 189",
+            "Domoráková II, s. 345"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "Myelínový obal je CNS tvorený oligodendrocytmi",
+            "myelínové obaly v CNS sú produkované oligodendrocytmi"
+          ]
+        },
+        "curriculum": {
+          "week": 11,
+          "topic": "Nervový systém",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-303",
+        "question": "Betzove motoneuróny sa nachádzajú v zadných (dorzálnych) rohoch miechy.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          1
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Betzove bunky sú obrovské pyramídové neuróny V. vrstvy (lamina pyramidalis interna) mozgovej kôry; v mieche nie sú, motoneuróny miechy sú v predných rohoch (Domoráková I, s. 187; Domoráková II, s. 348).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "Zozbierané testy 1.pdf"
+          ],
+          "images": [
+            "z1-21.png"
+          ],
+          "testKeys": [
+            "NEPRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková I, s. 187",
+            "Domoráková II, s. 348"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "Betzové motoneuróny v chrbtových rohoch miechy"
+          ]
+        },
+        "curriculum": {
+          "week": 11,
+          "topic": "Nervový systém",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-304",
+        "question": "Biela hmota miechy sa nachádza okolo centrálneho kanála a na priereze má tvar písmena H.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          1
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Okolo centrálneho kanála je sivá hmota v tvare písmena H (motýľa); biela hmota je uložená na povrchu miechy (Domoráková II, s. 348, 352; Domoráková I, s. 197–198).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "2. zapocet.pdf"
+          ],
+          "images": [
+            "z2-033.jpg",
+            "z2-053.jpg"
+          ],
+          "testKeys": [
+            "NEPRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 348",
+            "Domoráková II, s. 352",
+            "Domoráková I, s. 198"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "Biela hmota miechy sa nachádza okolo centrálneho kanála na priereze má tvar písmena H."
+          ]
+        },
+        "curriculum": {
+          "week": 11,
+          "topic": "Nervový systém",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-314",
+        "question": "Sivá hmota miechy sa nachádza okolo centrálneho kanála a na priereze má tvar písmena H.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          0
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Sivá hmota je v mieche uložená centrálne okolo canalis centralis a na priečnom reze má tvar písmena H alebo motýľa (Domoráková II, s. 348; Domoráková I, s. 198).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "2. zapocet.pdf"
+          ],
+          "images": [
+            "z2-005.jpg"
+          ],
+          "testKeys": [
+            "PRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 348",
+            "Domoráková I, s. 198"
+          ],
+          "keyConfidence": "high"
+        },
+        "curriculum": {
+          "week": 11,
+          "topic": "Nervový systém",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-305",
+        "question": "Centrálny kanál miechy je vystlaný epitelovými ependýmovými bunkami.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          1
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Kanál vystiela jedna vrstva kubických až nízkych cylindrických ependýmových buniek, ktoré sú gliové bunky, nie epitel: epitel len pripomínajú a nenasadajú na bazálnu membránu (Domoráková I, s. 189, 199; Miko a kol., kap. Nervové tkanivo).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "2. zapocet.pdf"
+          ],
+          "images": [
+            "z2-087.jpg",
+            "z2-088.jpg",
+            "z2-089.jpg"
+          ],
+          "testKeys": [
+            "NEPRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková I, s. 189",
+            "Domoráková I, s. 199",
+            "Miko a kol., kap. Nervové tkanivo"
+          ],
+          "keyConfidence": "high"
+        },
+        "curriculum": {
+          "week": 11,
+          "topic": "Nervový systém",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-306",
+        "question": "Centrálny kanál miechy je vystlaný viacradovým cylindrickým epitelom.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          1
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Centrálny kanál vystiela jedna vrstva kubických až nízkych cylindrických ependýmových (gliových) buniek, nie viacradový epitel (Domoráková I, s. 199).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "2. zapocet.pdf"
+          ],
+          "images": [
+            "z2-011.jpg",
+            "z2-062.jpg",
+            "z2-103.jpg"
+          ],
+          "testKeys": [
+            "NEPRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková I, s. 199"
+          ],
+          "keyConfidence": "high"
+        },
+        "curriculum": {
+          "week": 11,
+          "topic": "Nervový systém",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-308",
+        "question": "Cytoplazma astrocytov miechy obsahuje bazofilnú Nisslovu substanciu.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          1
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Nisslova substancia (drsné ER) je typická pre telá a dendrity neurónov; gliové bunky sú po Nisslovom farbení rozlíšiteľné len podľa jadier a malej časti cytoplazmy a Nisslovu hmotu neobsahujú (Domoráková I, s. 184, 198; Domoráková I, s. 41). ⚠ Na overenie u vyučujúceho: Test kľúč PRAVDA (Zozbierané testy, zt-042 Q349, písmeno S), knihy však Nisslovu hmotu uvádzajú len v neurónoch (Domoráková I, s. 184, 198). Možná chyba v prepise/zadaní (napr. „motoneurónov“ namiesto „astrocytov“) – overiť v origináli.",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "Zozbierané testy.pdf"
+          ],
+          "images": [
+            "zt-042.jpg"
+          ],
+          "testKeys": [
+            "PRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková I, s. 184",
+            "Domoráková I, s. 198",
+            "Domoráková I, s. 41"
+          ],
+          "keyConfidence": "low"
+        },
+        "curriculum": {
+          "week": 11,
+          "topic": "Nervový systém",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-309",
+        "question": "Motoneuróny predných rohov sivej hmoty miechy sú bipolárne.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          1
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Motoneuróny predných rohov miechy sú veľké multipolárne neuróny s početnými dendritmi a jedným axónom (Domoráková I, s. 184).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "Zozbierané testy.pdf"
+          ],
+          "images": [
+            "zt-036.jpg"
+          ],
+          "testKeys": [
+            "NEPRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková I, s. 184"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "Motoneuróny predných rohov sivej hmoty miechy sú bipolárne"
+          ]
+        },
+        "curriculum": {
+          "week": 11,
+          "topic": "Nervový systém",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-310",
+        "question": "Na znázornenie myelínových pošiev axónov, napríklad v bielej hmote miechy, možno použiť luxolovú modrú a jadrovú červeň; myelínové pošvy sa farbia do modra.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          0
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Luxolová modrá dokazuje fosfolipidy myelínu, ktorý sa farbí zeleno-modro; jadrá dofarbuje kontrastné farbivo (Domoráková I, s. 19–20; Domoráková II, s. 376).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "Zozbierané testy.pdf"
+          ],
+          "images": [
+            "zt-040.jpg"
+          ],
+          "testKeys": [
+            "PRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková I, s. 19",
+            "Domoráková I, s. 20",
+            "Domoráková II, s. 376"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "Na znázornenie myelínových pošiev axónov napríklad bielej hmoty miechy môžeme použit aj luxolovú modrú a jadrovú červeň, pričom myelínové pošvy sa tu farbia do modra."
+          ]
+        },
+        "curriculum": {
+          "week": 11,
+          "topic": "Nervový systém",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-311",
+        "question": "Multipolárne neuróny predných rohov miechy majú euchromatické jadro a výrazné bazofilné jadierko.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          0
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Multipolárne neuróny miechy majú centrálne uložené okrúhle svetlé euchromatické jadro s 1–3 výraznými jadierkami (Domoráková I, s. 184; Domoráková I, s. 43; Miko a kol., kap. Nervové tkanivo).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "Zozbierané testy.pdf"
+          ],
+          "images": [
+            "zt-034.jpg"
+          ],
+          "testKeys": [
+            "PRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková I, s. 184",
+            "Domoráková I, s. 43",
+            "Miko a kol., kap. Nervové tkanivo"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "Pre neuróny platí: multipolárne neuróny predných rohov miechy majú euchromatické jadro a výrazné bazofilné jadierko"
+          ]
+        },
+        "curriculum": {
+          "week": 11,
+          "topic": "Nervový systém",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-312",
+        "question": "Schwannove bunky vytvárajú myelínové pošvy okolo axónov v bielej hmote miechy.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          1
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Miecha patrí do CNS, kde myelín tvoria oligodendrocyty; Schwannove bunky tvoria myelín len v PNS (Domoráková I, s. 19, 189, 199; Miko a kol., kap. Nervové tkanivo). ⚠ Na overenie u vyučujúceho: Kópie majú opačné kľúče: h2z-312 a h2z-319 NEPRAVDA, h2z-315 PRAVDA (Zozbierané testy 1, z1-19 Q57, farba). Knihy jednoznačne podporujú NEPRAVDA.",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "2. zapocet.pdf",
+            "Zozbierané testy 1.pdf"
+          ],
+          "images": [
+            "z1-19.png",
+            "z1-31.png",
+            "z2-006.jpg"
+          ],
+          "testKeys": [
+            "NEPRAVDA",
+            "PRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková I, s. 19",
+            "Domoráková I, s. 199",
+            "Miko a kol., kap. Nervové tkanivo"
+          ],
+          "keyConfidence": "low",
+          "originalTexts": [
+            "Schwannove bunky vytvárajú myelínové pošvy okolo axónov v rámci bielej hmoty miechy.",
+            "Schwannove bunky vytvárajú okolo axónov myelárne vrstvy v bielej hmote miechy.",
+            "Swannove bunky vytvárajú myelínové obaly okolo axónu v bielej hmote miechy."
+          ]
+        },
+        "curriculum": {
+          "week": 11,
+          "topic": "Nervový systém",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-313",
+        "question": "Sivá hmota miechy je na priečnom reze usporiadaná do dorzálnych, ventrálnych a laterálnych rohov.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          0
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Na priečnom reze tvorí sivá hmota cornu ventrale, cornu dorsale a cornu laterale (Domoráková II, s. 348).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "2. zapocet.pdf"
+          ],
+          "images": [
+            "z2-027.jpg",
+            "z2-072.jpg"
+          ],
+          "testKeys": [
+            "PRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 348"
+          ],
+          "keyConfidence": "high"
+        },
+        "curriculum": {
+          "week": 11,
+          "topic": "Nervový systém",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-316",
+        "question": "V bielej hmote miechy sa pri farbení HE farbia iba axóny (do ružova).",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          0
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Myelín sa po bežnom spracovaní nefarbí a javí sa ako svetlý priestor okolo axónu; nervové vlákna (axóny) sú po HE ružové (Domoráková I, s. 199; Miko a kol., kap. Centrálny a periférny nervový systém). Poznámka: Knihy nepotvrdzujú slovo „iba“ doslova: v bielej hmote sa po HE farbia aj jadrá gliových buniek (Domoráková I, s. 199). Zrejme myslené zo zložiek nervových vlákien; ponechaný kľúč PRAVDA.",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "Zozbierané testy 1.pdf"
+          ],
+          "images": [
+            "z1-17.png"
+          ],
+          "testKeys": [
+            "PRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková I, s. 199",
+            "Miko a kol., kap. Centrálny a periférny nervový systém"
+          ],
+          "keyConfidence": "medium",
+          "originalTexts": [
+            "V bielej hmote miechy sú pri použití HE zafarbené iba axóny (v ružovej farbe)"
+          ]
+        },
+        "curriculum": {
+          "week": 11,
+          "topic": "Nervový systém",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-317",
+        "question": "Centrálny kanál miechy je vystlaný astrocytmi.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          1
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Centrálny kanál vystiela jedna vrstva kubických až nízkych cylindrických ependýmových buniek (Domoráková I, s. 199; Domoráková II, s. 348).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "Zozbierané testy 1.pdf"
+          ],
+          "images": [
+            "z1-21.png"
+          ],
+          "testKeys": [
+            "NEPRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková I, s. 199",
+            "Domoráková II, s. 348"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "centrálny kanál miechy je lemovaný astrocytmi"
+          ]
+        },
+        "curriculum": {
+          "week": 11,
+          "topic": "Nervový systém",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-318",
+        "question": "Predné rohy miechy obsahujú multipolárne motorické neuróny.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          0
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Najväčšie multipolárne neuróny – motorické neuróny – sa nachádzajú v predných rohoch miechy (Domoráková I, s. 184; Domoráková II, s. 348).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "Zozbierané testy 1.pdf"
+          ],
+          "images": [
+            "z1-22.png"
+          ],
+          "testKeys": [
+            "PRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková I, s. 184",
+            "Domoráková II, s. 348"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "predné rohy miechy obsahujú multipolárne motorické neuróny"
+          ]
+        },
+        "curriculum": {
+          "week": 11,
+          "topic": "Nervový systém",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-320",
+        "question": "Multipolárne neuróny sú nervové bunky prítomné vo ventrálnych rohoch miechy a v spinálnom gangliu.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          1
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Ventrálne rohy miechy majú multipolárne neuróny, ale spinálne ganglion obsahuje pseudounipolárne neuróny (Domoráková I, s. 182, 184; Domoráková II, s. 384).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "Zozbierané testy 1.pdf"
+          ],
+          "images": [
+            "z1-22.png"
+          ],
+          "testKeys": [
+            "NEPRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková I, s. 182",
+            "Domoráková I, s. 184",
+            "Domoráková II, s. 384"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "multipolárne neuróny sú nervové bunky prítomné vo ventrálnych rohoch medulla spinalis a ganglion spinale"
+          ]
+        },
+        "curriculum": {
+          "week": 11,
+          "topic": "Nervový systém",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-321",
+        "question": "Biela hmota veľkého mozgu je zložená najmä z myelinizovaných nervových vlákien.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          0
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Biela hmota mozgu sa skladá z veľkého počtu zväzkov myelinizovaných nervových vlákien, neuroglie a ciev (Domoráková II, s. 375).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "Zozbierané testy 1.pdf"
+          ],
+          "images": [
+            "z1-22.png"
+          ],
+          "testKeys": [
+            "PRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 375"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "Biela hmota veľkého mozgu je zložená najmä z mnohých myelinizovaných nervových vlákien"
+          ]
+        },
+        "curriculum": {
+          "week": 11,
+          "topic": "Nervový systém",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-322",
+        "question": "Molekulárna vrstva (lamina I) mozgovej kôry je bohatá na telá neurónov.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          1
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Lamina molecularis je na bunky chudobná; obsahuje najmä neurogliu, drobné horizontálne (Cajalove) neuróny a výbežky neurónov z hlbších vrstiev (Domoráková II, s. 371; Miko a kol., kap. Centrálny a periférny nervový systém).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "2. zapocet.pdf"
+          ],
+          "images": [
+            "z2-080.jpg"
+          ],
+          "testKeys": [
+            "NEPRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 371",
+            "Miko a kol., kap. Centrálny a periférny nervový systém"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "Molekulárna vrstva (vrstva I) mozgovej kôry je bohatá na telá neurónových buniek."
+          ]
+        },
+        "curriculum": {
+          "week": 11,
+          "topic": "Nervový systém",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-323",
+        "question": "Neokortex má šesť vrstiev: molekulárnu (I), vonkajšiu zrnitú (II), vonkajšiu pyramídovú (III), vnútornú zrnitú (IV), vnútornú pyramídovú (V) a multiformnú (VI).",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          0
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Izokortex má šesť lamín v tomto poradí od povrchu (Domoráková II, s. 371).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "2. zapocet.pdf"
+          ],
+          "images": [
+            "z2-013.jpg",
+            "z2-061.jpg",
+            "z2-100.jpg"
+          ],
+          "testKeys": [
+            "PRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 368",
+            "Domoráková II, s. 371"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "Neokortex mozgu má šesť odlišných vrstiev: molekulárna (I), vonkajšia granulárna (II), vonkajšia pyramídová (III), vnútorná granulárna (IV), vnútorná pyramídová (V) a multiformná (VI)."
+          ]
+        },
+        "curriculum": {
+          "week": 11,
+          "topic": "Nervový systém",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-328",
+        "question": "Neokortex veľkého mozgu sa skladá zo 6 vrstiev, ktoré sú v motorických oblastiach odlišne vyvinuté.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          0
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Neokortex (izokortex) má šesťvrstvovú stavbu; v motorickej (agranulárnej) kôre prevládajú pyramídové bunky a vnútorná zrnitá vrstva je málo výrazná (Domoráková II, s. 368–371; Miko a kol., kap. Centrálny a periférny nervový systém).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "Zozbierané testy 1.pdf"
+          ],
+          "images": [
+            "z1-13.png",
+            "z1-14.png",
+            "z1-21.png"
+          ],
+          "testKeys": [
+            "PRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 368",
+            "Domoráková II, s. 369",
+            "Domoráková II, s. 371",
+            "Miko a kol., kap. Centrálny a periférny nervový systém"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "Neokortex veľkého mozgu sa skladá zo 6 rôznych vrstiev (odlišných v motorike) oblastiach).",
+            "Pozostáva z neokortexu veľkého mozgu zo 6 rôznych vrstiev (odlišných v motorických oblastiach)."
+          ]
+        },
+        "curriculum": {
+          "week": 11,
+          "topic": "Nervový systém",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-324",
+        "question": "Nervové dráhy bielej hmoty mozgu tvoria zväzky vlákien, ktoré majú na povrchu väzivový obal – endoneurium.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          1
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Nervové tkanivo CNS neobsahuje väzivo (iba v stene väčších ciev a v obaloch); endoneurium, perineurium a epineurium sú obaly periférnych nervov (Domoráková II, s. 345, 380).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "2. zapocet.pdf"
+          ],
+          "images": [
+            "z2-037.jpg",
+            "z2-051.jpg"
+          ],
+          "testKeys": [
+            "NEPRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 345",
+            "Domoráková II, s. 380"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "Nervové dráhy bielej hmoty mozgu vytvárajú zväzky vlákien, pričom majú na povrchu väzivový obal – endoneurium."
+          ]
+        },
+        "curriculum": {
+          "week": 11,
+          "topic": "Nervový systém",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-325",
+        "question": "Telá veľkých pyramídových buniek a protoplazmatické astrocyty sa nachádzajú v bielej hmote mozgu.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          1
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Pyramídové bunky ležia v mozgovej kôre (sivá hmota) a protoplazmatické astrocyty v sivej hmote; biela hmota neobsahuje telá neurónov (okrem bazálnych ganglií) a má vláknité astrocyty (Domoráková II, s. 345, 375; Domoráková I, s. 187).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "Zozbierané testy.pdf"
+          ],
+          "images": [
+            "zt-034.jpg"
+          ],
+          "testKeys": [
+            "NEPRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 345",
+            "Domoráková II, s. 375",
+            "Domoráková I, s. 187"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "Pre neuróny platí: telá veľkých pyramídových buniek a protoplazmatické astrocyty sa nachádzajú v bielej hmote mozgu"
+          ]
+        },
+        "curriculum": {
+          "week": 11,
+          "topic": "Nervový systém",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-326",
+        "question": "Telá pyramídových neurónov sa nachádzajú v bielej hmote mozgu, obklopené svojimi myelinizovanými axónmi.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          1
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Telá pyramídových neurónov sú v mozgovej kôre (sivej hmote); do bielej hmoty smerujú iba ich axóny, telá neurónov v nej nie sú (okrem bazálnych ganglií) (Domoráková II, s. 371, 375).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "2. zapocet.pdf"
+          ],
+          "images": [
+            "z2-017.jpg",
+            "z2-066.jpg"
+          ],
+          "testKeys": [
+            "NEPRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 371",
+            "Domoráková II, s. 375"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "Telá pyramídových neurónov sa nachádzajú v bielej hmote mozgu, obklopené ich myelinizovanými axónmi."
+          ]
+        },
+        "curriculum": {
+          "week": 11,
+          "topic": "Nervový systém",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-327",
+        "question": "Biela hmota mozgu obsahuje veľké pseudounipolárne neuróny.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          1
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "V bielej hmote mozgu nie sú telá neurónov (okrem bazálnych ganglií); pseudounipolárne neuróny sú typické pre spinálne gangliá (Domoráková II, s. 375; Domoráková I, s. 182).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "Zozbierané testy 1.pdf"
+          ],
+          "images": [
+            "z1-21.png"
+          ],
+          "testKeys": [
+            "NEPRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 375",
+            "Domoráková I, s. 182"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "biela maternica mozgu obsahuje veľké pseudounipolárne neuróny"
+          ]
+        },
+        "curriculum": {
+          "week": 11,
+          "topic": "Nervový systém",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-330",
+        "question": "Pyramídové neuróny sú charakteristické bunky mozgovej kôry (sivej hmoty).",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          0
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Pyramídové bunky sú charakteristické pre mozgovú kôru (cortex cerebri), kde sa nachádzajú v rôznych veľkostiach (Domoráková I, s. 187).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "Zozbierané testy 1.pdf"
+          ],
+          "images": [
+            "z1-22.png"
+          ],
+          "testKeys": [
+            "PRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková I, s. 187",
+            "Domoráková II, s. 371"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "Pyramidálne neuróny sú špeciálne bunky mozgovej kôry (šedá hmota)",
+            "Pyramídové bunky sa nachádzajú v mozgovej kôre"
+          ]
+        },
+        "curriculum": {
+          "week": 11,
+          "topic": "Nervový systém",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-332",
+        "question": "Pyramídová bunka patrí k pseudounipolárnym neurónom.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          1
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Pyramídové (aj Betzove) bunky sú podľa počtu výbežkov multipolárne neuróny (hlavný dendrit, bazálne dendrity, axón) (Domoráková I, s. 187).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "Zozbierané testy 1.pdf"
+          ],
+          "images": [
+            "z1-21.png"
+          ],
+          "testKeys": [
+            "NEPRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková I, s. 187"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "pylamidálna bunka patrí k pseudounipolárnym bunkám"
+          ]
+        },
+        "curriculum": {
+          "week": 11,
+          "topic": "Nervový systém",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-333",
+        "question": "Pyramídové neuróny sa nachádzajú vo vonkajšej pyramídovej vrstve (lamina pyramidalis externa).",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          0
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Lamina III (pyramidalis externa) je charakteristická pyramídovými bunkami malej a strednej veľkosti (Domoráková II, s. 371).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "Zozbierané testy 1.pdf"
+          ],
+          "images": [
+            "z1-21.png"
+          ],
+          "testKeys": [
+            "PRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 371"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "pyramídové neuróny v stratum pyramidale externum"
+          ]
+        },
+        "curriculum": {
+          "week": 11,
+          "topic": "Nervový systém",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-334",
+        "question": "Veľké pyramídové neuróny (Betzove bunky) sú prítomné v kôre veľkého mozgu.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          0
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Betzove bunky sú obrovské pyramídové neuróny V. vrstvy mozgovej kôry, tvoria Betzove hniezda (Domoráková I, s. 187; Domoráková II, s. 371).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "Zozbierané testy 1.pdf"
+          ],
+          "images": [
+            "z1-21.png"
+          ],
+          "testKeys": [
+            "PRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková I, s. 187",
+            "Domoráková II, s. 371"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "veľké pyramídové neuróny (Betzove bunky) sú prítomné v kôre veľkého mozgu"
+          ]
+        },
+        "curriculum": {
+          "week": 11,
+          "topic": "Nervový systém",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-335",
+        "question": "Biela hmota mozočka obsahuje myelinizované axóny neurónov, neurogliové bunky a kapiláry (cievy).",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          0
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "V bielej hmote mozočka sú myelinizované axóny, jadrá neurogliových buniek a krvné kapiláry (Domoráková II, s. 363–364; Miko a kol., kap. Centrálny a periférny nervový systém).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "2. zapocet.pdf",
+            "Zozbierané testy 1.pdf"
+          ],
+          "images": [
+            "z1-15.png",
+            "z2-008.jpg"
+          ],
+          "testKeys": [
+            "PRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 363",
+            "Domoráková II, s. 364",
+            "Miko a kol., kap. Centrálny a periférny nervový systém"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "Biela hmota malého mozgu ohrozuje axóny neurónov s myelínovým plášťom, glia bunkami a kapilárami.",
+            "V bielej hmote mozočka sú pozorovateľné myelinizované axóny neurónov, jadrá neurogliových buniek a cievy."
+          ]
+        },
+        "curriculum": {
+          "week": 11,
+          "topic": "Nervový systém",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-336",
+        "question": "Stredná vrstva kôry mozočka obsahuje Purkyňove bunky.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          0
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Kôra mozočka má tri vrstvy; prostredná stratum gangliosum je tvorená jedným radom Purkyňových buniek (Domoráková II, s. 357; Miko a kol., kap. Centrálny a periférny nervový systém).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "Zozbierané testy 1.pdf"
+          ],
+          "images": [
+            "z1-22.png"
+          ],
+          "testKeys": [
+            "PRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 357",
+            "Miko a kol., kap. Centrálny a periférny nervový systém"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "Centrálna vrstva malého mozgu obsahuje Purkyňo"
+          ]
+        },
+        "curriculum": {
+          "week": 11,
+          "topic": "Nervový systém",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-337",
+        "question": "Zrnitá vrstva kôry mozočka obsahuje riedko rozložené bunky s početnými granulami v cytoplazme.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          1
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Stratum granulosum tvoria husto uložené malé zrnité bunky; „zrnitý“ vzhľad dávajú ich bazofilné jadrá s tenkým lemom cytoplazmy, nie granuly v cytoplazme (Domoráková II, s. 357; Domoráková I, s. 185).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "2. zapocet.pdf",
+            "Zozbierané testy 1.pdf"
+          ],
+          "images": [
+            "z1-13.png",
+            "z1-14.png",
+            "z1-20.png",
+            "z2-030.jpg",
+            "z2-065.jpg"
+          ],
+          "testKeys": [
+            "NEPRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 357",
+            "Domoráková I, s. 185"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "Granulovaná vrstva ľahkého mozgu obsahuje v bunkách veľa malých granúl riedko usporiadané",
+            "Granulovaná vrstva ľahkého mozgu obsahuje veľa malých granúl v bunkách riedko usporiadaných",
+            "Granulárna vrstva kôry mozočka obsahuje riedko roztrúsené bunky s početnými granulami v cytoplazme."
+          ]
+        },
+        "curriculum": {
+          "week": 11,
+          "topic": "Nervový systém",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-339",
+        "question": "Zrnitá vrstva kôry mozočka obsahuje telá Purkyňových buniek.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          1
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Telá Purkyňových buniek tvoria samostatnú strednú vrstvu (stratum gangliosum); zrnitú vrstvu tvoria malé zrnité bunky (Domoráková II, s. 357).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "2. zapocet.pdf"
+          ],
+          "images": [
+            "z2-010.jpg",
+            "z2-057.jpg",
+            "z2-101.jpg"
+          ],
+          "testKeys": [
+            "NEPRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 357"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "Granulárna vrstva kôry mozočka obsahuje bunkové telá Purkyňových buniek."
+          ]
+        },
+        "curriculum": {
+          "week": 11,
+          "topic": "Nervový systém",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-341",
+        "question": "Kôra mozočka obsahuje aj košíčkové bunky, ktoré sú typické pre stratum moleculare.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          0
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Neuróny stratum moleculare sú väčšie košíčkové a menšie hviezdicové bunky (Domoráková II, s. 357).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "2. zapocet.pdf"
+          ],
+          "images": [
+            "z2-091.jpg",
+            "z2-092.jpg"
+          ],
+          "testKeys": [
+            "PRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 357"
+          ],
+          "keyConfidence": "high"
+        },
+        "curriculum": {
+          "week": 11,
+          "topic": "Nervový systém",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-342",
+        "question": "Molekulárna vrstva kôry mozočka obsahuje dendritický strom Purkyňových neurónov.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          0
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Dva silné dendrity Purkyňových buniek sa mnohonásobne vejárovito vetvia v molekulárnej vrstve (Domoráková II, s. 357; Miko a kol., kap. Centrálny a periférny nervový systém).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "Zozbierané testy 1.pdf"
+          ],
+          "images": [
+            "z1-13.png",
+            "z1-14.png",
+            "z1-15.png",
+            "z1-21.png",
+            "z1-22.png"
+          ],
+          "testKeys": [
+            "PRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 357",
+            "Miko a kol., kap. Centrálny a periférny nervový systém"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "Molekulárna vrstva malého mozgu obsahuje aj dendritický strom Purkyňových neurónov.",
+            "Molekulárna vrstva mozgovej kôry obsahuje tiež dendrity Purkyňových neurónov",
+            "Stratum moleculare malého mozgu obsahuje dendritický strom Purkinje neurónov.",
+            "Stratum moleculare malého mozgu obsahuje dendritický strom Purkyňových neurónov."
+          ]
+        },
+        "curriculum": {
+          "week": 11,
+          "topic": "Nervový systém",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-344",
+        "question": "Purkyňove neuróny majú podobnú morfológiu ako Purkyňove vlákna v srdci.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          1
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Purkyňove neuróny sú hruškovité multipolárne neuróny kôry mozočka; Purkyňove vlákna srdca sú modifikované kardiomyocyty prevodového systému v subendokarde – majú iba spoločné meno (Domoráková I, s. 185; Domoráková II, s. 12).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "Zozbierané testy.pdf"
+          ],
+          "images": [
+            "zt-034.jpg"
+          ],
+          "testKeys": [
+            "NEPRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková I, s. 185",
+            "Domoráková II, s. 12"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "Pre neuróny platí: purkyňove neuróny majú podobnú morfológiu ako purkyňove vlákna v srdci"
+          ]
+        },
+        "curriculum": {
+          "week": 11,
+          "topic": "Nervový systém",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-345",
+        "question": "Príkladom multipolárnych neurónov sú aj Purkyňove neuróny kôry (sivej hmoty) mozočka.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          0
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Purkyňove bunky sú z hľadiska počtu výbežkov multipolárne neuróny (Domoráková I, s. 185; Miko a kol., kap. Nervové tkanivo).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "Zozbierané testy.pdf"
+          ],
+          "images": [
+            "zt-037.jpg"
+          ],
+          "testKeys": [
+            "PRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková I, s. 185",
+            "Miko a kol., kap. Nervové tkanivo"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "Príkladom na multipolárne neuróny sú aj Purkyňove neuróny kôry (šedej hmoty) mozočka."
+          ]
+        },
+        "curriculum": {
+          "week": 11,
+          "topic": "Nervový systém",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-346",
+        "question": "Purkyňove bunky patria k najmenším neurónom CNS.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          1
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Purkyňove bunky sú veľké (60–80 µm); najmenšie sú zrnité bunky mozočka (4–6 µm) (Domoráková I, s. 185; Miko a kol., kap. Nervové tkanivo).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "Zozbierané testy.pdf"
+          ],
+          "images": [
+            "zt-036.jpg"
+          ],
+          "testKeys": [
+            "NEPRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková I, s. 185",
+            "Miko a kol., kap. Nervové tkanivo"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "Purkyňove bunky patria k najmenším neurónom CNS"
+          ]
+        },
+        "curriculum": {
+          "week": 11,
+          "topic": "Nervový systém",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-347",
+        "question": "Purkyňove neuróny kôry mozočka sú veľké asi 7 µm a majú svetlé euchromatické jadro s dobre viditeľným jadierkom.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          1
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Jadro a jadierko sú opísané správne, ale Purkyňove bunky merajú 60–80 µm; veľkosť okolo 4–6 µm majú zrnité bunky (Domoráková I, s. 185).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "Zozbierané testy 1.pdf"
+          ],
+          "images": [
+            "z1-13.png",
+            "z1-14.png",
+            "z1-21.png"
+          ],
+          "testKeys": [
+            "NEPRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková I, s. 185"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "Purkyňove neuróny mozgovej kôry sú veľké asi 7 µm a majú a jasné euchromatické jadro a dobre viditeľné jadro.",
+            "Purkyňove neuróny mozgovej kôry sú veľké asi 7 µm a majú jasné euchromatické jadro a dobre viditeľné jadro."
+          ]
+        },
+        "curriculum": {
+          "week": 11,
+          "topic": "Nervový systém",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-349",
+        "question": "Purkyňove neuróny sa nachádzajú v stratum moleculare mozočka.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          1
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Telá Purkyňových buniek tvoria stratum gangliosum; do stratum moleculare zasahujú len ich dendrity (Domoráková II, s. 357).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "Zozbierané testy 1.pdf"
+          ],
+          "images": [
+            "z1-21.png"
+          ],
+          "testKeys": [
+            "NEPRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 357"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "Purkyňove neuróny v stratum moleculare malého mozgu"
+          ]
+        },
+        "curriculum": {
+          "week": 11,
+          "topic": "Nervový systém",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-350",
+        "question": "Vrstva Purkyňových buniek sa nachádza v kôre mozočka.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          0
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Stratum gangliosum s jedným radom Purkyňových buniek je strednou vrstvou kôry mozočka (Domoráková II, s. 357; Domoráková I, s. 185).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "Zozbierané testy 1.pdf"
+          ],
+          "images": [
+            "z1-22.png"
+          ],
+          "testKeys": [
+            "PRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 357",
+            "Domoráková I, s. 185"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "Purkyňská bunková vrstva sa nachádza v kôre malého mozgu"
+          ]
+        },
+        "curriculum": {
+          "week": 11,
+          "topic": "Nervový systém",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-351",
+        "question": "Purkyňove bunky sa nachádzajú v sivej hmote veľkého mozgu.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          1
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Purkyňove bunky sú typické pre sivú hmotu (kôru) mozočka, nie veľkého mozgu (Domoráková I, s. 185; Miko a kol., kap. Centrálny a periférny nervový systém).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "Zozbierané testy 1.pdf"
+          ],
+          "images": [
+            "z1-21.png"
+          ],
+          "testKeys": [
+            "NEPRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková I, s. 185",
+            "Miko a kol., kap. Centrálny a periférny nervový systém"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "Purkyňove bunky sa nachádzajú v šedej hmote veľkého mozgu",
+            "Purukinje bunky sa nachádzajú v šedej hmote mozgu"
+          ]
+        },
+        "curriculum": {
+          "week": 11,
+          "topic": "Nervový systém",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-352",
+        "question": "Pyramídové neuróny a protoplazmatické astrocyty môžeme pozorovať v sivej hmote (kôre) mozočka.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          1
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Pyramídové bunky sú charakteristické pre kôru veľkého mozgu; kôra mozočka obsahuje Purkyňove, zrnité, Golgiho, košíčkové a hviezdicové bunky (Domoráková I, s. 187; Domoráková II, s. 357; Miko a kol., kap. Nervové tkanivo).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "Zozbierané testy.pdf"
+          ],
+          "images": [
+            "zt-039.jpg",
+            "zt-040.jpg"
+          ],
+          "testKeys": [
+            "NEPRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková I, s. 187",
+            "Domoráková II, s. 357",
+            "Miko a kol., kap. Nervové tkanivo"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "Pyramídové neuróny a protoplazmatické astrocyty môžeme pozorovať v šedej hmote (kôre) mozočka (cerebellum)."
+          ]
+        },
+        "curriculum": {
+          "week": 11,
+          "topic": "Nervový systém",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-355",
+        "question": "Telá Purkyňových buniek sa nachádzajú medzi molekulárnou a zrnitou vrstvou bielej hmoty mozočka.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          1
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Molekulárna, gangliová a zrnitá vrstva tvoria kôru (sivú hmotu) mozočka; telá Purkyňových buniek ležia v kôre, nie v bielej hmote (Domoráková II, s. 357, 363).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "2. zapocet.pdf"
+          ],
+          "images": [
+            "z2-038.jpg",
+            "z2-049.jpg"
+          ],
+          "testKeys": [
+            "NEPRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 357",
+            "Domoráková II, s. 363"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "Telá Purkyňových buniek sa nachádzajú medzi molekulárnou a granulárnou vrstvou bielej hmoty mozočka."
+          ]
+        },
+        "curriculum": {
+          "week": 11,
+          "topic": "Nervový systém",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-357",
+        "question": "V stratum granulosum kôry mozočka je veľa veľmi malých neurónov, ktorých bazofilné jadrá vytvárajú pri HE obraz početných zŕn tejto vrstvy.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          0
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "V zrnitej vrstve prevládajú husto rozložené jadrá malých zrnitých buniek (4–6 µm) s veľmi tenkým lemom cytoplazmy (Domoráková II, s. 357; Domoráková I, s. 185).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "Zozbierané testy 1.pdf"
+          ],
+          "images": [
+            "z1-16.png",
+            "z1-20.png"
+          ],
+          "testKeys": [
+            "PRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 357",
+            "Domoráková I, s. 185"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "V stratum granulosum mozgovej kôry sa nachádza veľa veľmi malých neurónov, s ktorými vytvárajú bazofilné zafarbené jadrá v HE obraz mnohých granúl tejto vrstvy."
+          ]
+        },
+        "curriculum": {
+          "week": 11,
+          "topic": "Nervový systém",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-359",
+        "question": "Axóny tyčiniek a čapíkov tvoria spolu časť zrakového nervu (nervus opticus).",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          1
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Zrakový nerv tvoria axóny gangliových buniek sietnice (3. neurón zrakovej dráhy); tyčinky a čapíky tvoria synapsy s bipolárnymi bunkami (Domoráková II, s. 376, 409).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "Zozbierané testy 1.pdf"
+          ],
+          "images": [
+            "z1-19.png",
+            "z1-31.png"
+          ],
+          "testKeys": [
+            "NEPRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 376",
+            "Domoráková II, s. 409",
+            "Domoráková II, s. 411"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "Axóny tyčiniek a čapíkov tvoria spolu časť nervového optika.",
+            "Axóny tyčí a kužeľov tvoria spolu časť nervus opticus."
+          ]
+        },
+        "curriculum": {
+          "week": 11,
+          "topic": "Nervový systém",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-361",
+        "question": "Astrocyty majú početné výbežky a pochádzajú z hematopoetickej kmeňovej bunky.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          1
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Astrocyty sú hviezdicovité bunky s početnými výbežkami, ale z hematopoetickej kmeňovej bunky pochádza mikroglia; astrocyty vznikajú z neuroepitelu (glioblastov) (Miko a kol., kap. Nervové tkanivo; Miko a kol., kap. Centrálny a periférny nervový systém; Domoráková I, s. 189).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "Zozbierané testy.pdf"
+          ],
+          "images": [
+            "zt-041.jpg"
+          ],
+          "testKeys": [
+            "NEPRAVDA"
+          ],
+          "textbookRefs": [
+            "Miko a kol., kap. Nervové tkanivo",
+            "Miko a kol., kap. Centrálny a periférny nervový systém",
+            "Domoráková I, s. 189"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "Astrocyty majú početné výbežky a ich pôvod je v hemopoetickej kmeňovej bunke."
+          ]
+        },
+        "curriculum": {
+          "week": 11,
+          "topic": "Nervový systém",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-362",
+        "question": "Astrocyty majú cievne nožičky (pedikly), ktorými sa podieľajú na tvorbe hematoencefalickej bariéry.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          0
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Gliové nožičky astrocytov na povrchu kapilár tvoria membrana limitans gliae perivascularis, súčasť hematoencefalickej bariéry (Domoráková I, s. 189; Miko a kol., kap. Nervové tkanivo).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "Zozbierané testy.pdf"
+          ],
+          "images": [
+            "zt-042.jpg"
+          ],
+          "testKeys": [
+            "PRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková I, s. 189",
+            "Miko a kol., kap. Nervové tkanivo"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "Astrocyty majú tzv. pedikly (cievne nožičky), ktorými sa zúčastňujú na tvorbe hemato-encefalickej bariéry."
+          ]
+        },
+        "curriculum": {
+          "week": 11,
+          "topic": "Nervový systém",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-363",
+        "question": "Astrocyty majú vyživovaciu funkciu a v mieste poškodenia neurónov môžu vytvoriť gliovú jazvu.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          0
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Astrocyty sa podieľajú na homeostáze a výžive nervového tkaniva a po poškodení tvoria gliovú jazvu (Domoráková I, s. 189; Miko a kol., kap. Nervové tkanivo).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "Zozbierané testy.pdf"
+          ],
+          "images": [
+            "zt-039.jpg"
+          ],
+          "testKeys": [
+            "PRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková I, s. 189",
+            "Miko a kol., kap. Nervové tkanivo"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "Astrocyty majú vyživovaciu funkciu a tiež môžu vytvoriť gliovú jazvu v mieste deštrukcie tela neurónu."
+          ]
+        },
+        "curriculum": {
+          "week": 11,
+          "topic": "Nervový systém",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-364",
+        "question": "Astrocyty sú hviezdicovité podporné bunky nervového tkaniva a podieľajú sa na tvorbe hematoencefalickej bariéry.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          0
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Astrocyty sú najväčšie hviezdicovité gliové bunky CNS a svojimi nožičkami na kapilárach sú súčasťou hematoencefalickej bariéry (Domoráková I, s. 189).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "Zozbierané testy.pdf"
+          ],
+          "images": [
+            "zt-038.jpg"
+          ],
+          "testKeys": [
+            "PRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková I, s. 189"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "Astrocyty sú podporné bunky nervového tkaniva hviezdicovitého tvaru a podieľajú sa aj na tvorbe hemato-encefalickej bariéry."
+          ]
+        },
+        "curriculum": {
+          "week": 11,
+          "topic": "Nervový systém",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-365",
+        "question": "Ependýmové bunky sú súčasťou monocyto-makrofágového systému.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          1
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Do monocyto-makrofágového systému patrí mikroglia; ependýmové bunky vystielajú komory a centrálny kanál a podieľajú sa na prúdení a tvorbe moku (Domoráková I, s. 189).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "Zozbierané testy.pdf"
+          ],
+          "images": [
+            "zt-036.jpg"
+          ],
+          "testKeys": [
+            "NEPRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková I, s. 189"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "Ependýmové bunky sú súčasťou monocyto-makrofagového systému"
+          ]
+        },
+        "curriculum": {
+          "week": 11,
+          "topic": "Nervový systém",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-366",
+        "question": "Ependýmové bunky vystielajú centrálny kanál miechy a mozgové komory.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          0
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Ependýmové bunky usporiadané v jednej vrstve vystielajú centrálny kanál miechy a mozgové komory (Domoráková I, s. 189).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "Zozbierané testy.pdf"
+          ],
+          "images": [
+            "zt-039.jpg"
+          ],
+          "testKeys": [
+            "PRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková I, s. 189",
+            "Miko a kol., kap. Nervové tkanivo"
+          ],
+          "keyConfidence": "high"
+        },
+        "curriculum": {
+          "week": 11,
+          "topic": "Nervový systém",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-367",
+        "question": "Mikrogliu znázorňujeme farbením hematoxylín-eozín.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          1
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Pri bežných farbeniach sú gliové bunky rozlíšiteľné iba podľa jadier; mikroglia sa znázorňuje impregnačnými metódami (Ramón-Molinér, del Río Hortega) alebo imunohistochemicky (Iba-1) (Domoráková I, s. 190, 196, 198; Miko a kol., kap. Nervové tkanivo).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "Zozbierané testy.pdf"
+          ],
+          "images": [
+            "zt-034.jpg"
+          ],
+          "testKeys": [
+            "NEPRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková I, s. 190",
+            "Domoráková I, s. 196",
+            "Domoráková I, s. 198",
+            "Miko a kol., kap. Nervové tkanivo"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "Mikroglia sa znázorňuje prostredníctvom farbenia hematoxilín eozín"
+          ]
+        },
+        "curriculum": {
+          "week": 11,
+          "topic": "Nervový systém",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-368",
+        "question": "Mikrogliové bunky nervového tkaniva majú viacero kratších výbežkov a pochádzajú z monocytov.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          0
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Mikroglia sú najmenšie gliové bunky s krátkymi nepravidelnými, bohato vetvenými výbežkami a patria do monocyto-makrofágového systému (Domoráková I, s. 189; Miko a kol., kap. Nervové tkanivo). Poznámka: Knihy uvádzajú zaradenie do monocyto-makrofágového systému a pôvod z hematopoetickej kmeňovej bunky (Miko), pôvod práve „z monocytov“ výslovne neuvádzajú. Ponechaný kľúč PRAVDA.",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "Zozbierané testy.pdf"
+          ],
+          "images": [
+            "zt-038.jpg"
+          ],
+          "testKeys": [
+            "PRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková I, s. 189",
+            "Miko a kol., kap. Nervové tkanivo"
+          ],
+          "keyConfidence": "medium"
+        },
+        "curriculum": {
+          "week": 11,
+          "topic": "Nervový systém",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-369",
+        "question": "Mikrogliové bunky patria k najmenším neurónom kôry mozgu.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          1
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Mikroglia nie sú neuróny, ale najmenšie gliové bunky CNS s imunitnou funkciou (Domoráková I, s. 189).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "Zozbierané testy.pdf"
+          ],
+          "images": [
+            "zt-041.jpg"
+          ],
+          "testKeys": [
+            "NEPRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková I, s. 189"
+          ],
+          "keyConfidence": "high"
+        },
+        "curriculum": {
+          "week": 11,
+          "topic": "Nervový systém",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-370",
+        "question": "Na tvorbe hematoencefalickej bariéry sa podieľajú výbežky mikroglie.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          1
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Gliovú zložku hematoencefalickej bariéry tvoria nožičky astrocytov; mikroglia sa na nej nepodieľa (Domoráková I, s. 189; Miko a kol., kap. Nervové tkanivo).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "Zozbierané testy.pdf"
+          ],
+          "images": [
+            "zt-042.jpg"
+          ],
+          "testKeys": [
+            "NEPRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková I, s. 189",
+            "Miko a kol., kap. Nervové tkanivo"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "Na tvorbe hemato-encefalickej bariéry sa podieľajú výbežky mikroglie."
+          ]
+        },
+        "curriculum": {
+          "week": 11,
+          "topic": "Nervový systém",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-371",
+        "question": "Oligodendrocyty sú gliové bunky s výbežkami, ktoré zabezpečujú myelinizáciu axónov v CNS.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          0
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Oligodendrocyty majú málo krátkych výbežkov, ktorými v bielej hmote vytvárajú myelínovú pošvu axónov (Domoráková I, s. 189).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "Zozbierané testy.pdf"
+          ],
+          "images": [
+            "zt-042.jpg"
+          ],
+          "testKeys": [
+            "PRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková I, s. 189"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "Oligodendrocyty sú gliové bunky s výbežkami, zodpovedné za myelinizáciu axónov v CNS."
+          ]
+        },
+        "curriculum": {
+          "week": 11,
+          "topic": "Nervový systém",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-372",
+        "question": "Oligodendrocyty sú gliové bunky s výbežkami, ktoré tvoria hematoencefalickú bariéru.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          1
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Oligodendrocyty tvoria myelín v CNS; na hematoencefalickej bariére sa podieľajú astrocyty (Domoráková I, s. 189; Miko a kol., kap. Nervové tkanivo).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "Zozbierané testy.pdf"
+          ],
+          "images": [
+            "zt-042.jpg"
+          ],
+          "testKeys": [
+            "NEPRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková I, s. 189",
+            "Miko a kol., kap. Nervové tkanivo"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "Oligodendrocyty sú gliové bunky s výbežkami, zodpovedné za tvorbu hemato-encefalickej bariéry."
+          ]
+        },
+        "curriculum": {
+          "week": 11,
+          "topic": "Nervový systém",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-373",
+        "question": "V CNS sú prítomné astrocyty aj ependýmové bunky.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          0
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Neurogliu CNS tvoria astrocyty, oligodendrocyty, ependýmové bunky a mikroglia (Domoráková I, s. 182, 189).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "Zozbierané testy.pdf"
+          ],
+          "images": [
+            "zt-032.jpg"
+          ],
+          "testKeys": [
+            "PRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková I, s. 182",
+            "Domoráková I, s. 189"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "Pre neurogliu platí v CNS sú prítomné astrocyty aj ependýmové bunky"
+          ]
+        },
+        "curriculum": {
+          "week": 11,
+          "topic": "Nervový systém",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-374",
+        "question": "V sivej hmote CNS sa nachádzajú protoplazmatické aj fibrilárne astrocyty.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          1
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Protoplazmatické astrocyty sú v sivej hmote, fibrilárne (vláknité) v bielej hmote (Domoráková I, s. 189; Domoráková II, s. 345).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "Zozbierané testy.pdf"
+          ],
+          "images": [
+            "zt-036.jpg"
+          ],
+          "testKeys": [
+            "NEPRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková I, s. 189",
+            "Domoráková II, s. 345"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "V šedej hmote CNS sa nachádzajú proteoplazmatické aj fibrilárne astrocyty"
+          ]
+        },
+        "curriculum": {
+          "week": 11,
+          "topic": "Nervový systém",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-375",
+        "question": "Cytoplazma neurónu obsahuje početné neurofilamenty (neurofibrily), ktoré sú vo svetelnom mikroskope dobre viditeľné po impregnácii podľa Holmesa.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          0
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Neurofibrily sa znázorňujú impregnáciou podľa Holmesa (nervové vlákna čierne) (Domoráková I, s. 25; Miko a kol., kap. Nervové tkanivo).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "Zozbierané testy 1.pdf"
+          ],
+          "images": [
+            "z1-22.png"
+          ],
+          "testKeys": [
+            "PRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková I, s. 25",
+            "Miko a kol., kap. Nervové tkanivo"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "cytoplazma neurónu obsahuje početné neurofilamenty (neurofibrilis), ktoré sú ľahko viditeľné vo svetelnom mikroskope pomocou Holmesovej implementačnej metódy"
+          ]
+        },
+        "curriculum": {
+          "week": 11,
+          "topic": "Nervový systém",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-376",
+        "question": "Subarachnoidálny priestor je vyplnený mozgovomiechovým mokom (CSF).",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          0
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Subarachnoidálny priestor leží medzi pavúčnicou a mäkkou plenou; medzi trámcami arachnoidey prúdi mozgovomiechový mok (Domoráková II, s. 345, 347; Miko a kol., kap. Centrálny a periférny nervový systém).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "Zozbierané testy 1.pdf"
+          ],
+          "images": [
+            "z1-21.png"
+          ],
+          "testKeys": [
+            "PRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 345",
+            "Domoráková II, s. 347",
+            "Miko a kol., kap. Centrálny a periférny nervový systém"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "Subarachnoidálny priestor je vyplnený CSF (mozgovomiechový mok)"
+          ]
+        },
+        "curriculum": {
+          "week": 11,
+          "topic": "Nervový systém",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-377",
+        "question": "V periférnom nervovom systéme tvoria myelínové pošvy (myelinizujú axóny) Schwannove bunky.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          0
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Myelín v PNS produkujú Schwannove bunky, v CNS oligodendrocyty (Domoráková I, s. 19; Domoráková II, s. 380).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "Zozbierané testy.pdf"
+          ],
+          "images": [
+            "zt-036.jpg",
+            "zt-040.jpg"
+          ],
+          "testKeys": [
+            "PRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková I, s. 19",
+            "Domoráková II, s. 380"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "Gliové bunky v PNS vytvárajú myelínové pošvy Schwannové bunky",
+            "V periférnom nervovom systéme myelinizáciu axónov zabezpečujú Schwannove bunky."
+          ]
+        },
+        "curriculum": {
+          "week": 11,
+          "topic": "Nervový systém",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-378",
+        "question": "Impregnáciou podľa Holmesa sa znázornia myelínové pošvy periférneho nervu, ale nie nervové vlákna.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          1
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Holmesova impregnácia slúži naopak na znázornenie nervových vlákien (čierne); myelín sa dokazuje napr. luxolovou modrou alebo OsO4 (Domoráková I, s. 19, 25; Miko a kol., kap. Nervové tkanivo).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "Zozbierané testy.pdf"
+          ],
+          "images": [
+            "zt-034.jpg"
+          ],
+          "testKeys": [
+            "NEPRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková I, s. 19",
+            "Domoráková I, s. 25",
+            "Miko a kol., kap. Nervové tkanivo"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "Impregnáciou podľa Holmesa as znázornia myelínové pošvy periférneho nervu, ale nie nervové vlákna"
+          ]
+        },
+        "curriculum": {
+          "week": 11,
+          "topic": "Nervový systém",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-379",
+        "question": "Jemné retikulárne vlákna tvoria endoneurium, ktoré obaľuje jednotlivé nervové vlákna v periférnom nerve.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          0
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Endoneurium obklopuje jednotlivé nervové vlákna ako sieť retikulárnych vlákien (Domoráková II, s. 380; Miko a kol., kap. Nervové tkanivo).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "2. zapocet.pdf"
+          ],
+          "images": [
+            "z2-019.jpg",
+            "z2-069.jpg"
+          ],
+          "testKeys": [
+            "PRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 380",
+            "Miko a kol., kap. Nervové tkanivo"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "Jemné retikulové vlákna tvoria tzv. endoneurium, ktoré obaľuje jednotlivé nervové vlákna v periférnom nerve."
+          ]
+        },
+        "curriculum": {
+          "week": 11,
+          "topic": "Nervový systém",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-390",
+        "question": "Endoneurium je tvorené retikulárnymi vláknami.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          0
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Endoneurium je jemné väzivo s prevahou retikulárnych vlákien okolo jednotlivých nervových vlákien (Domoráková II, s. 380; Miko a kol., kap. Nervové tkanivo).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "Zozbierané testy 1.pdf"
+          ],
+          "images": [
+            "z1-21.png"
+          ],
+          "testKeys": [
+            "PRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 380",
+            "Miko a kol., kap. Nervové tkanivo"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "endoneurium je tvorené retikulárnymi vláknami"
+          ]
+        },
+        "curriculum": {
+          "week": 11,
+          "topic": "Nervový systém",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-380",
+        "question": "Miechový (periférny) nerv má na povrchu hustý väzivový obal nazývaný epineurium.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          0
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Periférne nervy sú obalené vaskularizovaným hustým kolagénovým väzivom – epineurium (Domoráková II, s. 380).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "Zozbierané testy 1.pdf"
+          ],
+          "images": [
+            "z1-17.png",
+            "z1-29.png"
+          ],
+          "testKeys": [
+            "PRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 380"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "Miechový nerv (periférny nerv) obsahuje hustú kapsulu spojivového tkaniva na povrchu zvanú epineurium.",
+            "Miechový nerv obsahuje hustú kapsulu spojivového tkaniva na povrchu zvanú epineurium"
+          ]
+        },
+        "curriculum": {
+          "week": 11,
+          "topic": "Nervový systém",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-392",
+        "question": "Epineurium je vonkajší vláknitý obal nervu.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          0
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Epineurium z hustého kolagénového väziva obaľuje celý periférny nerv (Domoráková II, s. 380; Miko a kol., kap. Centrálny a periférny nervový systém).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "Zozbierané testy 1.pdf"
+          ],
+          "images": [
+            "z1-21.png"
+          ],
+          "testKeys": [
+            "PRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 380",
+            "Miko a kol., kap. Centrálny a periférny nervový systém"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "epineurium je vonkajší vláknitý obal nervu"
+          ]
+        },
+        "curriculum": {
+          "week": 11,
+          "topic": "Nervový systém",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-382",
+        "question": "Myelínové pošvy v periférnom nerve je možné znázorniť impregnáciou oxidom osmičelým (OsO4).",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          0
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Myelínové pošvy možno znázorniť impregnáciou OsO4 (Miko a kol., kap. Nervové tkanivo); Domoráková uvádza pre myelín farbenie luxolovou modrou a sudanmi (Domoráková I, s. 19–20).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "Zozbierané testy.pdf"
+          ],
+          "images": [
+            "zt-041.jpg"
+          ],
+          "testKeys": [
+            "PRAVDA"
+          ],
+          "textbookRefs": [
+            "Miko a kol., kap. Nervové tkanivo",
+            "Domoráková I, s. 19"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "Myelínové pošvy v periférnom nerve je možné vizualizovať impregnáciou oxidom osmičelým (OsO4)."
+          ]
+        },
+        "curriculum": {
+          "week": 11,
+          "topic": "Nervový systém",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-383",
+        "question": "Oligodendrocyty tvoria myelínovú pošvu okolo nervových vlákien v periférnych nervoch.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          1
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "V periférnych nervoch tvoria myelínovú aj Schwannovu pošvu Schwannove bunky; oligodendrocyty myelinizujú axóny len v CNS (Domoráková I, s. 19; Domoráková II, s. 380; Miko a kol., kap. Nervové tkanivo).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "Zozbierané testy.pdf"
+          ],
+          "images": [
+            "zt-041.jpg",
+            "zt-042.jpg"
+          ],
+          "testKeys": [
+            "NEPRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková I, s. 19",
+            "Domoráková II, s. 380",
+            "Miko a kol., kap. Nervové tkanivo"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "Oligodendrocyty tvoria myelínovú pošvu okolo nervových vlákien v periférnych nervoch.",
+            "Oligodendrocyty tvoria myelínovú pošvu periférneho motorického axónu."
+          ]
+        },
+        "curriculum": {
+          "week": 11,
+          "topic": "Nervový systém",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-385",
+        "question": "Riedke kolagénové väzivo epineuria obaľuje každé nervové vlákno.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          1
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Každé nervové vlákno obaľuje endoneurium (retikulárne vlákna); epineurium z hustého kolagénového väziva obaľuje celý nerv (Domoráková II, s. 380).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "Zozbierané testy.pdf"
+          ],
+          "images": [
+            "zt-040.jpg"
+          ],
+          "testKeys": [
+            "NEPRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 380"
+          ],
+          "keyConfidence": "high"
+        },
+        "curriculum": {
+          "week": 11,
+          "topic": "Nervový systém",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-393",
+        "question": "Epineurium obklopuje každé nervové vlákno (axón).",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          1
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Jednotlivé nervové vlákna obklopuje endoneurium; epineurium obaľuje celý nerv a spája zväzky (Domoráková II, s. 380; Miko a kol., kap. Centrálny a periférny nervový systém). ⚠ Na overenie u vyučujúceho: Test kľúč PRAVDA (Zozbierané testy 1, z1-21, farba), knihy jednoznačne uvádzajú, že každé vlákno obaľuje endoneurium (Domoráková II, s. 380). Pravdepodobne chyba farby/kľúča v zdroji.",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "Zozbierané testy 1.pdf"
+          ],
+          "images": [
+            "z1-21.png"
+          ],
+          "testKeys": [
+            "PRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 380",
+            "Miko a kol., kap. Centrálny a periférny nervový systém"
+          ],
+          "keyConfidence": "low",
+          "originalTexts": [
+            "epineurium obklopuje každé nervové vlákno (axón)"
+          ]
+        },
+        "curriculum": {
+          "week": 11,
+          "topic": "Nervový systém",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-388",
+        "question": "Zväzky nervových vlákien v periférnom nerve sú obklopené perineuriom.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          0
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Jednotlivé zväzky (fasciculi) nervových vlákien obaľuje perineurium (Domoráková II, s. 380).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "Zozbierané testy 1.pdf"
+          ],
+          "images": [
+            "z1-15.png"
+          ],
+          "testKeys": [
+            "PRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 380"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "Zväzky (zväzky) nervových vlákien sú obklopené perineuriom v periférnom nervu."
+          ]
+        },
+        "curriculum": {
+          "week": 11,
+          "topic": "Nervový systém",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-389",
+        "question": "Zväzok nervových vlákien periférneho nervu je obalený retikulárnym väzivom endoneuria.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          1
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Zväzok (fasciculus) obaľuje perineurium; endoneurium z retikulárnych vlákien obaľuje jednotlivé nervové vlákna (Domoráková II, s. 380). ⚠ Na overenie u vyučujúceho: Kľúč v zdroji chýba (2. zapocet, z2-034/z2-052 Q5: viditeľná je len označená odpoveď študenta „Nepravda“). Návrh podľa knihy.",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "2. zapocet.pdf"
+          ],
+          "images": [
+            "z2-034.jpg",
+            "z2-052.jpg"
+          ],
+          "testKeys": [],
+          "textbookRefs": [
+            "Domoráková II, s. 380"
+          ],
+          "keyConfidence": "low"
+        },
+        "curriculum": {
+          "week": 11,
+          "topic": "Nervový systém",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-391",
+        "question": "Endoneurium obklopuje zväzky axónov.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          1
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Endoneurium obklopuje jednotlivé nervové vlákna; zväzky obaľuje perineurium (Domoráková II, s. 380).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "Zozbierané testy 1.pdf"
+          ],
+          "images": [
+            "z1-21.png"
+          ],
+          "testKeys": [
+            "NEPRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 380"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "endoneurium obklopuje zväzky axónov"
+          ]
+        },
+        "curriculum": {
+          "week": 11,
+          "topic": "Nervový systém",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-394",
+        "question": "Každý zväzok nervových vlákien (fasciculus) je obklopený epineuriom.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          1
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Každý zväzok obaľuje perineurium; epineurium obaľuje celý nerv a ako epineurium profundum vypĺňa priestor medzi zväzkami (Domoráková II, s. 380).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "Zozbierané testy 1.pdf"
+          ],
+          "images": [
+            "z1-21.png"
+          ],
+          "testKeys": [
+            "NEPRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 380"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "každý nervový zväzok (fascicle) je obklopený epineuriom"
+          ]
+        },
+        "curriculum": {
+          "week": 11,
+          "topic": "Nervový systém",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-395",
+        "question": "Miechové nervy patria do centrálneho nervového systému.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          1
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Miechové nervy (nervi spinales) patria do periférneho nervového systému; CNS tvorí mozog s mozočkom a miecha (Domoráková II, s. 345, 380; Miko a kol., kap. Nervové tkanivo). ⚠ Na overenie u vyučujúceho: Kľúč v zdroji nejasný (Zozbierané testy 1, z1-21: predpona „F:“, ale riadok zelený). Návrh NEPRAVDA podľa knihy.",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "Zozbierané testy 1.pdf"
+          ],
+          "images": [
+            "z1-21.png"
+          ],
+          "testKeys": [],
+          "textbookRefs": [
+            "Domoráková II, s. 345",
+            "Domoráková II, s. 380",
+            "Miko a kol., kap. Nervové tkanivo"
+          ],
+          "keyConfidence": "low",
+          "originalTexts": [
+            "miechové nervy patria do centrálneho nervového systému"
+          ]
+        },
+        "curriculum": {
+          "week": 11,
+          "topic": "Nervový systém",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-396",
+        "question": "Myelínová pošva je uložená na periférii axónu.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          0
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Nervové vlákno má uprostred axón, ktorý je na povrchu pokrytý obalmi – myelínovou a Schwannovou pošvou (Domoráková II, s. 380).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "Zozbierané testy 1.pdf"
+          ],
+          "images": [
+            "z1-21.png"
+          ],
+          "testKeys": [
+            "PRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 380"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "myelínová vrstva je umiestnená na periférii axónu"
+          ]
+        },
+        "curriculum": {
+          "week": 11,
+          "topic": "Nervový systém",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-397",
+        "question": "Periférny nerv pozostáva zo zväzkov nervových vlákien.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          0
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Periférne nervy sú zväzky nervových vlákien s väzivovými obalmi (Domoráková II, s. 380; Miko a kol., kap. Nervové tkanivo).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "Zozbierané testy 1.pdf"
+          ],
+          "images": [
+            "z1-22.png"
+          ],
+          "testKeys": [
+            "PRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 380",
+            "Miko a kol., kap. Nervové tkanivo"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "periférny nerv pozostáva zo zväzku nervových vlákien"
+          ]
+        },
+        "curriculum": {
+          "week": 11,
+          "topic": "Nervový systém",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-398",
+        "question": "Perineurium obaľuje jednotlivé axóny.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          1
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Perineurium obaľuje zväzky nervových vlákien; jednotlivé vlákna obaľuje endoneurium (Domoráková II, s. 380).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "Zozbierané testy 1.pdf"
+          ],
+          "images": [
+            "z1-21.png"
+          ],
+          "testKeys": [
+            "NEPRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 380"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "perineurium obaľuje jednotlivé axóny"
+          ]
+        },
+        "curriculum": {
+          "week": 11,
+          "topic": "Nervový systém",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-399",
+        "question": "Ependýmové bunky pokrývajúce plexus choroideus majú na povrchu stereocílie.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          1
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Ependýmové bunky majú na apikálnom povrchu kinocílie a mikroklky, nie stereocílie; bunky plexus choroideus sú modifikované ependymocyty (Domoráková I, s. 189; Miko a kol., kap. Nervové tkanivo; Miko a kol., kap. Centrálny a periférny nervový systém).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "2. zapocet.pdf"
+          ],
+          "images": [
+            "z2-039.jpg",
+            "z2-040.jpg",
+            "z2-048.jpg",
+            "z2-055.jpg"
+          ],
+          "testKeys": [
+            "NEPRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková I, s. 189",
+            "Miko a kol., kap. Nervové tkanivo",
+            "Miko a kol., kap. Centrálny a periférny nervový systém"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "Ependýmové bunky, pokrývajúce plexus choroideus, majú na povrchu stereocílie."
+          ]
+        },
+        "curriculum": {
+          "week": 11,
+          "topic": "Nervový systém",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-400",
+        "question": "Epitel plexus choroideus je viacvrstvový plochý.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          1
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Plexus choroideus pokrýva jedna vrstva kubických (modifikovaných ependýmových) buniek (Miko a kol., kap. Centrálny a periférny nervový systém).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "2. zapocet.pdf"
+          ],
+          "images": [
+            "z2-029.jpg",
+            "z2-075.jpg"
+          ],
+          "testKeys": [
+            "NEPRAVDA"
+          ],
+          "textbookRefs": [
+            "Miko a kol., kap. Centrálny a periférny nervový systém"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "Epitel choroidálneho plexu je viacvrstvový plochý."
+          ]
+        },
+        "curriculum": {
+          "week": 11,
+          "topic": "Nervový systém",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-401",
+        "question": "Epitelové bunky plexus choroideus sú kubické, usporiadané v jednej vrstve a sú špecializované na tvorbu mozgovomiechového moku.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          0
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Plexus choroideus je pokrytý kubickými ependýmovými bunkami a je miestom tvorby mozgovomiechového moku (Miko a kol., kap. Centrálny a periférny nervový systém).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "2. zapocet.pdf"
+          ],
+          "images": [
+            "z2-096.jpg",
+            "z2-097.jpg"
+          ],
+          "testKeys": [
+            "PRAVDA"
+          ],
+          "textbookRefs": [
+            "Miko a kol., kap. Centrálny a periférny nervový systém"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "Epitelové bunky choroidálneho plexu sú kubické, usporiadané do jednej vrstvy a sú špecializované na produkciu a reguláciu CSF."
+          ]
+        },
+        "curriculum": {
+          "week": 11,
+          "topic": "Nervový systém",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-402",
+        "question": "Plexus choroideus má bohaté cievne zásobenie fenestrovanými kapilárami, ktoré umožňujú prechod zložiek plazmy pri tvorbe mozgovomiechového moku.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          0
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Súčasťou plexus choroideus je riedke kolagénové väzivo bohaté na fenestrované kapiláry, z ktorých sa tvorí mozgovomiechový mok (Miko a kol., kap. Centrálny a periférny nervový systém).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "2. zapocet.pdf"
+          ],
+          "images": [
+            "z2-083.jpg",
+            "z2-084.jpg",
+            "z2-085.jpg"
+          ],
+          "testKeys": [
+            "PRAVDA"
+          ],
+          "textbookRefs": [
+            "Miko a kol., kap. Centrálny a periférny nervový systém"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "Plexus choroideus má bohaté cievne zásobenie fenestrovanými kapilárami",
+            "Plexus choroideus má bohaté cievne zásobenie fenestrovanými kapilárami, ktoré umožňujú prechod zložiek plazmy pre tvorbu CSF."
+          ]
+        },
+        "curriculum": {
+          "week": 11,
+          "topic": "Nervový systém",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-404",
+        "question": "Plexus choroideus je pokrytý vrstvou kubických ependýmových buniek.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          0
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Plexus choroideus pokrýva jedna vrstva kubických (modifikovaných) ependýmových buniek (Miko a kol., kap. Centrálny a periférny nervový systém; Domoráková I, s. 189).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "Zozbierané testy 1.pdf"
+          ],
+          "images": [
+            "z1-15.png",
+            "z1-20.png"
+          ],
+          "testKeys": [
+            "PRAVDA"
+          ],
+          "textbookRefs": [
+            "Miko a kol., kap. Centrálny a periférny nervový systém",
+            "Domoráková I, s. 189"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "Plexus choroidus je pokrytý vrstvou buniek kubického ependymalu.",
+            "Plexus choroidus je pokrytý vrstvou kubických ependymálnych buniek."
+          ]
+        },
+        "curriculum": {
+          "week": 11,
+          "topic": "Nervový systém",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-411",
+        "question": "Plexus choroideus je pokrytý modifikovanými ependýmovými bunkami.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          0
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Plexus choroideus je pokrytý modifikovanými ependymocytmi (Miko a kol., kap. Centrálny a periférny nervový systém).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "Zozbierané testy 1.pdf"
+          ],
+          "images": [
+            "z1-22.png"
+          ],
+          "testKeys": [
+            "PRAVDA"
+          ],
+          "textbookRefs": [
+            "Miko a kol., kap. Centrálny a periférny nervový systém"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "choroidný plexus je pokrytý upravenými bunkami ependymalu"
+          ]
+        },
+        "curriculum": {
+          "week": 11,
+          "topic": "Nervový systém",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-410",
+        "question": "Plexus choroideus je pokrytý kubickými až cylindrickými bunkami.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          0
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Pokrývajú ho kubické modifikované ependýmové bunky; ependým je všeobecne kubický až nízky cylindrický (Miko a kol., kap. Centrálny a periférny nervový systém; Domoráková I, s. 189).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "Zozbierané testy 1.pdf"
+          ],
+          "images": [
+            "z1-22.png"
+          ],
+          "testKeys": [
+            "PRAVDA"
+          ],
+          "textbookRefs": [
+            "Miko a kol., kap. Centrálny a periférny nervový systém",
+            "Domoráková I, s. 189"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "choroid plexus je lemovaný kvádrovými / stĺpcovými bunkami"
+          ]
+        },
+        "curriculum": {
+          "week": 11,
+          "topic": "Nervový systém",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-406",
+        "question": "Plexus choroideus obsahuje bohato vaskularizované riedke kolagénové väzivo.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          0
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Plexus choroideus je bohatý na krvné cievy v riedkom kolagénovom väzive (Miko a kol., kap. Centrálny a periférny nervový systém).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "Zozbierané testy 1.pdf"
+          ],
+          "images": [
+            "z1-13.png",
+            "z1-14.png",
+            "z1-21.png"
+          ],
+          "testKeys": [
+            "PRAVDA"
+          ],
+          "textbookRefs": [
+            "Miko a kol., kap. Centrálny a periférny nervový systém"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "Plexus choroidus obsahuje bohato vaskularizované riedke kolagénové väzivo."
+          ]
+        },
+        "curriculum": {
+          "week": 11,
+          "topic": "Nervový systém",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-407",
+        "question": "Plexus choroideus sa nachádza v mozgových komorách a produkuje mozgovomiechový mok.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          0
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Plexus choroideus v mozgových komorách je miestom produkcie mozgovomiechového moku (Miko a kol., kap. Centrálny a periférny nervový systém).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "2. zapocet.pdf"
+          ],
+          "images": [
+            "z2-007.jpg"
+          ],
+          "testKeys": [
+            "PRAVDA"
+          ],
+          "textbookRefs": [
+            "Miko a kol., kap. Centrálny a periférny nervový systém"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "Plexus choroidus sa nachádza v mozgových komorách a produkuje mozgovomiechový mok (CSF)."
+          ]
+        },
+        "curriculum": {
+          "week": 11,
+          "topic": "Nervový systém",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-412",
+        "question": "Plexus choroideus produkuje mozgovomiechový mok.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          0
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Plexus choroideus je miestom produkcie mozgovomiechového moku (Miko a kol., kap. Centrálny a periférny nervový systém).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "Zozbierané testy 1.pdf"
+          ],
+          "images": [
+            "z1-21.png"
+          ],
+          "testKeys": [
+            "PRAVDA"
+          ],
+          "textbookRefs": [
+            "Miko a kol., kap. Centrálny a periférny nervový systém"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "choroidný plexus produkuje CSF (celebrospinálny mok)"
+          ]
+        },
+        "curriculum": {
+          "week": 11,
+          "topic": "Nervový systém",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-408",
+        "question": "Stróma plexus choroideus sa skladá z hustého kolagénového väziva.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          1
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Stróma plexus choroideus je riedke kolagénové väzivo bohaté na fenestrované kapiláry (Miko a kol., kap. Centrálny a periférny nervový systém). ⚠ Na overenie u vyučujúceho: Kópie majú opačné kľúče: h2z-408 NEPRAVDA, h2z-409 PRAVDA (Zozbierané testy 1, z1-19 Q54, farba). Miko jednoznačne uvádza riedke väzivo; Domoráková plexus neopisuje.",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "Zozbierané testy 1.pdf"
+          ],
+          "images": [
+            "z1-19.png",
+            "z1-31.png"
+          ],
+          "testKeys": [
+            "NEPRAVDA",
+            "PRAVDA"
+          ],
+          "textbookRefs": [
+            "Miko a kol., kap. Centrálny a periférny nervový systém"
+          ],
+          "keyConfidence": "low",
+          "originalTexts": [
+            "Stroma plexus choroidus sa skladá z hustého kolagénového spojivového tkaniva",
+            "Troma choroidálneho plexu sa skladá z hustého kolagénového spojivového tkaniva."
+          ]
+        },
+        "curriculum": {
+          "week": 11,
+          "topic": "Nervový systém",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-413",
+        "question": "Telá neurónov v spinálnom gangliu sú veľké a majú výraznú Nisslovu substanciu.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          0
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Pseudounipolárne neuróny spinálneho ganglia merajú 20–50 µm a ich bazofilná cytoplazma obsahuje Nisslovu hmotu (Domoráková I, s. 182; Domoráková II, s. 386). Poznámka: Domoráková opisuje Nisslovu hmotu týchto neurónov ako jemné zrnká (gryochrómne neuróny, Domoráková I, s. 40), nie ako hrubé hrudky; slovo „výraznú“ preto knihy jednoznačne nepotvrdzujú. Ponechaný kľúč PRAVDA.",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "2. zapocet.pdf"
+          ],
+          "images": [
+            "z2-041.jpg",
+            "z2-042.jpg",
+            "z2-046.jpg",
+            "z2-047.jpg"
+          ],
+          "testKeys": [
+            "PRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková I, s. 182",
+            "Domoráková I, s. 40",
+            "Domoráková II, s. 386"
+          ],
+          "keyConfidence": "medium",
+          "originalTexts": [
+            "Bunkové telá neurónov v spinálnom gangliu sú veľké a vykazujú výraznú Nisslovu substanciu."
+          ]
+        },
+        "curriculum": {
+          "week": 11,
+          "topic": "Nervový systém",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-414",
+        "question": "Spinálne ganglion je tvorené pseudounipolárnymi neurónmi, satelitovými bunkami a výbežkami neurónov.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          0
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Stróma spinálneho ganglia obsahuje telá pseudounipolárnych neurónov obklopené satelitovými bunkami a myelinizované axóny (Domoráková II, s. 384; Miko a kol., kap. Centrálny a periférny nervový systém).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "Zozbierané testy 1.pdf"
+          ],
+          "images": [
+            "z1-16.png",
+            "z1-20.png"
+          ],
+          "testKeys": [
+            "PRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 384",
+            "Miko a kol., kap. Centrálny a periférny nervový systém"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "Miechový ganglion je tvorený pseudounipolárnymi neurónmi, satelitnými bunkami a neurónovými výbežkami."
+          ]
+        },
+        "curriculum": {
+          "week": 11,
+          "topic": "Nervový systém",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-418",
+        "question": "Neuróny spinálnych ganglií sú pseudounipolárne.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          0
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Bunky spinálnych ganglií sú pseudounipolárne neuróny s výbežkom vetviacim sa do tvaru T (Domoráková II, s. 384; Domoráková I, s. 182).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "Zozbierané testy 1.pdf"
+          ],
+          "images": [
+            "z1-21.png",
+            "z1-22.png"
+          ],
+          "testKeys": [
+            "PRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 384",
+            "Domoráková I, s. 182"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "Neuróny spinálnych ganglií sú pseudounipolárne neuróny",
+            "pseudounipolárne neuróny v spinálnych gangliách",
+            "telieska pseudounipolárnych neurónov sa nachádzajú v spinálnom gangliu"
+          ]
+        },
+        "curriculum": {
+          "week": 11,
+          "topic": "Nervový systém",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-415",
+        "question": "Spinálne ganglion obsahuje bipolárne neuróny a satelitové bunky.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          1
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Spinálne ganglion obsahuje pseudounipolárne, nie bipolárne neuróny (Domoráková II, s. 384; Miko a kol., kap. Centrálny a periférny nervový systém).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "Zozbierané testy 1.pdf"
+          ],
+          "images": [
+            "z1-18.png",
+            "z1-29.png"
+          ],
+          "testKeys": [
+            "NEPRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 384",
+            "Miko a kol., kap. Centrálny a periférny nervový systém"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "Miechový ganglion obsahuje bipolárne neuróny a satelitné bunky."
+          ]
+        },
+        "curriculum": {
+          "week": 11,
+          "topic": "Nervový systém",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-416",
+        "question": "Spinálne ganglion obsahuje (pozostáva z) multipolárne neuróny a satelitové bunky.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          1
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Neuróny spinálnych ganglií sú pseudounipolárne; multipolárne neuróny majú autonómne gangliá (Domoráková II, s. 384, 387).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "Zozbierané testy 1.pdf"
+          ],
+          "images": [
+            "z1-15.png",
+            "z1-21.png"
+          ],
+          "testKeys": [
+            "NEPRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 384",
+            "Domoráková II, s. 387"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "Miechový ganglion obsahuje multipolárne neuróny a satelitné bunky.",
+            "spinálne gangliá pozostávajú z multipolárnych neurónov"
+          ]
+        },
+        "curriculum": {
+          "week": 11,
+          "topic": "Nervový systém",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-417",
+        "question": "Spinálne ganglion obsahuje aj oligodendrocyty.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          1
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Oligodendrocyty sú gliou CNS; v spinálnom gangliu sú satelitové a Schwannove bunky (Domoráková I, s. 182; Domoráková II, s. 384, 386).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "Zozbierané testy 1.pdf"
+          ],
+          "images": [
+            "z1-17.png"
+          ],
+          "testKeys": [
+            "NEPRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková I, s. 182",
+            "Domoráková II, s. 384",
+            "Domoráková II, s. 386"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "Miechový ganglión obsahuje tiež oligodendrity."
+          ]
+        },
+        "curriculum": {
+          "week": 11,
+          "topic": "Nervový systém",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-419",
+        "question": "Satelitové bunky sú neuróny spinálneho ganglia.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          1
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Satelitové bunky (amficyty) sú malé neurogliové bunky obklopujúce telá pseudounipolárnych neurónov, nie neuróny (Domoráková I, s. 41; Domoráková II, s. 384).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "Zozbierané testy 1.pdf"
+          ],
+          "images": [
+            "z1-13.png",
+            "z1-14.png",
+            "z1-21.png"
+          ],
+          "testKeys": [
+            "NEPRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková I, s. 41",
+            "Domoráková II, s. 384"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "Satelitné bunky sú spinálne gangliové neuróny"
+          ]
+        },
+        "curriculum": {
+          "week": 11,
+          "topic": "Nervový systém",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-420",
+        "question": "V spinálnom gangliu sú prítomné aj Schwannove bunky.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          0
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Vo vláknovej časti spinálneho ganglia sú myelinizované axóny s jadrami Schwannových buniek (Domoráková II, s. 386).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "Zozbierané testy 1.pdf"
+          ],
+          "images": [
+            "z1-13.png",
+            "z1-14.png",
+            "z1-20.png",
+            "z1-21.png"
+          ],
+          "testKeys": [
+            "PRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 386"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "Schwannove bunky sú tiež prítomné v spinálnom gangliu."
+          ]
+        },
+        "curriculum": {
+          "week": 11,
+          "topic": "Nervový systém",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-421",
+        "question": "Spinálne gangliá sú uzavreté v puzdre zo spojivového tkaniva, ktoré poskytuje štrukturálnu podporu a ochranu.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          0
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Spinálne gangliá majú na povrchu puzdro z tuhého kolagénového väziva (capsula ganglii) (Domoráková II, s. 384).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "2. zapocet.pdf"
+          ],
+          "images": [
+            "z2-004.jpg"
+          ],
+          "testKeys": [
+            "PRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 384"
+          ],
+          "keyConfidence": "high"
+        },
+        "curriculum": {
+          "week": 11,
+          "topic": "Nervový systém",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-422",
+        "question": "Telá pseudounipolárnych neurónov v spinálnych gangliách sú obklopené jednou vrstvou satelitových buniek, ktorých jadrá sú pri farbení jadrovou červeňou a luxolovou modrou červené.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          0
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Telá pseudounipolárnych neurónov obklopujú malé kubické satelitové bunky v podobe plášťa (Domoráková II, s. 384; Domoráková I, s. 41); jadrová červeň farbí jadrá na červeno. Poznámka: Farbenie jadrová červeň–luxolová modrá pre spinálne ganglion knihy neopisujú; pravdivosť farby jadier je logická (jadrové farbivo), ale nie doložená. Ponechaný kľúč PRAVDA.",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "Zozbierané testy.pdf"
+          ],
+          "images": [
+            "zt-037.jpg"
+          ],
+          "testKeys": [
+            "PRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková II, s. 384",
+            "Domoráková I, s. 41"
+          ],
+          "keyConfidence": "medium",
+          "originalTexts": [
+            "Telá pseudopolárnych neurónov sú v spinálnych gangliách pokryté jednou vrstvou satelitových buniek, ktorých jadrá sú zafarbené na červeno pri použití farbenia jadrová červeň-luxolová modrá."
+          ]
+        },
+        "curriculum": {
+          "week": 11,
+          "topic": "Nervový systém",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      },
+      {
+        "id": "h2z-426",
+        "question": "Satelitové bunky poskytujú metabolickú podporu multipolárnym motoneurónom miechy, preto sa nachádzajú aj v jej sivej hmote.",
+        "answers": [
+          "Pravda",
+          "Nepravda"
+        ],
+        "correct": [
+          1
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Satelitové bunky sú gliou PNS (gangliá); v sivej hmote miechy sú protoplazmatické astrocyty, oligodendrocyty a mikroglia (Domoráková I, s. 182, 198; Miko a kol., kap. Centrálny a periférny nervový systém).",
+            "sources": []
+          }
+        },
+        "source": {
+          "files": [
+            "2. zapocet.pdf"
+          ],
+          "images": [
+            "z2-016.jpg",
+            "z2-019.jpg",
+            "z2-069.jpg",
+            "z2-077.jpg"
+          ],
+          "testKeys": [
+            "NEPRAVDA"
+          ],
+          "textbookRefs": [
+            "Domoráková I, s. 182",
+            "Domoráková I, s. 198",
+            "Miko a kol., kap. Centrálny a periférny nervový systém"
+          ],
+          "keyConfidence": "high",
+          "originalTexts": [
+            "Satelitové bunky poskytujú metabolickú podporu multipolárnym motoneurónom miechy, preto sa nachádzajú aj v jej šedej hmote."
+          ]
+        },
+        "curriculum": {
+          "week": 11,
+          "topic": "Nervový systém",
+          "plan": "Obsahová náplň praktických cvičení z Histológie a embryológie 2, VL, ZS 2026/2027"
+        }
+      }
+    ]
+  }
+]
