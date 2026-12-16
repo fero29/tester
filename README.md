@@ -21,6 +21,7 @@ Nové podklady pred spracovaním a rozpracované veci vkladajte do [work/](work/
 - **📁 Import/Export testov** - JSON formát pre jednoduchú výmenu testov
 - **🎓 Ročníky a predmety** - Najprv výber ročníka, potom predmetu; každý ročník má vlastné predmety
 - **🧪 Biochémia v 2. ročníku** - Týždne 1–12: Zápočet so 4 možnosťami, Skúškové otázky, Tvorivé úlohy a Na čítanie podľa dostupných podkladov. Samostatný výber **Navyše oproti Medify 2** obsahuje 150 našich otázok z týždňov 7–12 bez obsahovo rovnocennej otázky v porovnanom kurze k 16. 12. 2026; pôvodné testy ostávajú zachované. [Rozsah a výsledky porovnania](docs/BIOCHEMIA_COMPARISON.md).
+- **✍️ Tvorivé úlohy na 2. zápočet** - Filter **2. zápočet – Tvorivé podľa tém** v biochémii: 103 úloh v 14 témach, všetkých 99 tvorivých zadaní Medify Biochémia 2 a 4 naše doplnenia. Zahŕňa aj súvisiace úlohy zo skorších týždňov, s vlastnými kreslenými riešeniami, vysvetlením a zdrojmi. Pôvodné týždenné testy ostávajú zachované; tematické testy majú samostatné osobné výsledky.
 - **✅ Viacero správnych odpovedí** - Podpora otázok s viacerými správnymi odpoveďami
 - **📊 Štatistiky a učenie** - Samostatné voľby pre započítanie výsledku a plánovanie opakovania
 - **⏱️ Časové limity** - 20/30/60 minút alebo bez limitu

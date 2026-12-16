@@ -1,0 +1,50 @@
+[
+ {
+  "title": "Biochémia – Tvorivé 2 – 12. Uhlíkový skelet a neesenciálne AK",
+  "description": "Tvorivé úlohy na 2. zápočet. Napíš riešenie na papier a porovnaj vzorce s odpoveďou a vysvetlením.",
+  "testType": "selfcheck",
+  "year": 2,
+  "category": "Biochémia",
+  "sectionLabel": "Týždeň",
+  "section": "2. zápočet – Tvorivé podľa tém",
+  "sortOrder": 14.12,
+  "collection": {
+   "id": "biochemia-creative2",
+   "topic": "skelet",
+   "capturedAt": "2026-12-16T14:44:21.482Z",
+   "baselineVersion": "1.19.5"
+  },
+  "questions": [
+   {
+    "question": "Napíšte reakciu fixácie amoniaku redukčnou amináciou 2-oxoglutarátu.",
+    "solutionImages": [
+     "bio-w10-glutamatdehydrogenaza.svg"
+    ],
+    "solutionNote": "Odpoveď: Glutamátdehydrogenáza: 2-oxoglutarát + NH₃ + NAD(P)H + H⁺ ⇌ glutamát + NAD(P)⁺ + H₂O.\nPrečo: Reakcia je vratná; pri redukčnej aminácii sa amoniak viaže do glutamátu. Na obrázku čítaj reverzibilnú schému sprava doľava; v tomto smere sa spotrebúva redukovaný koenzým.\nZdroj: Turecký I, s. 225–226, 252–253 (obr. 8.4, 8.22)",
+    "id": "bio-creative2-kr-g01",
+    "source": {
+     "collection": "Biochémia – 2. zápočet – Tvorivé podľa tém",
+     "medifyId": "KR-G01",
+     "medifyTopic": "skelet",
+     "url": "https://medify.sk/kurz/biochemia-2/",
+     "capturedAt": "2026-12-16T14:44:21.482Z",
+     "solutionBasis": "Vlastné riešenie podľa skrípt; text ani obrázky riešenia Medify sa nepreberajú.",
+     "localOrigins": [
+      {
+       "filename": "Biochémia – 10. týždeň – Tvorivé úlohy.json",
+       "position": 1,
+       "sha256": "8997bb0a816b32ee37c79b53cce36ab895e152e9b5c73d59be2c8835c5f9c135"
+      }
+     ],
+     "localSource": {
+      "file": "Kreatívne otázky.pdf",
+      "variants": [
+       "T29",
+       "H30"
+      ]
+     }
+    }
+   }
+  ]
+ }
+]

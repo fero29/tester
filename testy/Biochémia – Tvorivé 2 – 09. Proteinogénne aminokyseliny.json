@@ -1,0 +1,210 @@
+[
+ {
+  "title": "Biochémia – Tvorivé 2 – 09. Proteinogénne aminokyseliny",
+  "description": "Tvorivé úlohy na 2. zápočet. Napíš riešenie na papier a porovnaj vzorce s odpoveďou a vysvetlením.",
+  "testType": "selfcheck",
+  "year": 2,
+  "category": "Biochémia",
+  "sectionLabel": "Týždeň",
+  "section": "2. zápočet – Tvorivé podľa tém",
+  "sortOrder": 14.09,
+  "collection": {
+   "id": "biochemia-creative2",
+   "topic": "ak",
+   "capturedAt": "2026-12-16T14:44:21.482Z",
+   "baselineVersion": "1.19.5"
+  },
+  "questions": [
+   {
+    "question": "Napíšte vzorec arginínu.",
+    "solutionImages": [
+     "bio-x-arginin-guanidinova-skupina.svg"
+    ],
+    "solutionNote": "Odpoveď: Arginín (glukogénna bázická AK s guanidínovou skupinou, červená).\nPrečo: Arginín odovzdá amidínovú časť guanidínovej skupiny glycínu (arginín:glycín transamidináza v obličke) a zostane ornitín. Glycín dáva kostru, SAM metylovú skupinu.\nZdroj: Turecký I, s. 254–255",
+    "id": "bio-creative2-kr-a01",
+    "source": {
+     "collection": "Biochémia – 2. zápočet – Tvorivé podľa tém",
+     "medifyId": "KR-A01",
+     "medifyTopic": "ak",
+     "url": "https://medify.sk/kurz/biochemia-2/",
+     "capturedAt": "2026-12-16T14:44:21.482Z",
+     "solutionBasis": "Vlastné riešenie podľa skrípt; text ani obrázky riešenia Medify sa nepreberajú.",
+     "localOrigins": [
+      {
+       "filename": "Biochémia – Mimo týždňov – Tvorivé úlohy.json",
+       "position": 4,
+       "sha256": "121df8eb8ac38901549cd88732dd57b1756c5ec67dee11a70ac256ef0f8ca33f"
+      }
+     ],
+     "localSource": {
+      "file": "Kreatívne otázky.pdf",
+      "variants": [
+       "E28"
+      ]
+     }
+    }
+   },
+   {
+    "question": "Napíšte vzorce aminokyselín, ktoré môžu byť fosforylované proteínkinázami.",
+    "solutionImages": [
+     "bio-w03-fosforylovane-aminokyseliny.svg"
+    ],
+    "solutionNote": "Odpoveď: Serín, treonín, tyrozín – fosfát sa viaže na ich –OH skupinu (červená).\nPrečo: Fosfoesterová väzba vzniká len s hydroxylovou skupinou postranného reťazca. Ser/Thr fosforylujú napr. PKA a PKC, Tyr tyrozínkinázy (receptor pre inzulín).\nZdroj: Turecký I, s. 68 a 116–117 (fosforylácia serínových zvyškov); Ďurfinová I, s. 20–21 (2.1.2.2 Katalytické receptory)\nPozor: Fosforyláciu treonínu učebnice v týchto kapitolách výslovne nespomínajú (uvádzajú serín a tyrozín); treonín je doplnený zo všeobecnej biochémie.",
+    "id": "bio-creative2-kr-a02",
+    "source": {
+     "collection": "Biochémia – 2. zápočet – Tvorivé podľa tém",
+     "medifyId": "KR-A02",
+     "medifyTopic": "ak",
+     "url": "https://medify.sk/kurz/biochemia-2/",
+     "capturedAt": "2026-12-16T14:44:21.482Z",
+     "solutionBasis": "Vlastné riešenie podľa skrípt; text ani obrázky riešenia Medify sa nepreberajú.",
+     "localOrigins": [
+      {
+       "filename": "Biochémia – 03. týždeň – Tvorivé úlohy.json",
+       "position": 12,
+       "sha256": "f7daeb98121d584751c37b48976710e4bdf53e1263111ff8ce8f9a241b725ac1"
+      }
+     ],
+     "localSource": {
+      "file": "Kreatívne otázky.pdf",
+      "variants": [
+       "?26 (PDF s. 36)"
+      ]
+     }
+    }
+   },
+   {
+    "solutionNote": "Odpoveď: Valín, leucín a izoleucín; všetky tri sú esenciálne rozvetvené aminokyseliny (BCAA).\nPrečo: Rozvetvený je ich alifatický postranný reťazec. Valín je glukogénny, leucín ketogénny a izoleucín glukogénny aj ketogénny.\nZdroj: Turecký I, s. 256–258 (obr. 8.25)",
+    "solutionImages": [
+     "bio-medify2-kr-a03-1.svg",
+     "bio-medify2-kr-a03-2.svg"
+    ],
+    "question": "Napíšte vzorce rozvetvených aminokyselín a uveďte, či sú esenciálne.",
+    "id": "bio-creative2-kr-a03",
+    "source": {
+     "collection": "Biochémia – 2. zápočet – Tvorivé podľa tém",
+     "medifyId": "KR-A03",
+     "medifyTopic": "ak",
+     "url": "https://medify.sk/kurz/biochemia-2/",
+     "capturedAt": "2026-12-16T14:44:21.482Z",
+     "solutionBasis": "Vlastné riešenie podľa skrípt; text ani obrázky riešenia Medify sa nepreberajú."
+    }
+   },
+   {
+    "solutionNote": "Odpoveď: Síru obsahujú proteínové aminokyseliny cysteín a metionín.\nPrečo: Cysteín má tiolovú skupinu –SH a môže tvoriť disulfid cystín. Metionín obsahuje tioéter –S–CH₃ a je esenciálny; cez SAM poskytuje metylové skupiny.\nZdroj: Turecký I, s. 249–251 (metabolizmus cysteínu a metionínu)\nPozor: Cystín je disulfid dvoch cysteínových zvyškov; nie je ďalšou samostatne kódovanou aminokyselinou.",
+    "solutionImages": [
+     "bio-medify2-kr-a04-1.svg"
+    ],
+    "question": "Napíšte vzorce aminokyselín obsahujúcich síru.",
+    "id": "bio-creative2-kr-a04",
+    "source": {
+     "collection": "Biochémia – 2. zápočet – Tvorivé podľa tém",
+     "medifyId": "KR-A04",
+     "medifyTopic": "ak",
+     "url": "https://medify.sk/kurz/biochemia-2/",
+     "capturedAt": "2026-12-16T14:44:21.482Z",
+     "solutionBasis": "Vlastné riešenie podľa skrípt; text ani obrázky riešenia Medify sa nepreberajú."
+    }
+   },
+   {
+    "solutionNote": "Odpoveď: Bežne vyčleňovaná skupina aromatických aminokyselín: fenylalanín, tyrozín, tryptofán.\nPrečo: Fenylalanín má fenyl, tyrozín fenol a tryptofán indol. Fenylalanín a tryptofán sú esenciálne, tyrozín sa môže tvoriť z fenylalanínu.\nZdroj: Turecký I, s. 247–248, 258–260\nPozor: Aj imidazol histidínu je chemicky aromatický; v bežnom biochemickom členení sa histidín uvádza medzi bázickými aminokyselinami.",
+    "solutionImages": [
+     "bio-medify2-kr-a05-1.svg",
+     "bio-medify2-kr-a05-2.svg"
+    ],
+    "question": "Napíšte vzorce aromatických aminokyselín.",
+    "id": "bio-creative2-kr-a05",
+    "source": {
+     "collection": "Biochémia – 2. zápočet – Tvorivé podľa tém",
+     "medifyId": "KR-A05",
+     "medifyTopic": "ak",
+     "url": "https://medify.sk/kurz/biochemia-2/",
+     "capturedAt": "2026-12-16T14:44:21.482Z",
+     "solutionBasis": "Vlastné riešenie podľa skrípt; text ani obrázky riešenia Medify sa nepreberajú."
+    }
+   },
+   {
+    "solutionNote": "Odpoveď: Kyslé aminokyseliny: aspartát a glutamát. Ich amidy: asparagín a glutamín.\nPrečo: Amidácia sa týka karboxylu postranného reťazca, nie α-karboxylu. Aspartát/asparagín majú 4 uhlíky, glutamát/glutamín 5.\nZdroj: Turecký I, s. 251–253 (obr. 8.21–8.22)",
+    "solutionImages": [
+     "bio-medify2-kr-a06-1.svg",
+     "bio-medify2-kr-a06-2.svg"
+    ],
+    "question": "Napíšte vzorce kyslých aminokyselín a ich amidov.",
+    "id": "bio-creative2-kr-a06",
+    "source": {
+     "collection": "Biochémia – 2. zápočet – Tvorivé podľa tém",
+     "medifyId": "KR-A06",
+     "medifyTopic": "ak",
+     "url": "https://medify.sk/kurz/biochemia-2/",
+     "capturedAt": "2026-12-16T14:44:21.482Z",
+     "solutionBasis": "Vlastné riešenie podľa skrípt; text ani obrázky riešenia Medify sa nepreberajú."
+    }
+   },
+   {
+    "solutionNote": "Odpoveď: Bázické aminokyseliny: lyzín, arginín a histidín.\nPrečo: Postranné reťazce obsahujú ε-aminoskupinu, guanidínovú skupinu alebo imidazol. Histidín je slabšia báza a jeho imidazol ľahko prijíma i odovzdáva protón.\nZdroj: Turecký I, s. 254–255 (obr. 8.23–8.24)\nPozor: Lineárne vzorce sú v neionizovanej učebnicovej forme; pri fyziologickom pH majú lyzín a arginín kladne nabité postranné reťazce.",
+    "solutionImages": [
+     "bio-medify2-kr-a07-1.svg",
+     "bio-medify2-kr-a07-2.svg"
+    ],
+    "question": "Napíšte vzorce bázických aminokyselín.",
+    "id": "bio-creative2-kr-a07",
+    "source": {
+     "collection": "Biochémia – 2. zápočet – Tvorivé podľa tém",
+     "medifyId": "KR-A07",
+     "medifyTopic": "ak",
+     "url": "https://medify.sk/kurz/biochemia-2/",
+     "capturedAt": "2026-12-16T14:44:21.482Z",
+     "solutionBasis": "Vlastné riešenie podľa skrípt; text ani obrázky riešenia Medify sa nepreberajú."
+    }
+   },
+   {
+    "solutionNote": "Odpoveď: Prolín a glycín. Prolín má sekundárnu aminoskupinu v päťčlennom kruhu; glycín má na α-uhlíku dva vodíky, preto je achirálny.\nPrečo: Pri prolíne sa postranný reťazec uzatvára na dusík α-aminoskupiny. Glycín ako jediná bežná proteínová aminokyselina nemá D/L formu.\nZdroj: Turecký I, s. 225, 243–245, 254\nPozor: „Iminokyselina“ je tradičný názov prolínu; presnejšie ide o aminokyselinu so sekundárnou aminoskupinou, nie so skupinou C=NH.",
+    "solutionImages": [
+     "bio-medify2-kr-a08-1.svg"
+    ],
+    "question": "Napíšte vzorec iminokyseliny a aminokyseliny, ktorá nemá chirálny uhlík.",
+    "id": "bio-creative2-kr-a08",
+    "source": {
+     "collection": "Biochémia – 2. zápočet – Tvorivé podľa tém",
+     "medifyId": "KR-A08",
+     "medifyTopic": "ak",
+     "url": "https://medify.sk/kurz/biochemia-2/",
+     "capturedAt": "2026-12-16T14:44:21.482Z",
+     "solutionBasis": "Vlastné riešenie podľa skrípt; text ani obrázky riešenia Medify sa nepreberajú."
+    }
+   },
+   {
+    "solutionNote": "Odpoveď: Serín: HO–CH₂–CH(NH₂)–COOH. Neesenciálna glukogénna aminokyselina; prekurzor glycínu, cysteínu, fosfolipidov a sfingoidnej kostry, donor jednouhlíkových zvyškov pre THF.\nPrečo: Deaminácia dáva pyruvát. Postranná –OH skupina sa v proteínoch môže fosforylovať a v serínových proteázach tvorí súčasť aktívneho miesta.\nZdroj: Turecký I, s. 246–247 (obr. 8.17)",
+    "solutionImages": [
+     "bio-medify2-kr-a09-1.svg"
+    ],
+    "question": "Napíšte vzorec serínu a uveďte jeho význam.",
+    "id": "bio-creative2-kr-a09",
+    "source": {
+     "collection": "Biochémia – 2. zápočet – Tvorivé podľa tém",
+     "medifyId": "KR-A09",
+     "medifyTopic": "ak",
+     "url": "https://medify.sk/kurz/biochemia-2/",
+     "capturedAt": "2026-12-16T14:44:21.482Z",
+     "solutionBasis": "Vlastné riešenie podľa skrípt; text ani obrázky riešenia Medify sa nepreberajú."
+    }
+   },
+   {
+    "solutionNote": "Odpoveď: Napríklad valín a leucín (možno uviesť aj iné esenciálne aminokyseliny).\nPrečo: Ich uhlíkový skelet si človek nevie vytvoriť v potrebnom množstve, preto ich prijíma potravou. Oba zvolené príklady patria medzi BCAA.\nZdroj: Turecký I, s. 256–258 (obr. 8.25)",
+    "solutionImages": [
+     "bio-medify2-kr-a03-1.svg"
+    ],
+    "question": "Napíšte vzorce dvoch esenciálnych aminokyselín.",
+    "id": "bio-creative2-kr-a10",
+    "source": {
+     "collection": "Biochémia – 2. zápočet – Tvorivé podľa tém",
+     "medifyId": "KR-A10",
+     "medifyTopic": "ak",
+     "url": "https://medify.sk/kurz/biochemia-2/",
+     "capturedAt": "2026-12-16T14:44:21.482Z",
+     "solutionBasis": "Vlastné riešenie podľa skrípt; text ani obrázky riešenia Medify sa nepreberajú."
+    }
+   }
+  ]
+ }
+]

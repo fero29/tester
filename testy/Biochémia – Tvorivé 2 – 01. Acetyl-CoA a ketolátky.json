@@ -1,0 +1,531 @@
+[
+ {
+  "title": "Biochémia – Tvorivé 2 – 01. Acetyl-CoA a ketolátky",
+  "description": "Tvorivé úlohy na 2. zápočet. Napíš riešenie na papier a porovnaj vzorce s odpoveďou a vysvetlením.",
+  "testType": "selfcheck",
+  "year": 2,
+  "category": "Biochémia",
+  "sectionLabel": "Týždeň",
+  "section": "2. zápočet – Tvorivé podľa tém",
+  "sortOrder": 14.01,
+  "collection": {
+   "id": "biochemia-creative2",
+   "topic": "keto",
+   "capturedAt": "2026-12-16T14:44:21.482Z",
+   "baselineVersion": "1.19.5"
+  },
+  "questions": [
+   {
+    "question": "Napíšte reakciu vzniku acetoacetyl-CoA v procese tvorby ketolátok (aj názov enzýmu).",
+    "solutionImages": [
+     "bio-w07-acetoacetyl-coa-vznik.svg"
+    ],
+    "solutionNote": "Odpoveď: Acetoacetyl-CoA-tioláza (tioláza): 2 acetyl-CoA ⇌ acetoacetyl-CoA + HS-CoA.\nPrečo: Je to opačná tiolázová reakcia v mitochondriách pečene – kondenzácia dvoch acetyl-CoA; nezamieňať s HMG-CoA-syntázou, ktorá pridáva až tretí acetyl-CoA.\nZdroj: Turecký I, s. 211 (obr. 7.4)\nPozor: Obr. 7.4 enzým označuje len „tioláza“, text s. 212 pri ketolýze „acetoacetyl-CoA-tioláza“; uvedené sú oba názvy.",
+    "id": "bio-creative2-kr-k01",
+    "source": {
+     "collection": "Biochémia – 2. zápočet – Tvorivé podľa tém",
+     "medifyId": "KR-K01",
+     "medifyTopic": "keto",
+     "url": "https://medify.sk/kurz/biochemia-2/",
+     "capturedAt": "2026-12-16T14:44:21.482Z",
+     "solutionBasis": "Vlastné riešenie podľa skrípt; text ani obrázky riešenia Medify sa nepreberajú.",
+     "localOrigins": [
+      {
+       "filename": "Biochémia – 07. týždeň – Tvorivé úlohy.json",
+       "position": 7,
+       "sha256": "ba33afd959cd7a4b39f2c717a1cce377f03827b1117d74b8aa7a07995bdbeef5"
+      }
+     ],
+     "localSource": {
+      "file": "Kreatívne otázky.pdf",
+      "variants": [
+       "T30",
+       "O28"
+      ]
+     }
+    }
+   },
+   {
+    "question": "Napíšte vzorec zlúčeniny, ktorá vzniká reakciou acetoacetyl-CoA s ďalšou molekulou acetyl-CoA. / Napíšte vzorec prekurzora kyseliny acetooctovej v ketogenéze.",
+    "solutionImages": [
+     "bio-w07-hmg-coa-vzorec.svg"
+    ],
+    "solutionNote": "Odpoveď: β-Hydroxy-β-metylglutaryl-CoA (HMG-CoA): HOOC–CH₂–C(OH)(CH₃)–CH₂–CO~S-CoA.\nPrečo: Vzniká účinkom mitochondriovej HMG-CoA-syntázy, rýchlosť limitujúceho enzýmu ketogenézy (najmä v pečeni); cytosólová HMG-CoA slúži na syntézu cholesterolu.\nZdroj: Turecký I, s. 211 (obr. 7.4)",
+    "id": "bio-creative2-kr-k02",
+    "source": {
+     "collection": "Biochémia – 2. zápočet – Tvorivé podľa tém",
+     "medifyId": "KR-K02",
+     "medifyTopic": "keto",
+     "url": "https://medify.sk/kurz/biochemia-2/",
+     "capturedAt": "2026-12-16T14:44:21.482Z",
+     "solutionBasis": "Vlastné riešenie podľa skrípt; text ani obrázky riešenia Medify sa nepreberajú.",
+     "localOrigins": [
+      {
+       "filename": "Biochémia – 07. týždeň – Tvorivé úlohy.json",
+       "position": 10,
+       "sha256": "ba33afd959cd7a4b39f2c717a1cce377f03827b1117d74b8aa7a07995bdbeef5"
+      }
+     ],
+     "localSource": {
+      "file": "Kreatívne otázky.pdf",
+      "variants": [
+       "A27"
+      ]
+     }
+    }
+   },
+   {
+    "question": "Napíšte reakciu syntézy β-hydroxy-β-metylglutaryl-CoA (HMG-CoA) v ketogenéze.",
+    "solutionImages": [
+     "bio-nb-w07-hmg-coa-syntaza.svg"
+    ],
+    "solutionNote": "Odpoveď: HMG-CoA-syntáza: acetoacetyl-CoA + acetyl-CoA + H₂O → HMG-CoA + HS-CoA.\nPrečo: Rýchlosť limitujúci enzým ketogenézy, mitochondriový, najmä v pečeni; rovnaká reakcia v cytosóle dáva HMG-CoA na syntézu cholesterolu. Nezamieňať s tiolázou (2 acetyl-CoA → acetoacetyl-CoA).\nZdroj: Turecký I, s. 211 (obr. 7.4); s. 178 (obr. 6.37)\nPozor: Zadanie neurčuje dráhu (ketogenéza vs. syntéza cholesterolu) – reakcia je rovnaká, líši sa lokalizácia (mitochondria vs. cytosól). H₂O uvádza obr. 6.37, obr. 7.4 ju nepíše.",
+    "id": "bio-creative2-kr-k03",
+    "source": {
+     "collection": "Biochémia – 2. zápočet – Tvorivé podľa tém",
+     "medifyId": "KR-K03",
+     "medifyTopic": "keto",
+     "url": "https://medify.sk/kurz/biochemia-2/",
+     "capturedAt": "2026-12-16T14:44:21.482Z",
+     "solutionBasis": "Vlastné riešenie podľa skrípt; text ani obrázky riešenia Medify sa nepreberajú.",
+     "localOrigins": [
+      {
+       "filename": "Biochémia – 07. týždeň – Tvorivé úlohy.json",
+       "position": 2,
+       "sha256": "ba33afd959cd7a4b39f2c717a1cce377f03827b1117d74b8aa7a07995bdbeef5"
+      }
+     ],
+     "localSource": {
+      "file": "Kreatívne otázky.pdf",
+      "variants": [
+       "zošit s. 44 č. 104"
+      ]
+     }
+    }
+   },
+   {
+    "question": "Napíšte reakciu vzniku acetoacetátu v ketogenéze (uveďte názov enzýmu).",
+    "solutionImages": [
+     "bio-w07-acetoacetat-vznik.svg"
+    ],
+    "solutionNote": "Odpoveď: HMG-CoA-lyáza: HMG-CoA → acetoacetát + acetyl-CoA.\nPrečo: Štiepenie HMG-CoA v mitochondriách pečene uvoľní voľný acetoacetát; rýchlosť limitujúcim enzýmom ketogenézy je však predchádzajúca HMG-CoA-syntáza.\nZdroj: Turecký I, s. 211 (obr. 7.4)",
+    "id": "bio-creative2-kr-k04",
+    "source": {
+     "collection": "Biochémia – 2. zápočet – Tvorivé podľa tém",
+     "medifyId": "KR-K04",
+     "medifyTopic": "keto",
+     "url": "https://medify.sk/kurz/biochemia-2/",
+     "capturedAt": "2026-12-16T14:44:21.482Z",
+     "solutionBasis": "Vlastné riešenie podľa skrípt; text ani obrázky riešenia Medify sa nepreberajú.",
+     "localOrigins": [
+      {
+       "filename": "Biochémia – 07. týždeň – Tvorivé úlohy.json",
+       "position": 9,
+       "sha256": "ba33afd959cd7a4b39f2c717a1cce377f03827b1117d74b8aa7a07995bdbeef5"
+      }
+     ],
+     "localSource": {
+      "file": "Kreatívne otázky.pdf",
+      "variants": [
+       "I29"
+      ]
+     }
+    }
+   },
+   {
+    "question": "Napíšte vo vzorcoch reakciu vzniku β-hydroxybutyrátu v ketogenéze.",
+    "solutionImages": [
+     "bio-w07-beta-hydroxybutyrat-vznik.svg"
+    ],
+    "solutionNote": "Odpoveď: β-Hydroxybutyrát-dehydrogenáza: acetoacetát + NADH + H⁺ → β-hydroxybutyrát + NAD⁺.\nPrečo: Redukcia v mitochondriách pečene; pri β-oxidácii je pomer NADH/NAD⁺ vysoký, preto prevažuje β-hydroxybutyrát (asi 3/4 uvoľnených ketolátok).\nZdroj: Turecký I, s. 211 (obr. 7.4); s. 212",
+    "id": "bio-creative2-kr-k05",
+    "source": {
+     "collection": "Biochémia – 2. zápočet – Tvorivé podľa tém",
+     "medifyId": "KR-K05",
+     "medifyTopic": "keto",
+     "url": "https://medify.sk/kurz/biochemia-2/",
+     "capturedAt": "2026-12-16T14:44:21.482Z",
+     "solutionBasis": "Vlastné riešenie podľa skrípt; text ani obrázky riešenia Medify sa nepreberajú.",
+     "localOrigins": [
+      {
+       "filename": "Biochémia – 07. týždeň – Tvorivé úlohy.json",
+       "position": 22,
+       "sha256": "ba33afd959cd7a4b39f2c717a1cce377f03827b1117d74b8aa7a07995bdbeef5"
+      }
+     ],
+     "localSource": {
+      "file": "Kreatívne otázky.pdf",
+      "variants": [
+       "B29"
+      ]
+     }
+    }
+   },
+   {
+    "question": "Napíšte vzorec a názov ketolátky s –OH skupinou.",
+    "solutionImages": [
+     "bio-nb-w07-hydroxybutyrat.svg"
+    ],
+    "solutionNote": "Odpoveď: Kyselina β-hydroxymaslová (β-hydroxybutyrát): CH₃–CH(OH)–CH₂–COOH.\nPrečo: Chemicky nie je ketónom (nemá oxoskupinu), napriek tomu patrí medzi ketolátky; vzniká redukciou acetoacetátu (β-hydroxybutyrát-dehydrogenáza, NADH) a tvorí asi 3/4 ketolátok v krvi.\nZdroj: Turecký I, s. 211 (obr. 7.4), s. 212–213",
+    "id": "bio-creative2-kr-k06",
+    "source": {
+     "collection": "Biochémia – 2. zápočet – Tvorivé podľa tém",
+     "medifyId": "KR-K06",
+     "medifyTopic": "keto",
+     "url": "https://medify.sk/kurz/biochemia-2/",
+     "capturedAt": "2026-12-16T14:44:21.482Z",
+     "solutionBasis": "Vlastné riešenie podľa skrípt; text ani obrázky riešenia Medify sa nepreberajú.",
+     "localOrigins": [
+      {
+       "filename": "Biochémia – 07. týždeň – Tvorivé úlohy.json",
+       "position": 1,
+       "sha256": "ba33afd959cd7a4b39f2c717a1cce377f03827b1117d74b8aa7a07995bdbeef5"
+      }
+     ],
+     "localSource": {
+      "file": "Kreatívne otázky.pdf",
+      "variants": [
+       "zošit s. 43 č. 117"
+      ]
+     }
+    }
+   },
+   {
+    "question": "Napíšte vzorec látky, ktorá vzniká z β-hydroxy-β-metylglutaryl-CoA odštiepením acetyl-CoA.",
+    "solutionImages": [
+     "bio-nb-w07-acetoacetat-z-hmg-coa.svg"
+    ],
+    "solutionNote": "Odpoveď: Kyselina acetooctová (acetoacetát): CH₃–CO–CH₂–COOH (HMG-CoA-lyáza).\nPrečo: HMG-CoA-lyáza v mitochondriách pečene uvoľní prvú voľnú ketolátku; z nej vzniká redukciou β-hydroxybutyrát a neenzýmovou dekarboxyláciou acetón.\nZdroj: Turecký I, s. 211 (obr. 7.4)",
+    "id": "bio-creative2-kr-k07",
+    "source": {
+     "collection": "Biochémia – 2. zápočet – Tvorivé podľa tém",
+     "medifyId": "KR-K07",
+     "medifyTopic": "keto",
+     "url": "https://medify.sk/kurz/biochemia-2/",
+     "capturedAt": "2026-12-16T14:44:21.482Z",
+     "solutionBasis": "Vlastné riešenie podľa skrípt; text ani obrázky riešenia Medify sa nepreberajú.",
+     "localOrigins": [
+      {
+       "filename": "Biochémia – 07. týždeň – Tvorivé úlohy.json",
+       "position": 4,
+       "sha256": "ba33afd959cd7a4b39f2c717a1cce377f03827b1117d74b8aa7a07995bdbeef5"
+      }
+     ],
+     "localSource": {
+      "file": "Kreatívne otázky.pdf",
+      "variants": [
+       "zošit s. 53 č. 118"
+      ]
+     }
+    }
+   },
+   {
+    "solutionNote": "Odpoveď: Acetoacetát → acetón + CO₂; spontánna dekarboxylácia.\nPrečo: β-Oxokyselina ľahko stráca karboxylovú skupinu. Acetón sa predovšetkým vydychuje a nemá významnú úlohu ako energetický substrát.\nZdroj: Turecký I, s. 211–213 (obr. 7.4)",
+    "solutionImages": [
+     "bio-medify2-kr-k08-1.svg"
+    ],
+    "question": "Napíšte reakciu vzniku acetónu z ketolátok.",
+    "id": "bio-creative2-kr-k08",
+    "source": {
+     "collection": "Biochémia – 2. zápočet – Tvorivé podľa tém",
+     "medifyId": "KR-K08",
+     "medifyTopic": "keto",
+     "url": "https://medify.sk/kurz/biochemia-2/",
+     "capturedAt": "2026-12-16T14:44:21.482Z",
+     "solutionBasis": "Vlastné riešenie podľa skrípt; text ani obrázky riešenia Medify sa nepreberajú."
+    }
+   },
+   {
+    "question": "Napíšte vzorec látky, ktorá vzniká v Krebsovom cykle a využíva sa na aktiváciu kyseliny acetooctovej.",
+    "solutionImages": [
+     "bio-w07-sukcinyl-coa-aktivacia.svg"
+    ],
+    "solutionNote": "Odpoveď: Sukcinyl-CoA: HOOC–CH₂–CH₂–CO~S-CoA.\nPrečo: Sukcinyl-CoA je donorom CoA pre acetoacetát (CoA-transferáza) v extrahepatálnych tkanivách; pečeň CoA-transferázu nemá, preto ketolátky nevyužíva.\nZdroj: Turecký I, s. 212 (obr. 7.5)\nPozor: Zadanie na karte má „kyseliny acetoctovej“ – opravené na „acetooctovej“. Kyslá forma (COOH) podľa obr. 7.4; obr. 6.10 kreslí sukcinyl-CoA ako anión.",
+    "id": "bio-creative2-kr-k09",
+    "source": {
+     "collection": "Biochémia – 2. zápočet – Tvorivé podľa tém",
+     "medifyId": "KR-K09",
+     "medifyTopic": "keto",
+     "url": "https://medify.sk/kurz/biochemia-2/",
+     "capturedAt": "2026-12-16T14:44:21.482Z",
+     "solutionBasis": "Vlastné riešenie podľa skrípt; text ani obrázky riešenia Medify sa nepreberajú.",
+     "localOrigins": [
+      {
+       "filename": "Biochémia – 07. týždeň – Tvorivé úlohy.json",
+       "position": 16,
+       "sha256": "ba33afd959cd7a4b39f2c717a1cce377f03827b1117d74b8aa7a07995bdbeef5"
+      },
+      {
+       "filename": "Biochémia – 07. týždeň – Tvorivé úlohy.json",
+       "position": 20,
+       "sha256": "ba33afd959cd7a4b39f2c717a1cce377f03827b1117d74b8aa7a07995bdbeef5"
+      }
+     ],
+     "localSource": {
+      "file": "Kreatívne otázky.pdf",
+      "variants": [
+       "P27",
+       "G29"
+      ]
+     }
+    }
+   },
+   {
+    "question": "Napíšte vzorec látky, ktorá sa aktivitou jantaryl-CoA-transferázy premieňa na acetoacetyl-CoA.",
+    "solutionImages": [
+     "bio-w07-acetoacetat-vzorec.svg"
+    ],
+    "solutionNote": "Odpoveď: Kyselina acetooctová (acetoacetát): CH₃–CO–CH₂–COOH.\nPrečo: V extrahepatálnych tkanivách sa acetoacetát aktivuje prenosom CoA zo sukcinyl-CoA (CoA-transferáza); pečeň tento enzým nemá, preto ketolátky nevyužíva.\nZdroj: Turecký I, s. 212 (obr. 7.5)\nPozor: Jantaryl-CoA = sukcinyl-CoA; Turecký enzým volá „sukcinyl-CoA/acetoacetyl-CoA-transferáza (CoA-transferáza)“.",
+    "id": "bio-creative2-kr-k10",
+    "source": {
+     "collection": "Biochémia – 2. zápočet – Tvorivé podľa tém",
+     "medifyId": "KR-K10",
+     "medifyTopic": "keto",
+     "url": "https://medify.sk/kurz/biochemia-2/",
+     "capturedAt": "2026-12-16T14:44:21.482Z",
+     "solutionBasis": "Vlastné riešenie podľa skrípt; text ani obrázky riešenia Medify sa nepreberajú.",
+     "localOrigins": [
+      {
+       "filename": "Biochémia – 07. týždeň – Tvorivé úlohy.json",
+       "position": 13,
+       "sha256": "ba33afd959cd7a4b39f2c717a1cce377f03827b1117d74b8aa7a07995bdbeef5"
+      }
+     ],
+     "localSource": {
+      "file": "Kreatívne otázky.pdf",
+      "variants": [
+       "C27"
+      ]
+     }
+    }
+   },
+   {
+    "solutionNote": "Odpoveď: Sukcinyl-CoA:acetoacetát-CoA-transferáza (SCOT): acetoacetát + sukcinyl-CoA ⇌ acetoacetyl-CoA + sukcinát.\nPrečo: Aktivácia acetoacetátu v mitochondriách extrahepatálnych tkanív využíva CoA zo sukcinyl-CoA, priamo nespotrebúva ATP. Pečeň SCOT nemá, preto vytvorené ketolátky exportuje.\nZdroj: Turecký I, s. 212 (obr. 7.5)",
+    "solutionImages": [
+     "bio-medify2-kr-k11-1.svg"
+    ],
+    "question": "Napíšte reakciu, ktorú katalyzuje sukcinyl-CoA-transferáza pri utilizácii ketolátok.",
+    "id": "bio-creative2-kr-k11",
+    "source": {
+     "collection": "Biochémia – 2. zápočet – Tvorivé podľa tém",
+     "medifyId": "KR-K11",
+     "medifyTopic": "keto",
+     "url": "https://medify.sk/kurz/biochemia-2/",
+     "capturedAt": "2026-12-16T14:44:21.482Z",
+     "solutionBasis": "Vlastné riešenie podľa skrípt; text ani obrázky riešenia Medify sa nepreberajú."
+    }
+   },
+   {
+    "question": "Napíšte prvú reakciu, ktorá je podmienkou využitia kyseliny β-hydroxymaslovej pri utilizácii ketolátok vo svale.",
+    "solutionImages": [
+     "bio-w07-beta-hydroxybutyrat-oxidacia.svg"
+    ],
+    "solutionNote": "Odpoveď: β-Hydroxybutyrát-dehydrogenáza: β-hydroxybutyrát + NAD⁺ → acetoacetát + NADH + H⁺.\nPrečo: V extrahepatálnych tkanivách sa β-hydroxybutyrát musí najprv oxidovať na acetoacetát; až ten sa aktivuje sukcinyl-CoA na acetoacetyl-CoA.\nZdroj: Turecký I, s. 212 (obr. 7.5)",
+    "id": "bio-creative2-kr-k12",
+    "source": {
+     "collection": "Biochémia – 2. zápočet – Tvorivé podľa tém",
+     "medifyId": "KR-K12",
+     "medifyTopic": "keto",
+     "url": "https://medify.sk/kurz/biochemia-2/",
+     "capturedAt": "2026-12-16T14:44:21.482Z",
+     "solutionBasis": "Vlastné riešenie podľa skrípt; text ani obrázky riešenia Medify sa nepreberajú.",
+     "localOrigins": [
+      {
+       "filename": "Biochémia – 07. týždeň – Tvorivé úlohy.json",
+       "position": 18,
+       "sha256": "ba33afd959cd7a4b39f2c717a1cce377f03827b1117d74b8aa7a07995bdbeef5"
+      }
+     ],
+     "localSource": {
+      "file": "Kreatívne otázky.pdf",
+      "variants": [
+       "P30"
+      ]
+     }
+    }
+   },
+   {
+    "question": "Napíšte reakciu, ktorou pri využívaní ketolátok v extrahepatálnych tkanivách vzniká acetyl-CoA, a napíšte názov enzýmu.",
+    "solutionImages": [
+     "bio-w07-ketolyza-acetyl-coa.svg"
+    ],
+    "solutionNote": "Odpoveď: Acetoacetyl-CoA-tioláza: acetoacetyl-CoA + HS-CoA → 2 acetyl-CoA.\nPrečo: Posledný krok ketolýzy; 2 acetyl-CoA vstupujú do Krebsovho cyklu (spolu 20 ATP), na čo tkanivo potrebuje dostatok oxalacetátu.\nZdroj: Turecký I, s. 212 (obr. 7.5)",
+    "id": "bio-creative2-kr-k13",
+    "source": {
+     "collection": "Biochémia – 2. zápočet – Tvorivé podľa tém",
+     "medifyId": "KR-K13",
+     "medifyTopic": "keto",
+     "url": "https://medify.sk/kurz/biochemia-2/",
+     "capturedAt": "2026-12-16T14:44:21.482Z",
+     "solutionBasis": "Vlastné riešenie podľa skrípt; text ani obrázky riešenia Medify sa nepreberajú.",
+     "localOrigins": [
+      {
+       "filename": "Biochémia – 07. týždeň – Tvorivé úlohy.json",
+       "position": 19,
+       "sha256": "ba33afd959cd7a4b39f2c717a1cce377f03827b1117d74b8aa7a07995bdbeef5"
+      }
+     ],
+     "localSource": {
+      "file": "Kreatívne otázky.pdf",
+      "variants": [
+       "K26"
+      ]
+     }
+    }
+   },
+   {
+    "question": "Napíšte vzorec látky, z ktorej aktivitou tiolázy vzniká acetyl-CoA.",
+    "solutionImages": [
+     "bio-w07-tiolaza-substrat.svg"
+    ],
+    "solutionNote": "Odpoveď: Acetoacetyl-CoA: CH₃–CO–CH₂–CO~S-CoA (v β-oxidácii všeobecne 3-ketoacyl-CoA).\nPrečo: Tioláza štiepi väzbu medzi C2 a C3 β-ketoacyl-CoA za vstupu HS-CoA; pri ketolýze je substrátom acetoacetyl-CoA, v β-oxidácii 3-ketoacyl-CoA (β-ketotioláza).\nZdroj: Turecký I, s. 212 (obr. 7.5); s. 142 (obr. 6.9)\nPozor: Zadanie neurčuje dráhu; uznateľné je acetoacetyl-CoA (ketolýza) aj 3-ketoacyl-CoA (β-oxidácia), nakreslené sú oba.",
+    "id": "bio-creative2-kr-k14",
+    "source": {
+     "collection": "Biochémia – 2. zápočet – Tvorivé podľa tém",
+     "medifyId": "KR-K14",
+     "medifyTopic": "keto",
+     "url": "https://medify.sk/kurz/biochemia-2/",
+     "capturedAt": "2026-12-16T14:44:21.482Z",
+     "solutionBasis": "Vlastné riešenie podľa skrípt; text ani obrázky riešenia Medify sa nepreberajú.",
+     "localOrigins": [
+      {
+       "filename": "Biochémia – 07. týždeň – Tvorivé úlohy.json",
+       "position": 21,
+       "sha256": "ba33afd959cd7a4b39f2c717a1cce377f03827b1117d74b8aa7a07995bdbeef5"
+      }
+     ],
+     "localSource": {
+      "file": "Kreatívne otázky.pdf",
+      "variants": [
+       "B26"
+      ]
+     }
+    }
+   },
+   {
+    "question": "Napíšte vzorec látky, ktorá vzniká z acetoacetyl-CoA aktivitou tiolázy.",
+    "solutionImages": [
+     "bio-nb-w07-acetyl-coa-z-tiolazy.svg"
+    ],
+    "solutionNote": "Odpoveď: Acetyl-CoA: CH₃–CO~S-CoA (acetoacetyl-CoA + HS-CoA → 2 acetyl-CoA).\nPrečo: Posledný krok ketolýzy v extrahepatálnych tkanivách; tioláza štiepi väzbu C2–C3 za vstupu HS-CoA a acetyl-CoA vstupuje do Krebsovho cyklu. Makroergická tioesterová väzba je červená.\nZdroj: Turecký I, s. 212 (obr. 7.5)",
+    "id": "bio-creative2-kr-k15",
+    "source": {
+     "collection": "Biochémia – 2. zápočet – Tvorivé podľa tém",
+     "medifyId": "KR-K15",
+     "medifyTopic": "keto",
+     "url": "https://medify.sk/kurz/biochemia-2/",
+     "capturedAt": "2026-12-16T14:44:21.482Z",
+     "solutionBasis": "Vlastné riešenie podľa skrípt; text ani obrázky riešenia Medify sa nepreberajú.",
+     "localOrigins": [
+      {
+       "filename": "Biochémia – 07. týždeň – Tvorivé úlohy.json",
+       "position": 3,
+       "sha256": "ba33afd959cd7a4b39f2c717a1cce377f03827b1117d74b8aa7a07995bdbeef5"
+      }
+     ],
+     "localSource": {
+      "file": "Kreatívne otázky.pdf",
+      "variants": [
+       "zošit s. 49 č. 91"
+      ]
+     }
+    }
+   },
+   {
+    "solutionNote": "Odpoveď: Citrátsyntáza: oxalacetát + acetyl-CoA + H₂O → citrát + HS-CoA.\nPrečo: V matrix mitochondrie vstupuje acetylový zvyšok do citrátového cyklu. Hydrolýza tioesterovej väzby podporuje kondenzáciu; netreba ATP ani NAD⁺.\nZdroj: Turecký I, s. 70–71 (citrátový cyklus)",
+    "solutionImages": [
+     "bio-medify2-kr-k16-1.svg"
+    ],
+    "question": "Napíšte vzorcami reakciu katalyzovanú citrátsyntázou.",
+    "id": "bio-creative2-kr-k16",
+    "source": {
+     "collection": "Biochémia – 2. zápočet – Tvorivé podľa tém",
+     "medifyId": "KR-K16",
+     "medifyTopic": "keto",
+     "url": "https://medify.sk/kurz/biochemia-2/",
+     "capturedAt": "2026-12-16T14:44:21.482Z",
+     "solutionBasis": "Vlastné riešenie podľa skrípt; text ani obrázky riešenia Medify sa nepreberajú."
+    }
+   },
+   {
+    "solutionNote": "Odpoveď: ATP-citrátlyáza: citrát + HS-CoA + ATP → acetyl-CoA + oxalacetát + ADP + Pᵢ.\nPrečo: Cytosólový enzým dodáva acetyl-CoA pre syntézu VKK a cholesterolu. Acetyl-CoA z mitochondrie sa prenáša vo forme citrátu; štiepenie citrátu vyžaduje ATP.\nZdroj: Turecký I, s. 149–150 (obr. 6.14)",
+    "solutionImages": [
+     "bio-medify2-kr-k17-1.svg"
+    ],
+    "question": "Napíšte vzorcami reakciu katalyzovanú ATP-citrátlyázou.",
+    "id": "bio-creative2-kr-k17",
+    "source": {
+     "collection": "Biochémia – 2. zápočet – Tvorivé podľa tém",
+     "medifyId": "KR-K17",
+     "medifyTopic": "keto",
+     "url": "https://medify.sk/kurz/biochemia-2/",
+     "capturedAt": "2026-12-16T14:44:21.482Z",
+     "solutionBasis": "Vlastné riešenie podľa skrípt; text ani obrázky riešenia Medify sa nepreberajú."
+    }
+   },
+   {
+    "question": "Napíšte sumárnu reakciu premeny pyruvátu na acetyl-CoA a uveďte, kde prebieha.",
+    "solutionImages": [
+     "bio-w04-pyruvat-acetyl-coa.svg"
+    ],
+    "solutionNote": "Odpoveď: Pyruvát + NAD⁺ + HS-CoA → acetyl-CoA + CO₂ + NADH + H⁺ (pyruvátdehydrogenázový komplex).\nPrečo: Ireverzibilná oxidačná dekarboxylácia v matrix mitochondrie; spája glykolýzu s citrátovým cyklom. NADH dá v dýchacom reťazci 2,5 ATP. Acetyl-CoA sa už na glukózu premeniť nedá.\nZdroj: Turecký I, s. 66–68 (tab. 4.1, obr. 4.2)\nPozor: Turecký v obr. 4.2 kreslí pyruvát ako anión (COO⁻), v obr. 4.4 kyseliny ako COOH; tu je kyslá forma.",
+    "id": "bio-creative2-kr-k18",
+    "source": {
+     "collection": "Biochémia – 2. zápočet – Tvorivé podľa tém",
+     "medifyId": "KR-K18",
+     "medifyTopic": "keto",
+     "url": "https://medify.sk/kurz/biochemia-2/",
+     "capturedAt": "2026-12-16T14:44:21.482Z",
+     "solutionBasis": "Vlastné riešenie podľa skrípt; text ani obrázky riešenia Medify sa nepreberajú.",
+     "localOrigins": [
+      {
+       "filename": "Biochémia – 04. týždeň – Tvorivé úlohy.json",
+       "position": 8,
+       "sha256": "fa048ad22b2d5a0e61d8386cf63d99db88c2d73d76dcf1e4deb6a7e3ff34a280"
+      }
+     ],
+     "localSource": {
+      "file": "Kreatívne otázky.pdf",
+      "variants": [
+       "zošit s. 56 č. –"
+      ]
+     }
+    }
+   },
+   {
+    "solutionNote": "Odpoveď: Ketolátky: acetoacetát, β-hydroxybutyrát a acetón. Tvoria sa prevažne v mitochondriách hepatocytov; v krvi zvyčajne prevažuje β-hydroxybutyrát.\nPrečo: Vyšší pomer NADH/NAD⁺ v pečeni podporuje redukciu acetoacetátu na β-hydroxybutyrát. Acetón vzniká spontánnou dekarboxyláciou acetoacetátu a vydychuje sa.\nZdroj: Turecký I, s. 211–213 (obr. 7.4)",
+    "solutionImages": [
+     "bio-medify2-kr-k19-1.svg",
+     "bio-medify2-kr-k19-2.svg"
+    ],
+    "question": "Napíšte vzorce ketolátok, uveďte miesto ich syntézy a ktorá z nich je v krvi v nadbytku.",
+    "id": "bio-creative2-kr-k19",
+    "source": {
+     "collection": "Biochémia – 2. zápočet – Tvorivé podľa tém",
+     "medifyId": "KR-K19",
+     "medifyTopic": "keto",
+     "url": "https://medify.sk/kurz/biochemia-2/",
+     "capturedAt": "2026-12-16T14:44:21.482Z",
+     "solutionBasis": "Vlastné riešenie podľa skrípt; text ani obrázky riešenia Medify sa nepreberajú."
+    }
+   },
+   {
+    "solutionNote": "Odpoveď: Energeticky významné sú acetoacetát a β-hydroxybutyrát. Nízky inzulín a vysoký pomer glukagón/inzulín podporujú ketogenézu; inzulín ju tlmí.\nPrečo: Pri hladovaní sa zvyšuje prívod VKK z lipolýzy do pečene. Pokles malonyl-CoA uvoľní inhibíciu CPT I → viac β-oxidácie a acetyl-CoA; odčerpanie oxalacetátu na glukoneogenézu obmedzuje jeho oxidáciu v citrátovom cykle.\nZdroj: Turecký I, s. 213–214 (regulácia ketogenézy)",
+    "solutionImages": [
+     "bio-medify2-kr-k20-1.svg",
+     "bio-medify2-kr-k20-2.svg"
+    ],
+    "question": "Napíšte vzorce ketolátok, ktoré majú energetický význam, a uveďte reguláciu ich tvorby.",
+    "id": "bio-creative2-kr-k20",
+    "source": {
+     "collection": "Biochémia – 2. zápočet – Tvorivé podľa tém",
+     "medifyId": "KR-K20",
+     "medifyTopic": "keto",
+     "url": "https://medify.sk/kurz/biochemia-2/",
+     "capturedAt": "2026-12-16T14:44:21.482Z",
+     "solutionBasis": "Vlastné riešenie podľa skrípt; text ani obrázky riešenia Medify sa nepreberajú."
+    }
+   }
+  ]
+ }
+]

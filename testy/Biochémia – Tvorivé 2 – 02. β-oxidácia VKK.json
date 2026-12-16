@@ -1,0 +1,233 @@
+[
+ {
+  "title": "Biochémia – Tvorivé 2 – 02. β-oxidácia VKK",
+  "description": "Tvorivé úlohy na 2. zápočet. Napíš riešenie na papier a porovnaj vzorce s odpoveďou a vysvetlením.",
+  "testType": "selfcheck",
+  "year": 2,
+  "category": "Biochémia",
+  "sectionLabel": "Týždeň",
+  "section": "2. zápočet – Tvorivé podľa tém",
+  "sortOrder": 14.02,
+  "collection": {
+   "id": "biochemia-creative2",
+   "topic": "box",
+   "capturedAt": "2026-12-16T14:44:21.482Z",
+   "baselineVersion": "1.19.5"
+  },
+  "questions": [
+   {
+    "question": "Napíšte vzorec látky, ktorá vzniká ako medziprodukt aktivácie VKK.",
+    "solutionImages": [
+     "bio-nb-w07-acyladenylat.svg"
+    ],
+    "solutionNote": "Odpoveď: Acyladenylát (acyl-AMP): R–CO–O–P(O)(OH)–O–CH₂-adenozín; vzniká z VKK a ATP za odštiepenia PPᵢ (acyl-CoA-syntáza), potom R–CO~S-CoA + AMP.\nPrečo: Aktivácia VKK prebieha na vonkajšej mitochondriovej membráne (resp. ER); hydrolýza PPᵢ pyrofosfatázou ťahá reakciu doprava, takže aktivácia stojí ekvivalent 2 ATP. Vlnovka (~) je makroergická acylfosfátová (zmiešaná anhydridová) väzba.\nZdroj: Turecký I, s. 139 (obr. 6.6)\nPozor: Turecký enzým nazýva „syntáza“ (acetyl-, oktanoyl-, dodekanoyl-CoA-syntáza); bežný je aj názov acyl-CoA-syntetáza.",
+    "id": "bio-creative2-kr-b01",
+    "source": {
+     "collection": "Biochémia – 2. zápočet – Tvorivé podľa tém",
+     "medifyId": "KR-B01",
+     "medifyTopic": "box",
+     "url": "https://medify.sk/kurz/biochemia-2/",
+     "capturedAt": "2026-12-16T14:44:21.482Z",
+     "solutionBasis": "Vlastné riešenie podľa skrípt; text ani obrázky riešenia Medify sa nepreberajú.",
+     "localOrigins": [
+      {
+       "filename": "Biochémia – 07. týždeň – Tvorivé úlohy.json",
+       "position": 5,
+       "sha256": "ba33afd959cd7a4b39f2c717a1cce377f03827b1117d74b8aa7a07995bdbeef5"
+      }
+     ],
+     "localSource": {
+      "file": "Kreatívne otázky.pdf",
+      "variants": [
+       "zošit s. 57 č. 100"
+      ]
+     }
+    }
+   },
+   {
+    "solutionNote": "Odpoveď: 1. VKK + ATP ⇌ acyl-AMP + PPᵢ. 2. Acyl-AMP + HS-CoA → acyl-CoA + AMP. Enzým: acyl-CoA-syntetáza (tiokináza).\nPrečo: Acyladenylát je zmiešaný anhydrid karboxylovej a fosforečnej kyseliny. Hydrolýza PPᵢ na 2 Pᵢ posúva aktiváciu dopredu; energetická cena je ekvivalent 2 ATP.\nZdroj: Turecký I, s. 139–140 (obr. 6.6)\nPozor: Adenozín je v schéme skrátený; väzba na fosfát vedie cez kyslík 5′-OH ribózy. Učebnica používa aj názov acyl-CoA-syntáza.",
+    "solutionImages": [
+     "bio-medify2-kr-b02-1.svg",
+     "bio-medify2-kr-b02-2.svg"
+    ],
+    "question": "Napíšte reakciu aktivácie VKK na acyl-CoA v dvoch krokoch (vrátane medziproduktu).",
+    "id": "bio-creative2-kr-b02",
+    "source": {
+     "collection": "Biochémia – 2. zápočet – Tvorivé podľa tém",
+     "medifyId": "KR-B02",
+     "medifyTopic": "box",
+     "url": "https://medify.sk/kurz/biochemia-2/",
+     "capturedAt": "2026-12-16T14:44:21.482Z",
+     "solutionBasis": "Vlastné riešenie podľa skrípt; text ani obrázky riešenia Medify sa nepreberajú."
+    }
+   },
+   {
+    "question": "Napíšte reakciu, ktorou pri oxidácii VKK vzniká enoyl-CoA (koenzým skratkou).",
+    "solutionImages": [
+     "bio-w07-enoyl-coa-vznik.svg"
+    ],
+    "solutionNote": "Odpoveď: Acyl-CoA-dehydrogenáza: acyl-CoA + FAD → trans-Δ²-enoyl-CoA + FADH₂.\nPrečo: Prvá reakcia β-oxidácie – dehydrogenácia medzi α- a β-uhlíkom; koenzýmom je FAD (nie NAD⁺), preto tento krok dáva 1,5 ATP.\nZdroj: Turecký I, s. 142 (obr. 6.9)\nPozor: Trans-konfigurácia dvojitej väzby je vyjadrená len názvom, vzorec ju geometricky nekreslí.",
+    "id": "bio-creative2-kr-b03",
+    "source": {
+     "collection": "Biochémia – 2. zápočet – Tvorivé podľa tém",
+     "medifyId": "KR-B03",
+     "medifyTopic": "box",
+     "url": "https://medify.sk/kurz/biochemia-2/",
+     "capturedAt": "2026-12-16T14:44:21.482Z",
+     "solutionBasis": "Vlastné riešenie podľa skrípt; text ani obrázky riešenia Medify sa nepreberajú.",
+     "localOrigins": [
+      {
+       "filename": "Biochémia – 07. týždeň – Tvorivé úlohy.json",
+       "position": 8,
+       "sha256": "ba33afd959cd7a4b39f2c717a1cce377f03827b1117d74b8aa7a07995bdbeef5"
+      }
+     ],
+     "localSource": {
+      "file": "Kreatívne otázky.pdf",
+      "variants": [
+       "J28"
+      ]
+     }
+    }
+   },
+   {
+    "question": "Napíšte reakciu β-oxidácie, v ktorej dochádza k adícii vody, a uveďte názov enzýmu.",
+    "solutionImages": [
+     "bio-w07-enoyl-coa-hydrataza.svg"
+    ],
+    "solutionNote": "Odpoveď: Enoyl-CoA-hydratáza (krotonáza): trans-Δ²-enoyl-CoA + H₂O ⇌ L-3-hydroxyacyl-CoA.\nPrečo: Druhá reakcia β-oxidácie, stereošpecifická hydratácia – vzniká L-izomér, ktorý ďalej oxiduje NAD⁺-dependentná L-3-hydroxyacyl-CoA-dehydrogenáza; OH je na β-uhlíku (C3).\nZdroj: Turecký I, s. 142 (obr. 6.9)",
+    "id": "bio-creative2-kr-b04",
+    "source": {
+     "collection": "Biochémia – 2. zápočet – Tvorivé podľa tém",
+     "medifyId": "KR-B04",
+     "medifyTopic": "box",
+     "url": "https://medify.sk/kurz/biochemia-2/",
+     "capturedAt": "2026-12-16T14:44:21.482Z",
+     "solutionBasis": "Vlastné riešenie podľa skrípt; text ani obrázky riešenia Medify sa nepreberajú.",
+     "localOrigins": [
+      {
+       "filename": "Biochémia – 07. týždeň – Tvorivé úlohy.json",
+       "position": 17,
+       "sha256": "ba33afd959cd7a4b39f2c717a1cce377f03827b1117d74b8aa7a07995bdbeef5"
+      }
+     ],
+     "localSource": {
+      "file": "Kreatívne otázky.pdf",
+      "variants": [
+       "P28",
+       "H29"
+      ]
+     }
+    }
+   },
+   {
+    "question": "Napíšte reakciu oxidácie VKK, ktorá umožní vznik „3 ATP“ (NADH) v dýchacom reťazci.",
+    "solutionImages": [
+     "bio-w07-beta-oxidacia-3-atp.svg"
+    ],
+    "solutionNote": "Odpoveď: L-3-Hydroxyacyl-CoA-dehydrogenáza: L-3-hydroxyacyl-CoA + NAD⁺ → 3-ketoacyl-CoA + NADH + H⁺.\nPrečo: Zadanie myslí krok β-oxidácie, ktorý tvorí NADH (staršia hodnota P/O = 3); podľa Tureckého dá NADH v dýchacom reťazci 2,5 ATP, FADH₂ z acyl-CoA-dehydrogenázy len 1,5 ATP.\nZdroj: Turecký I, s. 142 (obr. 6.9), s. 144 (energetická bilancia)\nPozor: „3 ATP“ zodpovedá staršiemu prepočtu NADH = 3 ATP; Turecký uvádza 2,5 ATP. Odpoveď je NADH-tvoriaci krok.",
+    "id": "bio-creative2-kr-b05",
+    "source": {
+     "collection": "Biochémia – 2. zápočet – Tvorivé podľa tém",
+     "medifyId": "KR-B05",
+     "medifyTopic": "box",
+     "url": "https://medify.sk/kurz/biochemia-2/",
+     "capturedAt": "2026-12-16T14:44:21.482Z",
+     "solutionBasis": "Vlastné riešenie podľa skrípt; text ani obrázky riešenia Medify sa nepreberajú.",
+     "localOrigins": [
+      {
+       "filename": "Biochémia – 07. týždeň – Tvorivé úlohy.json",
+       "position": 14,
+       "sha256": "ba33afd959cd7a4b39f2c717a1cce377f03827b1117d74b8aa7a07995bdbeef5"
+      }
+     ],
+     "localSource": {
+      "file": "Kreatívne otázky.pdf",
+      "variants": [
+       "E26"
+      ]
+     }
+    }
+   },
+   {
+    "solutionNote": "Odpoveď: β-Ketotioláza: 3-ketoacyl-CoA + HS-CoA → acetyl-CoA + acyl-CoA kratší o 2 uhlíky.\nPrečo: Štvrtý krok β-oxidácie štiepi väzbu medzi C2 a C3. Vstupuje voľný CoA-SH, nie voda; pri poslednom cykle so štvoruhlíkovým substrátom vzniknú 2 acetyl-CoA.\nZdroj: Turecký I, s. 142–143 (obr. 6.9)",
+    "solutionImages": [
+     "bio-medify2-kr-b06-1.svg"
+    ],
+    "question": "Napíšte reakciu tioklastického štiepenia v β-oxidácii.",
+    "id": "bio-creative2-kr-b06",
+    "source": {
+     "collection": "Biochémia – 2. zápočet – Tvorivé podľa tém",
+     "medifyId": "KR-B06",
+     "medifyTopic": "box",
+     "url": "https://medify.sk/kurz/biochemia-2/",
+     "capturedAt": "2026-12-16T14:44:21.482Z",
+     "solutionBasis": "Vlastné riešenie podľa skrípt; text ani obrázky riešenia Medify sa nepreberajú."
+    }
+   },
+   {
+    "question": "Napíšte vzorec zlúčeniny, ktorá inhibuje vstup aktivovanej VKK do mitochondrie.",
+    "solutionImages": [
+     "bio-w07-malonyl-coa-inhibitor-cat.svg"
+    ],
+    "solutionNote": "Odpoveď: Acetyl-CoA-karboxyláza, koenzým biotín: acetyl-CoA + HCO₃⁻ + ATP → malonyl-CoA + ADP + Pᵢ.\nPrečo: Malonyl-CoA inhibuje karnitín-acyltransferázu I, takže syntéza a β-oxidácia VKK neprebiehajú naraz; pri nedostatku inzulínu malonyl-CoA chýba a VKK sa vo zvýšenej miere oxidujú.\nZdroj: Turecký I, s. 150–151 (acetyl-CoA-karboxyláza); s. 149 (tab. 6.3); s. 214 (inhibícia CAT I)",
+    "id": "bio-creative2-kr-b07",
+    "source": {
+     "collection": "Biochémia – 2. zápočet – Tvorivé podľa tém",
+     "medifyId": "KR-B07",
+     "medifyTopic": "box",
+     "url": "https://medify.sk/kurz/biochemia-2/",
+     "capturedAt": "2026-12-16T14:44:21.482Z",
+     "solutionBasis": "Vlastné riešenie podľa skrípt; text ani obrázky riešenia Medify sa nepreberajú.",
+     "localOrigins": [
+      {
+       "filename": "Biochémia – 07. týždeň – Tvorivé úlohy.json",
+       "position": 23,
+       "sha256": "ba33afd959cd7a4b39f2c717a1cce377f03827b1117d74b8aa7a07995bdbeef5"
+      }
+     ],
+     "localSource": {
+      "file": "Kreatívne otázky.pdf",
+      "variants": [
+       "L28"
+      ]
+     }
+    }
+   },
+   {
+    "solutionNote": "Odpoveď: Propionyl-CoA → D-metylmalonyl-CoA → L-metylmalonyl-CoA → sukcinyl-CoA. Karboxyláza potrebuje biotín, HCO₃⁻ a ATP; epimeráza mení konfiguráciu; mutáza používa adenozylkobalamín (B₁₂).\nPrečo: Propionyl-CoA vzniká pri oxidácii VKK s nepárnym počtom uhlíkov. Sukcinyl-CoA vstupuje do citrátového cyklu, preto je táto časť reťazca glukogénna.\nZdroj: Turecký I, s. 143–144 (obr. 6.10)\nPozor: Kondenzované vzorce D/L izomérov znázorňujú konektivitu; rozdiel konfigurácie je označený názvom. Nezamieňať metylmalonyl-CoA s malonyl-CoA.",
+    "solutionImages": [
+     "bio-medify2-kr-b08-1.svg",
+     "bio-medify2-kr-b08-2.svg",
+     "bio-medify2-kr-b08-3.svg"
+    ],
+    "question": "Napíšte vzorcami reakcie premeny propionyl-CoA na sukcinyl-CoA.",
+    "id": "bio-creative2-kr-b08",
+    "source": {
+     "collection": "Biochémia – 2. zápočet – Tvorivé podľa tém",
+     "medifyId": "KR-B08",
+     "medifyTopic": "box",
+     "url": "https://medify.sk/kurz/biochemia-2/",
+     "capturedAt": "2026-12-16T14:44:21.482Z",
+     "solutionBasis": "Vlastné riešenie podľa skrípt; text ani obrázky riešenia Medify sa nepreberajú."
+    }
+   },
+   {
+    "solutionNote": "Odpoveď: Lyzín a metionín. Uhlíková kostra pochádza z lyzínu; metylové skupiny poskytuje metionín prostredníctvom S-adenozylmetionínu (SAM).\nPrečo: Najskôr vzniká ε-N-trimetyllyzín v proteínoch. Po proteolýze sa ďalej premieňa na karnitín, ktorý umožňuje transport dlhých acylov do mitochondrie.\nZdroj: Turecký I, s. 140–141 (obr. 6.7)\nPozor: Nejde o priamu kondenzáciu dvoch voľných aminokyselín; názvy označujú pôvod kostry a metylových skupín.",
+    "solutionImages": [
+     "bio-medify2-kr-b09-1.svg"
+    ],
+    "question": "Napíšte vzorce substrátov pre syntézu karnitínu.",
+    "id": "bio-creative2-kr-b09",
+    "source": {
+     "collection": "Biochémia – 2. zápočet – Tvorivé podľa tém",
+     "medifyId": "KR-B09",
+     "medifyTopic": "box",
+     "url": "https://medify.sk/kurz/biochemia-2/",
+     "capturedAt": "2026-12-16T14:44:21.482Z",
+     "solutionBasis": "Vlastné riešenie podľa skrípt; text ani obrázky riešenia Medify sa nepreberajú."
+    }
+   }
+  ]
+ }
+]

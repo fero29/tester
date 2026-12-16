@@ -1,0 +1,119 @@
+[
+ {
+  "title": "Biochémia – Tvorivé 2 – 11. Dekarboxylácia a biogénne amíny",
+  "description": "Tvorivé úlohy na 2. zápočet. Napíš riešenie na papier a porovnaj vzorce s odpoveďou a vysvetlením.",
+  "testType": "selfcheck",
+  "year": 2,
+  "category": "Biochémia",
+  "sectionLabel": "Týždeň",
+  "section": "2. zápočet – Tvorivé podľa tém",
+  "sortOrder": 14.11,
+  "collection": {
+   "id": "biochemia-creative2",
+   "topic": "dek",
+   "capturedAt": "2026-12-16T14:44:21.482Z",
+   "baselineVersion": "1.19.5"
+  },
+  "questions": [
+   {
+    "solutionNote": "Odpoveď: Glutamátdekarboxyláza (PLP): glutamát → γ-aminobutyrát (GABA) + CO₂.\nPrečo: Odštiepi sa α-karboxyl glutamátu; jeho pôvodný postranný karboxyl zostáva. GABA je hlavný inhibičný neurotransmiter v CNS.\nZdroj: Turecký I, s. 228 (tab. 8.2), s. 253 (obr. 8.22)",
+    "solutionImages": [
+     "bio-medify2-kr-e01-1.svg"
+    ],
+    "question": "Napíšte reakciu vzniku hlavného inhibičného neurotransmitera v CNS.",
+    "id": "bio-creative2-kr-e01",
+    "source": {
+     "collection": "Biochémia – 2. zápočet – Tvorivé podľa tém",
+     "medifyId": "KR-E01",
+     "medifyTopic": "dek",
+     "url": "https://medify.sk/kurz/biochemia-2/",
+     "capturedAt": "2026-12-16T14:44:21.482Z",
+     "solutionBasis": "Vlastné riešenie podľa skrípt; text ani obrázky riešenia Medify sa nepreberajú.",
+     "localOrigins": [
+      {
+       "filename": "Biochémia – 10. týždeň – Tvorivé úlohy.json",
+       "position": 13,
+       "sha256": "8997bb0a816b32ee37c79b53cce36ab895e152e9b5c73d59be2c8835c5f9c135"
+      },
+      {
+       "filename": "Biochémia – 10. týždeň – Tvorivé úlohy.json",
+       "position": 14,
+       "sha256": "8997bb0a816b32ee37c79b53cce36ab895e152e9b5c73d59be2c8835c5f9c135"
+      }
+     ]
+    }
+   },
+   {
+    "solutionNote": "Odpoveď: Serín → etanolamín + CO₂; v učebnicovej schéme seríndekarboxyláza, koenzým PLP.\nPrečo: Etanolamín je polárna zložka fosfatidyletanolamínu. Dekarboxylácia odstráni α-COOH, zostane dvojuhlíkový aminoalkohol HO–CH₂–CH₂–NH₂.\nZdroj: Turecký I, s. 228 (tab. 8.2), s. 246; s. 169 (obr. 6.28); ENZYME EC 4.1.1.65\nPozor: U človeka je dôležitá najmä dekarboxylácia fosfatidylserínu na fosfatidyletanolamín; enzým fosfatidylseríndekarboxyláza má pyruvoylovú skupinu, nie PLP.",
+    "solutionImages": [
+     "bio-medify2-kr-e02-1.svg"
+    ],
+    "question": "Napíšte reakciu vzniku etanolamínu dekarboxyláciou a uveďte jeho význam. / Napíšte reakciu dekarboxylácie serínu a koenzým.",
+    "id": "bio-creative2-kr-e02",
+    "source": {
+     "collection": "Biochémia – 2. zápočet – Tvorivé podľa tém",
+     "medifyId": "KR-E02",
+     "medifyTopic": "dek",
+     "url": "https://medify.sk/kurz/biochemia-2/",
+     "capturedAt": "2026-12-16T14:44:21.482Z",
+     "solutionBasis": "Vlastné riešenie podľa skrípt; text ani obrázky riešenia Medify sa nepreberajú.",
+     "localOrigins": [
+      {
+       "filename": "Biochémia – 10. týždeň – Tvorivé úlohy.json",
+       "position": 12,
+       "sha256": "8997bb0a816b32ee37c79b53cce36ab895e152e9b5c73d59be2c8835c5f9c135"
+      }
+     ]
+    }
+   },
+   {
+    "solutionNote": "Odpoveď: Histidíndekarboxyláza (PLP): histidín → histamín + CO₂.\nPrečo: Histamín vzniká odstránením α-karboxylu. Pôsobí ako mediátor zápalu a alergických reakcií, podporuje sekréciu žalúdočnej kyseliny a je aj neurotransmiterom.\nZdroj: Turecký I, s. 255 (obr. 8.24)",
+    "solutionImages": [
+     "bio-medify2-kr-e03-1.svg"
+    ],
+    "question": "Napíšte reakciu vzniku histamínu.",
+    "id": "bio-creative2-kr-e03",
+    "source": {
+     "collection": "Biochémia – 2. zápočet – Tvorivé podľa tém",
+     "medifyId": "KR-E03",
+     "medifyTopic": "dek",
+     "url": "https://medify.sk/kurz/biochemia-2/",
+     "capturedAt": "2026-12-16T14:44:21.482Z",
+     "solutionBasis": "Vlastné riešenie podľa skrípt; text ani obrázky riešenia Medify sa nepreberajú."
+    }
+   },
+   {
+    "solutionNote": "Odpoveď: Dekarboxyláza aromatických L-aminokyselín (DOPA-dekarboxyláza, PLP): L-DOPA → dopamín + CO₂.\nPrečo: Substrátom je 3,4-dihydroxyfenylalanín, ktorý vznikol hydroxyláciou tyrozínu. Priama dekarboxylácia tyrozínu by dala tyramín, nie dopamín.\nZdroj: Turecký I, s. 228 (tab. 8.2), s. 247–248",
+    "solutionImages": [
+     "bio-medify2-kr-e04-1.svg"
+    ],
+    "question": "Napíšte reakciu vzniku dopamínu dekarboxyláciou.",
+    "id": "bio-creative2-kr-e04",
+    "source": {
+     "collection": "Biochémia – 2. zápočet – Tvorivé podľa tém",
+     "medifyId": "KR-E04",
+     "medifyTopic": "dek",
+     "url": "https://medify.sk/kurz/biochemia-2/",
+     "capturedAt": "2026-12-16T14:44:21.482Z",
+     "solutionBasis": "Vlastné riešenie podľa skrípt; text ani obrázky riešenia Medify sa nepreberajú."
+    }
+   },
+   {
+    "solutionNote": "Odpoveď: Aspartát → β-alanín + CO₂. β-Alanín je súčasťou kyseliny pantoténovej (B₅), koenzýmu A a karnozínu.\nPrečo: Odštiepi sa α-karboxyl a zostáva HOOC–CH₂–CH₂–NH₂. Táto väzba medzi štruktúrami vysvetľuje pôvod β-alanínovej časti pantotenátu.\nZdroj: Turecký I, s. 228 (tab. 8.2), s. 255; IUBMB EC 4.1.1.11 (aspartát-1-dekarboxyláza)\nPozor: Nie je to bežná cesta syntézy vitamínu B₅ u človeka: pantotenát prijímame potravou. Bakteriálna aspartát-1-dekarboxyláza môže používať pyruvoylovú skupinu; PLP nemožno automaticky pripísať každej dekarboxyláze.",
+    "solutionImages": [
+     "bio-medify2-kr-e05-1.svg"
+    ],
+    "question": "Napíšte reakciu dekarboxylácie aspartátu a uveďte význam produktu.",
+    "id": "bio-creative2-kr-e05",
+    "source": {
+     "collection": "Biochémia – 2. zápočet – Tvorivé podľa tém",
+     "medifyId": "KR-E05",
+     "medifyTopic": "dek",
+     "url": "https://medify.sk/kurz/biochemia-2/",
+     "capturedAt": "2026-12-16T14:44:21.482Z",
+     "solutionBasis": "Vlastné riešenie podľa skrípt; text ani obrázky riešenia Medify sa nepreberajú."
+    }
+   }
+  ]
+ }
+]

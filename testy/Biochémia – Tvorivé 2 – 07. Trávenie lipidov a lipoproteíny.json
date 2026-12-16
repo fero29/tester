@@ -1,0 +1,220 @@
+[
+ {
+  "title": "Biochémia – Tvorivé 2 – 07. Trávenie lipidov a lipoproteíny",
+  "description": "Tvorivé úlohy na 2. zápočet. Napíš riešenie na papier a porovnaj vzorce s odpoveďou a vysvetlením.",
+  "testType": "selfcheck",
+  "year": 2,
+  "category": "Biochémia",
+  "sectionLabel": "Týždeň",
+  "section": "2. zápočet – Tvorivé podľa tém",
+  "sortOrder": 14.07,
+  "collection": {
+   "id": "biochemia-creative2",
+   "topic": "lipo",
+   "capturedAt": "2026-12-16T14:44:21.482Z",
+   "baselineVersion": "1.19.5"
+  },
+  "questions": [
+   {
+    "question": "Napíšte reakciu trávenia hlavnej lipidovej zložky potravy v tenkom čreve (pankreatická lipáza).",
+    "solutionImages": [
+     "bio-nb-w08-pankreaticka-lipaza.svg"
+    ],
+    "solutionNote": "Odpoveď: Pankreatická lipáza: triacylglycerol + 2 H₂O → 2-monoacylglycerol + 2 VKK (štiepi esterové väzby v polohe 1 a 3).\nPrečo: Hlavnou lipidovou zložkou potravy sú TAG; pankreatická lipáza (aktivovaná žlčovými kyselinami, ktoré tuk aj emulgujú) odštepuje len acyly z primárnych OH skupín, preto vzniká 2-MAG, nie glycerol (na rozdiel od LPL či lipolýzy v adipocytoch).\nZdroj: Turecký I, s. 193 (6.7)",
+    "id": "bio-creative2-kr-l01",
+    "source": {
+     "collection": "Biochémia – 2. zápočet – Tvorivé podľa tém",
+     "medifyId": "KR-L01",
+     "medifyTopic": "lipo",
+     "url": "https://medify.sk/kurz/biochemia-2/",
+     "capturedAt": "2026-12-16T14:44:21.482Z",
+     "solutionBasis": "Vlastné riešenie podľa skrípt; text ani obrázky riešenia Medify sa nepreberajú.",
+     "localOrigins": [
+      {
+       "filename": "Biochémia – 08. týždeň – Tvorivé úlohy.json",
+       "position": 5,
+       "sha256": "9ea2b94fe264bf4177f4f2fe2c5672b96092076f18d915bf977341c931c7aa0f"
+      }
+     ],
+     "localSource": {
+      "file": "Kreatívne otázky.pdf",
+      "variants": [
+       "zošit s. 53 č. 121"
+      ]
+     }
+    }
+   },
+   {
+    "question": "Napíšte reakciu štiepenia tripalmitínu (tristearanu, trioleínu) lipoproteínovou lipázou.",
+    "solutionImages": [
+     "bio-w08-lpl-tripalmitin.svg",
+     "bio-w08-lpl-tristearan-apoc2.svg",
+     "bio-w08-lpl-triolein.svg"
+    ],
+    "solutionNote": "Odpoveď: Lipoproteínová lipáza (apoC-II): TAG + 3 H₂O → glycerol + 3 VKK. Tripalmitín dá kyselinu palmitovú (C16:0), tristearan stearovú (C18:0), trioleín olejovú (C18:1, cis-Δ⁹).\nPrečo: LPL na endoteli kapilár uvoľňuje VKK z TAG chylomikrónov a VLDL. Nezamieňať s pankreatickou lipázou v čreve, ktorá dáva hlavne 2-monoacylglycerol.\nZdroj: Turecký I, s. 164, 196 (obr. 6.50); Ďurfinová I, s. 64–66",
+    "id": "bio-creative2-kr-l02",
+    "source": {
+     "collection": "Biochémia – 2. zápočet – Tvorivé podľa tém",
+     "medifyId": "KR-L02",
+     "medifyTopic": "lipo",
+     "url": "https://medify.sk/kurz/biochemia-2/",
+     "capturedAt": "2026-12-16T14:44:21.482Z",
+     "solutionBasis": "Vlastné riešenie podľa skrípt; text ani obrázky riešenia Medify sa nepreberajú.",
+     "localOrigins": [
+      {
+       "filename": "Biochémia – 08. týždeň – Tvorivé úlohy.json",
+       "position": 6,
+       "sha256": "9ea2b94fe264bf4177f4f2fe2c5672b96092076f18d915bf977341c931c7aa0f"
+      },
+      {
+       "filename": "Biochémia – 08. týždeň – Tvorivé úlohy.json",
+       "position": 7,
+       "sha256": "9ea2b94fe264bf4177f4f2fe2c5672b96092076f18d915bf977341c931c7aa0f"
+      },
+      {
+       "filename": "Biochémia – 08. týždeň – Tvorivé úlohy.json",
+       "position": 8,
+       "sha256": "9ea2b94fe264bf4177f4f2fe2c5672b96092076f18d915bf977341c931c7aa0f"
+      },
+      {
+       "filename": "Biochémia – 08. týždeň – Tvorivé úlohy.json",
+       "position": 9,
+       "sha256": "9ea2b94fe264bf4177f4f2fe2c5672b96092076f18d915bf977341c931c7aa0f"
+      },
+      {
+       "filename": "Biochémia – 08. týždeň – Tvorivé úlohy.json",
+       "position": 10,
+       "sha256": "9ea2b94fe264bf4177f4f2fe2c5672b96092076f18d915bf977341c931c7aa0f"
+      }
+     ],
+     "localSource": {
+      "file": "Kreatívne otázky.pdf",
+      "variants": [
+       "T28",
+       "C28"
+      ]
+     }
+    }
+   },
+   {
+    "question": "Napíšte vzorec jednej zložky obalu lipoproteínových častíc.",
+    "solutionImages": [
+     "bio-w09-lipoprotein-shell-component.svg"
+    ],
+    "solutionNote": "Odpoveď: Napr. voľný (neesterifikovaný) cholesterol; ďalšie zložky obalu: fosfolipidy (fosfatidylcholín), apoproteíny.\nPrečo: Obal tvoria amfipatické látky – voľná OH skupina cholesterolu (červená) smeruje k vode. Esterifikovaný cholesterol a TAG sú hydrofóbne a patria do jadra.\nZdroj: Turecký I, s. 194 (obr. 6.49); Ďurfinová I, s. 63 (obr. 9.2)",
+    "id": "bio-creative2-kr-l03",
+    "source": {
+     "collection": "Biochémia – 2. zápočet – Tvorivé podľa tém",
+     "medifyId": "KR-L03",
+     "medifyTopic": "lipo",
+     "url": "https://medify.sk/kurz/biochemia-2/",
+     "capturedAt": "2026-12-16T14:44:21.482Z",
+     "solutionBasis": "Vlastné riešenie podľa skrípt; text ani obrázky riešenia Medify sa nepreberajú.",
+     "localOrigins": [
+      {
+       "filename": "Biochémia – 09. týždeň – Tvorivé úlohy.json",
+       "position": 4,
+       "sha256": "acd2905862a8e7a56420f273ec5cf9be7506d54e4d98e78b8f8c4586e7bf5ab3"
+      }
+     ],
+     "localSource": {
+      "file": "Kreatívne otázky.pdf",
+      "variants": [
+       "U27",
+       "G28"
+      ]
+     }
+    }
+   },
+   {
+    "question": "Napíšte vzorec jednej lipidovej zložky tvoriacej jadro lipoproteínovej častice.",
+    "solutionImages": [
+     "bio-w09-lipoprotein-core-cholesterol-ester.svg"
+    ],
+    "solutionNote": "Odpoveď: Napr. ester cholesterolu (R-CO- = acyl VKK, napr. kyseliny linolovej alebo palmitovej); druhou zložkou jadra sú triacylglyceroly.\nPrečo: Esterifikáciou OH skupiny (červená) stráca cholesterol polárnu časť a presúva sa do jadra; v HDL ho esterifikuje LCAT (acyl z lecitínu), v bunkách ACAT.\nZdroj: Turecký I, s. 194 (obr. 6.49) a 199; Ďurfinová I, s. 63 (obr. 9.2)",
+    "id": "bio-creative2-kr-l04",
+    "source": {
+     "collection": "Biochémia – 2. zápočet – Tvorivé podľa tém",
+     "medifyId": "KR-L04",
+     "medifyTopic": "lipo",
+     "url": "https://medify.sk/kurz/biochemia-2/",
+     "capturedAt": "2026-12-16T14:44:21.482Z",
+     "solutionBasis": "Vlastné riešenie podľa skrípt; text ani obrázky riešenia Medify sa nepreberajú.",
+     "localOrigins": [
+      {
+       "filename": "Biochémia – 09. týždeň – Tvorivé úlohy.json",
+       "position": 6,
+       "sha256": "acd2905862a8e7a56420f273ec5cf9be7506d54e4d98e78b8f8c4586e7bf5ab3"
+      },
+      {
+       "filename": "Biochémia – 09. týždeň – Tvorivé úlohy.json",
+       "position": 5,
+       "sha256": "acd2905862a8e7a56420f273ec5cf9be7506d54e4d98e78b8f8c4586e7bf5ab3"
+      }
+     ],
+     "localSource": {
+      "file": "Kreatívne otázky.pdf",
+      "variants": [
+       "K29"
+      ]
+     }
+    }
+   },
+   {
+    "question": "Napíšte vzorec fosfolipidu, ktorý je substrátom pre LCAT (najviac zastúpená lipidová zložka nezrelých HDL).",
+    "solutionImages": [
+     "bio-w09-lcat-substrate-lecithin.svg"
+    ],
+    "solutionNote": "Odpoveď: Fosfatidylcholín (lecitín); LCAT prenáša acyl z C2 (červený) na cholesterol → lyzofosfatidylcholín + ester cholesterolu.\nPrečo: LCAT (lecitín:cholesterol-acyltransferáza) pracuje na HDL, aktivuje ju apoA-I (aj apoC-I); vychytaný voľný cholesterol esterifikuje a ester sa presúva do jadra HDL (reverzný transport cholesterolu).\nZdroj: Turecký I, s. 195 (tab. 6.4) a 199; Ďurfinová I, s. 65\nPozor: Učebnice uvádzajú len „lecitín“ ako zdroj acylu; že ide o acyl z polohy C2 (sn-2), je všeobecne známy fakt, Turecký ani Ďurfinová ho výslovne neuvádzajú.",
+    "id": "bio-creative2-kr-l05",
+    "source": {
+     "collection": "Biochémia – 2. zápočet – Tvorivé podľa tém",
+     "medifyId": "KR-L05",
+     "medifyTopic": "lipo",
+     "url": "https://medify.sk/kurz/biochemia-2/",
+     "capturedAt": "2026-12-16T14:44:21.482Z",
+     "solutionBasis": "Vlastné riešenie podľa skrípt; text ani obrázky riešenia Medify sa nepreberajú.",
+     "localOrigins": [
+      {
+       "filename": "Biochémia – 09. týždeň – Tvorivé úlohy.json",
+       "position": 7,
+       "sha256": "acd2905862a8e7a56420f273ec5cf9be7506d54e4d98e78b8f8c4586e7bf5ab3"
+      },
+      {
+       "filename": "Biochémia – 09. týždeň – Tvorivé úlohy.json",
+       "position": 1,
+       "sha256": "acd2905862a8e7a56420f273ec5cf9be7506d54e4d98e78b8f8c4586e7bf5ab3"
+      },
+      {
+       "filename": "Biochémia – 09. týždeň – Tvorivé úlohy.json",
+       "position": 2,
+       "sha256": "acd2905862a8e7a56420f273ec5cf9be7506d54e4d98e78b8f8c4586e7bf5ab3"
+      }
+     ],
+     "localSource": {
+      "file": "Kreatívne otázky.pdf",
+      "variants": [
+       "L27"
+      ]
+     }
+    }
+   },
+   {
+    "solutionNote": "Odpoveď: LCAT: fosfatidylcholín + cholesterol → lyzofosfatidylcholín + ester cholesterolu. Acyl sa prenáša z polohy sn-2 lecitínu na 3β-OH cholesterolu.\nPrečo: Esterifikovaný cholesterol je hydrofóbnejší a presúva sa do jadra HDL. LCAT je plazmatický enzým aktivovaný apoA-I; nevyžaduje acyl-CoA.\nZdroj: Turecký I, s. 199; Ďurfinová I, s. 65",
+    "solutionImages": [
+     "bio-medify2-kr-l06-1.svg"
+    ],
+    "question": "Napíšte reakciu potrebnú na umiestnenie cholesterolu do jadra HDL častíc (LCAT).",
+    "id": "bio-creative2-kr-l06",
+    "source": {
+     "collection": "Biochémia – 2. zápočet – Tvorivé podľa tém",
+     "medifyId": "KR-L06",
+     "medifyTopic": "lipo",
+     "url": "https://medify.sk/kurz/biochemia-2/",
+     "capturedAt": "2026-12-16T14:44:21.482Z",
+     "solutionBasis": "Vlastné riešenie podľa skrípt; text ani obrázky riešenia Medify sa nepreberajú."
+    }
+   }
+  ]
+ }
+]

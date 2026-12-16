@@ -1,0 +1,145 @@
+[
+ {
+  "title": "Biochémia – Tvorivé 2 – 14. Močovinový cyklus",
+  "description": "Tvorivé úlohy na 2. zápočet. Napíš riešenie na papier a porovnaj vzorce s odpoveďou a vysvetlením.",
+  "testType": "selfcheck",
+  "year": 2,
+  "category": "Biochémia",
+  "sectionLabel": "Týždeň",
+  "section": "2. zápočet – Tvorivé podľa tém",
+  "sortOrder": 14.14,
+  "collection": {
+   "id": "biochemia-creative2",
+   "topic": "moc",
+   "capturedAt": "2026-12-16T14:44:21.482Z",
+   "baselineVersion": "1.19.5"
+  },
+  "questions": [
+   {
+    "question": "Napíšte reakciu tvorby karbamoylfosfátu pre syntézu močoviny.",
+    "solutionImages": [
+     "bio-w11-carbamoyl-phosphate-cps1.svg"
+    ],
+    "solutionNote": "Odpoveď: NH₃ + HCO₃⁻ + H₂O + 2 ATP → karbamoylfosfát + 2 ADP + Pᵢ; karbamoylfosfátsyntetáza I, matrix mitochondrií hepatocytov (aktivátor N-acetylglutamát).\nPrečo: Spotrebujú sa 2 ATP (jeden aktivuje HCO₃⁻, druhý pri naviazaní NH₃). Pozor: CPS II je v cytosóle, berie dusík z glutamínu a tvorí karbamoylfosfát pre pyrimidíny.\nZdroj: Turecký I, s. 232–233 (obr. 8.10)\nPozor: Vodu ako substrát uvádza Turecký (text aj obr. 8.10); niektoré učebnice ju v rovnici nepíšu.",
+    "id": "bio-creative2-kr-u01",
+    "source": {
+     "collection": "Biochémia – 2. zápočet – Tvorivé podľa tém",
+     "medifyId": "KR-U01",
+     "medifyTopic": "moc",
+     "url": "https://medify.sk/kurz/biochemia-2/",
+     "capturedAt": "2026-12-16T14:44:21.482Z",
+     "solutionBasis": "Vlastné riešenie podľa skrípt; text ani obrázky riešenia Medify sa nepreberajú.",
+     "localOrigins": [
+      {
+       "filename": "Biochémia – 11. týždeň – Tvorivé úlohy.json",
+       "position": 2,
+       "sha256": "aa914c9b491f88317e094dcb5aaebee8de38755e89bab8782f7c351cd974c62c"
+      }
+     ],
+     "localSource": {
+      "file": "Kreatívne otázky.pdf",
+      "variants": [
+       "K27"
+      ]
+     }
+    }
+   },
+   {
+    "solutionNote": "Odpoveď: Ornitíntranskarbamoyláza: ornitín + karbamoylfosfát → citrulín + Pᵢ.\nPrečo: Mitochondriový krok močovinového cyklu prenesie karbamoylovú skupinu na δ-aminoskupinu ornitínu. Citrulín potom prechádza do cytosólu.\nZdroj: Turecký I, s. 233–234 (obr. 8.10)",
+    "solutionImages": [
+     "bio-medify2-kr-u02-1.svg"
+    ],
+    "question": "Napíšte reakciu katalyzovanú ornitíntranskarbamoylázou.",
+    "id": "bio-creative2-kr-u02",
+    "source": {
+     "collection": "Biochémia – 2. zápočet – Tvorivé podľa tém",
+     "medifyId": "KR-U02",
+     "medifyTopic": "moc",
+     "url": "https://medify.sk/kurz/biochemia-2/",
+     "capturedAt": "2026-12-16T14:44:21.482Z",
+     "solutionBasis": "Vlastné riešenie podľa skrípt; text ani obrázky riešenia Medify sa nepreberajú."
+    }
+   },
+   {
+    "solutionNote": "Odpoveď: Argininosukcinátsyntetáza: citrulín + aspartát + ATP → argininosukcinát + AMP + PPᵢ.\nPrečo: Aspartát v cytosóle dodáva druhý dusík budúcej močoviny. ATP sa štiepi na AMP a PPᵢ, takže tento krok stojí ekvivalent dvoch makroergických väzieb.\nZdroj: Turecký I, s. 233–234 (obr. 8.10)",
+    "solutionImages": [
+     "bio-medify2-kr-u03-1.svg"
+    ],
+    "question": "Napíšte reakciu katalyzovanú argininosukcinátsyntetázou.",
+    "id": "bio-creative2-kr-u03",
+    "source": {
+     "collection": "Biochémia – 2. zápočet – Tvorivé podľa tém",
+     "medifyId": "KR-U03",
+     "medifyTopic": "moc",
+     "url": "https://medify.sk/kurz/biochemia-2/",
+     "capturedAt": "2026-12-16T14:44:21.482Z",
+     "solutionBasis": "Vlastné riešenie podľa skrípt; text ani obrázky riešenia Medify sa nepreberajú."
+    }
+   },
+   {
+    "solutionNote": "Odpoveď: Argininosukcinátlyáza: argininosukcinát ⇌ arginín + fumarát.\nPrečo: Uhlíkový skelet prijatého aspartátu odchádza ako fumarát, jeho dusík zostáva v arginíne. Reakcia spája močovinový a citrátový cyklus.\nZdroj: Turecký I, s. 233–234 (obr. 8.10)",
+    "solutionImages": [
+     "bio-medify2-kr-u04-1.svg"
+    ],
+    "question": "Napíšte reakciu katalyzovanú argininosukcinátlyázou.",
+    "id": "bio-creative2-kr-u04",
+    "source": {
+     "collection": "Biochémia – 2. zápočet – Tvorivé podľa tém",
+     "medifyId": "KR-U04",
+     "medifyTopic": "moc",
+     "url": "https://medify.sk/kurz/biochemia-2/",
+     "capturedAt": "2026-12-16T14:44:21.482Z",
+     "solutionBasis": "Vlastné riešenie podľa skrípt; text ani obrázky riešenia Medify sa nepreberajú."
+    }
+   },
+   {
+    "solutionNote": "Odpoveď: Argináza: arginín + H₂O → ornitín + močovina.\nPrečo: Hydrolýza guanidínovej skupiny v cytosóle pečene uvoľní močovinu. Obnovený ornitín sa vracia do mitochondrie a môže začať ďalší obeh cyklu.\nZdroj: Turecký I, s. 233–234 (obr. 8.10)",
+    "solutionImages": [
+     "bio-medify2-kr-u05-1.svg"
+    ],
+    "question": "Napíšte reakciu vzniku močoviny (enzým).",
+    "id": "bio-creative2-kr-u05",
+    "source": {
+     "collection": "Biochémia – 2. zápočet – Tvorivé podľa tém",
+     "medifyId": "KR-U05",
+     "medifyTopic": "moc",
+     "url": "https://medify.sk/kurz/biochemia-2/",
+     "capturedAt": "2026-12-16T14:44:21.482Z",
+     "solutionBasis": "Vlastné riešenie podľa skrípt; text ani obrázky riešenia Medify sa nepreberajú."
+    }
+   },
+   {
+    "solutionNote": "Odpoveď: N-Acetylglutamátsyntáza: glutamát + acetyl-CoA → N-acetylglutamát + HS-CoA.\nPrečo: N-Acetylglutamát je nevyhnutný alosterický aktivátor mitochondriovej karbamoylfosfátsyntetázy I. Jeho syntézu stimuluje arginín.\nZdroj: Turecký I, s. 234 (obr. 8.11)",
+    "solutionImages": [
+     "bio-medify2-kr-u06-1.svg"
+    ],
+    "question": "Napíšte reakciu tvorby aktivátora karbamoylfosfátsyntetázy I.",
+    "id": "bio-creative2-kr-u06",
+    "source": {
+     "collection": "Biochémia – 2. zápočet – Tvorivé podľa tém",
+     "medifyId": "KR-U06",
+     "medifyTopic": "moc",
+     "url": "https://medify.sk/kurz/biochemia-2/",
+     "capturedAt": "2026-12-16T14:44:21.482Z",
+     "solutionBasis": "Vlastné riešenie podľa skrípt; text ani obrázky riešenia Medify sa nepreberajú."
+    }
+   },
+   {
+    "solutionNote": "Odpoveď: Močovina: H₂N–CO–NH₂. Jeden dusík pochádza z voľného amoniaku cez karbamoylfosfát, druhý z aspartátu. Karbonylový uhlík pochádza z HCO₃⁻.\nPrečo: Cyklus spojí dva zdroje dusíka do netoxického, vo vode rozpustného produktu vylučovaného obličkami. Oba dusíky sú v hotovej molekule chemicky rovnocenné.\nZdroj: Turecký I, s. 232–234 (obr. 8.10)",
+    "solutionImages": [
+     "bio-medify2-kr-u07-1.svg"
+    ],
+    "question": "Napíšte vzorec močoviny a uveďte pôvod jej atómov dusíka.",
+    "id": "bio-creative2-kr-u07",
+    "source": {
+     "collection": "Biochémia – 2. zápočet – Tvorivé podľa tém",
+     "medifyId": "KR-U07",
+     "medifyTopic": "moc",
+     "url": "https://medify.sk/kurz/biochemia-2/",
+     "capturedAt": "2026-12-16T14:44:21.482Z",
+     "solutionBasis": "Vlastné riešenie podľa skrípt; text ani obrázky riešenia Medify sa nepreberajú."
+    }
+   }
+  ]
+ }
+]

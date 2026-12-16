@@ -1,0 +1,228 @@
+[
+ {
+  "title": "Biochémia – Tvorivé 2 – 03. Syntéza VKK",
+  "description": "Tvorivé úlohy na 2. zápočet. Napíš riešenie na papier a porovnaj vzorce s odpoveďou a vysvetlením.",
+  "testType": "selfcheck",
+  "year": 2,
+  "category": "Biochémia",
+  "sectionLabel": "Týždeň",
+  "section": "2. zápočet – Tvorivé podľa tém",
+  "sortOrder": 14.03,
+  "collection": {
+   "id": "biochemia-creative2",
+   "topic": "syn",
+   "capturedAt": "2026-12-16T14:44:21.482Z",
+   "baselineVersion": "1.19.5"
+  },
+  "questions": [
+   {
+    "question": "Napíšte reakciu tvorby malonyl-CoA a uveďte názov enzýmu a koenzýmu.",
+    "solutionImages": [
+     "bio-w07-malonyl-coa-tvorba.svg"
+    ],
+    "solutionNote": "Odpoveď: Acetyl-CoA-karboxyláza, koenzým biotín: acetyl-CoA + HCO₃⁻ + ATP → malonyl-CoA + ADP + Pᵢ.\nPrečo: Prvý krok syntézy VKK v cytosóle; biotín (kovalentne viazaný na enzým) prenáša „aktívny CO₂“ a jeho uhlík sa stáva voľnou karboxylovou skupinou malonyl-CoA.\nZdroj: Turecký I, s. 150–151 (acetyl-CoA-karboxyláza); s. 149 (tab. 6.3)",
+    "id": "bio-creative2-kr-s01",
+    "source": {
+     "collection": "Biochémia – 2. zápočet – Tvorivé podľa tém",
+     "medifyId": "KR-S01",
+     "medifyTopic": "syn",
+     "url": "https://medify.sk/kurz/biochemia-2/",
+     "capturedAt": "2026-12-16T14:44:21.482Z",
+     "solutionBasis": "Vlastné riešenie podľa skrípt; text ani obrázky riešenia Medify sa nepreberajú.",
+     "localOrigins": [
+      {
+       "filename": "Biochémia – 07. týždeň – Tvorivé úlohy.json",
+       "position": 11,
+       "sha256": "ba33afd959cd7a4b39f2c717a1cce377f03827b1117d74b8aa7a07995bdbeef5"
+      },
+      {
+       "filename": "Biochémia – 07. týždeň – Tvorivé úlohy.json",
+       "position": 12,
+       "sha256": "ba33afd959cd7a4b39f2c717a1cce377f03827b1117d74b8aa7a07995bdbeef5"
+      },
+      {
+       "filename": "Biochémia – 07. týždeň – Tvorivé úlohy.json",
+       "position": 15,
+       "sha256": "ba33afd959cd7a4b39f2c717a1cce377f03827b1117d74b8aa7a07995bdbeef5"
+      }
+     ],
+     "localSource": {
+      "file": "Kreatívne otázky.pdf",
+      "variants": [
+       "A29"
+      ]
+     }
+    }
+   },
+   {
+    "question": "Napíšte vzorec alosterického aktivátora acetyl-CoA-karboxylázy. / Napíšte vzorec transportnej formy acetyl-CoA z mitochondrie do cytosolu pre syntézu VKK.",
+    "solutionImages": [
+     "bio-w07-acc-aktivator-citrat.svg"
+    ],
+    "solutionNote": "Odpoveď: Citrát (kyselina citrónová): HOOC–CH₂–C(OH)(COOH)–CH₂–COOH.\nPrečo: Citrát sa viaže na regulačnú podjednotku a premení neaktívny monomér ACC na aktívny polymér; zároveň je to forma, v ktorej sa acetyl-CoA dostáva z mitochondrie do cytosólu na syntézu VKK.\nZdroj: Turecký I, s. 151; s. 149 (obr. 6.14)",
+    "id": "bio-creative2-kr-s02",
+    "source": {
+     "collection": "Biochémia – 2. zápočet – Tvorivé podľa tém",
+     "medifyId": "KR-S02",
+     "medifyTopic": "syn",
+     "url": "https://medify.sk/kurz/biochemia-2/",
+     "capturedAt": "2026-12-16T14:44:21.482Z",
+     "solutionBasis": "Vlastné riešenie podľa skrípt; text ani obrázky riešenia Medify sa nepreberajú.",
+     "localOrigins": [
+      {
+       "filename": "Biochémia – 07. týždeň – Tvorivé úlohy.json",
+       "position": 6,
+       "sha256": "ba33afd959cd7a4b39f2c717a1cce377f03827b1117d74b8aa7a07995bdbeef5"
+      }
+     ],
+     "localSource": {
+      "file": "Kreatívne otázky.pdf",
+      "variants": [
+       "T26",
+       "C26"
+      ]
+     }
+    }
+   },
+   {
+    "solutionNote": "Odpoveď: Acetyl-S-KS + malonyl-S-ACP → acetoacetyl-S-ACP + CO₂ + HS-KS; β-ketoacyl-ACP-syntáza (KS).\nPrečo: Acetyl je na cysteínovej –SH skupine kondenzačnej domény, malonyl na fosfopanteteíne ACP. Dekarboxylácia poháňa kondenzáciu a reťazec sa predĺži o 2 uhlíky.\nZdroj: Turecký I, s. 151–153 (obr. 6.15–6.16)\nPozor: KS označuje kondenzačnú doménu syntázy VKK. Nejde o ketogenetickú tiolázu; produkt je viazaný na ACP, nie CoA.",
+    "solutionImages": [
+     "bio-medify2-kr-s03-1.svg"
+    ],
+    "question": "Napíšte reakciu kondenzácie pri syntéze kyseliny palmitovej na syntáze VKK.",
+    "id": "bio-creative2-kr-s03",
+    "source": {
+     "collection": "Biochémia – 2. zápočet – Tvorivé podľa tém",
+     "medifyId": "KR-S03",
+     "medifyTopic": "syn",
+     "url": "https://medify.sk/kurz/biochemia-2/",
+     "capturedAt": "2026-12-16T14:44:21.482Z",
+     "solutionBasis": "Vlastné riešenie podľa skrípt; text ani obrázky riešenia Medify sa nepreberajú."
+    }
+   },
+   {
+    "solutionNote": "Odpoveď: Acetoacetyl-ACP → D-3-hydroxybutyryl-ACP → trans-Δ²-butenoyl-ACP → butyryl-ACP. Dve redukcie spotrebujú spolu 2 NADPH + 2 H⁺; pri dehydratácii sa uvoľní H₂O.\nPrečo: Poradie je redukcia – dehydratácia – redukcia. Syntéza využíva ACP a NADPH, na rozdiel od β-oxidácie s CoA, FAD a NAD⁺.\nZdroj: Turecký I, s. 152–153 (obr. 6.16)\nPozor: D-konfigurácia hydroxyacylu a trans-konfigurácia dvojitej väzby sú vyjadrené názvami.",
+    "solutionImages": [
+     "bio-medify2-kr-s04-1.svg",
+     "bio-medify2-kr-s04-2.svg",
+     "bio-medify2-kr-s04-3.svg"
+    ],
+    "question": "Napíšte reakcie redukcie, dehydratácie a druhej redukcie v prvom cykle syntézy VKK.",
+    "id": "bio-creative2-kr-s04",
+    "source": {
+     "collection": "Biochémia – 2. zápočet – Tvorivé podľa tém",
+     "medifyId": "KR-S04",
+     "medifyTopic": "syn",
+     "url": "https://medify.sk/kurz/biochemia-2/",
+     "capturedAt": "2026-12-16T14:44:21.482Z",
+     "solutionBasis": "Vlastné riešenie podľa skrípt; text ani obrázky riešenia Medify sa nepreberajú."
+    }
+   },
+   {
+    "question": "Napíšte vzorec substrátu, ktorý sa využíva na syntézu VKK v cytosole.",
+    "solutionImages": [
+     "bio-nb-w07-acetyl-coa-z-tiolazy.svg"
+    ],
+    "solutionNote": "Odpoveď: Acetyl-CoA: CH₃–CO–S-CoA; v cytosóle je východiskovým substrátom syntézy VKK.\nPrečo: Acetyl-CoA-karboxyláza z neho tvorí malonyl-CoA. Acetylový zvyšok sa z mitochondrie prenáša najmä vo forme citrátu a ATP-citrátlyáza z neho obnoví cytosólový acetyl-CoA.\nZdroj: Turecký I, s. 149–151 (obr. 6.14)",
+    "id": "bio-creative2-kr-s05",
+    "source": {
+     "collection": "Biochémia – 2. zápočet – Tvorivé podľa tém",
+     "medifyId": "KR-S05",
+     "medifyTopic": "syn",
+     "url": "https://medify.sk/kurz/biochemia-2/",
+     "capturedAt": "2026-12-16T14:44:21.482Z",
+     "solutionBasis": "Vlastné riešenie podľa skrípt; text ani obrázky riešenia Medify sa nepreberajú.",
+     "localOrigins": [
+      {
+       "filename": "Biochémia – 07. týždeň – Tvorivé úlohy.json",
+       "position": 3,
+       "sha256": "ba33afd959cd7a4b39f2c717a1cce377f03827b1117d74b8aa7a07995bdbeef5"
+      }
+     ],
+     "localSource": {
+      "file": "Kreatívne otázky.pdf",
+      "variants": [
+       "zošit s. 49 č. 91"
+      ]
+     }
+    }
+   },
+   {
+    "solutionNote": "Odpoveď: NADPH sa spotrebúva pri: syntéze VKK; syntéze cholesterolu; redukcii glutatiónu; hydroxyláciách systému cytochrómu P450; tvorbe superoxidu NADPH-oxidázou vo fagocytoch.\nPrečo: NADPH dodáva redukčné ekvivalenty pre biosyntézy, antioxidačnú ochranu aj respiračné vzplanutie. Pentózový cyklus NADPH vytvára, preto nie je príkladom jeho spotreby.\nZdroj: Turecký I, s. 99, 150–153, 178–179; Chandel, NADPH—The Forgotten Reducing Equivalent (2021), doi:10.1101/cshperspect.a040550",
+    "solutionImages": [
+     "bio-medify2-kr-s06-1.svg"
+    ],
+    "question": "Vymenujte aspoň 5 reakcií (procesov), pri ktorých sa využíva NADPH.",
+    "id": "bio-creative2-kr-s06",
+    "source": {
+     "collection": "Biochémia – 2. zápočet – Tvorivé podľa tém",
+     "medifyId": "KR-S06",
+     "medifyTopic": "syn",
+     "url": "https://medify.sk/kurz/biochemia-2/",
+     "capturedAt": "2026-12-16T14:44:21.482Z",
+     "solutionBasis": "Vlastné riešenie podľa skrípt; text ani obrázky riešenia Medify sa nepreberajú."
+    }
+   },
+   {
+    "solutionNote": "Odpoveď: Kyselina linolová: C18:2, cis,cis-Δ⁹,¹² (ω-6). HOOC–(CH₂)₇–CH=CH–CH₂–CH=CH–(CH₂)₄–CH₃.\nPrečo: Človek nedokáže vytvoriť dvojitú väzbu Δ12, preto musí linolovú kyselinu prijímať potravou. Linolénová kyselina má tri dvojité väzby.\nZdroj: Turecký I, s. 155–158 (nenasýtené VKK)",
+    "solutionImages": [
+     "bio-medify2-kr-s07-1.svg"
+    ],
+    "question": "Napíšte vzorec a názov esenciálnej VKK s dvoma dvojitými väzbami.",
+    "id": "bio-creative2-kr-s07",
+    "source": {
+     "collection": "Biochémia – 2. zápočet – Tvorivé podľa tém",
+     "medifyId": "KR-S07",
+     "medifyTopic": "syn",
+     "url": "https://medify.sk/kurz/biochemia-2/",
+     "capturedAt": "2026-12-16T14:44:21.482Z",
+     "solutionBasis": "Vlastné riešenie podľa skrípt; text ani obrázky riešenia Medify sa nepreberajú."
+    }
+   },
+   {
+    "question": "Napíšte vzorec kyseliny linolénovej.",
+    "solutionImages": [
+     "bio-nb-w08-kyselina-linolenova.svg"
+    ],
+    "solutionNote": "Odpoveď: CH₃–(CH₂–CH=CH)₃–(CH₂)₇–COOH; 18:3, dvojité väzby cis-Δ⁹,¹²,¹⁵ (ω-3).\nPrečo: Esenciálna VKK (spolu s linolovou 18:2) – človek nevie zaviesť dvojitú väzbu za C9, preto musí byť v potrave (rastlinné oleje). Prvá dvojitá väzba od metylového konca je na C3 (ω-3).\nZdroj: Turecký I, s. 132 (tab. 6.2), s. 131\nPozor: V zošite je iba nečíslovaný nadpis pod úlohou 138; nie je isté, či ide o samostatnú úlohu. Polohy a cis-konfigurácia dvojitých väzieb (Δ⁹,¹²,¹⁵, ω-3) nie sú v tab. 6.2 výslovne uvedené – vyplývajú zo vzorca (α-linolénová); γ-linolénová (Δ⁶,⁹,¹²) by mala iný vzorec.",
+    "source": {
+     "file": "Kreatívne otázky.pdf",
+     "variants": [
+      "zošit s. 45 č. –"
+     ],
+     "localOrigins": [
+      {
+       "filename": "Biochémia – 08. týždeň – Tvorivé úlohy.json",
+       "position": 2,
+       "sha256": "9ea2b94fe264bf4177f4f2fe2c5672b96092076f18d915bf977341c931c7aa0f"
+      }
+     ],
+     "collection": "Biochémia – 2. zápočet – Tvorivé podľa tém"
+    },
+    "id": "bio-creative2-extra-linolenova"
+   },
+   {
+    "question": "Napíšte vzorec kyseliny olejovej.",
+    "solutionImages": [
+     "bio-nb-w08-kyselina-olejova.svg"
+    ],
+    "solutionNote": "Odpoveď: CH₃–(CH₂)₇–CH=CH–(CH₂)₇–COOH; 18:1, cis-Δ⁹ (ω-9).\nPrečo: Najbežnejšia mononenasýtená VKK; človek ju syntetizuje desaturáciou kyseliny stearovej (Δ⁹-desaturáza), preto nie je esenciálna. Pozor na rozdiel oproti stearovej (18:0) a linolovej (18:2).\nZdroj: Turecký I, s. 132 (tab. 6.2)\nPozor: V zošite je iba nečíslovaný nadpis pod úlohou 138; nie je isté, či ide o samostatnú úlohu. Cis-konfiguráciu tab. 6.2 neuvádza.",
+    "source": {
+     "file": "Kreatívne otázky.pdf",
+     "variants": [
+      "zošit s. 45 č. –"
+     ],
+     "localOrigins": [
+      {
+       "filename": "Biochémia – 08. týždeň – Tvorivé úlohy.json",
+       "position": 3,
+       "sha256": "9ea2b94fe264bf4177f4f2fe2c5672b96092076f18d915bf977341c931c7aa0f"
+      }
+     ],
+     "collection": "Biochémia – 2. zápočet – Tvorivé podľa tém"
+    },
+    "id": "bio-creative2-extra-olejova"
+   }
+  ]
+ }
+]

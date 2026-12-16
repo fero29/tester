@@ -1,6 +1,6 @@
 # Biochemistry 2: Medify comparison, 2026-12-16
 
-Baseline: repository v1.19.4, weeks 7–12. The public tester metadata matched the SHA-256 hashes of all 24 selected repository files at the time of comparison. Medify was read through the owner’s signed-in Chrome session at [Biochémia 2](https://medify.sk/kurz/biochemia-2/). Its displayed count and loaded bank both contained 429 four-option questions. Creative tasks were excluded. No unfinished Medify test was submitted or discarded.
+Baseline: repository v1.19.4, weeks 7–12. The public tester metadata matched the SHA-256 hashes of all 24 selected repository files at the time of comparison. Medify was read through the owner’s signed-in Chrome session at [Biochémia 2](https://medify.sk/kurz/biochemia-2/). Its displayed count and loaded bank both contained 429 four-option questions. Creative tasks were excluded from that multiple-choice comparison; the later creative collection is documented below. No unfinished Medify test was submitted or discarded.
 
 ## Lookup from recalled credit-test topics
 
@@ -356,3 +356,44 @@ The following compact index includes every confirmed exam match, including quest
 ## Reproduction and limits
 
 Working snapshots, candidate mappings, semantic review decisions and the selection builder are preserved under `work/medify-biochemia2/` (ignored private working data). The shipped selection is self-contained and records source hashes and origin positions. The paid Medify bank and authentication data are not included in Git. Counts describe the captured course and repository version; later content edits require a fresh comparison.
+
+## Creative collection: second credit test
+
+Release v1.19.6 adds a separate **2. zápočet – Tvorivé podľa tém** section with 103 self-check tasks in 14 thematic tests. It includes every one of the 99 creative task IDs in the captured Medify Biochémia 2 course, plus four existing local tasks without a corresponding requested output: ceramide, alpha-linolenic acid, oleic acid and niacin. Weekly tests and their solution assets remain unchanged. The new tests have separate personal results; they deliberately overlap the weekly catalog.
+
+The comparison inspected all 131 local creative tasks across weeks 1–12 and the out-of-week section. Earlier-week equivalents were reused when relevant to the second credit test, including PIP₂/PLC, cAMP, phosphorylatable amino acids, glycerol kinase, PDH and arginine. Unrelated first-credit-test tasks (for example sugar structures and glycogen reactions) are outside this collection. Every one of the 61 existing week 7–12 tasks maps to a retained required output or to one of the four extras; stylistic duplicates were not copied again. Different requirements, such as a product formula versus the whole reaction, remain represented. The LPL task contains drawings for all three requested TAG variants.
+
+All 99 Medify IDs are retained as individual questions, even when two Medify questions overlap. The initial comparison classified 56 as covered, 41 as needing additional or broader solutions, and 2 as covered by those additions (B₁₂-dependent mutase and any two essential amino acids). This is a content-coverage classification, not a claim that the question texts are identical. In particular, KR-F03 is a partial match: the old task asks for PLD, whereas the new solution marks all four phospholipase cleavage sites.
+
+| Medify topic | Tasks in collection | Medify IDs | Local extras |
+| --- | ---: | --- | --- |
+| Acetyl-CoA a ketolátky | 20 | KR-K01, KR-K02, KR-K03, KR-K04, KR-K05, KR-K06, KR-K07, KR-K08, KR-K09, KR-K10, KR-K11, KR-K12, KR-K13, KR-K14, KR-K15, KR-K16, KR-K17, KR-K18, KR-K19, KR-K20 | 0 |
+| β-oxidácia VKK | 9 | KR-B01, KR-B02, KR-B03, KR-B04, KR-B05, KR-B06, KR-B07, KR-B08, KR-B09 | 0 |
+| Syntéza VKK | 9 | KR-S01, KR-S02, KR-S03, KR-S04, KR-S05, KR-S06, KR-S07 | 2 |
+| Syntéza cholesterolu | 4 | KR-C01, KR-C02, KR-C03, KR-C04 | 0 |
+| Fosfolipidy a sfingolipidy | 8 | KR-F01, KR-F02, KR-F03, KR-F04, KR-F05, KR-F06, KR-F07 | 1 |
+| Syntéza a štiepenie TAG | 7 | KR-T01, KR-T02, KR-T03, KR-T04, KR-T05, KR-T06, KR-T07 | 0 |
+| Trávenie lipidov a lipoproteíny | 6 | KR-L01, KR-L02, KR-L03, KR-L04, KR-L05, KR-L06 | 0 |
+| Proteinogénne aminokyseliny | 10 | KR-A01, KR-A02, KR-A03, KR-A04, KR-A05, KR-A06, KR-A07, KR-A08, KR-A09, KR-A10 | 0 |
+| Deaminácia aminokyselín | 8 | KR-D01, KR-D02, KR-D03, KR-D04, KR-D05, KR-D06, KR-D07, KR-D08 | 0 |
+| Dekarboxylácia a biogénne amíny | 5 | KR-E01, KR-E02, KR-E03, KR-E04, KR-E05 | 0 |
+| Uhlíkový skelet a neesenciálne AK | 1 | KR-G01 | 0 |
+| Detoxikácia amoniaku | 4 | KR-M01, KR-M02, KR-M03, KR-M04 | 0 |
+| Močovinový cyklus | 7 | KR-U01, KR-U02, KR-U03, KR-U04, KR-U05, KR-U06, KR-U07 | 0 |
+| Vitamíny v metabolizme | 5 | KR-V01, KR-V02, KR-V03, KR-V04 | 1 |
+
+Medify's eighth topic, lipoprotein metabolism disorders, contains no creative tasks in this capture; no empty test is created. Topic numbers follow Medify, including this gap.
+
+Solutions use our existing textbook drawings and 57 new SVGs, with `Odpoveď`, `Prečo`, `Zdroj` and, where needed, `Pozor`. The Medify answer text and drawings are not imported. Textbook references were checked against Turecký I (2023), especially figures 4.4, 6.6, 6.9–6.10, 6.14–6.16, 6.24, 6.27–6.28, 6.31–6.32, 7.4–7.5 and 8.4–8.25. Existing solutions also cite Ďurfinová I. New ring structures were checked with RDKit molecular formula calculations and every new SVG was rendered and visually inspected.
+
+Specific clarifications in the new copies:
+
+- Cysteine desulfhydration includes H₂O in the balanced overall reaction; serine deamination has no net H₂O.
+- The principal physiological HSL substrate is DAG; TAG is also accepted as a substrate, with the ATGL/HSL distinction explained (Turecký I, p. 165).
+- The sphingolipid task explains that serine and palmitoyl-CoA start synthesis of the sphingoid backbone; free sphingosine is not an intermediate of de novo ceramide synthesis (Turecký I, pp. 173–174).
+- Aspartate decarboxylation is not presented as human pantothenate synthesis, and PLP is not assigned universally: the bacterial enzyme can use a pyruvoyl group. [IUBMB EC 4.1.1.11](https://iubmb.qmul.ac.uk/enzyme/EC4/1/1/11.html).
+- The textbook serine-to-ethanolamine scheme is distinguished from phosphatidylserine decarboxylation in mammals; the latter enzyme has a pyruvoyl cofactor. [ENZYME EC 4.1.1.65](https://enzyme.expasy.org/EC/4.1.1.65), [mammalian enzyme review](https://pubmed.ncbi.nlm.nih.gov/9370338/).
+- Intracellular ACAT/SOAT esterification uses acyl-CoA; plasma LCAT uses phosphatidylcholine. [IUBMB EC 2.3.1.26](https://iubmb.qmul.ac.uk/enzyme/EC2/3/1/26.html).
+- The NADPH task lists five clear consuming processes, separating them from NADPH production. [Chandel, 2021](https://pubmed.ncbi.nlm.nih.gov/34074675/).
+
+Question-level `source.medifyId`, `source.medifyTopic` and `source.localOrigins` retain provenance; local origins include 1-based positions and baseline file hashes. New questions use `bio-creative2-*` IDs and test-level `collection.id = "biochemia-creative2"`. This is a dated, self-contained selection, without automatic synchronization. A raw capture, the 99-ID review, the complete 61-task weekly coverage map, solution builders and validation results remain private working files under `work/medify-biochemia2/creative/`. The captured paid multiple-choice bank and session/authentication data are not shipped.

@@ -1,0 +1,124 @@
+[
+ {
+  "title": "Biochémia – Tvorivé 2 – 04. Syntéza cholesterolu",
+  "description": "Tvorivé úlohy na 2. zápočet. Napíš riešenie na papier a porovnaj vzorce s odpoveďou a vysvetlením.",
+  "testType": "selfcheck",
+  "year": 2,
+  "category": "Biochémia",
+  "sectionLabel": "Týždeň",
+  "section": "2. zápočet – Tvorivé podľa tém",
+  "sortOrder": 14.04,
+  "collection": {
+   "id": "biochemia-creative2",
+   "topic": "chol",
+   "capturedAt": "2026-12-16T14:44:21.482Z",
+   "baselineVersion": "1.19.5"
+  },
+  "questions": [
+   {
+    "question": "Napíšte vzorec látky, ktorá je substrátom pre HMG-CoA-reduktázu.",
+    "solutionImages": [
+     "bio-w09-hmg-coa.svg"
+    ],
+    "solutionNote": "Odpoveď: 3-hydroxy-3-metylglutaryl-CoA (HMG-CoA); reduktáza ho 2 NADPH + H⁺ redukuje na kyselinu mevalonovú (uvoľní sa CoA-SH).\nPrečo: HMG-CoA-reduktáza (endoplazmatické retikulum) je regulačný enzým syntézy cholesterolu (cieľ statínov); aktívna je defosforylovaná forma. Mitochondriový HMG-CoA slúži na tvorbu ketolátok.\nZdroj: Turecký I, s. 178–179 (obr. 6.37)",
+    "id": "bio-creative2-kr-c01",
+    "source": {
+     "collection": "Biochémia – 2. zápočet – Tvorivé podľa tém",
+     "medifyId": "KR-C01",
+     "medifyTopic": "chol",
+     "url": "https://medify.sk/kurz/biochemia-2/",
+     "capturedAt": "2026-12-16T14:44:21.482Z",
+     "solutionBasis": "Vlastné riešenie podľa skrípt; text ani obrázky riešenia Medify sa nepreberajú.",
+     "localOrigins": [
+      {
+       "filename": "Biochémia – 09. týždeň – Tvorivé úlohy.json",
+       "position": 8,
+       "sha256": "acd2905862a8e7a56420f273ec5cf9be7506d54e4d98e78b8f8c4586e7bf5ab3"
+      }
+     ],
+     "localSource": {
+      "file": "Kreatívne otázky.pdf",
+      "variants": [
+       "E29"
+      ]
+     }
+    }
+   },
+   {
+    "question": "Napíšte reakciu katalyzovanú hlavným regulačným enzýmom syntézy cholesterolu.",
+    "solutionImages": [
+     "bio-nb-w09-hmg-coa-reduktaza.svg"
+    ],
+    "solutionNote": "Odpoveď: HMG-CoA-reduktáza: HMG-CoA + 2 NADPH + 2 H⁺ → kyselina mevalonová + 2 NADP⁺ + CoA-SH.\nPrečo: Rýchlosť limitujúci krok syntézy cholesterolu v endoplazmatickom retikule; aktívna je defosforylovaná forma, enzým inhibuje cholesterol (aj z LDL) a statíny. Dvojstupňová redukcia tioesteru na primárny alkohol (CH₂OH, červená).\nZdroj: Turecký I, s. 178–179 (obr. 6.37)",
+    "id": "bio-creative2-kr-c02",
+    "source": {
+     "collection": "Biochémia – 2. zápočet – Tvorivé podľa tém",
+     "medifyId": "KR-C02",
+     "medifyTopic": "chol",
+     "url": "https://medify.sk/kurz/biochemia-2/",
+     "capturedAt": "2026-12-16T14:44:21.482Z",
+     "solutionBasis": "Vlastné riešenie podľa skrípt; text ani obrázky riešenia Medify sa nepreberajú.",
+     "localOrigins": [
+      {
+       "filename": "Biochémia – 09. týždeň – Tvorivé úlohy.json",
+       "position": 3,
+       "sha256": "acd2905862a8e7a56420f273ec5cf9be7506d54e4d98e78b8f8c4586e7bf5ab3"
+      }
+     ],
+     "localSource": {
+      "file": "Kreatívne otázky.pdf",
+      "variants": [
+       "zošit s. 42 č. 98"
+      ]
+     }
+    }
+   },
+   {
+    "question": "Napíšte vzorec cholesterolu.",
+    "solutionImages": [
+     "bio-w09-lipoprotein-shell-component.svg"
+    ],
+    "solutionNote": "Odpoveď: Napr. voľný (neesterifikovaný) cholesterol; ďalšie zložky obalu: fosfolipidy (fosfatidylcholín), apoproteíny.\nPrečo: Obal tvoria amfipatické látky – voľná OH skupina cholesterolu (červená) smeruje k vode. Esterifikovaný cholesterol a TAG sú hydrofóbne a patria do jadra.\nZdroj: Turecký I, s. 194 (obr. 6.49); Ďurfinová I, s. 63 (obr. 9.2)",
+    "id": "bio-creative2-kr-c03",
+    "source": {
+     "collection": "Biochémia – 2. zápočet – Tvorivé podľa tém",
+     "medifyId": "KR-C03",
+     "medifyTopic": "chol",
+     "url": "https://medify.sk/kurz/biochemia-2/",
+     "capturedAt": "2026-12-16T14:44:21.482Z",
+     "solutionBasis": "Vlastné riešenie podľa skrípt; text ani obrázky riešenia Medify sa nepreberajú.",
+     "localOrigins": [
+      {
+       "filename": "Biochémia – 09. týždeň – Tvorivé úlohy.json",
+       "position": 4,
+       "sha256": "acd2905862a8e7a56420f273ec5cf9be7506d54e4d98e78b8f8c4586e7bf5ab3"
+      }
+     ],
+     "localSource": {
+      "file": "Kreatívne otázky.pdf",
+      "variants": [
+       "U27",
+       "G28"
+      ]
+     }
+    }
+   },
+   {
+    "solutionNote": "Odpoveď: ACAT (acyl-CoA:cholesterol-acyltransferáza, SOAT): cholesterol + acyl-CoA → ester cholesterolu + HS-CoA.\nPrečo: Intracelulárna esterifikácia v ER využíva aktivovanú VKK. Esterifikuje sa 3β-OH cholesterolu; pri reakcii nevzniká voda. LCAT v plazme používa ako donor acylu lecitín.\nZdroj: Turecký I, s. 199; Ďurfinová I, kap. 9 (metabolizmus lipoproteínov)",
+    "solutionImages": [
+     "bio-medify2-kr-c04-1.svg"
+    ],
+    "question": "Napíšte reakciu vzniku esteru cholesterolu v bunkách.",
+    "id": "bio-creative2-kr-c04",
+    "source": {
+     "collection": "Biochémia – 2. zápočet – Tvorivé podľa tém",
+     "medifyId": "KR-C04",
+     "medifyTopic": "chol",
+     "url": "https://medify.sk/kurz/biochemia-2/",
+     "capturedAt": "2026-12-16T14:44:21.482Z",
+     "solutionBasis": "Vlastné riešenie podľa skrípt; text ani obrázky riešenia Medify sa nepreberajú."
+    }
+   }
+  ]
+ }
+]

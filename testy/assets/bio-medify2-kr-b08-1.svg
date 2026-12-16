@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 536 309" width="536" height="309" font-family="DejaVu Sans, Arial, Helvetica, sans-serif"><rect width="100%" height="100%" fill="#fff"/>
+<text x="65.1" y="32.0" font-size="18.0" fill="#111" text-anchor="middle">C</text>
+<path d="M55.040000000000006,23.55999999999999 H29.040000000000006 M55.040000000000006,28.55999999999999 H29.040000000000006" stroke="#111" stroke-width="1.5"/>
+<text x="26.0" y="32.0" font-size="18.0" fill="#111" text-anchor="end">O</text>
+<path d="M75.08,26.05999999999999 q1.625,-5 3.25,0 t3.25,0 q1.625,-5 3.25,0 t3.25,0 q1.625,-5 3.25,0 t3.25,0 q1.625,-5 3.25,0 t3.25,0" fill="none" stroke="#111" stroke-width="1.6"/>
+<text x="104.1" y="32.0" font-size="18.0" fill="#111" text-anchor="start">S-CoA</text>
+<path d="M65.06,37.03999999999999 V56.3" stroke="#111" stroke-width="1.5"/>
+<text x="65.1" y="73.4" font-size="18.0" fill="#111" text-anchor="middle">CH₂</text>
+<path d="M65.06,78.44 V97.69999999999999" stroke="#111" stroke-width="1.5"/>
+<text x="65.1" y="114.8" font-size="18.0" fill="#111" text-anchor="middle">CH₃</text>
+<text x="65.1" y="143.6" font-size="13.5" fill="#555" text-anchor="middle">propionyl-CoA</text>
+<text x="179.1" y="71.2" font-size="18.0" fill="#111" text-anchor="middle">+</text>
+<text x="255.6" y="71.2" font-size="18.0" fill="#111" text-anchor="middle">HCO₃⁻ + ATP</text>
+<path d="M18.0,213.79999999999998 H217.92000000000007 M208.92000000000007,208.79999999999998 L217.92000000000007,213.79999999999998 L208.92000000000007,218.79999999999998" fill="none" stroke="#111" stroke-width="1.6"/>
+<text x="118.0" y="204.8" font-size="13.5" fill="#111" text-anchor="middle" font-style="italic">propionyl-CoA-karboxyláza</text>
+<text x="118.0" y="236.3" font-size="13.5" fill="#111" text-anchor="middle">biotín</text>
+<text x="308.5" y="179.6" font-size="18.0" fill="#111" text-anchor="middle">C</text>
+<path d="M298.5050000000001,171.16 H272.5050000000001 M298.5050000000001,176.16 H272.5050000000001" stroke="#111" stroke-width="1.5"/>
+<text x="269.5" y="179.6" font-size="18.0" fill="#111" text-anchor="end">O</text>
+<path d="M318.5450000000001,173.66 q1.625,-5 3.25,0 t3.25,0 q1.625,-5 3.25,0 t3.25,0 q1.625,-5 3.25,0 t3.25,0 q1.625,-5 3.25,0 t3.25,0" fill="none" stroke="#111" stroke-width="1.6"/>
+<text x="347.5" y="179.6" font-size="18.0" fill="#111" text-anchor="start">S-CoA</text>
+<path d="M308.5250000000001,184.64 V203.9" stroke="#111" stroke-width="1.5"/>
+<text x="308.5" y="221.0" font-size="18.0" fill="#111" text-anchor="middle">CH</text>
+<path d="M325.5650000000001,215.06 H351.5650000000001" stroke="#111" stroke-width="1.5"/>
+<text x="354.6" y="221.0" font-size="18.0" fill="#111" text-anchor="start">CH₃</text>
+<path d="M308.5250000000001,226.04 V245.29999999999998" stroke="#111" stroke-width="1.5"/>
+<text x="308.5" y="262.4" font-size="18.0" fill="#111" text-anchor="middle">COOH</text>
+<text x="308.5" y="291.2" font-size="13.5" fill="#555" text-anchor="middle">D-metylmalonyl-CoA</text>
+<text x="422.6" y="218.8" font-size="18.0" fill="#111" text-anchor="middle">+</text>
+<text x="482.7" y="218.8" font-size="18.0" fill="#111" text-anchor="middle">ADP + Pᵢ</text>
+</svg>

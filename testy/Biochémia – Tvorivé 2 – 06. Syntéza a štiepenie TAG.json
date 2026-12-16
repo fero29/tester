@@ -1,0 +1,200 @@
+[
+ {
+  "title": "Biochémia – Tvorivé 2 – 06. Syntéza a štiepenie TAG",
+  "description": "Tvorivé úlohy na 2. zápočet. Napíš riešenie na papier a porovnaj vzorce s odpoveďou a vysvetlením.",
+  "testType": "selfcheck",
+  "year": 2,
+  "category": "Biochémia",
+  "sectionLabel": "Týždeň",
+  "section": "2. zápočet – Tvorivé podľa tém",
+  "sortOrder": 14.06,
+  "collection": {
+   "id": "biochemia-creative2",
+   "topic": "tag",
+   "capturedAt": "2026-12-16T14:44:21.482Z",
+   "baselineVersion": "1.19.5"
+  },
+  "questions": [
+   {
+    "question": "Napíšte prvú reakciu využitia glycerolu na glukoneogenézu, názov enzýmu, nukleotidy skratkou.",
+    "solutionImages": [
+     "bio-w06-glycerolkinaza.svg"
+    ],
+    "solutionNote": "Odpoveď: Glycerolkináza: glycerol + ATP → glycerol-3-fosfát + ADP (ďalej glycerol-3-fosfátdehydrogenáza → dihydroxyacetónfosfát).\nPrečo: Glycerolkináza je v pečeni a obličke, nie v tukovom tkanive – adipocyt preto glycerol z lipolýzy nevyužije a posiela ho do pečene. Na 1 glukózu z glycerolu treba 2 ATP.\nZdroj: Turecký I, s. 105 (obr. 5.37), s. 106",
+    "id": "bio-creative2-kr-t01",
+    "source": {
+     "collection": "Biochémia – 2. zápočet – Tvorivé podľa tém",
+     "medifyId": "KR-T01",
+     "medifyTopic": "tag",
+     "url": "https://medify.sk/kurz/biochemia-2/",
+     "capturedAt": "2026-12-16T14:44:21.482Z",
+     "solutionBasis": "Vlastné riešenie podľa skrípt; text ani obrázky riešenia Medify sa nepreberajú.",
+     "localOrigins": [
+      {
+       "filename": "Biochémia – 06. týždeň – Tvorivé úlohy.json",
+       "position": 1,
+       "sha256": "765fce8cfa9725a2bce2b71db73b0041bbb64eb19186d37f01086e9e8479824b"
+      }
+     ],
+     "localSource": {
+      "file": "Kreatívne otázky.pdf",
+      "variants": [
+       "A28"
+      ]
+     }
+    }
+   },
+   {
+    "solutionNote": "Odpoveď: Cytosólová glycerol-3-fosfátdehydrogenáza: dihydroxyacetónfosfát + NADH + H⁺ ⇌ glycerol-3-fosfát + NAD⁺.\nPrečo: V adipocytoch vzniká glycerolová kostra TAG najmä redukciou medziproduktu glykolýzy. Nejde o FAD-dependentný mitochondriový enzým glycerolfosfátového člnku.\nZdroj: Turecký I, s. 160–161 (obr. 6.24)",
+    "solutionImages": [
+     "bio-medify2-kr-t02-1.svg"
+    ],
+    "question": "Napíšte reakciu vzniku aktivovaného glycerolu v tukovom tkanive.",
+    "id": "bio-creative2-kr-t02",
+    "source": {
+     "collection": "Biochémia – 2. zápočet – Tvorivé podľa tém",
+     "medifyId": "KR-T02",
+     "medifyTopic": "tag",
+     "url": "https://medify.sk/kurz/biochemia-2/",
+     "capturedAt": "2026-12-16T14:44:21.482Z",
+     "solutionBasis": "Vlastné riešenie podľa skrípt; text ani obrázky riešenia Medify sa nepreberajú."
+    }
+   },
+   {
+    "question": "Napíšte reakciu vzniku diacylglycerolu z tristearanu a uveďte názov enzýmu.",
+    "solutionImages": [
+     "bio-w08-tristearan-diacylglycerol.svg"
+    ],
+    "solutionNote": "Odpoveď: Adipocytová triacylglycerolová lipáza (ATGL): tristearan + H₂O → distearoylglycerol + kyselina stearová.\nPrečo: V tukovom tkanive štiepi TAG na DAG prvý enzým lipolýzy ATGL (DAG ďalej HSL, MAG monoacylglycerolová lipáza). HSL štiepi aj TAG, ale DAG asi 10× rýchlejšie.\nZdroj: Turecký I, s. 165 (6.3.2.2)\nPozor: Učebnica neuvádza, ktorú esterovú väzbu ATGL štiepi; nakreslené je odštiepenie acylu z C3 (vzniká 1,2-distearoylglycerol). Akceptovateľné sú pravdepodobne aj iné lipázy (HSL, LPL) – zadanie enzým bližšie neurčuje.",
+    "id": "bio-creative2-kr-t03",
+    "source": {
+     "collection": "Biochémia – 2. zápočet – Tvorivé podľa tém",
+     "medifyId": "KR-T03",
+     "medifyTopic": "tag",
+     "url": "https://medify.sk/kurz/biochemia-2/",
+     "capturedAt": "2026-12-16T14:44:21.482Z",
+     "solutionBasis": "Vlastné riešenie podľa skrípt; text ani obrázky riešenia Medify sa nepreberajú.",
+     "localOrigins": [
+      {
+       "filename": "Biochémia – 08. týždeň – Tvorivé úlohy.json",
+       "position": 11,
+       "sha256": "9ea2b94fe264bf4177f4f2fe2c5672b96092076f18d915bf977341c931c7aa0f"
+      }
+     ],
+     "localSource": {
+      "file": "Kreatívne otázky.pdf",
+      "variants": [
+       "D28"
+      ]
+     }
+    }
+   },
+   {
+    "question": "Napíšte reakciu prebiehajúcu v adipocytoch pri nedostatočnom príjme glukózy, ktorá vedie k uvoľneniu substrátov pre tvorbu energie v pečeni a svale, a názov enzýmu. / Napíšte reakciu, ktorú katalyzuje hormón-senzitívna lipáza, a čo ju aktivuje.",
+    "solutionImages": [
+     "bio-nb-w08-lipolyza-hsl.svg"
+    ],
+    "solutionNote": "Odpoveď: Lipolýza: triacylglycerol + 3 H₂O → glycerol + 3 VKK; hormón-senzitívna lipáza (HSL), spolu s adipocytovou TAG-lipázou (ATGL) a monoacylglycerolovou lipázou.\nPrečo: Štiepenie prebieha postupne TAG → DAG → MAG → glycerol; HSL je regulovaná fosforyláciou (aktívna fosforylovaná forma – katecholamíny, glukagón; inzulín inhibuje). Nezamieňať s lipoproteínovou lipázou na endoteli kapilár.\nZdroj: Turecký I, s. 165–166 (6.3.2.2, regulácia lipolýzy)\nPozor: Turecký uvádza tri enzýmy (ATGL štiepi TAG → DAG, HSL hlavne DAG, MAG-lipáza MAG); zošit uvádza HSL pre celú reakciu – uznateľný je asi aj súhrnný zápis s HSL.",
+    "id": "bio-creative2-kr-t04",
+    "source": {
+     "collection": "Biochémia – 2. zápočet – Tvorivé podľa tém",
+     "medifyId": "KR-T04",
+     "medifyTopic": "tag",
+     "url": "https://medify.sk/kurz/biochemia-2/",
+     "capturedAt": "2026-12-16T14:44:21.482Z",
+     "solutionBasis": "Vlastné riešenie podľa skrípt; text ani obrázky riešenia Medify sa nepreberajú.",
+     "localOrigins": [
+      {
+       "filename": "Biochémia – 08. týždeň – Tvorivé úlohy.json",
+       "position": 4,
+       "sha256": "9ea2b94fe264bf4177f4f2fe2c5672b96092076f18d915bf977341c931c7aa0f"
+      }
+     ],
+     "localSource": {
+      "file": "Kreatívne otázky.pdf",
+      "variants": [
+       "zošit s. 51 č. 123"
+      ]
+     }
+    }
+   },
+   {
+    "question": "Napíšte reakciu tvorby druhého posla, ktorý sprostredkuje aktiváciu HSL.",
+    "solutionImages": [
+     "bio-w03-hsl-camp.svg"
+    ],
+    "solutionNote": "Odpoveď: Adenylátcykláza: ATP → cAMP + PPᵢ; cAMP aktivuje PKA, ktorá fosforyluje HSL (a perilipín).\nPrečo: Hormón-senzitívna lipáza v adipocytoch sa aktivuje fosforyláciou cez cAMP/PKA po naviazaní adrenalínu (glukagónu) na receptor s Gs-proteínom; inzulín cez fosfodiesterázu cAMP znižuje a lipolýzu zastaví.\nZdroj: Turecký I, s. 165–166 (obr. 6.26); Ďurfinová I, s. 22\nPozor: Pyrofosfát (PPᵢ) ako druhý produkt učebnice výslovne neuvádzajú (len „cAMP z ATP“); doplnený zo všeobecnej biochémie.",
+    "id": "bio-creative2-kr-t05",
+    "source": {
+     "collection": "Biochémia – 2. zápočet – Tvorivé podľa tém",
+     "medifyId": "KR-T05",
+     "medifyTopic": "tag",
+     "url": "https://medify.sk/kurz/biochemia-2/",
+     "capturedAt": "2026-12-16T14:44:21.482Z",
+     "solutionBasis": "Vlastné riešenie podľa skrípt; text ani obrázky riešenia Medify sa nepreberajú.",
+     "localOrigins": [
+      {
+       "filename": "Biochémia – 03. týždeň – Tvorivé úlohy.json",
+       "position": 14,
+       "sha256": "f7daeb98121d584751c37b48976710e4bdf53e1263111ff8ce8f9a241b725ac1"
+      }
+     ],
+     "localSource": {
+      "file": "Kreatívne otázky.pdf",
+      "variants": [
+       "zošit s. 42 č. 97"
+      ]
+     }
+    }
+   },
+   {
+    "solutionNote": "Odpoveď: Glycerol-3-fosfát → lyzofosfatidát → fosfatidát → 1,2-diacylglycerol → TAG. Tri acyltransferázy spotrebujú spolu 3 acyl-CoA; fosfatidátfosfatáza odštiepi fosfát hydrolýzou.\nPrečo: Najskôr sa acylujú polohy sn-1 a sn-2. Až po odstránení fosfátu sa acyluje tretia –OH skupina; fosfatidát je aj spoločný prekurzor glycerofosfolipidov.\nZdroj: Turecký I, s. 160–162 (obr. 6.24)",
+    "solutionImages": [
+     "bio-medify2-kr-t06-1.svg",
+     "bio-medify2-kr-t06-2.svg",
+     "bio-medify2-kr-t06-3.svg",
+     "bio-medify2-kr-t06-4.svg"
+    ],
+    "question": "Napíšte vzorcami syntézu TAG z glycerol-3-fosfátu.",
+    "id": "bio-creative2-kr-t06",
+    "source": {
+     "collection": "Biochémia – 2. zápočet – Tvorivé podľa tém",
+     "medifyId": "KR-T06",
+     "medifyTopic": "tag",
+     "url": "https://medify.sk/kurz/biochemia-2/",
+     "capturedAt": "2026-12-16T14:44:21.482Z",
+     "solutionBasis": "Vlastné riešenie podľa skrípt; text ani obrázky riešenia Medify sa nepreberajú."
+    }
+   },
+   {
+    "question": "Napíšte vzorec substrátu hormón-senzitívnej lipázy.",
+    "solutionImages": [
+     "bio-w08-tristearan-diacylglycerol.svg"
+    ],
+    "solutionNote": "Odpoveď: Najvýznamnejším fyziologickým substrátom HSL je diacylglycerol (DAG); HSL môže štiepiť aj TAG a estery cholesterolu.\nPrečo: V adipocytoch ATGL začína lipolýzu premenou TAG na DAG, HSL pokračuje DAG → MAG. Na obrázku je vznik DAG z TAG; obe molekuly môžu byť substrátom HSL, ale DAG sa štiepi výrazne rýchlejšie.\nZdroj: Turecký I, s. 165 (6.3.2.2)\nPozor: Medify uvádza najmä TAG. Pri otázke na hlavný substrát HSL uprednostni DAG a odlíš HSL od ATGL.",
+    "id": "bio-creative2-kr-t07",
+    "source": {
+     "collection": "Biochémia – 2. zápočet – Tvorivé podľa tém",
+     "medifyId": "KR-T07",
+     "medifyTopic": "tag",
+     "url": "https://medify.sk/kurz/biochemia-2/",
+     "capturedAt": "2026-12-16T14:44:21.482Z",
+     "solutionBasis": "Vlastné riešenie podľa skrípt; text ani obrázky riešenia Medify sa nepreberajú.",
+     "localOrigins": [
+      {
+       "filename": "Biochémia – 08. týždeň – Tvorivé úlohy.json",
+       "position": 4,
+       "sha256": "9ea2b94fe264bf4177f4f2fe2c5672b96092076f18d915bf977341c931c7aa0f"
+      }
+     ],
+     "localSource": {
+      "file": "Kreatívne otázky.pdf",
+      "variants": [
+       "zošit s. 51 č. 123"
+      ]
+     }
+    }
+   }
+  ]
+ }
+]

@@ -1,0 +1,146 @@
+[
+ {
+  "title": "Biochémia – Tvorivé 2 – 13. Detoxikácia amoniaku",
+  "description": "Tvorivé úlohy na 2. zápočet. Napíš riešenie na papier a porovnaj vzorce s odpoveďou a vysvetlením.",
+  "testType": "selfcheck",
+  "year": 2,
+  "category": "Biochémia",
+  "sectionLabel": "Týždeň",
+  "section": "2. zápočet – Tvorivé podľa tém",
+  "sortOrder": 14.13,
+  "collection": {
+   "id": "biochemia-creative2",
+   "topic": "amon",
+   "capturedAt": "2026-12-16T14:44:21.482Z",
+   "baselineVersion": "1.19.5"
+  },
+  "questions": [
+   {
+    "question": "Napíšte reakciu katalyzovanú glutamínsyntetázou.",
+    "solutionImages": [
+     "bio-w10-glutaminsyntetaza-transport.svg"
+    ],
+    "solutionNote": "Odpoveď: Glutamínsyntetáza: glutamát + NH₃ + ATP → glutamín + ADP + Pᵢ.\nPrečo: Glutamín je hlavná transportná forma NH₃ z periférnych tkanív do pečene (a ~5 % do obličky). Fixácia NH₃ prebieha v cytosóle a spotrebuje ATP – na rozdiel od tvorby alanínu.\nZdroj: Turecký I, s. 229 (obr. 8.7), s. 253 (obr. 8.22)",
+    "id": "bio-creative2-kr-m01",
+    "source": {
+     "collection": "Biochémia – 2. zápočet – Tvorivé podľa tém",
+     "medifyId": "KR-M01",
+     "medifyTopic": "amon",
+     "url": "https://medify.sk/kurz/biochemia-2/",
+     "capturedAt": "2026-12-16T14:44:21.482Z",
+     "solutionBasis": "Vlastné riešenie podľa skrípt; text ani obrázky riešenia Medify sa nepreberajú.",
+     "localOrigins": [
+      {
+       "filename": "Biochémia – 10. týždeň – Tvorivé úlohy.json",
+       "position": 8,
+       "sha256": "8997bb0a816b32ee37c79b53cce36ab895e152e9b5c73d59be2c8835c5f9c135"
+      },
+      {
+       "filename": "Biochémia – 10. týždeň – Tvorivé úlohy.json",
+       "position": 9,
+       "sha256": "8997bb0a816b32ee37c79b53cce36ab895e152e9b5c73d59be2c8835c5f9c135"
+      }
+     ],
+     "localSource": {
+      "file": "Kreatívne otázky.pdf",
+      "variants": [
+       "E27"
+      ]
+     }
+    }
+   },
+   {
+    "question": "Napíšte vzorec produktu glutamínsyntetázy.",
+    "solutionImages": [
+     "bio-w10-glutamin-produkt.svg"
+    ],
+    "solutionNote": "Odpoveď: Glutamín (amid kyseliny glutámovej, amidová skupina na C5).\nPrečo: Glutamín je netoxická transportná forma amoniaku; amidová skupina (červená) vzniká z γ-COOH glutamátu a NH₃. Pozor, α-aminoskupina zostáva nezmenená.\nZdroj: Turecký I, s. 229 (obr. 8.7)",
+    "id": "bio-creative2-kr-m02",
+    "source": {
+     "collection": "Biochémia – 2. zápočet – Tvorivé podľa tém",
+     "medifyId": "KR-M02",
+     "medifyTopic": "amon",
+     "url": "https://medify.sk/kurz/biochemia-2/",
+     "capturedAt": "2026-12-16T14:44:21.482Z",
+     "solutionBasis": "Vlastné riešenie podľa skrípt; text ani obrázky riešenia Medify sa nepreberajú.",
+     "localOrigins": [
+      {
+       "filename": "Biochémia – 10. týždeň – Tvorivé úlohy.json",
+       "position": 10,
+       "sha256": "8997bb0a816b32ee37c79b53cce36ab895e152e9b5c73d59be2c8835c5f9c135"
+      },
+      {
+       "filename": "Biochémia – 11. týždeň – Tvorivé úlohy.json",
+       "position": 1,
+       "sha256": "aa914c9b491f88317e094dcb5aaebee8de38755e89bab8782f7c351cd974c62c"
+      }
+     ],
+     "localSource": {
+      "file": "Kreatívne otázky.pdf",
+      "variants": [
+       "M27"
+      ]
+     }
+    }
+   },
+   {
+    "question": "Napíšte reakciu katalyzovanú glutaminázou a uveďte, kde prebieha.",
+    "solutionImages": [
+     "bio-w10-glutaminaza.svg"
+    ],
+    "solutionNote": "Odpoveď: Glutamináza: glutamín + H₂O → glutamát + NH₃.\nPrečo: Hydrolýza amidovej skupiny glutamínu v pečeni (NH₃ do močoviny) a v obličke, kde uvoľnený NH₃ (→ NH₄⁺ do moču) slúži na reguláciu acidobázickej rovnováhy. ATP sa nevyužíva ani netvorí.\nZdroj: Turecký I, s. 229, s. 253 (obr. 8.22)",
+    "id": "bio-creative2-kr-m03",
+    "source": {
+     "collection": "Biochémia – 2. zápočet – Tvorivé podľa tém",
+     "medifyId": "KR-M03",
+     "medifyTopic": "amon",
+     "url": "https://medify.sk/kurz/biochemia-2/",
+     "capturedAt": "2026-12-16T14:44:21.482Z",
+     "solutionBasis": "Vlastné riešenie podľa skrípt; text ani obrázky riešenia Medify sa nepreberajú.",
+     "localOrigins": [
+      {
+       "filename": "Biochémia – 10. týždeň – Tvorivé úlohy.json",
+       "position": 7,
+       "sha256": "8997bb0a816b32ee37c79b53cce36ab895e152e9b5c73d59be2c8835c5f9c135"
+      }
+     ],
+     "localSource": {
+      "file": "Kreatívne otázky.pdf",
+      "variants": [
+       "C29"
+      ]
+     }
+    }
+   },
+   {
+    "question": "Napíšte vzorce transportných foriem amoniaku v krvi.",
+    "solutionImages": [
+     "bio-w10-transportne-formy-nh3.svg"
+    ],
+    "solutionNote": "Odpoveď: Glutamín (hlavná forma) a alanín (najmä zo svalu; glukózo-alanínový cyklus).\nPrečo: Spolu tvoria asi 80 % aminokyselín prinášajúcich NH₃ do pečene. Tvorba alanínu (ALT, z pyruvátu) nespotrebuje ATP, tvorba glutamínu áno. Voľný NH₃ sa krvou neprenáša (toxický).\nZdroj: Turecký I, s. 229–230 (obr. 8.8)",
+    "id": "bio-creative2-kr-m04",
+    "source": {
+     "collection": "Biochémia – 2. zápočet – Tvorivé podľa tém",
+     "medifyId": "KR-M04",
+     "medifyTopic": "amon",
+     "url": "https://medify.sk/kurz/biochemia-2/",
+     "capturedAt": "2026-12-16T14:44:21.482Z",
+     "solutionBasis": "Vlastné riešenie podľa skrípt; text ani obrázky riešenia Medify sa nepreberajú.",
+     "localOrigins": [
+      {
+       "filename": "Biochémia – 10. týždeň – Tvorivé úlohy.json",
+       "position": 11,
+       "sha256": "8997bb0a816b32ee37c79b53cce36ab895e152e9b5c73d59be2c8835c5f9c135"
+      }
+     ],
+     "localSource": {
+      "file": "Kreatívne otázky.pdf",
+      "variants": [
+       "K28"
+      ]
+     }
+    }
+   }
+  ]
+ }
+]

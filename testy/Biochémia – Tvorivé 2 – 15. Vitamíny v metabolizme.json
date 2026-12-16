@@ -1,0 +1,152 @@
+[
+ {
+  "title": "Biochémia – Tvorivé 2 – 15. Vitamíny v metabolizme",
+  "description": "Tvorivé úlohy na 2. zápočet. Napíš riešenie na papier a porovnaj vzorce s odpoveďou a vysvetlením.",
+  "testType": "selfcheck",
+  "year": 2,
+  "category": "Biochémia",
+  "sectionLabel": "Týždeň",
+  "section": "2. zápočet – Tvorivé podľa tém",
+  "sortOrder": 14.15,
+  "collection": {
+   "id": "biochemia-creative2",
+   "topic": "vit",
+   "capturedAt": "2026-12-16T14:44:21.482Z",
+   "baselineVersion": "1.19.5"
+  },
+  "questions": [
+   {
+    "question": "Napíšte reakciu, v ktorej je koenzýmom biotín, a uveďte enzým.",
+    "solutionImages": [
+     "bio-w07-synteza-vkk-biotin.svg"
+    ],
+    "solutionNote": "Odpoveď: Acetyl-CoA-karboxyláza: acetyl-CoA + HCO₃⁻ + ATP → malonyl-CoA + ADP + Pᵢ.\nPrečo: Jediná biotín-dependentná reakcia syntézy VKK (karboxylácia); ostatné kroky prebiehajú na syntáze VKK a vyžadujú NADPH, nie biotín.\nZdroj: Turecký I, s. 150–151 (acetyl-CoA-karboxyláza); s. 149 (tab. 6.3)",
+    "id": "bio-creative2-kr-v01",
+    "source": {
+     "collection": "Biochémia – 2. zápočet – Tvorivé podľa tém",
+     "medifyId": "KR-V01",
+     "medifyTopic": "vit",
+     "url": "https://medify.sk/kurz/biochemia-2/",
+     "capturedAt": "2026-12-16T14:44:21.482Z",
+     "solutionBasis": "Vlastné riešenie podľa skrípt; text ani obrázky riešenia Medify sa nepreberajú.",
+     "localOrigins": [
+      {
+       "filename": "Biochémia – 07. týždeň – Tvorivé úlohy.json",
+       "position": 12,
+       "sha256": "ba33afd959cd7a4b39f2c717a1cce377f03827b1117d74b8aa7a07995bdbeef5"
+      }
+     ],
+     "localSource": {
+      "file": "Kreatívne otázky.pdf",
+      "variants": [
+       "U28",
+       "G25"
+      ]
+     }
+    }
+   },
+   {
+    "solutionNote": "Odpoveď: L-Metylmalonyl-CoA ⇌ sukcinyl-CoA; metylmalonyl-CoA-mutáza, koenzým 5′-deoxyadenozylkobalamín (B₁₂).\nPrečo: Ide o vnútromolekulový presun uhlíkového skeletu, nie o karboxyláciu. Predchádzajúca propionyl-CoA-karboxyláza používa biotín.\nZdroj: Turecký I, s. 143–144 (obr. 6.10)\nPozor: Konfigurácia L je na kondenzovanom vzorci označená názvom. Ďalší B₁₂-dependentný enzým je metionínsyntáza (metylkobalamín).",
+    "solutionImages": [
+     "bio-medify2-kr-b08-3.svg"
+    ],
+    "question": "Napíšte reakciu, v ktorej je koenzýmom vitamín B₁₂.",
+    "id": "bio-creative2-kr-v02",
+    "source": {
+     "collection": "Biochémia – 2. zápočet – Tvorivé podľa tém",
+     "medifyId": "KR-V02",
+     "medifyTopic": "vit",
+     "url": "https://medify.sk/kurz/biochemia-2/",
+     "capturedAt": "2026-12-16T14:44:21.482Z",
+     "solutionBasis": "Vlastné riešenie podľa skrípt; text ani obrázky riešenia Medify sa nepreberajú."
+    }
+   },
+   {
+    "question": "Napíšte reakciu, ktorá vyžaduje koenzýmy z vitamínov B₁, B₂, B₃, B₅ a kyseliny lipoovej.",
+    "solutionImages": [
+     "bio-w04-pyruvat-acetyl-coa.svg",
+     "bio-w04-pdh-zlozenie.svg"
+    ],
+    "solutionNote": "Odpoveď: Pyruvát + NAD⁺ + HS-CoA → acetyl-CoA + CO₂ + NADH + H⁺ (pyruvátdehydrogenázový komplex).\nPrečo: Ireverzibilná oxidačná dekarboxylácia v matrix mitochondrie; spája glykolýzu s citrátovým cyklom. NADH dá v dýchacom reťazci 2,5 ATP. Acetyl-CoA sa už na glukózu premeniť nedá.\nZdroj: Turecký I, s. 66–68 (tab. 4.1, obr. 4.2)\nPozor: Turecký v obr. 4.2 kreslí pyruvát ako anión (COO⁻), v obr. 4.4 kyseliny ako COOH; tu je kyslá forma.\nKoenzýmy: TDP/TPP (B₁), FAD (B₂), NAD⁺ (B₃), CoA (B₅) a lipoamid. TDP, FAD a lipoamid zostávajú v komplexe; HS-CoA a NAD⁺ vstupujú do sumárnej reakcie.",
+    "id": "bio-creative2-kr-v03",
+    "source": {
+     "collection": "Biochémia – 2. zápočet – Tvorivé podľa tém",
+     "medifyId": "KR-V03",
+     "medifyTopic": "vit",
+     "url": "https://medify.sk/kurz/biochemia-2/",
+     "capturedAt": "2026-12-16T14:44:21.482Z",
+     "solutionBasis": "Vlastné riešenie podľa skrípt; text ani obrázky riešenia Medify sa nepreberajú.",
+     "localOrigins": [
+      {
+       "filename": "Biochémia – 04. týždeň – Tvorivé úlohy.json",
+       "position": 8,
+       "sha256": "fa048ad22b2d5a0e61d8386cf63d99db88c2d73d76dcf1e4deb6a7e3ff34a280"
+      },
+      {
+       "filename": "Biochémia – 04. týždeň – Tvorivé úlohy.json",
+       "position": 7,
+       "sha256": "fa048ad22b2d5a0e61d8386cf63d99db88c2d73d76dcf1e4deb6a7e3ff34a280"
+      }
+     ],
+     "localSource": {
+      "file": "Kreatívne otázky.pdf",
+      "variants": [
+       "zošit s. 56 č. –"
+      ]
+     }
+    }
+   },
+   {
+    "question": "Napíšte reakciu β-oxidácie s flavínovým koenzýmom (vitamín B₂).",
+    "solutionImages": [
+     "bio-w07-enoyl-coa-vznik.svg"
+    ],
+    "solutionNote": "Odpoveď: Acyl-CoA-dehydrogenáza: acyl-CoA + FAD → trans-Δ²-enoyl-CoA + FADH₂.\nPrečo: Prvá reakcia β-oxidácie – dehydrogenácia medzi α- a β-uhlíkom; koenzýmom je FAD (nie NAD⁺), preto tento krok dáva 1,5 ATP.\nZdroj: Turecký I, s. 142 (obr. 6.9)\nPozor: Trans-konfigurácia dvojitej väzby je vyjadrená len názvom, vzorec ju geometricky nekreslí.",
+    "id": "bio-creative2-kr-v04",
+    "source": {
+     "collection": "Biochémia – 2. zápočet – Tvorivé podľa tém",
+     "medifyId": "KR-V04",
+     "medifyTopic": "vit",
+     "url": "https://medify.sk/kurz/biochemia-2/",
+     "capturedAt": "2026-12-16T14:44:21.482Z",
+     "solutionBasis": "Vlastné riešenie podľa skrípt; text ani obrázky riešenia Medify sa nepreberajú.",
+     "localOrigins": [
+      {
+       "filename": "Biochémia – 07. týždeň – Tvorivé úlohy.json",
+       "position": 8,
+       "sha256": "ba33afd959cd7a4b39f2c717a1cce377f03827b1117d74b8aa7a07995bdbeef5"
+      }
+     ],
+     "localSource": {
+      "file": "Kreatívne otázky.pdf",
+      "variants": [
+       "J28"
+      ]
+     }
+    }
+   },
+   {
+    "question": "Napíšte vzorec vitamínu, ktorý je zložkou NAD⁺.",
+    "solutionImages": [
+     "bio-w12-niacin-nad.svg"
+    ],
+    "solutionNote": "Odpoveď: Vitamín B₃ – niacín (kyselina nikotínová); v NAD⁺ je viazaný ako nikotínamid.\nPrečo: Niacín je derivát pyridínu (nie pyrimidínu); človek ho čiastočne syntetizuje z tryptofánu (60 mg Trp ≈ 1 mg niacínu). Jeho aktívne formy NAD⁺ a NADP⁺ viažu jeden vodík a jeden elektrón (hydridový ión).\nZdroj: Ďurfinová I, s. 102 (vitamín B₃)",
+    "source": {
+     "file": "Kreatívne otázky.pdf",
+     "variants": [
+      "I26"
+     ],
+     "localOrigins": [
+      {
+       "filename": "Biochémia – 12. týždeň – Tvorivé úlohy.json",
+       "position": 1,
+       "sha256": "cd67176634f22a8615de0a8b186b49aeafb4ad32e96c5fbc33a740cac923eea7"
+      }
+     ],
+     "collection": "Biochémia – 2. zápočet – Tvorivé podľa tém"
+    },
+    "id": "bio-creative2-extra-niacin"
+   }
+  ]
+ }
+]

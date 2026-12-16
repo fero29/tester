@@ -1,0 +1,216 @@
+[
+ {
+  "title": "Biochémia – Tvorivé 2 – 05. Fosfolipidy a sfingolipidy",
+  "description": "Tvorivé úlohy na 2. zápočet. Napíš riešenie na papier a porovnaj vzorce s odpoveďou a vysvetlením.",
+  "testType": "selfcheck",
+  "year": 2,
+  "category": "Biochémia",
+  "sectionLabel": "Týždeň",
+  "section": "2. zápočet – Tvorivé podľa tém",
+  "sortOrder": 14.05,
+  "collection": {
+   "id": "biochemia-creative2",
+   "topic": "fosfo",
+   "capturedAt": "2026-12-16T14:44:21.482Z",
+   "baselineVersion": "1.19.5"
+  },
+  "questions": [
+   {
+    "question": "Napíšte vzorec fosfatidylinozitolbisfosfátu (PIP₂).",
+    "solutionImages": [
+     "bio-w03-pip2.svg"
+    ],
+    "solutionNote": "Odpoveď: Fosfatidylinozitol-4,5-bisfosfát: kyselina fosfatidová (glycerol + 2 acyly R₁, R₂ + fosfát na C3) esterovo viazaná na C1 inozitolu, ktorý nesie ďalšie fosfáty na C4 a C5.\nPrečo: PIP₂ je membránový fosfolipid (2–6 % lipidov), z ktorého fosfolipáza C uvoľní dvoch druhých poslov – IP₃ a DAG. Typická chyba: fosfáty na C4 a C5 inozitolu chýbajú alebo je inozitol viazaný na glycerol priamo bez fosfátu.\nZdroj: Turecký I, s. 169–170 (obr. 6.29 fosfatidylinozitol); Ďurfinová I, s. 23 (obr. 2.3)\nPozor: Turecký kreslí fosfodiesterový fosfát ionizovaný (–O⁻); tu sú všetky fosfáty v kyslej forme (–OH). V acyle na C2 je typicky kyselina arachidónová (Turecký I, s. 169).",
+    "id": "bio-creative2-kr-f01",
+    "source": {
+     "collection": "Biochémia – 2. zápočet – Tvorivé podľa tém",
+     "medifyId": "KR-F01",
+     "medifyTopic": "fosfo",
+     "url": "https://medify.sk/kurz/biochemia-2/",
+     "capturedAt": "2026-12-16T14:44:21.482Z",
+     "solutionBasis": "Vlastné riešenie podľa skrípt; text ani obrázky riešenia Medify sa nepreberajú.",
+     "localOrigins": [
+      {
+       "filename": "Biochémia – 03. týždeň – Tvorivé úlohy.json",
+       "position": 1,
+       "sha256": "f7daeb98121d584751c37b48976710e4bdf53e1263111ff8ce8f9a241b725ac1"
+      }
+     ],
+     "localSource": {
+      "file": "Kreatívne otázky.pdf",
+      "variants": [
+       "T27",
+       "F26"
+      ]
+     }
+    }
+   },
+   {
+    "question": "Napíšte vzorec látky, ktorá je donorom energie pri syntéze fosfolipidov.",
+    "solutionImages": [
+     "bio-w08-ctp-phospholipid-synthesis.svg"
+    ],
+    "solutionNote": "Odpoveď: CTP (cytidíntrifosfát); aktivuje fosforylcholín/fosforyletanolamín na CDP-cholín/CDP-etanolamín, resp. kyselinu fosfatidovú na CDP-diacylglycerol (uvoľní sa PPᵢ).\nPrečo: Syntéza glycerofosfolipidov používa cytidínové nukleotidy: energeticky bohatým medziproduktom je CDP-cholín (resp. CDP-etanolamín, CDP-DAG). Na červeno je pyrofosfát, ktorý sa z CTP odštiepi.\nZdroj: Turecký I, s. 167–168 (obr. 6.27)\nPozor: „Donor energie“ je nejednoznačné: očakávaný je CTP; ATP sa spotrebuje pri fosforylácii cholínu (cholínkináza) a CDP-cholín je aktivovaný medziprodukt – v odpovedi sú uvedené všetky.",
+    "id": "bio-creative2-kr-f02",
+    "source": {
+     "collection": "Biochémia – 2. zápočet – Tvorivé podľa tém",
+     "medifyId": "KR-F02",
+     "medifyTopic": "fosfo",
+     "url": "https://medify.sk/kurz/biochemia-2/",
+     "capturedAt": "2026-12-16T14:44:21.482Z",
+     "solutionBasis": "Vlastné riešenie podľa skrípt; text ani obrázky riešenia Medify sa nepreberajú.",
+     "localOrigins": [
+      {
+       "filename": "Biochémia – 08. týždeň – Tvorivé úlohy.json",
+       "position": 12,
+       "sha256": "9ea2b94fe264bf4177f4f2fe2c5672b96092076f18d915bf977341c931c7aa0f"
+      }
+     ],
+     "localSource": {
+      "file": "Kreatívne otázky.pdf",
+      "variants": [
+       "R26"
+      ]
+     }
+    }
+   },
+   {
+    "solutionNote": "Odpoveď: Fosfolipáza A₁ odštiepi acyl na sn-1, A₂ acyl na sn-2. C dá diacylglycerol + fosforylcholín. D dá kyselinu fosfatidovú + cholín.\nPrečo: A₁ a A₂ hydrolyzujú esterové väzby VKK a tvoria lyzofosfolipid. C a D štiepia opačné strany fosfátu: pri C zostáva fosfát na cholíne, pri D na glycerole.\nZdroj: Turecký I, s. 172–173 (obr. 6.31)\nPozor: Zvislá čiara | v doplnkových schémach označuje štiepenú väzbu. P(O) je skrátený zápis P(=O); úplná štruktúra je na prvom obrázku.",
+    "solutionImages": [
+     "bio-medify2-kr-f03-1.svg",
+     "bio-medify2-kr-f03-2.svg",
+     "bio-medify2-kr-f03-3.svg"
+    ],
+    "question": "Napíšte vzorec ľubovoľného fosfolipidu a naznačte miesto štiepenia fosfolipázou D. / Vyznačte miesta štiepenia fosfolipázami (A₁, A₂, C, D).",
+    "id": "bio-creative2-kr-f03",
+    "source": {
+     "collection": "Biochémia – 2. zápočet – Tvorivé podľa tém",
+     "medifyId": "KR-F03",
+     "medifyTopic": "fosfo",
+     "url": "https://medify.sk/kurz/biochemia-2/",
+     "capturedAt": "2026-12-16T14:44:21.482Z",
+     "solutionBasis": "Vlastné riešenie podľa skrípt; text ani obrázky riešenia Medify sa nepreberajú.",
+     "localOrigins": [
+      {
+       "filename": "Biochémia – 08. týždeň – Tvorivé úlohy.json",
+       "position": 13,
+       "sha256": "9ea2b94fe264bf4177f4f2fe2c5672b96092076f18d915bf977341c931c7aa0f"
+      }
+     ]
+    }
+   },
+   {
+    "question": "Napíšte reakciu, ktorú katalyzuje fosfolipáza C, ak je jej substrátom PIP₂ (substráty a produkty vzorcami).",
+    "solutionImages": [
+     "bio-w03-fosfolipaza-c.svg"
+    ],
+    "solutionNote": "Odpoveď: Fosfolipáza C: PIP₂ + H₂O → 1,2-diacylglycerol (DAG) + inozitol-1,4,5-trisfosfát (IP₃).\nPrečo: Fosfolipáza C (aktivovaná Gq-proteínom) hydrolyzuje fosfoesterovú väzbu medzi C3 glycerolu a fosfátom – fosfát zostáva na inozitole. Fosfolipáza D by naopak štiepila z druhej strany fosfátu.\nZdroj: Ďurfinová I, s. 22–23 (obr. 2.3); Turecký I, s. 169 a 172 (fosfolipáza C)\nPozor: Červeno je kyslík, pri ktorom sa štiepi väzba O–P (zostáva na DAG ako –OH).",
+    "id": "bio-creative2-kr-f04",
+    "source": {
+     "collection": "Biochémia – 2. zápočet – Tvorivé podľa tém",
+     "medifyId": "KR-F04",
+     "medifyTopic": "fosfo",
+     "url": "https://medify.sk/kurz/biochemia-2/",
+     "capturedAt": "2026-12-16T14:44:21.482Z",
+     "solutionBasis": "Vlastné riešenie podľa skrípt; text ani obrázky riešenia Medify sa nepreberajú.",
+     "localOrigins": [
+      {
+       "filename": "Biochémia – 03. týždeň – Tvorivé úlohy.json",
+       "position": 7,
+       "sha256": "f7daeb98121d584751c37b48976710e4bdf53e1263111ff8ce8f9a241b725ac1"
+      }
+     ],
+     "localSource": {
+      "file": "Kreatívne otázky.pdf",
+      "variants": [
+       "C30"
+      ]
+     }
+    }
+   },
+   {
+    "question": "Napíšte vzorec kyseliny fosfatidovej.",
+    "solutionImages": [
+     "bio-w08-phospholipid-pld-site.svg"
+    ],
+    "solutionNote": "Odpoveď: Kyselina fosfatidová: 1,2-diacyl-sn-glycerol-3-fosfát.\nPrečo: Glycerol nesie dva acyly a fosfát. Je spoločným medziproduktom syntézy TAG a glycerofosfolipidov; na obrázku je aj jej vznik hydrolýzou fosfatidylcholínu.\nZdroj: Turecký I, s. 161 (obr. 6.24), s. 172 (obr. 6.31)",
+    "id": "bio-creative2-kr-f05",
+    "source": {
+     "collection": "Biochémia – 2. zápočet – Tvorivé podľa tém",
+     "medifyId": "KR-F05",
+     "medifyTopic": "fosfo",
+     "url": "https://medify.sk/kurz/biochemia-2/",
+     "capturedAt": "2026-12-16T14:44:21.482Z",
+     "solutionBasis": "Vlastné riešenie podľa skrípt; text ani obrázky riešenia Medify sa nepreberajú.",
+     "localOrigins": [
+      {
+       "filename": "Biochémia – 08. týždeň – Tvorivé úlohy.json",
+       "position": 13,
+       "sha256": "9ea2b94fe264bf4177f4f2fe2c5672b96092076f18d915bf977341c931c7aa0f"
+      }
+     ],
+     "localSource": {
+      "file": "Kreatívne otázky.pdf",
+      "variants": [
+       "D26"
+      ]
+     }
+    }
+   },
+   {
+    "solutionNote": "Odpoveď: Fosfatidylserín: 1,2-diacyl-sn-glycero-3-fosfo-L-serín.\nPrečo: Dve VKK sú esterovo naviazané na glycerol, serín sa viaže svojou –OH skupinou cez fosfodiester. Pri fyziologickom pH má molekula celkový záporný náboj.\nZdroj: Turecký I, s. 167–169 (obr. 6.27–6.28)\nPozor: Vzorec používa neionizované skupiny podľa učebnicovej konvencie. Pri fyziologickom pH sú fosfát a karboxyl záporné, aminoskupina je NH₃⁺.",
+    "solutionImages": [
+     "bio-medify2-kr-f06-1.svg"
+    ],
+    "question": "Napíšte vzorec fosfatidylserínu.",
+    "id": "bio-creative2-kr-f06",
+    "source": {
+     "collection": "Biochémia – 2. zápočet – Tvorivé podľa tém",
+     "medifyId": "KR-F06",
+     "medifyTopic": "fosfo",
+     "url": "https://medify.sk/kurz/biochemia-2/",
+     "capturedAt": "2026-12-16T14:44:21.482Z",
+     "solutionBasis": "Vlastné riešenie podľa skrípt; text ani obrázky riešenia Medify sa nepreberajú."
+    }
+   },
+   {
+    "solutionNote": "Odpoveď: Serín a palmitoyl-CoA sú východiskové substráty tvorby sfingoidnej kostry. Serínpalmitoyltransferáza (PLP) z nich tvorí 3-ketosfinganín + CO₂ + HS-CoA.\nPrečo: Prvá kondenzácia prebieha v ER. Nasleduje sfinganín a dihydroceramid; dvojitá väzba sa vytvára až pri vzniku ceramidu.\nZdroj: Turecký I, s. 173–174 (obr. 6.32)\nPozor: Zadanie používa skratku „syntéza sfingozínu“. Voľný sfingozín nie je medziproduktom de novo syntézy ceramidu; vzniká napríklad jeho degradáciou.",
+    "solutionImages": [
+     "bio-medify2-kr-f07-1.svg"
+    ],
+    "question": "Napíšte vzorce substrátov pre syntézu sfingozínu.",
+    "id": "bio-creative2-kr-f07",
+    "source": {
+     "collection": "Biochémia – 2. zápočet – Tvorivé podľa tém",
+     "medifyId": "KR-F07",
+     "medifyTopic": "fosfo",
+     "url": "https://medify.sk/kurz/biochemia-2/",
+     "capturedAt": "2026-12-16T14:44:21.482Z",
+     "solutionBasis": "Vlastné riešenie podľa skrípt; text ani obrázky riešenia Medify sa nepreberajú."
+    }
+   },
+   {
+    "question": "Napíšte vzorec ceramidu.",
+    "solutionImages": [
+     "bio-nb-w08-ceramid.svg"
+    ],
+    "solutionNote": "Odpoveď: Ceramid = sfingozín s VKK viazanou amidovou väzbou na NH₂ skupine C2: HO–CH₂–CH(NH–CO–R)–CH(OH)–CH=CH–(CH₂)₁₂–CH₃.\nPrečo: Ceramid je spoločný základ všetkých sfingolipidov (sfingomyelín, cerebrozidy, gangliozidy); VKK je viazaná amidovo (červená), nie esterovo ako v glycerolipidoch. Primárna OH na C1 viaže fosforylcholín alebo sacharid.\nZdroj: Turecký I, s. 173–175 (obr. 6.33, 6.34)\nPozor: V zošite je iba nadpis „Ceramid“, formulácia zadania je doplnená. Trans-konfiguráciu dvojitej väzby obrázok nevyjadruje (ani Turecký ju vo vzorci nekreslí).",
+    "source": {
+     "file": "Kreatívne otázky.pdf",
+     "variants": [
+      "zošit s. 42 č. 96"
+     ],
+     "localOrigins": [
+      {
+       "filename": "Biochémia – 08. týždeň – Tvorivé úlohy.json",
+       "position": 1,
+       "sha256": "9ea2b94fe264bf4177f4f2fe2c5672b96092076f18d915bf977341c931c7aa0f"
+      }
+     ],
+     "collection": "Biochémia – 2. zápočet – Tvorivé podľa tém"
+    },
+    "id": "bio-creative2-extra-ceramid"
+   }
+  ]
+ }
+]
