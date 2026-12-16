@@ -94,6 +94,8 @@ Biochémia (2. ročník) má od v1.19.0 v každom týždni (filter „Týždeň�
 - Stránky na čítanie vznikajú v `work/biochemia-citanie/` (zadanie v `BRIEF.md`).
 Generátory `build.py` 8 možností a Moodle, `apply.py` a `split.py` sú po zlúčení vyradené (`--write` skončí hlásením); opravy otázok sa robia priamo v zlúčených súboroch. Otázky s neistým kľúčom majú vo vysvetlení „⚠ Na overenie u vyučujúceho“; súhrn je v `work/biochemia-na-overenie.md`.
 
+Od v1.19.5 je v biochémii aj `Biochémia – 07.–12. týždeň – Navyše oproti Medify 2.json` (filter „07.–12. týždeň“): 150 zámerných kópií otázok z týždenných Zápočtov, ktoré pri porovnaní s kurzom Medify Biochémia 2 k 16. 12. 2026 nemali obsahovo rovnocenné zadanie a všetky štyri odpovede. Pôvodné otázky, kľúče a vysvetlenia sa nemenia. Pole testu `selection.origins` mapuje každú otázku na súbor, týždeň a pôvodnú pozíciu od 1; `selection.sourceFiles` obsahuje SHA-256 zdrojov. Je to výber k danému dátumu, bez automatickej synchronizácie s týždennými testami alebo Medify. [Report porovnania](BIOCHEMIA_COMPARISON.md) obsahuje aj prekryv so skúškovými otázkami; pracovné kandidáty a rozhodnutia sú v `work/medify-biochemia2/`, presná záloha zdrojov v `.local/backups/medify-extra-*/`.
+
 ## Ručné nástroje
 
 `tools/manage.sh` poskytuje `local|lan|public` a akcie `up|down|status`; beží v Bashi na hostiteľovi a spája existujúce príkazy Compose. `tools/prepare_local.py` vykonáva prípravu lokálnych dát v kontajneri, s `--environment lan` vytvára oddelené LAN dáta. Ostatné skripty a tri konfiguračné JSON súbory sú v `tools/imports/`. Nie sú súčasťou produkčného image; testovací Docker stage zahŕňa importy aj správu prostredí pre regresné kontroly.

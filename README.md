@@ -20,7 +20,7 @@ Nové podklady pred spracovaním a rozpracované veci vkladajte do [work/](work/
 - **🔬 Pokročilé predspracovanie** - OpenCV algoritmy pre lepšie rozpoznávanie
 - **📁 Import/Export testov** - JSON formát pre jednoduchú výmenu testov
 - **🎓 Ročníky a predmety** - Najprv výber ročníka, potom predmetu; každý ročník má vlastné predmety
-- **🧪 Biochémia v 2. ročníku** - 12 týždenných testov a test Na zaradenie (699 otázok); pre týždne 1, 4–12 aj testy s 8 možnosťami (454 otázok) s vysvetleniami a stranou v učebnici
+- **🧪 Biochémia v 2. ročníku** - Týždne 1–12: Zápočet so 4 možnosťami, Skúškové otázky, Tvorivé úlohy a Na čítanie podľa dostupných podkladov. Samostatný výber **Navyše oproti Medify 2** obsahuje 150 našich otázok z týždňov 7–12 bez obsahovo rovnocennej otázky v porovnanom kurze k 16. 12. 2026; pôvodné testy ostávajú zachované. [Rozsah a výsledky porovnania](docs/BIOCHEMIA_COMPARISON.md).
 - **✅ Viacero správnych odpovedí** - Podpora otázok s viacerými správnymi odpoveďami
 - **📊 Štatistiky a učenie** - Samostatné voľby pre započítanie výsledku a plánovanie opakovania
 - **⏱️ Časové limity** - 20/30/60 minút alebo bez limitu
@@ -150,7 +150,7 @@ archive/                   historické testy sledované Gitom
 - `year` určuje ročník (`1` alebo `2`). Ak chýba, test patrí do 1. ročníka — existujúce súbory netreba meniť. Platí aj pre slovíčkové testy.
 - `category` je názov predmetu. Nový názov sa automaticky zobrazí ako predmet iba v príslušnom ročníku. Ak chýba, predmet sa odvodí z názvu testu/súboru.
 - Pre nový predmet v 2. ročníku importujte test s `"year": 2` a napr. `"category": "Fyziológia"`. Ročník ostáva dostupný aj bez testov; počty a filter „Všetky“ sa vzťahujú na vybraný ročník.
-- Tretí filter si predmet zavedie sám: test s `"sectionLabel": "Týždeň"` a `"section": "07. týždeň"` (texty do 60 znakov) zobrazí po výbere predmetu riadok **Týždeň** s hodnotami zoradenými podľa `sortOrder`; testy bez `section` sú v hodnote „Ostatné“. Biochémia používa týždne 01–12 a „Mimo týždňov“. Obe polia sa dajú nastaviť aj v editore.
+- Tretí filter si predmet zavedie sám: test s `"sectionLabel": "Týždeň"` a `"section": "07. týždeň"` (texty do 60 znakov) zobrazí po výbere predmetu riadok **Týždeň** s hodnotami zoradenými podľa `sortOrder`; testy bez `section` sú v hodnote „Ostatné“. Biochémia používa týždne 01–12, spoločný výber „07.–12. týždeň“ a „Mimo týždňov“. Spoločný výber obsahuje kópie otázok z týždenných testov; pri spoločnom spustení sa môžu opakovať. Obe polia sa dajú nastaviť aj v editore.
 - `correct` môže byť jedno číslo (jedna správna odpoveď) alebo pole čísel (viac správnych odpovedí)
 - Index začína od 0 (0 = prvá odpoveď, 1 = druhá, atď.)
 - Pri viacerých správnych odpovediach musia byť vybrané všetky správne odpovede
