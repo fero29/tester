@@ -39,6 +39,15 @@ The two most distinctive local question texts are reproduced below for identific
 
 This specific desaturation match strengthens the case for studying the exam set alongside the four-option bank. It still does not establish that instructors drew the remembered test directly from that set.
 
+### Second classmate's refinement
+
+The later recollection mentions pantothenic acid and two enzyme-regulation questions, one about HMG-CoA synthase or reductase and one about ATP-citrate lyase. Both reportedly used the choices covalent modification, allosteric modification, induction and an unknown fourth option. **That complete option combination was not found for either enzyme in the active repository questions or captured Medify Biochémia 2 bank.** The earlier HMG-CoA match is therefore related content, not a confirmed identification of this refined recollection.
+
+- Pantothenic acid occurs explicitly in **week 7 Skúškové 38, “AcetylCoA”**, as a proposed vitamin component, and **week 10 Skúškové 34, “Kyslá aminokyselina so 4 uhlíkmi”**, in an option about a decarboxylation product. Week 8 Zápočet 53 mentions phosphopantetheine. In the captured Medify stems/options no pantothenic-acid wording was found; D26 and E05 mention vitamin B5 among their options, but these are only possible related candidates.
+- The closest HMG-CoA regulation questions remain **week 9 Skúškové 15** (covalent modification and gene expression) and **week 9 Zápočet 73 / Extra 87** (transcription, phosphorylation, enzyme degradation rate and allosteric inhibition). Neither has the recalled three generic labels together.
+- For ATP-citrate lyase, **week 8 Zápočet 31** offers glucagon, insulin, phosphorylated form and dephosphorylated form. **Week 8 Zápočet 27 / Medify K59** includes phosphorylation in the presence of insulin. **Week 8 Skúškové 34** compares insulin-mediated phosphorylation/dephosphorylation and contains an induction-related option, but is not the recalled four-label question.
+- The same style of generic regulation choices does occur for a different enzyme in **week 4 Zápočet 57**: the effect of fructose-2,6-bisphosphate on phosphofructokinase, with induction of expression, allosteric activation, covalent modification and hormonal regulation. This is a match of question format, not a match of the recalled enzyme.
+
 ## Four-option comparison
 
 Question stems and all four answer options were compared, allowing reordered options, equivalent terminology and stylistic changes. Changes to molecules, negation, numerical values, conditions or substantive answer clauses count as content differences. A changed answer key alone does not make a new question. Similarity scores only shortlisted candidates; semantic decisions determined the selection.
