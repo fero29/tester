@@ -1,0 +1,903 @@
+[
+  {
+    "title": "Biochémia – Navyše 2 – 02. β-oxidácia VKK",
+    "year": 2,
+    "category": "Biochémia",
+    "sortOrder": 13.02,
+    "sectionLabel": "Týždeň",
+    "section": "2. zápočet – Navyše podľa tém",
+    "description": "Naše otázky navyše oproti Medify 2, rozdelené podľa tém. Každá má štyri možnosti.",
+    "selection": {
+      "comparedAt": "2026-12-16",
+      "baselineVersion": "1.19.4",
+      "comparedWith": "https://medify.sk/kurz/biochemia-2/",
+      "comparisonQuestionCount": 429,
+      "sourceQuestionCount": 361,
+      "method": "Manual semantic review of stems and all four options, ignoring option order, stylistic changes and answer-key-only differences.",
+      "sourceFiles": {
+        "Biochémia – 07. týždeň – Zápočet.json": "b4a9f32ef61037ce7a0e14d7d73d725b669e17c15d8f1bcce379754ba0c0fccd",
+        "Biochémia – 08. týždeň – Zápočet.json": "2374d2f996e1d8a2a78ccdd23a95673105eb91ed9059b2d441df2775ed84817e",
+        "Biochémia – 09. týždeň – Zápočet.json": "ed05fd3b581d3361a94e41fe2a0e0c2504866c74e5ad693ee1255707c2af1804",
+        "Biochémia – 10. týždeň – Zápočet.json": "795768d2d6e81772c13ff2e21f2c075eb8b919b6d3b25a3635f8a64c1adede27",
+        "Biochémia – 11. týždeň – Zápočet.json": "5a0db36f78ca67db50c91be6f981375a2f78adc097c78402046d1de0bbd0d399",
+        "Biochémia – 12. týždeň – Zápočet.json": "c3031ea2930fdc819f9dd8da62cb515d92fdc281e2b812863911a05da6446b99"
+      },
+      "origins": [
+        {
+          "week": 7,
+          "filename": "Biochémia – 07. týždeň – Zápočet.json",
+          "position": 47
+        },
+        {
+          "week": 7,
+          "filename": "Biochémia – 07. týždeň – Zápočet.json",
+          "position": 48
+        },
+        {
+          "week": 7,
+          "filename": "Biochémia – 07. týždeň – Zápočet.json",
+          "position": 58
+        },
+        {
+          "week": 7,
+          "filename": "Biochémia – 07. týždeň – Zápočet.json",
+          "position": 66
+        },
+        {
+          "week": 7,
+          "filename": "Biochémia – 07. týždeň – Zápočet.json",
+          "position": 67
+        },
+        {
+          "week": 7,
+          "filename": "Biochémia – 07. týždeň – Zápočet.json",
+          "position": 68
+        },
+        {
+          "week": 7,
+          "filename": "Biochémia – 07. týždeň – Zápočet.json",
+          "position": 69
+        },
+        {
+          "week": 7,
+          "filename": "Biochémia – 07. týždeň – Zápočet.json",
+          "position": 70
+        },
+        {
+          "week": 7,
+          "filename": "Biochémia – 07. týždeň – Zápočet.json",
+          "position": 79
+        },
+        {
+          "week": 7,
+          "filename": "Biochémia – 07. týždeň – Zápočet.json",
+          "position": 87
+        },
+        {
+          "week": 7,
+          "filename": "Biochémia – 07. týždeň – Zápočet.json",
+          "position": 88
+        },
+        {
+          "week": 7,
+          "filename": "Biochémia – 07. týždeň – Zápočet.json",
+          "position": 89
+        },
+        {
+          "week": 7,
+          "filename": "Biochémia – 07. týždeň – Zápočet.json",
+          "position": 90
+        },
+        {
+          "week": 7,
+          "filename": "Biochémia – 07. týždeň – Zápočet.json",
+          "position": 91
+        }
+      ]
+    },
+    "questions": [
+      {
+        "id": "bioM-017-049",
+        "question": "Aktivácia karboxylových kyselín pred ich vstupom do β-oxidácie:",
+        "answers": [
+          "prebieha cez tvorbu enzým-acyladenylátového medziproduktu",
+          "vedie k tvorbe acetyl-CoA",
+          "prebieha na vonkajšej mitochondriovej membráne a v endoplazmatickom retikule",
+          "vyžaduje prítomnosť ATP a koenzýmu A"
+        ],
+        "correct": [
+          0,
+          2,
+          3
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Aktivácia VKK na acyl-CoA prebieha na vonkajšej mitochondriovej membráne a v ER za spotreby ATP a CoA cez enzým-acyladenylátový medziprodukt; vzniká acyl-CoA, nie acetyl-CoA (Turecký I, s. 139).",
+            "byAnswer": [
+              "Áno – reakcia prebieha cez enzým-acyladenylátový medziprodukt.",
+              "Nie – aktiváciou vzniká acyl-CoA; acetyl-CoA vzniká až β-oxidáciou.",
+              "Áno – aktivácia prebieha na vonkajšej mitochondriovej membráne a v membránach ER.",
+              "Áno – R-COOH + CoA + ATP → acyl-CoA + AMP + PPᵢ."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "vela random zozbieranych otazok.pdf",
+          "page": 17,
+          "questionNumber": 49,
+          "textbookRefs": [
+            "Turecký I, s. 139 (6.2.1.1)"
+          ],
+          "keyConfidence": "high"
+        },
+        "curriculum": {
+          "week": 7
+        }
+      },
+      {
+        "id": "bioM-017-002",
+        "question": "Ako inhibítor β-oxidácie VKK sa uplatňuje:",
+        "answers": [
+          "malonyl-CoA",
+          "sukcinyl-CoA",
+          "acetyl-CoA",
+          "metylmalonyl-CoA"
+        ],
+        "correct": [
+          0
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Malonyl-CoA (vzniká pri syntéze VKK) alostericky inhibuje karnitín-acyltransferázu I, a tým vstup VKK do mitochondrie a β-oxidáciu (Turecký I, s. 145).",
+            "byAnswer": [
+              "Áno – malonyl-CoA inhibuje CAT I, rýchlosť určujúci krok β-oxidácie.",
+              "Nie – sukcinyl-CoA nie je regulátorom β-oxidácie.",
+              "Nie – acetyl-CoA je produkt β-oxidácie, nie jej hlavný inhibítor.",
+              "Nie – metylmalonyl-CoA vzniká z propionyl-CoA, β-oxidáciu neinhibuje."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "vela random zozbieranych otazok.pdf",
+          "page": 17,
+          "questionNumber": 2,
+          "textbookRefs": [
+            "Turecký I, s. 145 (regulácia CAT I)"
+          ],
+          "keyConfidence": "high"
+        },
+        "curriculum": {
+          "week": 7
+        }
+      },
+      {
+        "question": "Na transporte karboxylovej kyseliny do mitochondrie sa zúčastňuje:",
+        "answers": [
+          "citrát",
+          "karnitín",
+          "karnitíntranslokáza",
+          "acyl-CoA"
+        ],
+        "correct": [
+          1,
+          2,
+          3
+        ],
+        "source": {
+          "file": "Biochémia 1 otázky.pdf",
+          "sequence": 396,
+          "questionNumber": 396,
+          "page": 52,
+          "endPage": 52,
+          "answerLabels": [
+            "a",
+            "b",
+            "c",
+            "d"
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              1,
+              2,
+              3
+            ],
+            "refs": [
+              "Turecký I, s. 140",
+              "Turecký I, s. 149"
+            ],
+            "confidence": "medium",
+            "reviewNote": "Možnosť d: acyl-CoA je prenášaná látka (substrát), nie súčasť transportného systému; kľúč ju uznáva."
+          },
+          "movedFrom": "Test – Na zaradenie.json"
+        },
+        "curriculum": {
+          "week": null,
+          "relatedWeeks": [],
+          "candidateWeeks": [
+            7,
+            8
+          ],
+          "topicGroup": "nezaradene_betaoxidacia",
+          "reason": "Podrobná aktivácia, transport, reakcie alebo energetika oxidácie mastných kyselín. Plán uvádza jej vzťah ku ketogenéze v 7. týždni, ale neurčuje jednoznačne týždeň pre tento samostatný rozsah.",
+          "curriculumFile": "VL_-_Ty__z__denne___programy__ZS__2026-2027.pdf",
+          "curriculumPage": null,
+          "objectiveRefs": []
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Acyl-CoA sa do mitochondrie prenáša karnitínovým systémom: CAT I, karnitín-acylkarnitíntranslokáza a CAT II; citrát prenáša acetyl opačným smerom (Turecký I, s. 140, 149). Poznámka: Možnosť d: acyl-CoA je prenášaná látka (substrát), nie súčasť transportného systému; kľúč ju uznáva.",
+            "byAnswer": [
+              "Nie – citrát slúži na prenos acetylu z mitochondrie do cytosolu pri syntéze VKK.",
+              "Áno – acyl sa prenáša ako acylkarnitín.",
+              "Áno – translokáza vymieňa acylkarnitín za karnitín.",
+              "Áno – acyl-CoA je substrát CAT I, z ktorého sa acyl prenáša na karnitín."
+            ],
+            "sources": []
+          }
+        }
+      },
+      {
+        "question": "Enzýmy, ktoré sa zúčastňujú aktivácie karboxylových kyselín pri β-oxidácii môžu byť:",
+        "answers": [
+          "acyl-CoA transferáza",
+          "CoA transferáza v prípade karboxylových kyselín s krátkym reťazcom",
+          "oktanoyl-CoA syntáza lokalizovaná vo vnútornej mitochondriovej membráne",
+          "CoA-transferáza lokalizovaná v matrix mitochondrie"
+        ],
+        "correct": [
+          1
+        ],
+        "source": {
+          "file": "Biochémia 1 otázky.pdf",
+          "sequence": 433,
+          "questionNumber": 433,
+          "page": 56,
+          "endPage": 57,
+          "answerLabels": [
+            "a",
+            "b",
+            "c",
+            "d"
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              1
+            ],
+            "refs": [
+              "Turecký I, s. 139"
+            ],
+            "confidence": "medium",
+            "reviewNote": "Možnosť d: sukcinyl-CoA:acetoacetát CoA-transferáza je mitochondriový enzým (všeobecná znalosť); učebnica to tu neuvádza, kľúč ponechaný."
+          },
+          "movedFrom": "Test – Na zaradenie.json"
+        },
+        "curriculum": {
+          "week": null,
+          "relatedWeeks": [],
+          "candidateWeeks": [
+            7,
+            8
+          ],
+          "topicGroup": "nezaradene_betaoxidacia",
+          "reason": "Podrobná aktivácia, transport, reakcie alebo energetika oxidácie mastných kyselín. Plán uvádza jej vzťah ku ketogenéze v 7. týždni, ale neurčuje jednoznačne týždeň pre tento samostatný rozsah.",
+          "curriculumFile": "VL_-_Ty__z__denne___programy__ZS__2026-2027.pdf",
+          "curriculumPage": null,
+          "objectiveRefs": []
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "VKK aktivujú acyl-CoA syntázy na vonkajšej mitochondriovej membráne a ER; karboxylové kyseliny s krátkym reťazcom aktivuje aj CoA-transferáza (prenos CoA zo sukcinyl-CoA) (Turecký I, s. 139). Poznámka: Možnosť d: sukcinyl-CoA:acetoacetát CoA-transferáza je mitochondriový enzým (všeobecná znalosť); učebnica to tu neuvádza, kľúč ponechaný.",
+            "byAnswer": [
+              "Nie – učebnica neuvádza „acyl-CoA transferázu“; aktivácia prebieha syntázami alebo CoA-transferázou.",
+              "Áno – CoA-transferáza aktivuje kyseliny s krátkym reťazcom.",
+              "Nie – syntázy sú na vonkajšej mitochondriovej membráne a ER, nie vo vnútornej membráne.",
+              "Nie – podľa kľúča; učebnica lokalizáciu CoA-transferázy pri tejto otázke neuvádza."
+            ],
+            "sources": []
+          }
+        }
+      },
+      {
+        "question": "V β-oxidácii dochádza k adícii vody v reakcii:",
+        "answers": [
+          "ktorej substrátom je cis-enoyl-CoA",
+          "v ktorej vzniká substrát pre β-hydroxyacyl-CoA dehydrogenázu",
+          "v ktorej vzniká látka, na premenu ktorej je potrebný ako koenzým FAD",
+          "ktorú katalyzuje enoláza"
+        ],
+        "correct": [
+          1
+        ],
+        "source": {
+          "file": "Biochémia 1 otázky.pdf",
+          "sequence": 434,
+          "questionNumber": 434,
+          "page": 57,
+          "endPage": 57,
+          "answerLabels": [
+            "a",
+            "b",
+            "c",
+            "d"
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              1
+            ],
+            "refs": [
+              "Turecký I, s. 141"
+            ],
+            "confidence": "high"
+          },
+          "movedFrom": "Test – Na zaradenie.json"
+        },
+        "curriculum": {
+          "week": null,
+          "relatedWeeks": [],
+          "candidateWeeks": [
+            7,
+            8
+          ],
+          "topicGroup": "nezaradene_betaoxidacia",
+          "reason": "Podrobná aktivácia, transport, reakcie alebo energetika oxidácie mastných kyselín. Plán uvádza jej vzťah ku ketogenéze v 7. týždni, ale neurčuje jednoznačne týždeň pre tento samostatný rozsah.",
+          "curriculumFile": "VL_-_Ty__z__denne___programy__ZS__2026-2027.pdf",
+          "curriculumPage": null,
+          "objectiveRefs": []
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Enoyl-CoA-hydratáza adíciou vody mení trans-2-enoyl-CoA na L-3-hydroxyacyl-CoA, substrát NAD⁺-dependentnej hydroxyacyl-CoA-dehydrogenázy (Turecký I, s. 141).",
+            "byAnswer": [
+              "Nie – substrátom je trans-2-enoyl-CoA.",
+              "Áno – vzniká L-3-hydroxyacyl-CoA, substrát β-hydroxyacyl-CoA-dehydrogenázy.",
+              "Nie – ďalšia dehydrogenácia využíva NAD⁺, nie FAD.",
+              "Nie – katalyzuje ju enoyl-CoA-hydratáza (krotonáza); enoláza je enzým glykolýzy."
+            ],
+            "sources": []
+          }
+        }
+      },
+      {
+        "question": "Úplná oxidácia kyseliny stearovej umožní:",
+        "answers": [
+          "celkove vznik 146 ATP",
+          "vznik 40 ATP pri oxidácii redukovaných koenzýmov tvorených v β-oxidácii",
+          "vznik 9 ATP substrátovou fosforyláciou pri oxidácii acetyl-CoA v Krebsovom cykle",
+          "vznik menej ATP než oxidácia kyseliny myristovej"
+        ],
+        "correct": [
+          2
+        ],
+        "source": {
+          "file": "Biochémia 1 otázky.pdf",
+          "sequence": 435,
+          "questionNumber": 435,
+          "page": 57,
+          "endPage": 57,
+          "answerLabels": [
+            "a",
+            "b",
+            "c",
+            "d"
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              0,
+              2
+            ],
+            "refs": [
+              "Turecký I, s. 143"
+            ],
+            "confidence": "high",
+            "reviewNote": "Pôvodný kľúč [a, c] počítal v starej konvencii (146 ATP); v nej by však platila aj b (16 + 24 = 40 ATP). Podľa učebnice (2,5/1,5/10 ATP) platí len c."
+          },
+          "movedFrom": "Test – Na zaradenie.json"
+        },
+        "curriculum": {
+          "week": null,
+          "relatedWeeks": [],
+          "candidateWeeks": [
+            7,
+            8
+          ],
+          "topicGroup": "nezaradene_betaoxidacia",
+          "reason": "Podrobná aktivácia, transport, reakcie alebo energetika oxidácie mastných kyselín. Plán uvádza jej vzťah ku ketogenéze v 7. týždni, ale neurčuje jednoznačne týždeň pre tento samostatný rozsah.",
+          "curriculumFile": "VL_-_Ty__z__denne___programy__ZS__2026-2027.pdf",
+          "curriculumPage": null,
+          "objectiveRefs": []
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Kyselina stearová (C18) prejde 8 cyklami β-oxidácie: 8 FADH₂ (12 ATP), 8 NADH (20 ATP) a 9 acetyl-CoA (90 ATP); spolu 122 ATP, čisto 120 ATP. V starej konvencii (NADH 3, FADH₂ 2, acetyl-CoA 12) 148/146 ATP (Turecký I, s. 143).",
+            "byAnswer": [
+              "Nie – podľa učebnice čistý zisk 120 ATP; 146 ATP je výsledok starej konvencie.",
+              "Nie – redukované koenzýmy z β-oxidácie dajú 32 ATP (8 × 1,5 + 8 × 2,5); 40 ATP platí len v starej konvencii.",
+              "Áno – 9 acetyl-CoA dá v KC 9 GTP/ATP substrátovou fosforyláciou.",
+              "Nie – kyselina myristová (C14) je kratšia, dáva menej ATP."
+            ],
+            "sources": []
+          }
+        }
+      },
+      {
+        "question": "Tioklastické štiepenie:",
+        "answers": [
+          "prebieha za katalýzy enzýmu betaketotiolázy",
+          "v jeho priebehu dochádza k uvoľneniu koenzýmu A",
+          "je proces, v ktorom z ketoacylCoA vzniká aktívny acetát a acylCoA",
+          "vyžaduje prítomnosť HS CoA"
+        ],
+        "correct": [
+          0,
+          2,
+          3
+        ],
+        "source": {
+          "file": "Biochémia 1 otázky.pdf",
+          "sequence": 438,
+          "questionNumber": 438,
+          "page": 57,
+          "endPage": 57,
+          "answerLabels": [
+            "a",
+            "b",
+            "c",
+            "d"
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              0,
+              2,
+              3
+            ],
+            "refs": [
+              "Turecký I, s. 141"
+            ],
+            "confidence": "high"
+          },
+          "movedFrom": "Test – Na zaradenie.json"
+        },
+        "curriculum": {
+          "week": null,
+          "relatedWeeks": [],
+          "candidateWeeks": [
+            7,
+            8
+          ],
+          "topicGroup": "nezaradene_betaoxidacia",
+          "reason": "Podrobná aktivácia, transport, reakcie alebo energetika oxidácie mastných kyselín. Plán uvádza jej vzťah ku ketogenéze v 7. týždni, ale neurčuje jednoznačne týždeň pre tento samostatný rozsah.",
+          "curriculumFile": "VL_-_Ty__z__denne___programy__ZS__2026-2027.pdf",
+          "curriculumPage": null,
+          "objectiveRefs": []
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Tioklastické štiepenie katalyzuje β-ketotioláza za vstupu HS-CoA do reakcie; vzniká acetyl-CoA a kratší acyl-CoA (Turecký I, s. 141).",
+            "byAnswer": [
+              "Áno – katalyzuje ho β-ketotioláza.",
+              "Nie – koenzým A sa spotrebúva (viaže), neuvoľňuje.",
+              "Áno – z ketoacyl-CoA vzniká acetyl-CoA a acyl-CoA.",
+              "Áno – vyžaduje HS-CoA."
+            ],
+            "sources": []
+          }
+        }
+      },
+      {
+        "question": "Keď sa aktivuje kyselina palmitová pri β-oxidácii:",
+        "answers": [
+          "ako substráty sú potrebné C?? karboxylová kyselina, ATP a CoA",
+          "spotrebuje sa energia 1 makroergickej väzby",
+          "vzniká ako medziprodukt látka s obsahom makroergickej difosfátovej väzby",
+          "produkt aktivácie - palmitoyl-CoA je transportovaný do mitochondrie difúziou"
+        ],
+        "correct": [
+          0
+        ],
+        "source": {
+          "file": "Biochémia 1 otázky.pdf",
+          "sequence": 448,
+          "questionNumber": 448,
+          "page": 59,
+          "endPage": 59,
+          "answerLabels": [
+            "a",
+            "b",
+            "c",
+            "d"
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              0
+            ],
+            "refs": [
+              "Turecký I, s. 46–47",
+              "Turecký I, s. 139–140"
+            ],
+            "confidence": "medium",
+            "reviewNote": "V možnosti a je v zdroji nečitateľný počet uhlíkov („C??“), zrejme C16."
+          },
+          "movedFrom": "Test – Na zaradenie.json"
+        },
+        "curriculum": {
+          "week": null,
+          "relatedWeeks": [],
+          "candidateWeeks": [
+            7,
+            8
+          ],
+          "topicGroup": "nezaradene_betaoxidacia",
+          "reason": "Podrobná aktivácia, transport, reakcie alebo energetika oxidácie mastných kyselín. Plán uvádza jej vzťah ku ketogenéze v 7. týždni, ale neurčuje jednoznačne týždeň pre tento samostatný rozsah.",
+          "curriculumFile": "VL_-_Ty__z__denne___programy__ZS__2026-2027.pdf",
+          "curriculumPage": null,
+          "objectiveRefs": []
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Aktivácia palmitátu vyžaduje C16 karboxylovú kyselinu, ATP a CoA, spotrebuje 2 makroergické väzby a medziproduktom je acyladenylát s acylfosfátovou väzbou; palmitoyl-CoA sa prenáša karnitínom (Turecký I, s. 46–47, 139–140). Poznámka: V možnosti a je v zdroji nečitateľný počet uhlíkov („C??“), zrejme C16.",
+            "byAnswer": [
+              "Áno – substrátmi sú C16 kyselina, ATP a HS-CoA.",
+              "Nie – spotrebujú sa 2 makroergické väzby (ATP → AMP + PPᵢ).",
+              "Nie – acyladenylát obsahuje acylfosfátovú, nie difosfátovú väzbu.",
+              "Nie – palmitoyl-CoA neprechádza vnútornou membránou, prenáša sa karnitínom."
+            ],
+            "sources": []
+          }
+        }
+      },
+      {
+        "question": "β-oxidácia:",
+        "answers": [
+          "je proces prebiehajúci v cytoplazme všetkých buniek",
+          "jedným z jej produktov je malonyl-CoA",
+          "je cyklus zahrňujúci proces hydratácie",
+          "jej vysoká aktivita je hlavne v srdci a kostrovom svale"
+        ],
+        "correct": [
+          2,
+          3
+        ],
+        "source": {
+          "file": "Biochémia 1 otázky.pdf",
+          "sequence": 525,
+          "questionNumber": 525,
+          "page": 69,
+          "endPage": 69,
+          "answerLabels": [
+            "a",
+            "b",
+            "c",
+            "d"
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              2,
+              3
+            ],
+            "refs": [
+              "Turecký I, s. 139, 143"
+            ],
+            "confidence": "high"
+          },
+          "movedFrom": "Test – Na zaradenie.json"
+        },
+        "curriculum": {
+          "week": null,
+          "relatedWeeks": [],
+          "candidateWeeks": [
+            7,
+            8
+          ],
+          "topicGroup": "nezaradene_betaoxidacia_dalsie",
+          "reason": "Samostatné detaily oxidácie a aktivácie mastných kyselín nemajú v týždenných cieľoch jednoznačne určený týždeň.",
+          "curriculumFile": "VL_-_Ty__z__denne___programy__ZS__2026-2027.pdf",
+          "curriculumPage": null,
+          "objectiveRefs": []
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "β-oxidácia prebieha v mitochondriách (nie v erytrocytoch), každý cyklus zahŕňa hydratáciu a najintenzívnejšia je v pečeni, kostrovom a srdcovom svale (Turecký I, s. 139, 143).",
+            "byAnswer": [
+              "Nie – prebieha v mitochondriách, nie v cytoplazme a nie vo všetkých bunkách.",
+              "Nie – malonyl-CoA je medziprodukt syntézy VKK.",
+              "Áno – cyklus zahŕňa dehydrogenáciu, hydratáciu a tioklastické štiepenie.",
+              "Áno – najintenzívnejšie prebieha v pečeni, kostrovom a srdcovom svale."
+            ],
+            "sources": []
+          }
+        }
+      },
+      {
+        "question": "Dehydrogenačné reakcie v β-oxidácii katalyzuje:",
+        "answers": [
+          "acyl-CoA dehydrogenáza, ktorá ako koenzým využíva FAD",
+          "enzým, ktorý umožňuje vznik enoyl-CoA a vodíky odovzdáva do terminálnej oxidácie na koenzým Q",
+          "enoyl-CoA hydratáza s koenzýmom NAD",
+          "β-hydroxyacyl-CoA dehydrogenáza, ktorej koenzým umožní tvorbu 3 ATP v dýchacom reťazci"
+        ],
+        "source": {
+          "file": "Biochémia 1 otázky.pdf",
+          "sequence": 442,
+          "questionNumber": 442,
+          "page": 58,
+          "endPage": 58,
+          "answerLabels": [
+            "a",
+            "b",
+            "c",
+            "d"
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              0,
+              1
+            ],
+            "refs": [
+              "Turecký I, s. 141, 143"
+            ],
+            "confidence": "medium",
+            "reviewNote": "Možnosť b: vstup elektrónov z FADH₂ cez ETF na koenzým Q je všeobecná znalosť, učebnica to na s. 141 výslovne neuvádza. Možnosť d je nesprávna len kvôli starej konvencii 3 ATP."
+          },
+          "movedFrom": "Test – Na zaradenie.json"
+        },
+        "detectedCorrect": [
+          0,
+          1,
+          3
+        ],
+        "correct": [
+          0,
+          1
+        ],
+        "reviewReasons": [
+          "Označená možnosť d má ručnú opravu 3 ATP na 2,5 ATP."
+        ],
+        "curriculum": {
+          "week": null,
+          "relatedWeeks": [],
+          "candidateWeeks": [
+            7,
+            8
+          ],
+          "topicGroup": "nezaradene_betaoxidacia",
+          "reason": "Podrobná aktivácia, transport, reakcie alebo energetika oxidácie mastných kyselín. Plán uvádza jej vzťah ku ketogenéze v 7. týždni, ale neurčuje jednoznačne týždeň pre tento samostatný rozsah.",
+          "curriculumFile": "VL_-_Ty__z__denne___programy__ZS__2026-2027.pdf",
+          "curriculumPage": null,
+          "objectiveRefs": []
+        },
+        "answerReview": {
+          "status": "accepted",
+          "date": "2026-10-04",
+          "acceptanceFile": "tools/imports/biochemia1_accepted_review.json",
+          "confidence": "high",
+          "atpModel": "2.5 ATP/NADH; 1.5 ATP/FADH2",
+          "reason": "FAD-dependentná acyl-CoA dehydrogenáza tvorí enoyl-CoA a odovzdáva elektróny cez ETF/ETFDH na ubichinón. Hydratáza nie je NAD-dependentná dehydrogenáza. V pôvodnej D je starý výťažok 3 ATP/NADH.",
+          "sources": [
+            {
+              "title": "A general introduction to the biochemistry of mitochondrial fatty acid beta-oxidation",
+              "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2950079/"
+            },
+            {
+              "title": "Todd Silverstein: The mitochondrial phosphate-to-oxygen ratio is not an integer",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/21638612/"
+            }
+          ],
+          "note": "Pôvodné detectedCorrect a reviewReasons sú história extrakcie. Platný kľúč je correct."
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Dehydrogenácie v β-oxidácii katalyzujú acyl-CoA-dehydrogenáza (FAD, vzniká trans-2-enoyl-CoA; elektróny prechádzajú do dýchacieho reťazca na koenzým Q) a L-3-hydroxyacyl-CoA-dehydrogenáza (NAD⁺, 2,5 ATP) (Turecký I, s. 141, 143). Poznámka: Možnosť b: vstup elektrónov z FADH₂ cez ETF na koenzým Q je všeobecná znalosť, učebnica to na s. 141 výslovne neuvádza. Možnosť d je nesprávna len kvôli starej konvencii 3 ATP.",
+            "byAnswer": [
+              "Áno – acyl-CoA-dehydrogenáza má FAD.",
+              "Áno – tvorí enoyl-CoA; vodíky z FADH₂ vstupujú do dýchacieho reťazca na úrovni koenzýmu Q.",
+              "Nie – enoyl-CoA-hydratáza katalyzuje hydratáciu, nie dehydrogenáciu.",
+              "Nie – NADH podľa učebnice dáva 2,5 ATP, nie 3 ATP (stará konvencia)."
+            ],
+            "sources": []
+          }
+        }
+      },
+      {
+        "id": "bioS-009-004",
+        "question": "Acyl-CoA dehydrogenáza:",
+        "answers": [
+          "je lokalizovaná v cytosole",
+          "je lokalizovaná v mitochondriách",
+          "využíva ako koenzým FAD",
+          "využíva ako koenzým NADH"
+        ],
+        "correct": [
+          1,
+          2
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Acyl-CoA dehydrogenáza katalyzuje prvú dehydrogenáciu β-oxidácie v matrix mitochondrie, jej koenzýmom je FAD (Turecký I, s. 142–143).",
+            "byAnswer": [
+              "Nie – β-oxidácia prebieha v mitochondriách.",
+              "Áno – je mitochondriovým enzýmom.",
+              "Áno – koenzýmom je FAD.",
+              "Nie – NAD⁺ využíva až 3-hydroxyacyl-CoA dehydrogenáza."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "test skuskovy.pdf",
+          "page": 9,
+          "questionNumber": 4,
+          "examLabel": "T-8, otázka 12",
+          "textbookRefs": [
+            "Turecký I, s. 142–143 (6.2.1)"
+          ],
+          "keyConfidence": "high"
+        },
+        "curriculum": {
+          "week": 7
+        }
+      },
+      {
+        "id": "bioS-014-009",
+        "question": "Karnitínacyltransferáza I:",
+        "answers": [
+          "katalyzuje vznik acyl-CoA z acylkarnitínu",
+          "nachádza sa na vonkajšej strane vnútornej membrány mitochondrií",
+          "je inhibovaná malonyl-CoA",
+          "katalyzuje vznik acylkarnitínu z acyl-CoA"
+        ],
+        "correct": [
+          2,
+          3
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Karnitínacyltransferáza I je súčasťou vonkajšej mitochondriovej membrány, tvorí acylkarnitín z acyl-CoA a je inhibovaná malonyl-CoA; acyl-CoA z acylkarnitínu uvoľňuje CAT II na vnútornej strane vnútornej membrány (Turecký I, s. 141, 145). Kľúč študenta v skúškovom teste sa líši pri možnosti b.",
+            "byAnswer": [
+              "Nie – to robí CAT II v matrix.",
+              "Nie – CAT I je vo vonkajšej mitochondriovej membráne.",
+              "Áno – malonyl-CoA je hlavný inhibítor.",
+              "Áno – prenáša acyl z CoA na karnitín."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "test skuskovy.pdf",
+          "page": 14,
+          "questionNumber": 9,
+          "examLabel": "TEST č. 11 (rekonštrukcia z pamäti)",
+          "textbookRefs": [
+            "Turecký I, s. 141, 145"
+          ],
+          "keyConfidence": "high",
+          "crossCheck": "Kľúč študenta v skúškovom teste sa líši pri možnosti b."
+        },
+        "curriculum": {
+          "week": 7
+        }
+      },
+      {
+        "id": "bioS-020-002",
+        "question": "Aktivácia vyšších karboxylových kyselín:",
+        "answers": [
+          "prebieha v cytosóle buniek",
+          "jej medziproduktom je aminoacyladenylát",
+          "jej medziproduktom je látka s makroergickou väzbou",
+          "vyžaduje acetyl-CoA"
+        ],
+        "correct": [
+          0,
+          2
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Aktiváciu VKK katalyzuje acyl-CoA syntetáza na vonkajšej mitochondriovej membráne a ER za spotreby ATP; medziproduktom je acyladenylát s makroergickou acylfosfátovou väzbou; potrebný je CoA, nie acetyl-CoA (Turecký I, s. 45, 139). ⚠ Na overenie u vyučujúceho: Možnosť a: učebnica uvádza vonkajšiu mitochondriovú membránu a ER, nie „cytosól“; uznanie „v cytosóle buniek“ treba overiť.",
+            "byAnswer": [
+              "Áno – prebieha mimo mitochondriovej matrix (na vonkajšej membráne a ER, na strane cytosólu).",
+              "Nie – medziproduktom je acyladenylát; aminoacyladenylát vzniká pri aktivácii aminokyselín.",
+              "Áno – acyladenylát obsahuje makroergickú väzbu.",
+              "Nie – potrebný je koenzým A, nie acetyl-CoA."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "test skuskovy.pdf",
+          "page": 20,
+          "questionNumber": 2,
+          "examLabel": "SK-T10 (21-22), otázka 10",
+          "textbookRefs": [
+            "Turecký I, s. 139",
+            "Turecký I, s. 45"
+          ],
+          "keyConfidence": "low"
+        },
+        "curriculum": {
+          "week": 7
+        }
+      },
+      {
+        "id": "bioS-020-003",
+        "question": "Proces β-oxidácie VKK v jednom cykle:",
+        "answers": [
+          "obsahuje jednu oxidačno-redukčnú reakciu",
+          "obsahuje dve oxidačno-redukčné reakcie",
+          "obsahuje tri oxidačno-redukčné reakcie",
+          "vyžaduje FAD⁺ a NAD⁺"
+        ],
+        "correct": [
+          1,
+          3
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Jeden cyklus β-oxidácie má dve dehydrogenácie – acyl-CoA dehydrogenáza (FAD) a 3-hydroxyacyl-CoA dehydrogenáza (NAD⁺) (Turecký I, s. 142–143).",
+            "byAnswer": [
+              "Nie – oxidačno-redukčné reakcie sú dve.",
+              "Áno – dve dehydrogenácie.",
+              "Nie – hydratácia a tiolýza nie sú redoxné reakcie.",
+              "Áno – potrebné sú FAD a NAD⁺ (v zadaní nepresne „FAD⁺“)."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "test skuskovy.pdf",
+          "page": 20,
+          "questionNumber": 3,
+          "examLabel": "SK-T10 (21-22), otázka 11",
+          "textbookRefs": [
+            "Turecký I, s. 142–143 (6.2.1)"
+          ],
+          "keyConfidence": "high"
+        },
+        "curriculum": {
+          "week": 7
+        }
+      }
+    ],
+    "collection": {
+      "id": "biochemia-extra2-topics",
+      "topic": "box",
+      "topicTitle": "β-oxidácia VKK",
+      "groupedAt": "2026-12-17",
+      "topicSource": "https://medify.sk/kurz/biochemia-2/",
+      "sourceSelection": {
+        "filename": "Biochémia – 07.–12. týždeň – Navyše oproti Medify 2.json",
+        "sha256": "5f7be726fc8bdb79430e82d86a27c188150da7168ce7f803115721ce90ad2c79",
+        "positions": [
+          8,
+          9,
+          11,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24
+        ]
+      }
+    }
+  }
+]

@@ -1,0 +1,1789 @@
+[
+  {
+    "title": "Biochémia – Navyše 2 – 07. Trávenie lipidov a lipoproteíny",
+    "year": 2,
+    "category": "Biochémia",
+    "sortOrder": 13.07,
+    "sectionLabel": "Týždeň",
+    "section": "2. zápočet – Navyše podľa tém",
+    "description": "Naše otázky navyše oproti Medify 2, rozdelené podľa tém. Každá má štyri možnosti.",
+    "selection": {
+      "comparedAt": "2026-12-16",
+      "baselineVersion": "1.19.4",
+      "comparedWith": "https://medify.sk/kurz/biochemia-2/",
+      "comparisonQuestionCount": 429,
+      "sourceQuestionCount": 361,
+      "method": "Manual semantic review of stems and all four options, ignoring option order, stylistic changes and answer-key-only differences.",
+      "sourceFiles": {
+        "Biochémia – 07. týždeň – Zápočet.json": "b4a9f32ef61037ce7a0e14d7d73d725b669e17c15d8f1bcce379754ba0c0fccd",
+        "Biochémia – 08. týždeň – Zápočet.json": "2374d2f996e1d8a2a78ccdd23a95673105eb91ed9059b2d441df2775ed84817e",
+        "Biochémia – 09. týždeň – Zápočet.json": "ed05fd3b581d3361a94e41fe2a0e0c2504866c74e5ad693ee1255707c2af1804",
+        "Biochémia – 10. týždeň – Zápočet.json": "795768d2d6e81772c13ff2e21f2c075eb8b919b6d3b25a3635f8a64c1adede27",
+        "Biochémia – 11. týždeň – Zápočet.json": "5a0db36f78ca67db50c91be6f981375a2f78adc097c78402046d1de0bbd0d399",
+        "Biochémia – 12. týždeň – Zápočet.json": "c3031ea2930fdc819f9dd8da62cb515d92fdc281e2b812863911a05da6446b99"
+      },
+      "origins": [
+        {
+          "week": 8,
+          "filename": "Biochémia – 08. týždeň – Zápočet.json",
+          "position": 6
+        },
+        {
+          "week": 8,
+          "filename": "Biochémia – 08. týždeň – Zápočet.json",
+          "position": 7
+        },
+        {
+          "week": 8,
+          "filename": "Biochémia – 08. týždeň – Zápočet.json",
+          "position": 10
+        },
+        {
+          "week": 8,
+          "filename": "Biochémia – 08. týždeň – Zápočet.json",
+          "position": 11
+        },
+        {
+          "week": 8,
+          "filename": "Biochémia – 08. týždeň – Zápočet.json",
+          "position": 19
+        },
+        {
+          "week": 8,
+          "filename": "Biochémia – 08. týždeň – Zápočet.json",
+          "position": 28
+        },
+        {
+          "week": 8,
+          "filename": "Biochémia – 08. týždeň – Zápočet.json",
+          "position": 54
+        },
+        {
+          "week": 9,
+          "filename": "Biochémia – 09. týždeň – Zápočet.json",
+          "position": 1
+        },
+        {
+          "week": 9,
+          "filename": "Biochémia – 09. týždeň – Zápočet.json",
+          "position": 8
+        },
+        {
+          "week": 9,
+          "filename": "Biochémia – 09. týždeň – Zápočet.json",
+          "position": 13
+        },
+        {
+          "week": 9,
+          "filename": "Biochémia – 09. týždeň – Zápočet.json",
+          "position": 16
+        },
+        {
+          "week": 9,
+          "filename": "Biochémia – 09. týždeň – Zápočet.json",
+          "position": 20
+        },
+        {
+          "week": 9,
+          "filename": "Biochémia – 09. týždeň – Zápočet.json",
+          "position": 26
+        },
+        {
+          "week": 9,
+          "filename": "Biochémia – 09. týždeň – Zápočet.json",
+          "position": 27
+        },
+        {
+          "week": 9,
+          "filename": "Biochémia – 09. týždeň – Zápočet.json",
+          "position": 30
+        },
+        {
+          "week": 9,
+          "filename": "Biochémia – 09. týždeň – Zápočet.json",
+          "position": 31
+        },
+        {
+          "week": 9,
+          "filename": "Biochémia – 09. týždeň – Zápočet.json",
+          "position": 39
+        },
+        {
+          "week": 9,
+          "filename": "Biochémia – 09. týždeň – Zápočet.json",
+          "position": 40
+        },
+        {
+          "week": 9,
+          "filename": "Biochémia – 09. týždeň – Zápočet.json",
+          "position": 45
+        },
+        {
+          "week": 9,
+          "filename": "Biochémia – 09. týždeň – Zápočet.json",
+          "position": 47
+        },
+        {
+          "week": 9,
+          "filename": "Biochémia – 09. týždeň – Zápočet.json",
+          "position": 53
+        },
+        {
+          "week": 9,
+          "filename": "Biochémia – 09. týždeň – Zápočet.json",
+          "position": 56
+        },
+        {
+          "week": 9,
+          "filename": "Biochémia – 09. týždeň – Zápočet.json",
+          "position": 63
+        },
+        {
+          "week": 9,
+          "filename": "Biochémia – 09. týždeň – Zápočet.json",
+          "position": 64
+        },
+        {
+          "week": 9,
+          "filename": "Biochémia – 09. týždeň – Zápočet.json",
+          "position": 67
+        },
+        {
+          "week": 9,
+          "filename": "Biochémia – 09. týždeň – Zápočet.json",
+          "position": 75
+        },
+        {
+          "week": 9,
+          "filename": "Biochémia – 09. týždeň – Zápočet.json",
+          "position": 78
+        }
+      ]
+    },
+    "questions": [
+      {
+        "question": "Lipoproteínová lipáza:",
+        "answers": [
+          "zúčastňuje sa lipolýzy v adipocytoch",
+          "v defosforylovanom stave je neaktívna",
+          "štiepi TAG v glykoproteínoch",
+          "jej aktivátorom je apoproteín C"
+        ],
+        "correct": [
+          3
+        ],
+        "source": {
+          "file": "Biochémia 1 otázky.pdf",
+          "sequence": 473,
+          "questionNumber": 473,
+          "page": 62,
+          "endPage": 62,
+          "answerLabels": [
+            "a",
+            "b",
+            "c",
+            "d"
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              3
+            ],
+            "refs": [
+              "Turecký I, s. 164–165, 195–196"
+            ],
+            "confidence": "high",
+            "crossCheck": "Kľúč zo zozbieraných Moodle testov sa líši pri možnostiach a, b, c."
+          }
+        },
+        "curriculum": {
+          "week": 8,
+          "relatedWeeks": [
+            9
+          ],
+          "candidateWeeks": [],
+          "topicGroup": "w08_lpl_chylomikrony",
+          "reason": "Otázka skúša lipoproteínovú lipázu alebo transport a využitie exogénnych TAG v chylomikrónoch.",
+          "curriculumFile": "VL_-_Ty__z__denne___programy__ZS__2026-2027.pdf",
+          "curriculumPage": 9,
+          "objectiveRefs": [
+            3
+          ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Lipoproteínová lipáza na endoteli kapilár štiepi TAG lipoproteínov; jej esenciálnym kofaktorom je apoproteín C-II; nie je regulovaná fosforyláciou ako HSL (Turecký I, s. 164, 196). Kľúč zo zozbieraných Moodle testov sa líši pri možnostiach a, b, c.",
+            "byAnswer": [
+              "Nie – intracelulárnu lipolýzu v adipocytoch zabezpečujú ATGL, HSL a MAG-lipáza.",
+              "Nie – fosforyláciou/defosforyláciou sa reguluje HSL, nie LPL.",
+              "Nie – štiepi TAG v lipoproteínoch, nie v glykoproteínoch.",
+              "Áno – apoproteín C-II je jej esenciálny aktivátor."
+            ],
+            "sources": []
+          }
+        }
+      },
+      {
+        "question": "Chylomikróny:",
+        "answers": [
+          "sú secernované do lymfatického obehu",
+          "obsahujú ako bielkovinovú zložku aj apoB48",
+          "na ich metabolizovaní sa podieľa hormónsenzitívna lipáza",
+          "ich degradáciou vznikajú remnanty"
+        ],
+        "correct": [
+          0,
+          1,
+          3
+        ],
+        "source": {
+          "file": "Biochémia 1 otázky.pdf",
+          "sequence": 489,
+          "questionNumber": 489,
+          "page": 64,
+          "endPage": 64,
+          "answerLabels": [
+            "a",
+            "b",
+            "c",
+            "d"
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              0,
+              1,
+              3
+            ],
+            "refs": [
+              "Turecký I, s. 196"
+            ],
+            "confidence": "high"
+          }
+        },
+        "curriculum": {
+          "week": 8,
+          "relatedWeeks": [
+            9
+          ],
+          "candidateWeeks": [],
+          "topicGroup": "w08_lpl_chylomikrony",
+          "reason": "Otázka skúša lipoproteínovú lipázu alebo transport a využitie exogénnych TAG v chylomikrónoch.",
+          "curriculumFile": "VL_-_Ty__z__denne___programy__ZS__2026-2027.pdf",
+          "curriculumPage": 9,
+          "objectiveRefs": [
+            3
+          ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Chylomikróny vznikajú v enterocytoch, obsahujú apoB-48, vylučujú sa do lymfy a LPL z nich štiepi TAG, čím vznikajú remnanty (Turecký I, s. 196).",
+            "byAnswer": [
+              "Áno – z enterocytov sa vylučujú do lymfy.",
+              "Áno – hlavným apoproteínom je apoB-48.",
+              "Nie – štiepi ich lipoproteínová lipáza, HSL je v adipocytoch.",
+              "Áno – po hydrolýze TAG zostávajú povrchové a jadrové remnanty."
+            ],
+            "sources": []
+          }
+        }
+      },
+      {
+        "question": "Na aktiváciu lipoproteínovej lipázy je potrebný:",
+        "answers": [
+          "apoproteín B",
+          "apoproteín E",
+          "apoproteín C",
+          "apoproteín A"
+        ],
+        "correct": [
+          2
+        ],
+        "source": {
+          "file": "Biochémia 1 otázky.pdf",
+          "sequence": 509,
+          "questionNumber": 509,
+          "page": 67,
+          "endPage": 67,
+          "answerLabels": [
+            "a",
+            "b",
+            "c",
+            "d"
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              2
+            ],
+            "refs": [
+              "Turecký I, s. 164, 195"
+            ],
+            "confidence": "high"
+          }
+        },
+        "curriculum": {
+          "week": 8,
+          "relatedWeeks": [
+            9
+          ],
+          "candidateWeeks": [],
+          "topicGroup": "w08_lpl_chylomikrony",
+          "reason": "Otázka skúša lipoproteínovú lipázu alebo transport a využitie exogénnych TAG v chylomikrónoch.",
+          "curriculumFile": "VL_-_Ty__z__denne___programy__ZS__2026-2027.pdf",
+          "curriculumPage": 9,
+          "objectiveRefs": [
+            3
+          ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Esenciálnym aktivátorom LPL je apoproteín C-II; apoE LPL neaktivuje (Turecký I, s. 164, 195).",
+            "byAnswer": [
+              "Nie – apoB je štruktúrny apoproteín a ligand LDL-receptora.",
+              "Nie – apoE slúži na väzbu na receptory.",
+              "Áno – apoC-II aktivuje LPL.",
+              "Nie – apoA-I aktivuje LCAT."
+            ],
+            "sources": []
+          }
+        }
+      },
+      {
+        "question": "Lipoproteínová lipáza je aktivovaná:",
+        "answers": [
+          "apoproteínom A",
+          "apoproteínom C",
+          "apoproteínom B",
+          "apoproteínom D"
+        ],
+        "correct": [
+          1
+        ],
+        "source": {
+          "file": "Biochémia 1 otázky.pdf",
+          "sequence": 527,
+          "questionNumber": 527,
+          "page": 69,
+          "endPage": 69,
+          "answerLabels": [
+            "a",
+            "b",
+            "c",
+            "d"
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              1
+            ],
+            "refs": [
+              "Turecký I, s. 164, 195"
+            ],
+            "confidence": "high"
+          }
+        },
+        "curriculum": {
+          "week": 8,
+          "relatedWeeks": [
+            9
+          ],
+          "candidateWeeks": [],
+          "topicGroup": "w08_lpl_chylomikrony",
+          "reason": "Otázka skúša lipoproteínovú lipázu alebo transport a využitie exogénnych TAG v chylomikrónoch.",
+          "curriculumFile": "VL_-_Ty__z__denne___programy__ZS__2026-2027.pdf",
+          "curriculumPage": 9,
+          "objectiveRefs": [
+            3
+          ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "LPL aktivuje apoproteín C-II (Turecký I, s. 164, 195).",
+            "byAnswer": [
+              "Nie – apoA-I aktivuje LCAT.",
+              "Áno – apoC-II je esenciálny aktivátor LPL.",
+              "Nie – apoB je štruktúrny apoproteín.",
+              "Nie – apoD nie je aktivátorom LPL."
+            ],
+            "sources": []
+          }
+        }
+      },
+      {
+        "question": "Lipoproteinová lipáza:",
+        "answers": [
+          "má úlohu pre využitie karboxylových kyselín v resyntéze TAG v adipocytoch",
+          "sa nachádza na endoteli kapilár",
+          "štiepi chylomikróny transportujúce exogénne TAG",
+          "je prítomná v adipocytoch"
+        ],
+        "correct": [
+          0,
+          1,
+          2
+        ],
+        "source": {
+          "file": "Biochémia 1 otázky.pdf",
+          "sequence": 569,
+          "questionNumber": 569,
+          "page": 74,
+          "endPage": 74,
+          "answerLabels": [
+            "a",
+            "b",
+            "c",
+            "d"
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              0,
+              1,
+              2
+            ],
+            "refs": [
+              "Turecký I, s. 164, 196, 202"
+            ],
+            "confidence": "low",
+            "reviewNote": "Možnosť d: Turecký (s. 164) uvádza, že LPL sa syntetizuje predovšetkým v tukovom tkanive a svale, teda v adipocytoch sa nachádza počas syntézy; aktívna je až na endoteli. Kľúč zrejme mieri na rozdiel oproti HSL; nejednoznačné, ponechaný pôvodný kľúč."
+          }
+        },
+        "curriculum": {
+          "week": 8,
+          "relatedWeeks": [
+            9
+          ],
+          "candidateWeeks": [],
+          "topicGroup": "w08_lpl_chylomikrony",
+          "reason": "Otázka skúša lipoproteínovú lipázu alebo transport a využitie exogénnych TAG v chylomikrónoch.",
+          "curriculumFile": "VL_-_Ty__z__denne___programy__ZS__2026-2027.pdf",
+          "curriculumPage": 9,
+          "objectiveRefs": [
+            3
+          ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "LPL sa syntetizuje v tukovom tkanive a svale, aktívna je naviazaná na endoteli kapilár; štiepi TAG chylomikrónov a VLDL a uvoľnené VKK sa v adipocytoch reesterifikujú (Turecký I, s. 164, 196, 202). ⚠ Na overenie u vyučujúceho: Možnosť d: Turecký (s. 164) uvádza, že LPL sa syntetizuje predovšetkým v tukovom tkanive a svale, teda v adipocytoch sa nachádza počas syntézy; aktívna je až na endoteli. Kľúč zrejme mieri na rozdiel oproti HSL; nejednoznačné, ponechaný pôvodný kľúč.",
+            "byAnswer": [
+              "Áno – uvoľnené VKK sa v adipocytoch využívajú na resyntézu TAG.",
+              "Áno – aktívna je naviazaná na heparansulfát endotelových buniek kapilár.",
+              "Áno – hydrolyzuje TAG chylomikrónov (exogénne TAG).",
+              "Nie – podľa kľúča; LPL pôsobí na endoteli kapilár, nie vnútri adipocytov (tam pôsobí HSL)."
+            ],
+            "sources": []
+          }
+        }
+      },
+      {
+        "id": "bioM-028-018",
+        "question": "Lipoproteínová lipáza:",
+        "answers": [
+          "štiepi triacylglyceroly v chylomikrónoch",
+          "vo svale a myokarde je aktivovaná adrenalínom",
+          "v adipocytoch je aktivovaná inzulínom",
+          "je hydroláza"
+        ],
+        "correct": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Lipoproteínová lipáza je hydroláza na endoteli kapilár, ktorá s kofaktorom apoC-II štiepi TAG v chylomikrónoch a VLDL; vo svale (vrátane myokardu) ju aktivuje adrenalín a glukagón, v tukovom tkanive inzulín (Turecký I, s. 164, 195).",
+            "byAnswer": [
+              "Áno – hydrolyzuje TAG chylomikrónov (aj VLDL).",
+              "Áno – svalovú LPL aktivuje adrenalín a glukagón.",
+              "Áno – v tukovom tkanive LPL aktivuje inzulín.",
+              "Áno – je to lipáza, teda hydroláza."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "vela random zozbieranych otazok.pdf",
+          "page": 28,
+          "questionNumber": 18,
+          "textbookRefs": [
+            "Turecký I, s. 164 (6.3.2.1)",
+            "Turecký I, s. 195 (tab. 6.4)"
+          ],
+          "keyConfidence": "high"
+        },
+        "curriculum": {
+          "week": 8
+        }
+      },
+      {
+        "id": "bioS-009-007",
+        "question": "Pre aktiváciu lipoproteínovej lipázy je potrebná prítomnosť:",
+        "answers": [
+          "alkalickej fosfatázy",
+          "žlčových kyselín",
+          "apoproteínu CII",
+          "inzulínu"
+        ],
+        "correct": [
+          2
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Esenciálnym kofaktorom lipoproteínovej lipázy je apoproteín CII; inzulín zvyšuje aktivitu LPL v tukovom tkanive, ale vo svale ju inhibuje (Turecký I, s. 164). Poznámka: Možnosť d: inzulín aktivuje LPL v tukovom tkanive; berieme ju ako nesprávnu, lebo kofaktorom aktivácie je apoCII.",
+            "byAnswer": [
+              "Nie – alkalická fosfatáza s LPL nesúvisí.",
+              "Nie – žlčové kyseliny potrebuje pankreatická lipáza pri trávení.",
+              "Áno – apoCII je esenciálny aktivátor LPL.",
+              "Nie – inzulín LPL v tuku aktivuje (indukuje), nie je však podmienkou aktivity enzýmu."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "test skuskovy.pdf",
+          "page": 9,
+          "questionNumber": 7,
+          "examLabel": "T-8, otázka 15",
+          "textbookRefs": [
+            "Turecký I, s. 164"
+          ],
+          "keyConfidence": "medium"
+        },
+        "curriculum": {
+          "week": 8
+        }
+      },
+      {
+        "question": "Lipoproteíny sa môžu deliť:",
+        "answers": [
+          "ultracentrifugáciou podľa veľkosti častíc",
+          "gélovou filtráciou podľa hustoty",
+          "elektroforézou podľa pohyblivosti v elektrickom poli",
+          "na základe veľkosti náboja, ktorý je závislý k bielkovinovej zložke častice"
+        ],
+        "correct": [
+          2,
+          3
+        ],
+        "source": {
+          "file": "Biochémia 1 otázky.pdf",
+          "sequence": 469,
+          "questionNumber": 469,
+          "page": 61,
+          "endPage": 62,
+          "answerLabels": [
+            "a",
+            "b",
+            "c",
+            "d"
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              2,
+              3
+            ],
+            "refs": [
+              "Turecký I, s. 195 (6.8.3)",
+              "Ďurfinová I, s. 63 (9.1.1)"
+            ],
+            "confidence": "medium",
+            "reviewNote": "Možnosť d je formulovaná nejasne (opisuje princíp elektroforézy); kľúč ju berie ako správnu. Ďurfinová uvádza, že pohyblivosť závisí od veľkosti aj povrchového náboja."
+          }
+        },
+        "curriculum": {
+          "week": 9,
+          "relatedWeeks": [],
+          "candidateWeeks": [],
+          "topicGroup": "w09_lipoproteiny",
+          "reason": "Otázka skúša triedy, zloženie, apoproteíny alebo funkcie lipoproteínov a reverzný transport cholesterolu.",
+          "curriculumFile": "VL_-_Ty__z__denne___programy__ZS__2026-2027.pdf",
+          "curriculumPage": 10,
+          "objectiveRefs": [
+            1,
+            4
+          ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Ultracentrifugácia delí lipoproteíny podľa hustoty, gélová filtrácia podľa veľkosti a elektroforéza podľa pohyblivosti v elektrickom poli, ktorá závisí od veľkosti a povrchového náboja častice (Turecký I, s. 195; Ďurfinová I, s. 63). Poznámka: Možnosť d je formulovaná nejasne (opisuje princíp elektroforézy); kľúč ju berie ako správnu. Ďurfinová uvádza, že pohyblivosť závisí od veľkosti aj povrchového náboja.",
+            "byAnswer": [
+              "Nie – ultracentrifugácia delí lipoproteíny podľa hustoty, nie podľa veľkosti.",
+              "Nie – gélová filtrácia delí podľa veľkosti častíc, nie podľa hustoty.",
+              "Áno – elektroforéza delí lipoproteíny podľa pohyblivosti v elektrickom poli.",
+              "Áno – pohyblivosť pri elektroforéze závisí od povrchového náboja daného najmä apoproteínmi."
+            ],
+            "sources": []
+          }
+        }
+      },
+      {
+        "question": "Lecitín- cholesterol-acyltransferáza:",
+        "answers": [
+          "je enzým umožňujúci transport cholesterolu z pečene do periférnych tkanív, čím sa podieľa na antiaterogénnom efekte HDL",
+          "katalyzuje tvorbu glykozidovej väzby medzi -OH skupinou cholesterolu a COOH skupinou väčšinou nenasýtenej vyššej karboxylovej kyseliny",
+          "využíva ako substrát karboxylovú kyselinu z fosfatidylcholínu",
+          "je enzým syntetizovaný v krvnej plazme"
+        ],
+        "correct": [
+          2
+        ],
+        "source": {
+          "file": "Biochémia 1 otázky.pdf",
+          "sequence": 479,
+          "questionNumber": 479,
+          "page": 63,
+          "endPage": 63,
+          "answerLabels": [
+            "a",
+            "b",
+            "c",
+            "d"
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              2
+            ],
+            "refs": [
+              "Turecký I, s. 199–201",
+              "Ďurfinová I, s. 65"
+            ],
+            "confidence": "high"
+          }
+        },
+        "curriculum": {
+          "week": 9,
+          "relatedWeeks": [],
+          "candidateWeeks": [],
+          "topicGroup": "w09_cholesterol",
+          "reason": "Otázka skúša zdroje, syntézu, reguláciu, esterifikáciu alebo fyziologické využitie cholesterolu.",
+          "curriculumFile": "VL_-_Ty__z__denne___programy__ZS__2026-2027.pdf",
+          "curriculumPage": 10,
+          "objectiveRefs": [
+            2,
+            3
+          ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "LCAT sa syntetizuje v pečeni a na HDL esterifikuje cholesterol acylovým zvyškom z fosfatidylcholínu (lecitínu). Tým umožňuje reverzný transport cholesterolu z periférie do pečene (Turecký I, s. 199–201; Ďurfinová I, s. 65).",
+            "byAnswer": [
+              "Nie – LCAT sa podieľa na reverznom transporte z periférnych tkanív do pečene.",
+              "Nie – vzniká esterová, nie glykozidová väzba.",
+              "Áno – zdrojom acylového zvyšku je fosfatidylcholín (lecitín).",
+              "Nie – LCAT sa syntetizuje v pečeni a do plazmy sa len vylučuje."
+            ],
+            "sources": []
+          }
+        }
+      },
+      {
+        "question": "Lipoproteíny, ktoré majú najnižšiu hustotu:",
+        "answers": [
+          "sa tvoria v hepatocytoch",
+          "transportujú v krvi cholesterol",
+          "do obehu sa dostávajú exocytozóu",
+          "sú metabolizované lipoproteínovou lipázou"
+        ],
+        "correct": [
+          1,
+          2,
+          3
+        ],
+        "source": {
+          "file": "Biochémia 1 otázky.pdf",
+          "sequence": 484,
+          "questionNumber": 484,
+          "page": 63,
+          "endPage": 64,
+          "answerLabels": [
+            "a",
+            "b",
+            "c",
+            "d"
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              2,
+              3
+            ],
+            "refs": [
+              "Turecký I, s. 182 (Transport cholesterolu)",
+              "Turecký I, s. 195–196",
+              "Ďurfinová I, s. 64, 66 (obr. 9.4)"
+            ],
+            "confidence": "medium",
+            "reviewNote": "Návrh zmeniť b na správnu: Turecký I s. 182 výslovne uvádza, že cholesterol z potravy je inkorporovaný do chylomikrónov, ktoré ho prinášajú do pečene; obr. 9.4 (Ďurfinová s. 66) zobrazuje estery cholesterolu v chylomikrónoch. Autor zrejme myslel, že hlavným nákladom sú TAG – overiť zámer."
+          }
+        },
+        "curriculum": {
+          "week": 9,
+          "relatedWeeks": [],
+          "candidateWeeks": [],
+          "topicGroup": "w09_lipoproteiny",
+          "reason": "Otázka skúša triedy, zloženie, apoproteíny alebo funkcie lipoproteínov a reverzný transport cholesterolu.",
+          "curriculumFile": "VL_-_Ty__z__denne___programy__ZS__2026-2027.pdf",
+          "curriculumPage": 10,
+          "objectiveRefs": [
+            1,
+            4
+          ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Najnižšiu hustotu majú chylomikróny: tvoria sa v enterocytoch, do lymfy sa vylučujú exocytózou a v krvi ich TAG štiepi LPL. Okrem exogénnych TAG nesú aj cholesterol z potravy (estery cholesterolu), ktorý sa ich remnantmi dostáva do pečene (Turecký I, s. 182, 195–196; Ďurfinová I, s. 64, 66). Poznámka: Návrh zmeniť b na správnu: Turecký I s. 182 výslovne uvádza, že cholesterol z potravy je inkorporovaný do chylomikrónov, ktoré ho prinášajú do pečene; obr. 9.4 (Ďurfinová s. 66) zobrazuje estery cholesterolu v chylomikrónoch. Autor zrejme myslel, že hlavným nákladom sú TAG – overiť zámer.",
+            "byAnswer": [
+              "Nie – chylomikróny sa tvoria v enterocytoch.",
+              "Áno – chylomikróny transportujú aj cholesterol z potravy (estery cholesterolu) do pečene.",
+              "Áno – z enterocytov sa vylučujú exocytózou do lymfy a cez ductus thoracicus do krvi.",
+              "Áno – TAG chylomikrónov štiepi lipoproteínová lipáza."
+            ],
+            "sources": []
+          }
+        }
+      },
+      {
+        "question": "Najvyšší obsah fosfolipidov je v:",
+        "answers": [
+          "LDL",
+          "v chylomikrónoch",
+          "nascentných HDL",
+          "IDL"
+        ],
+        "correct": [
+          2
+        ],
+        "source": {
+          "file": "Biochémia 1 otázky.pdf",
+          "sequence": 487,
+          "questionNumber": 487,
+          "page": 64,
+          "endPage": 64,
+          "answerLabels": [
+            "a",
+            "b",
+            "c",
+            "d"
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              2
+            ],
+            "refs": [
+              "Turecký I, s. 199",
+              "Ďurfinová I, s. 65"
+            ],
+            "confidence": "medium",
+            "reviewNote": "Percentuálne zloženie jednotlivých lipoproteínov učebnica neuvádza; hodnotené z opisu nascentných HDL."
+          }
+        },
+        "curriculum": {
+          "week": 9,
+          "relatedWeeks": [],
+          "candidateWeeks": [],
+          "topicGroup": "w09_lipoproteiny",
+          "reason": "Otázka skúša triedy, zloženie, apoproteíny alebo funkcie lipoproteínov a reverzný transport cholesterolu.",
+          "curriculumFile": "VL_-_Ty__z__denne___programy__ZS__2026-2027.pdf",
+          "curriculumPage": 10,
+          "objectiveRefs": [
+            1,
+            4
+          ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Nascentné HDL tvorené v pečeni a čreve obsahujú prakticky len fosfolipidy a apoA (diskoidná fosfolipidová dvojvrstva), preto majú najvyšší podiel fosfolipidov (Turecký I, s. 199; Ďurfinová I, s. 65). Poznámka: Percentuálne zloženie jednotlivých lipoproteínov učebnica neuvádza; hodnotené z opisu nascentných HDL.",
+            "byAnswer": [
+              "Nie – v LDL prevažuje cholesterol.",
+              "Nie – chylomikróny tvoria hlavne TAG.",
+              "Áno – nascentné HDL sú tvorené najmä fosfolipidmi a apoA.",
+              "Nie – IDL obsahujú hlavne TAG a cholesterol."
+            ],
+            "sources": []
+          }
+        }
+      },
+      {
+        "question": "Medzi hlavné apoproteíny patrí:",
+        "answers": [
+          "apoproteín C",
+          "apoproteín B",
+          "apoproteín A",
+          "apoproteín D"
+        ],
+        "correct": [
+          1,
+          2
+        ],
+        "source": {
+          "file": "Biochémia 1 otázky.pdf",
+          "sequence": 493,
+          "questionNumber": 493,
+          "page": 65,
+          "endPage": 65,
+          "answerLabels": [
+            "a",
+            "b",
+            "c",
+            "d"
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              1,
+              2
+            ],
+            "refs": [
+              "Turecký I, s. 194 (6.8.2)"
+            ],
+            "confidence": "high"
+          }
+        },
+        "curriculum": {
+          "week": 9,
+          "relatedWeeks": [],
+          "candidateWeeks": [],
+          "topicGroup": "w09_lipoproteiny",
+          "reason": "Otázka skúša triedy, zloženie, apoproteíny alebo funkcie lipoproteínov a reverzný transport cholesterolu.",
+          "curriculumFile": "VL_-_Ty__z__denne___programy__ZS__2026-2027.pdf",
+          "curriculumPage": 10,
+          "objectiveRefs": [
+            1,
+            4
+          ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Podľa kvantitatívneho zastúpenia sa za hlavné apoproteíny považujú apoA a apoB, za vedľajšie apoC, apoD a apoE (Turecký I, s. 194).",
+            "byAnswer": [
+              "Nie – apoC patrí medzi vedľajšie apoproteíny.",
+              "Áno – apoB je hlavný apoproteín.",
+              "Áno – apoA je hlavný apoproteín.",
+              "Nie – apoD patrí medzi vedľajšie apoproteíny."
+            ],
+            "sources": []
+          }
+        }
+      },
+      {
+        "question": "LDL častice:",
+        "answers": [
+          "syntetizujú sa v extrahepatálnych tkanivách",
+          "sú častice s veľmi nízkou hustotou",
+          "sú zodpovedné za reverzný transport cholesterolu",
+          "obsahujú vo svojej štruktúre apoproteín A"
+        ],
+        "correct": [],
+        "source": {
+          "file": "Biochémia 1 otázky.pdf",
+          "sequence": 502,
+          "questionNumber": 502,
+          "page": 66,
+          "endPage": 66,
+          "answerLabels": [
+            "a",
+            "b",
+            "c",
+            "d"
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              0
+            ],
+            "refs": [
+              "Turecký I, s. 195, 197",
+              "Ďurfinová I, s. 64–65"
+            ],
+            "confidence": "medium",
+            "reviewNote": "Návrh: žiadna možnosť nie je správna. Pôvodný kľúč a) „syntetizujú sa v extrahepatálnych tkanivách“ odporuje učebnici – LDL sú produktom degradácie VLDL v krvi (Turecký s. 195, 197), IDL sa menia na LDL hepatálnou lipázou (Ďurfinová s. 64). Autor mohol myslieť premenu VLDL pôsobením LPL v kapilárach extrahepatálnych tkanív – overiť."
+          }
+        },
+        "curriculum": {
+          "week": 9,
+          "relatedWeeks": [],
+          "candidateWeeks": [],
+          "topicGroup": "w09_lipoproteiny",
+          "reason": "Otázka skúša triedy, zloženie, apoproteíny alebo funkcie lipoproteínov a reverzný transport cholesterolu.",
+          "curriculumFile": "VL_-_Ty__z__denne___programy__ZS__2026-2027.pdf",
+          "curriculumPage": 10,
+          "objectiveRefs": [
+            1,
+            4
+          ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "LDL sa nesyntetizujú v tkanivách: vznikajú v krvi z VLDL cez IDL (pôsobením LPL a hepatálnej lipázy), majú nízku hustotu (1,006–1,063 g/ml), obsahujú apoB-100 a prenášajú cholesterol do periférnych tkanív. Reverzný transport zabezpečujú HDL (Turecký I, s. 195, 197; Ďurfinová I, s. 64–65). Poznámka: Návrh: žiadna možnosť nie je správna. Pôvodný kľúč a) „syntetizujú sa v extrahepatálnych tkanivách“ odporuje učebnici – LDL sú produktom degradácie VLDL v krvi (Turecký s. 195, 197), IDL sa menia na LDL hepatálnou lipázou (Ďurfinová s. 64). Autor mohol myslieť premenu VLDL pôsobením LPL v kapilárach extrahepatálnych tkanív – overiť.",
+            "byAnswer": [
+              "Nie – LDL vznikajú v krvi degradáciou VLDL cez IDL, posledný krok katalyzuje hepatálna lipáza.",
+              "Nie – LDL majú nízku hustotu, veľmi nízku hustotu majú VLDL.",
+              "Nie – reverzný transport cholesterolu zabezpečujú HDL.",
+              "Nie – LDL obsahujú apoB-100, apoA je v HDL."
+            ],
+            "sources": []
+          }
+        }
+      },
+      {
+        "question": "Elektroforeticky je možné stanoviť:",
+        "answers": [
+          "VLDL",
+          "HDL",
+          "chylomikróny",
+          "LDL"
+        ],
+        "correct": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "source": {
+          "file": "Biochémia 1 otázky.pdf",
+          "sequence": 503,
+          "questionNumber": 503,
+          "page": 66,
+          "endPage": 66,
+          "answerLabels": [
+            "a",
+            "b",
+            "c",
+            "d"
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "refs": [
+              "Turecký I, s. 196 (tab. 6.5)",
+              "Ďurfinová I, s. 63"
+            ],
+            "confidence": "high"
+          }
+        },
+        "curriculum": {
+          "week": 9,
+          "relatedWeeks": [],
+          "candidateWeeks": [],
+          "topicGroup": "w09_lipoproteiny",
+          "reason": "Otázka skúša triedy, zloženie, apoproteíny alebo funkcie lipoproteínov a reverzný transport cholesterolu.",
+          "curriculumFile": "VL_-_Ty__z__denne___programy__ZS__2026-2027.pdf",
+          "curriculumPage": 10,
+          "objectiveRefs": [
+            1,
+            4
+          ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Elektroforéza na agaróze rozdelí chylomikróny (štart), LDL (β), VLDL (pre-β) a HDL (α) (Turecký I, s. 196; Ďurfinová I, s. 63).",
+            "byAnswer": [
+              "Áno – VLDL tvoria pre-β-frakciu.",
+              "Áno – HDL tvoria α-frakciu.",
+              "Áno – chylomikróny zostávajú na štarte.",
+              "Áno – LDL tvoria β-frakciu."
+            ],
+            "sources": []
+          }
+        }
+      },
+      {
+        "question": "Základnou zložkou VLDL sú:",
+        "answers": [
+          "fosfolipidy",
+          "exogénny a endogénny cholesterol",
+          "endogénne TAG",
+          "exogénne TAG"
+        ],
+        "correct": [
+          2
+        ],
+        "source": {
+          "file": "Biochémia 1 otázky.pdf",
+          "sequence": 510,
+          "questionNumber": 510,
+          "page": 67,
+          "endPage": 67,
+          "answerLabels": [
+            "a",
+            "b",
+            "c",
+            "d"
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              2
+            ],
+            "refs": [
+              "Turecký I, s. 195",
+              "Ďurfinová I, s. 64"
+            ],
+            "confidence": "high"
+          }
+        },
+        "curriculum": {
+          "week": 9,
+          "relatedWeeks": [],
+          "candidateWeeks": [],
+          "topicGroup": "w09_lipoproteiny",
+          "reason": "Otázka skúša triedy, zloženie, apoproteíny alebo funkcie lipoproteínov a reverzný transport cholesterolu.",
+          "curriculumFile": "VL_-_Ty__z__denne___programy__ZS__2026-2027.pdf",
+          "curriculumPage": 10,
+          "objectiveRefs": [
+            1,
+            4
+          ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "VLDL sa tvoria v pečeni a ich hlavnou zložkou sú endogénne TAG; exogénne TAG nesú chylomikróny (Turecký I, s. 195; Ďurfinová I, s. 64).",
+            "byAnswer": [
+              "Nie – fosfolipidy tvoria len povrchovú vrstvu VLDL.",
+              "Nie – cholesterol je vo VLDL vedľajšou zložkou.",
+              "Áno – VLDL sú transportnou formou endogénnych TAG.",
+              "Nie – exogénne TAG transportujú chylomikróny."
+            ],
+            "sources": []
+          }
+        }
+      },
+      {
+        "question": "Pri elektroforetickom delení lipoproteínov sa v beta-frakcii nachádzajú:",
+        "answers": [
+          "VLDL",
+          "LDL",
+          "chylomikróny",
+          "HDL"
+        ],
+        "correct": [
+          1
+        ],
+        "source": {
+          "file": "Biochémia 1 otázky.pdf",
+          "sequence": 511,
+          "questionNumber": 511,
+          "page": 67,
+          "endPage": 67,
+          "answerLabels": [
+            "a",
+            "b",
+            "c",
+            "d"
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              1
+            ],
+            "refs": [
+              "Turecký I, s. 196 (tab. 6.5)",
+              "Ďurfinová I, s. 63"
+            ],
+            "confidence": "high"
+          }
+        },
+        "curriculum": {
+          "week": 9,
+          "relatedWeeks": [],
+          "candidateWeeks": [],
+          "topicGroup": "w09_lipoproteiny",
+          "reason": "Otázka skúša triedy, zloženie, apoproteíny alebo funkcie lipoproteínov a reverzný transport cholesterolu.",
+          "curriculumFile": "VL_-_Ty__z__denne___programy__ZS__2026-2027.pdf",
+          "curriculumPage": 10,
+          "objectiveRefs": [
+            1,
+            4
+          ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Pri elektroforéze LDL putujú ako β-lipoproteíny, VLDL ako pre-β, HDL ako α a chylomikróny zostávajú na štarte (Turecký I, s. 196; Ďurfinová I, s. 63).",
+            "byAnswer": [
+              "Nie – VLDL sú v pre-β-frakcii.",
+              "Áno – LDL tvoria β-frakciu.",
+              "Nie – chylomikróny zostávajú na štarte.",
+              "Nie – HDL sú v α-frakcii."
+            ],
+            "sources": []
+          }
+        }
+      },
+      {
+        "question": "HDL-cholesterol:",
+        "answers": [
+          "je transportovaný z tkanív do pečene",
+          "podieľa sa na vzniku aterosklerózy",
+          "pri elektroforetickom delení sa nachádza v α-frakcii",
+          "sa v jadre HDL častice nachádza ako ester cholesterolu"
+        ],
+        "correct": [
+          0,
+          2,
+          3
+        ],
+        "source": {
+          "file": "Biochémia 1 otázky.pdf",
+          "sequence": 526,
+          "questionNumber": 526,
+          "page": 69,
+          "endPage": 69,
+          "answerLabels": [
+            "a",
+            "b",
+            "c",
+            "d"
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              0,
+              2,
+              3
+            ],
+            "refs": [
+              "Turecký I, s. 196, 199–200",
+              "Ďurfinová I, s. 65, 73"
+            ],
+            "confidence": "high"
+          }
+        },
+        "curriculum": {
+          "week": 9,
+          "relatedWeeks": [],
+          "candidateWeeks": [],
+          "topicGroup": "w09_lipoproteiny",
+          "reason": "Otázka skúša triedy, zloženie, apoproteíny alebo funkcie lipoproteínov a reverzný transport cholesterolu.",
+          "curriculumFile": "VL_-_Ty__z__denne___programy__ZS__2026-2027.pdf",
+          "curriculumPage": 10,
+          "objectiveRefs": [
+            1,
+            4
+          ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "HDL prenášajú cholesterol z tkanív do pečene (reverzný transport), pri elektroforéze sú v α-frakcii a cholesterol esterifikovaný pomocou LCAT sa presúva do jadra častice; pôsobia antiaterogénne (Turecký I, s. 196, 199–200; Ďurfinová I, s. 65, 73).",
+            "byAnswer": [
+              "Áno – HDL-cholesterol sa transportuje z periférnych tkanív do pečene.",
+              "Nie – HDL-cholesterol má antiaterogénny účinok.",
+              "Áno – HDL sú α-lipoproteíny.",
+              "Áno – esterifikovaný cholesterol sa presúva do jadra HDL."
+            ],
+            "sources": []
+          }
+        }
+      },
+      {
+        "question": "O reverznom transporte cholesterolu platí:",
+        "answers": [
+          "podieľa sa na udržiavaní hladiny cholesterolu v bunkách",
+          "umožňuje transport cholesterolu do pečene",
+          "uskutočňuje ho LDL",
+          "ide o transport cholesterolu z pečene do buniek"
+        ],
+        "correct": [
+          0,
+          1
+        ],
+        "source": {
+          "file": "Biochémia 1 otázky.pdf",
+          "sequence": 528,
+          "questionNumber": 528,
+          "page": 69,
+          "endPage": 69,
+          "answerLabels": [
+            "a",
+            "b",
+            "c",
+            "d"
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              0,
+              1
+            ],
+            "refs": [
+              "Turecký I, s. 183, 199–200",
+              "Ďurfinová I, s. 65"
+            ],
+            "confidence": "medium",
+            "reviewNote": "Možnosť a učebnica priamo neformuluje; hodnotená ako správna podľa funkcie HDL (odvádzanie cholesterolu z buniek)."
+          }
+        },
+        "curriculum": {
+          "week": 9,
+          "relatedWeeks": [],
+          "candidateWeeks": [],
+          "topicGroup": "w09_lipoproteiny",
+          "reason": "Otázka skúša triedy, zloženie, apoproteíny alebo funkcie lipoproteínov a reverzný transport cholesterolu.",
+          "curriculumFile": "VL_-_Ty__z__denne___programy__ZS__2026-2027.pdf",
+          "curriculumPage": 10,
+          "objectiveRefs": [
+            1,
+            4
+          ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Reverzný transport cholesterolu zabezpečujú HDL: vychytávajú voľný cholesterol z membrán periférnych buniek a prenášajú ho do pečene, čo je zodpovedné za ich antisklerotický efekt (Turecký I, s. 183, 199–200; Ďurfinová I, s. 65). Poznámka: Možnosť a učebnica priamo neformuluje; hodnotená ako správna podľa funkcie HDL (odvádzanie cholesterolu z buniek).",
+            "byAnswer": [
+              "Áno – odvádzaním nadbytočného cholesterolu z buniek prispieva k udržaniu jeho hladiny v bunkách.",
+              "Áno – cholesterol sa ním dostáva do pečene.",
+              "Nie – reverzný transport zabezpečujú HDL, nie LDL.",
+              "Nie – ide o transport z periférnych buniek do pečene."
+            ],
+            "sources": []
+          }
+        }
+      },
+      {
+        "question": "Jadro lipoproteínových častíc obsahuje:",
+        "answers": [
+          "fosfolipidy",
+          "VKK",
+          "cholesterol",
+          "TAG"
+        ],
+        "correct": [
+          3
+        ],
+        "source": {
+          "file": "Biochémia 1 otázky.pdf",
+          "sequence": 539,
+          "questionNumber": 539,
+          "page": 71,
+          "endPage": 71,
+          "answerLabels": [
+            "a",
+            "b",
+            "c",
+            "d"
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              3
+            ],
+            "refs": [
+              "Turecký I, s. 194 (6.8.1)",
+              "Ďurfinová I, s. 63"
+            ],
+            "confidence": "medium",
+            "reviewNote": "Možnosť c je dvojznačná: „cholesterol“ ako voľný je na povrchu, ako ester v jadre. Kľúč ju berie ako nesprávnu."
+          }
+        },
+        "curriculum": {
+          "week": 9,
+          "relatedWeeks": [],
+          "candidateWeeks": [],
+          "topicGroup": "w09_lipoproteiny",
+          "reason": "Otázka skúša triedy, zloženie, apoproteíny alebo funkcie lipoproteínov a reverzný transport cholesterolu.",
+          "curriculumFile": "VL_-_Ty__z__denne___programy__ZS__2026-2027.pdf",
+          "curriculumPage": 10,
+          "objectiveRefs": [
+            1,
+            4
+          ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Jadro lipoproteínu tvoria hydrofóbne TAG a estery cholesterolu; fosfolipidy, apoproteíny a voľný cholesterol sú na povrchu (Turecký I, s. 194; Ďurfinová I, s. 63). Poznámka: Možnosť c je dvojznačná: „cholesterol“ ako voľný je na povrchu, ako ester v jadre. Kľúč ju berie ako nesprávnu.",
+            "byAnswer": [
+              "Nie – fosfolipidy tvoria povrchovú vrstvu.",
+              "Nie – voľné VKK sa v krvi prenášajú naviazané na albumín.",
+              "Nie – voľný cholesterol je na povrchu; v jadre sú len estery cholesterolu.",
+              "Áno – TAG sú v jadre lipoproteínových častíc."
+            ],
+            "sources": []
+          }
+        }
+      },
+      {
+        "question": "Alfa-lipoproteínom zodpovedajú:",
+        "answers": [
+          "VLDL",
+          "LDL",
+          "HDL",
+          "chylomikróny"
+        ],
+        "correct": [
+          2
+        ],
+        "source": {
+          "file": "Biochémia 1 otázky.pdf",
+          "sequence": 545,
+          "questionNumber": 545,
+          "page": 71,
+          "endPage": 71,
+          "answerLabels": [
+            "a",
+            "b",
+            "c",
+            "d"
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              2
+            ],
+            "refs": [
+              "Turecký I, s. 196",
+              "Ďurfinová I, s. 63"
+            ],
+            "confidence": "high"
+          }
+        },
+        "curriculum": {
+          "week": 9,
+          "relatedWeeks": [],
+          "candidateWeeks": [],
+          "topicGroup": "w09_lipoproteiny",
+          "reason": "Otázka skúša triedy, zloženie, apoproteíny alebo funkcie lipoproteínov a reverzný transport cholesterolu.",
+          "curriculumFile": "VL_-_Ty__z__denne___programy__ZS__2026-2027.pdf",
+          "curriculumPage": 10,
+          "objectiveRefs": [
+            1,
+            4
+          ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Pri elektroforéze sú HDL α-lipoproteíny, LDL β, VLDL pre-β a chylomikróny zostávajú na štarte (Turecký I, s. 196; Ďurfinová I, s. 63).",
+            "byAnswer": [
+              "Nie – VLDL sú pre-β-lipoproteíny.",
+              "Nie – LDL sú β-lipoproteíny.",
+              "Áno – HDL sú α-lipoproteíny.",
+              "Nie – chylomikróny zostávajú na štarte."
+            ],
+            "sources": []
+          }
+        }
+      },
+      {
+        "question": "Prenos cholesterolu z periférnych tkanív do pečene:",
+        "answers": [
+          "označujeme ako reverzný transport cholesterolu",
+          "zabezpečujú LDL častice",
+          "sa uskutočňuje pomocou VLDL častíc",
+          "súvisí s antisklerotickým efektom HDL"
+        ],
+        "correct": [
+          0,
+          3
+        ],
+        "source": {
+          "file": "Biochémia 1 otázky.pdf",
+          "sequence": 570,
+          "questionNumber": 570,
+          "page": 75,
+          "endPage": 75,
+          "answerLabels": [
+            "a",
+            "b",
+            "c",
+            "d"
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              0,
+              3
+            ],
+            "refs": [
+              "Turecký I, s. 183, 200",
+              "Ďurfinová I, s. 65"
+            ],
+            "confidence": "high"
+          }
+        },
+        "curriculum": {
+          "week": 9,
+          "relatedWeeks": [],
+          "candidateWeeks": [],
+          "topicGroup": "w09_lipoproteiny",
+          "reason": "Otázka skúša triedy, zloženie, apoproteíny alebo funkcie lipoproteínov a reverzný transport cholesterolu.",
+          "curriculumFile": "VL_-_Ty__z__denne___programy__ZS__2026-2027.pdf",
+          "curriculumPage": 10,
+          "objectiveRefs": [
+            1,
+            4
+          ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Prenos cholesterolu z periférie do pečene zabezpečujú HDL; nazýva sa reverzný transport cholesterolu a je zodpovedný za antisklerotický efekt HDL (Turecký I, s. 183, 200; Ďurfinová I, s. 65).",
+            "byAnswer": [
+              "Áno – označuje sa ako reverzný transport cholesterolu.",
+              "Nie – LDL prenášajú cholesterol do periférnych tkanív.",
+              "Nie – VLDL prenášajú endogénne TAG z pečene do tkanív.",
+              "Áno – súvisí s antisklerotickým efektom HDL."
+            ],
+            "sources": []
+          }
+        }
+      },
+      {
+        "question": "Reverzný transport cholesterolu je:",
+        "answers": [
+          "zabezpečovaný LDL časticami",
+          "zodpovedný za antisklerotický efekt VLDL",
+          "prenos esterifikovaného cholesterolu do pečene",
+          "transport produktu reakcie katalyzovanej s LCAT"
+        ],
+        "correct": [
+          2,
+          3
+        ],
+        "source": {
+          "file": "Biochémia 1 otázky.pdf",
+          "sequence": 579,
+          "questionNumber": 579,
+          "page": 76,
+          "endPage": 76,
+          "answerLabels": [
+            "a",
+            "b",
+            "c",
+            "d"
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              2,
+              3
+            ],
+            "refs": [
+              "Turecký I, s. 199–200",
+              "Ďurfinová I, s. 65"
+            ],
+            "confidence": "high"
+          }
+        },
+        "curriculum": {
+          "week": 9,
+          "relatedWeeks": [],
+          "candidateWeeks": [],
+          "topicGroup": "w09_lipoproteiny_dalsie",
+          "reason": "Otázka skúša rozdelenie a štruktúru lipoproteínov, apoproteíny, LDL receptory alebo reverzný transport cholesterolu.",
+          "curriculumFile": "VL_-_Ty__z__denne___programy__ZS__2026-2027.pdf",
+          "curriculumPage": 10,
+          "objectiveRefs": [
+            1,
+            2,
+            4
+          ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Pri reverznom transporte HDL vychytávajú cholesterol z periférie, LCAT ho esterifikuje a estery cholesterolu sa prenášajú do pečene; je zodpovedný za antisklerotický efekt HDL (Turecký I, s. 199–200; Ďurfinová I, s. 65).",
+            "byAnswer": [
+              "Nie – zabezpečujú ho HDL.",
+              "Nie – zodpovedá za antisklerotický efekt HDL, nie VLDL.",
+              "Áno – do pečene sa prenáša esterifikovaný cholesterol v HDL.",
+              "Áno – prenáša sa ester cholesterolu, produkt reakcie LCAT."
+            ],
+            "sources": []
+          }
+        }
+      },
+      {
+        "question": "Apoproteín B je:",
+        "answers": [
+          "potrebný pre aktiváciu hormónsenzitívnej lipázy",
+          "nutný na viazanie HDL častíc na receptory",
+          "aktivátorom enzýmu LCAT",
+          "nevyhnutný pre väzbu LDL častíc na receptory"
+        ],
+        "correct": [
+          3
+        ],
+        "source": {
+          "file": "Biochémia 1 otázky.pdf",
+          "sequence": 603,
+          "questionNumber": 603,
+          "page": 79,
+          "endPage": 79,
+          "answerLabels": [
+            "a",
+            "b",
+            "c",
+            "d"
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              3
+            ],
+            "refs": [
+              "Turecký I, s. 195–197",
+              "Ďurfinová I, s. 65"
+            ],
+            "confidence": "high"
+          }
+        },
+        "curriculum": {
+          "week": 9,
+          "relatedWeeks": [],
+          "candidateWeeks": [],
+          "topicGroup": "w09_lipoproteiny_dalsie",
+          "reason": "Otázka skúša rozdelenie a štruktúru lipoproteínov, apoproteíny, LDL receptory alebo reverzný transport cholesterolu.",
+          "curriculumFile": "VL_-_Ty__z__denne___programy__ZS__2026-2027.pdf",
+          "curriculumPage": 10,
+          "objectiveRefs": [
+            1,
+            2,
+            4
+          ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "ApoB-100 je ligandom LDL receptora; HDL apoB neobsahujú, LCAT aktivujú apoA-I a apoC-I a HSL sa aktivuje fosforyláciou (Turecký I, s. 195–197; Ďurfinová I, s. 65).",
+            "byAnswer": [
+              "Nie – HSL sa aktivuje fosforyláciou cez cAMP/PKA.",
+              "Nie – HDL apoB neobsahujú.",
+              "Nie – LCAT aktivujú apoA-I a apoC-I.",
+              "Áno – LDL receptory rozpoznávajú apoB-100."
+            ],
+            "sources": []
+          }
+        }
+      },
+      {
+        "question": "Väzba LDL na receptor:",
+        "answers": [
+          "umožňuje ju hociktorý z apoproteínov",
+          "je zabezpečovaná prítomnosťou apo B",
+          "je dôležitá z hľadiska transportu TAG do pečene",
+          "je podmienená aktiváciou enzýmu LCAT"
+        ],
+        "correct": [
+          1
+        ],
+        "source": {
+          "file": "Biochémia 1 otázky.pdf",
+          "sequence": 609,
+          "questionNumber": 609,
+          "page": 79,
+          "endPage": 79,
+          "answerLabels": [
+            "a",
+            "b",
+            "c",
+            "d"
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              1
+            ],
+            "refs": [
+              "Turecký I, s. 197",
+              "Ďurfinová I, s. 65"
+            ],
+            "confidence": "high"
+          }
+        },
+        "curriculum": {
+          "week": 9,
+          "relatedWeeks": [],
+          "candidateWeeks": [],
+          "topicGroup": "w09_lipoproteiny_dalsie",
+          "reason": "Otázka skúša rozdelenie a štruktúru lipoproteínov, apoproteíny, LDL receptory alebo reverzný transport cholesterolu.",
+          "curriculumFile": "VL_-_Ty__z__denne___programy__ZS__2026-2027.pdf",
+          "curriculumPage": 10,
+          "objectiveRefs": [
+            1,
+            2,
+            4
+          ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "LDL receptory rozpoznávajú apoB-100; väzba slúži na vstup cholesterolu do buniek, nie na transport TAG, a nesúvisí s LCAT (Turecký I, s. 197; Ďurfinová I, s. 65).",
+            "byAnswer": [
+              "Nie – väzbu sprostredkuje apoB-100, nie hociktorý apoproteín.",
+              "Áno – LDL receptor rozpoznáva apoB(-100).",
+              "Nie – LDL prinášajú do buniek cholesterol, nie TAG do pečene.",
+              "Nie – LCAT esterifikuje cholesterol na HDL, väzbu LDL nepodmieňuje."
+            ],
+            "sources": []
+          }
+        }
+      },
+      {
+        "id": "bioM-013-017",
+        "question": "Lipoproteínové častice:",
+        "answers": [
+          "umožňujú transport proteínov v krvnom riečisku, keďže sú nepolárne",
+          "možno rozdeliť podľa pohyblivosti v elektrickom poli",
+          "s najnižšou hustotou sú VLDL",
+          "sú chylomikróny, VLDL, LDL a HDL"
+        ],
+        "correct": [
+          1,
+          3
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Lipoproteíny sú rozpustné komplexy lipidov s apoproteínmi s hydrofilným povrchom; delia sa ultracentrifugáciou na CM, VLDL, LDL a HDL alebo elektroforézou; najnižšiu hustotu majú chylomikróny (Turecký I, s. 194–195).",
+            "byAnswer": [
+              "Nie – transportujú lipidy a navonok sú polárne (hydrofilný povrch).",
+              "Áno – elektroforéza ich delí podľa pohyblivosti v elektrickom poli.",
+              "Nie – najnižšiu hustotu majú chylomikróny (d < 0,95 g/ml).",
+              "Áno – základné skupiny sú chylomikróny, VLDL, LDL a HDL."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "vela random zozbieranych otazok.pdf",
+          "page": 13,
+          "questionNumber": 17,
+          "textbookRefs": [
+            "Turecký I, s. 194–195 (6.8.1, 6.8.3)"
+          ],
+          "keyConfidence": "high"
+        },
+        "curriculum": {
+          "week": 9
+        }
+      },
+      {
+        "id": "bioS-002-007",
+        "question": "Čo zabezpečuje esterifikáciu cholesterolu v krvi:",
+        "answers": [
+          "ACAT",
+          "LCAT",
+          "enzým, ktorý využíva na esterifikáciu VKK z lecitínu",
+          "cholesterolesteráza"
+        ],
+        "correct": [
+          1,
+          2
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Cholesterol sa v krvi esterifikuje na HDL enzýmom LCAT, ktorý prenáša acyl z lecitínu; ACAT esterifikuje cholesterol vnútri buniek (Turecký I, s. 199–201).",
+            "byAnswer": [
+              "Nie – ACAT pôsobí intracelulárne.",
+              "Áno – LCAT.",
+              "Áno – LCAT využíva acyl lecitínu.",
+              "Nie – cholesterolesteráza estery hydrolyzuje."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "test skuskovy.pdf",
+          "page": 2,
+          "questionNumber": 7,
+          "examLabel": "TEST č. 11 (rekonštrukcia z pamäti)",
+          "textbookRefs": [
+            "Turecký I, s. 199–201"
+          ],
+          "keyConfidence": "high"
+        },
+        "curriculum": {
+          "week": 9
+        }
+      },
+      {
+        "id": "bioS-020-005",
+        "question": "Najvyšší podiel fosfolipidov je v:",
+        "answers": [
+          "chylomikrónoch",
+          "VLDL",
+          "lipoproteínoch, ktoré sprostredkujú reverzibilný transport cholesterolu",
+          "HDL"
+        ],
+        "correct": [
+          2,
+          3
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Najvyšší podiel fosfolipidov majú HDL, ktoré sprostredkujú reverzný transport cholesterolu do pečene; chylomikróny a VLDL obsahujú hlavne TAG (Turecký I, s. 195, 199; Ďurfinová I, s. 64–65).",
+            "byAnswer": [
+              "Nie – chylomikróny obsahujú hlavne TAG.",
+              "Nie – VLDL obsahujú hlavne endogénne TAG.",
+              "Áno – HDL sprostredkujú (reverzný) transport cholesterolu.",
+              "Áno – HDL majú najvyšší podiel fosfolipidov."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "test skuskovy.pdf",
+          "page": 20,
+          "questionNumber": 5,
+          "examLabel": "SK-T10 (21-22), otázka 13",
+          "textbookRefs": [
+            "Turecký I, s. 195, 199",
+            "Ďurfinová I, s. 64–65"
+          ],
+          "keyConfidence": "high"
+        },
+        "curriculum": {
+          "week": 9
+        }
+      }
+    ],
+    "collection": {
+      "id": "biochemia-extra2-topics",
+      "topic": "lipo",
+      "topicTitle": "Trávenie lipidov a lipoproteíny",
+      "groupedAt": "2026-12-17",
+      "topicSource": "https://medify.sk/kurz/biochemia-2/",
+      "sourceSelection": {
+        "filename": "Biochémia – 07.–12. týždeň – Navyše oproti Medify 2.json",
+        "sha256": "5f7be726fc8bdb79430e82d86a27c188150da7168ce7f803115721ce90ad2c79",
+        "positions": [
+          27,
+          28,
+          29,
+          30,
+          32,
+          36,
+          48,
+          51,
+          54,
+          57,
+          59,
+          61,
+          63,
+          64,
+          66,
+          67,
+          70,
+          71,
+          73,
+          75,
+          78,
+          79,
+          81,
+          82,
+          84,
+          88,
+          91
+        ]
+      }
+    }
+  }
+]

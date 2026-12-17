@@ -1,0 +1,369 @@
+[
+  {
+    "title": "Biochémia – Navyše 2 – 06. Syntéza a štiepenie TAG",
+    "year": 2,
+    "category": "Biochémia",
+    "sortOrder": 13.06,
+    "sectionLabel": "Týždeň",
+    "section": "2. zápočet – Navyše podľa tém",
+    "description": "Naše otázky navyše oproti Medify 2, rozdelené podľa tém. Každá má štyri možnosti.",
+    "selection": {
+      "comparedAt": "2026-12-16",
+      "baselineVersion": "1.19.4",
+      "comparedWith": "https://medify.sk/kurz/biochemia-2/",
+      "comparisonQuestionCount": 429,
+      "sourceQuestionCount": 361,
+      "method": "Manual semantic review of stems and all four options, ignoring option order, stylistic changes and answer-key-only differences.",
+      "sourceFiles": {
+        "Biochémia – 07. týždeň – Zápočet.json": "b4a9f32ef61037ce7a0e14d7d73d725b669e17c15d8f1bcce379754ba0c0fccd",
+        "Biochémia – 08. týždeň – Zápočet.json": "2374d2f996e1d8a2a78ccdd23a95673105eb91ed9059b2d441df2775ed84817e",
+        "Biochémia – 09. týždeň – Zápočet.json": "ed05fd3b581d3361a94e41fe2a0e0c2504866c74e5ad693ee1255707c2af1804",
+        "Biochémia – 10. týždeň – Zápočet.json": "795768d2d6e81772c13ff2e21f2c075eb8b919b6d3b25a3635f8a64c1adede27",
+        "Biochémia – 11. týždeň – Zápočet.json": "5a0db36f78ca67db50c91be6f981375a2f78adc097c78402046d1de0bbd0d399",
+        "Biochémia – 12. týždeň – Zápočet.json": "c3031ea2930fdc819f9dd8da62cb515d92fdc281e2b812863911a05da6446b99"
+      },
+      "origins": [
+        {
+          "week": 8,
+          "filename": "Biochémia – 08. týždeň – Zápočet.json",
+          "position": 16
+        },
+        {
+          "week": 8,
+          "filename": "Biochémia – 08. týždeň – Zápočet.json",
+          "position": 23
+        },
+        {
+          "week": 8,
+          "filename": "Biochémia – 08. týždeň – Zápočet.json",
+          "position": 25
+        },
+        {
+          "week": 8,
+          "filename": "Biochémia – 08. týždeň – Zápočet.json",
+          "position": 26
+        },
+        {
+          "week": 8,
+          "filename": "Biochémia – 08. týždeň – Zápočet.json",
+          "position": 52
+        },
+        {
+          "week": 8,
+          "filename": "Biochémia – 08. týždeň – Zápočet.json",
+          "position": 56
+        }
+      ]
+    },
+    "questions": [
+      {
+        "question": "Miestom syntézy endogénnych triacylglycerolov je najmä:",
+        "answers": [
+          "tenké črevo",
+          "oblička",
+          "pankreas",
+          "pečeň"
+        ],
+        "correct": [
+          3
+        ],
+        "source": {
+          "file": "Biochémia 1 otázky.pdf",
+          "sequence": 544,
+          "questionNumber": 544,
+          "page": 71,
+          "endPage": 71,
+          "answerLabels": [
+            "a",
+            "b",
+            "c",
+            "d"
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              3
+            ],
+            "refs": [
+              "Turecký I, s. 195, 197, 201"
+            ],
+            "confidence": "high"
+          }
+        },
+        "curriculum": {
+          "week": 8,
+          "relatedWeeks": [],
+          "candidateWeeks": [],
+          "topicGroup": "w08_tag_synteza",
+          "reason": "Otázka skúša syntézu TAG, pôvod glycerolfosfátu, úlohu glycerolkinázy alebo zásobnú funkciu TAG.",
+          "curriculumFile": "VL_-_Ty__z__denne___programy__ZS__2026-2027.pdf",
+          "curriculumPage": 9,
+          "objectiveRefs": [
+            1,
+            2
+          ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Endogénne TAG sa syntetizujú najmä v pečeni a transportujú vo VLDL (Turecký I, s. 195, 197, 201).",
+            "byAnswer": [
+              "Nie – tenké črevo resyntetizuje exogénne TAG (chylomikróny).",
+              "Nie – oblička nie je hlavným miestom syntézy TAG.",
+              "Nie – pankreas tvorí lipázu na trávenie TAG.",
+              "Áno – pečeň tvorí endogénne TAG a vylučuje ich vo VLDL."
+            ],
+            "sources": []
+          }
+        }
+      },
+      {
+        "question": "Hormónsenzitívna lipáza:",
+        "answers": [
+          "sa zúčastňuje lipolýzy v tukovom tkanive",
+          "v defosforylovanom stave je neaktívna",
+          "štiepi aj lipidy lipoproteínov",
+          "aktivuje sa glukagónom"
+        ],
+        "correct": [
+          0,
+          1,
+          3
+        ],
+        "source": {
+          "file": "Biochémia 1 otázky.pdf",
+          "sequence": 601,
+          "questionNumber": 601,
+          "page": 78,
+          "endPage": 78,
+          "answerLabels": [
+            "a",
+            "b",
+            "c",
+            "d"
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              0,
+              1,
+              3
+            ],
+            "refs": [
+              "Turecký I, s. 165–166, 202"
+            ],
+            "confidence": "high"
+          }
+        },
+        "curriculum": {
+          "week": 8,
+          "relatedWeeks": [],
+          "candidateWeeks": [],
+          "topicGroup": "w08_tag_dalsie",
+          "reason": "Otázka sa týka zásobných TAG, lipolýzy v adipocytoch alebo transportu exogénnych lipidov chylomikrónmi.",
+          "curriculumFile": "VL_-_Ty__z__denne___programy__ZS__2026-2027.pdf",
+          "curriculumPage": 9,
+          "objectiveRefs": [
+            1,
+            2,
+            3,
+            4
+          ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "HSL zabezpečuje lipolýzu v tukovom tkanive, aktivuje sa fosforyláciou (glukagón, adrenalín) a defosforylovaná je neaktívna; lipidy lipoproteínov štiepi LPL (Turecký I, s. 165–166, 202).",
+            "byAnswer": [
+              "Áno – je kľúčovým enzýmom lipolýzy v adipocytoch.",
+              "Áno – defosforylovaná forma je neaktívna.",
+              "Nie – lipidy lipoproteínov štiepi lipoproteínová lipáza.",
+              "Áno – glukagón ju aktivuje cez cAMP a PKA."
+            ],
+            "sources": []
+          }
+        }
+      },
+      {
+        "id": "bioM-016-044",
+        "question": "Pri syntéze triacylglycerolov:",
+        "answers": [
+          "sa v tukovom tkanive využíva voľný glycerol",
+          "sú potrebné vyššie karboxylové kyseliny v aktívnej forme ako acyl-CoA",
+          "ako medziprodukt vzniká diacylglycerol",
+          "je potrebný enzým glycerolfosfátdehydrogenáza"
+        ],
+        "correct": [
+          1,
+          2
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Syntéza TAG vyžaduje acyl-CoA a glycerol-3-fosfát; cez kyselinu fosfatidovú vzniká 1,2-diacylglycerol a z neho TAG. Tukové tkanivo nemá glycerolkinázu, takže voľný glycerol nevyužije (Turecký I, s. 160–161, 201). ⚠ Na overenie u vyučujúceho: Možnosť d: podľa Turecký I, s. 160 vzniká glycerol-3-fosfát vo väčšine tkanív (aj v tukovom) práve glycerol-3-fosfátdehydrogenázou; ako všeobecné tvrdenie „je potrebný“ to nie je jednoznačné. Kľúč ponechaný podľa Moodle (b, c) – overiť u vyučujúceho.",
+            "byAnswer": [
+              "Nie – aktivita glycerolkinázy je v tukovom tkanive veľmi nízka, voľný glycerol sa tam nevyužíva.",
+              "Áno – VKK sa esterifikujú ako acyl-CoA.",
+              "Áno – medziproduktom je 1,2-diacylglycerol.",
+              "Nie – glycerolfosfátdehydrogenáza nie je nevyhnutná vo všetkých dráhach (pečeň môže použiť glycerolkinázu, enterocyt monoacylglycerolovú cestu)."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "vela random zozbieranych otazok.pdf",
+          "page": 16,
+          "questionNumber": 44,
+          "textbookRefs": [
+            "Turecký I, s. 160–162 (6.3.1)",
+            "Turecký I, s. 201 (6.9.2)"
+          ],
+          "keyConfidence": "low"
+        },
+        "curriculum": {
+          "week": 8
+        }
+      },
+      {
+        "id": "bioM-019-009",
+        "question": "Syntéza triacylglycerolov v enterocyte:",
+        "answers": [
+          "vychádza z glycerolu",
+          "vychádza z dihydroxyacetónfosfátu",
+          "je základom tvorby chylomikrónov",
+          "vychádza z monoacylglycerolu"
+        ],
+        "correct": [
+          2,
+          3
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "V enterocytoch sa TAG resyntetizujú monoacylglycerolovou cestou: 2-monoacylglycerol sa acyluje na diacylglycerol a potom na TAG, ktoré sa zabudujú do chylomikrónov; voľný glycerol prechádza do portálnej krvi (Turecký I, s. 162, 193). Poznámka: Moodle uvádza b, c. Podľa Turecký I, s. 162 je pre enterocyt charakteristická monoacylglycerolová cesta (d). Glycerolová cesta (z DHAP, resp. glycerolkinázou) je v sliznici čreva možná ako alternatíva (s. 160–161), preto a, b nie sú úplne vylúčené. Kľúč zo zozbieraných Moodle testov sa líši pri možnostiach b, d.",
+            "byAnswer": [
+              "Nie – voľný glycerol z čreva prechádza bez zmeny do portálnej krvi; charakteristická je monoacylglycerolová cesta.",
+              "Nie – v enterocyte sa TAG z exogénnych lipidov netvoria z dihydroxyacetónfosfátu.",
+              "Áno – vytvorené TAG sa zabudovávajú do chylomikrónov.",
+              "Áno – monoacylglycerolová cesta je charakteristická pre enterocyty."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "vela random zozbieranych otazok.pdf",
+          "page": 19,
+          "questionNumber": 9,
+          "textbookRefs": [
+            "Turecký I, s. 162 (monoacylglycerolová cesta)",
+            "Turecký I, s. 193 (6.7)"
+          ],
+          "keyConfidence": "medium",
+          "crossCheck": "Kľúč zo zozbieraných Moodle testov sa líši pri možnostiach b, d."
+        },
+        "curriculum": {
+          "week": 8
+        }
+      },
+      {
+        "id": "bioS-009-002",
+        "question": "Zdrojom glycerol-3-fosfátu v adipocytoch je:",
+        "answers": [
+          "produkt reakcie, ktorý vzniká z 3-fosfoglyceraldehydu izomerázou",
+          "dihydroxyacetónfosfát",
+          "xylulóza-5-fosfát",
+          "ribulóza-5-fosfát"
+        ],
+        "correct": [
+          0,
+          1
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "V adipocytoch takmer chýba glycerolkináza, preto glycerol-3-fosfát vzniká redukciou dihydroxyacetónfosfátu z glykolýzy (DHAP vzniká z glyceraldehyd-3-fosfátu triózafosfátizomerázou) (Turecký I, s. 161, 201).",
+            "byAnswer": [
+              "Áno – je to dihydroxyacetónfosfát (produkt triózafosfátizomerázy).",
+              "Áno – DHAP sa redukuje glycerol-3-fosfátdehydrogenázou.",
+              "Nie – xylulóza-5-fosfát je medziprodukt pentózového cyklu.",
+              "Nie – ribulóza-5-fosfát je produkt oxidačnej časti pentózového cyklu."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "test skuskovy.pdf",
+          "page": 9,
+          "questionNumber": 2,
+          "examLabel": "T-8, otázka 10",
+          "textbookRefs": [
+            "Turecký I, s. 161, 201"
+          ],
+          "keyConfidence": "high"
+        },
+        "curriculum": {
+          "week": 8
+        }
+      },
+      {
+        "id": "bioS-020-006",
+        "question": "Ktorý výrok o metabolizme lipidov nie je správny:",
+        "answers": [
+          "lipáza tukového tkaniva je aktivovaná defosforyláciou",
+          "glycerol uvoľnený počas lipolýzy je v adipocytoch fosforylovaný glycerolkinázou",
+          "počas hladovania sa zvyšuje oxidácia VKK vo svalovom tkanive",
+          "počas hladovania sa v pečeni tvoria z VKK vo väčšom množstve ketolátky"
+        ],
+        "correct": [
+          0,
+          1
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Hormón-senzitívna lipáza sa aktivuje fosforyláciou (PKA); adipocyty nemajú glycerolkinázu, glycerol odchádza do pečene. Pri hladovaní sval viac oxiduje VKK a pečeň tvorí ketolátky (Turecký I, s. 165–166, 201, 211).",
+            "byAnswer": [
+              "Áno (nesprávny výrok) – lipáza sa aktivuje fosforyláciou.",
+              "Áno (nesprávny výrok) – aktivita glycerolkinázy v tukovom tkanive je veľmi nízka.",
+              "Nie (správny výrok) – pri hladovaní sval využíva VKK.",
+              "Nie (správny výrok) – ketogenéza v pečeni stúpa."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "test skuskovy.pdf",
+          "page": 20,
+          "questionNumber": 6,
+          "examLabel": "SK-T10 (21-22), otázka 14",
+          "textbookRefs": [
+            "Turecký I, s. 165–166",
+            "Turecký I, s. 201",
+            "Turecký I, s. 211"
+          ],
+          "keyConfidence": "high"
+        },
+        "curriculum": {
+          "week": 8
+        }
+      }
+    ],
+    "collection": {
+      "id": "biochemia-extra2-topics",
+      "topic": "tag",
+      "topicTitle": "Syntéza a štiepenie TAG",
+      "groupedAt": "2026-12-17",
+      "topicSource": "https://medify.sk/kurz/biochemia-2/",
+      "sourceSelection": {
+        "filename": "Biochémia – 07.–12. týždeň – Navyše oproti Medify 2.json",
+        "sha256": "5f7be726fc8bdb79430e82d86a27c188150da7168ce7f803115721ce90ad2c79",
+        "positions": [
+          31,
+          33,
+          34,
+          35,
+          46,
+          50
+        ]
+      }
+    }
+  }
+]

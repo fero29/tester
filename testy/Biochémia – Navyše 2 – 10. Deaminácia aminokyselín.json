@@ -1,0 +1,998 @@
+[
+  {
+    "title": "Biochémia – Navyše 2 – 10. Deaminácia aminokyselín",
+    "year": 2,
+    "category": "Biochémia",
+    "sortOrder": 13.1,
+    "sectionLabel": "Týždeň",
+    "section": "2. zápočet – Navyše podľa tém",
+    "description": "Naše otázky navyše oproti Medify 2, rozdelené podľa tém. Každá má štyri možnosti.",
+    "selection": {
+      "comparedAt": "2026-12-16",
+      "baselineVersion": "1.19.4",
+      "comparedWith": "https://medify.sk/kurz/biochemia-2/",
+      "comparisonQuestionCount": 429,
+      "sourceQuestionCount": 361,
+      "method": "Manual semantic review of stems and all four options, ignoring option order, stylistic changes and answer-key-only differences.",
+      "sourceFiles": {
+        "Biochémia – 07. týždeň – Zápočet.json": "b4a9f32ef61037ce7a0e14d7d73d725b669e17c15d8f1bcce379754ba0c0fccd",
+        "Biochémia – 08. týždeň – Zápočet.json": "2374d2f996e1d8a2a78ccdd23a95673105eb91ed9059b2d441df2775ed84817e",
+        "Biochémia – 09. týždeň – Zápočet.json": "ed05fd3b581d3361a94e41fe2a0e0c2504866c74e5ad693ee1255707c2af1804",
+        "Biochémia – 10. týždeň – Zápočet.json": "795768d2d6e81772c13ff2e21f2c075eb8b919b6d3b25a3635f8a64c1adede27",
+        "Biochémia – 11. týždeň – Zápočet.json": "5a0db36f78ca67db50c91be6f981375a2f78adc097c78402046d1de0bbd0d399",
+        "Biochémia – 12. týždeň – Zápočet.json": "c3031ea2930fdc819f9dd8da62cb515d92fdc281e2b812863911a05da6446b99"
+      },
+      "origins": [
+        {
+          "week": 10,
+          "filename": "Biochémia – 10. týždeň – Zápočet.json",
+          "position": 2
+        },
+        {
+          "week": 10,
+          "filename": "Biochémia – 10. týždeň – Zápočet.json",
+          "position": 6
+        },
+        {
+          "week": 10,
+          "filename": "Biochémia – 10. týždeň – Zápočet.json",
+          "position": 29
+        },
+        {
+          "week": 10,
+          "filename": "Biochémia – 10. týždeň – Zápočet.json",
+          "position": 37
+        },
+        {
+          "week": 10,
+          "filename": "Biochémia – 10. týždeň – Zápočet.json",
+          "position": 38
+        },
+        {
+          "week": 10,
+          "filename": "Biochémia – 10. týždeň – Zápočet.json",
+          "position": 40
+        },
+        {
+          "week": 10,
+          "filename": "Biochémia – 10. týždeň – Zápočet.json",
+          "position": 42
+        },
+        {
+          "week": 10,
+          "filename": "Biochémia – 10. týždeň – Zápočet.json",
+          "position": 47
+        },
+        {
+          "week": 10,
+          "filename": "Biochémia – 10. týždeň – Zápočet.json",
+          "position": 49
+        },
+        {
+          "week": 10,
+          "filename": "Biochémia – 10. týždeň – Zápočet.json",
+          "position": 51
+        },
+        {
+          "week": 10,
+          "filename": "Biochémia – 10. týždeň – Zápočet.json",
+          "position": 67
+        },
+        {
+          "week": 10,
+          "filename": "Biochémia – 10. týždeň – Zápočet.json",
+          "position": 68
+        },
+        {
+          "week": 10,
+          "filename": "Biochémia – 10. týždeň – Zápočet.json",
+          "position": 70
+        },
+        {
+          "week": 10,
+          "filename": "Biochémia – 10. týždeň – Zápočet.json",
+          "position": 75
+        },
+        {
+          "week": 10,
+          "filename": "Biochémia – 10. týždeň – Zápočet.json",
+          "position": 78
+        },
+        {
+          "week": 12,
+          "filename": "Biochémia – 12. týždeň – Zápočet.json",
+          "position": 12
+        }
+      ]
+    },
+    "questions": [
+      {
+        "question": "Ktoré zlúčeniny sú tvorené pôsobením alanínaminotransferázy:",
+        "answers": [
+          "pyruvát a glutamín",
+          "alanín a glutamát",
+          "oxalacetát a glutamát",
+          "alanín a 2-oxoglutarát"
+        ],
+        "correct": [
+          3
+        ],
+        "source": {
+          "file": "Biochémia 1 otázky.pdf",
+          "sequence": 617,
+          "questionNumber": 617,
+          "page": 80,
+          "endPage": 80,
+          "answerLabels": [
+            "a",
+            "b",
+            "c",
+            "d"
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              3
+            ],
+            "refs": [
+              "Turecký I, s. 230",
+              "Ďurfinová I, s. 82"
+            ],
+            "confidence": "high"
+          }
+        },
+        "curriculum": {
+          "week": 10,
+          "relatedWeeks": [],
+          "candidateWeeks": [],
+          "topicGroup": "w10_enzymy_aminokyseliny",
+          "reason": "Otázka skúša dekarboxylácie, transaminácie, deaminácie aminokyselín alebo enzýmy ALT/AST.",
+          "curriculumFile": "VL_-_Ty__z__denne___programy__ZS__2026-2027.pdf",
+          "curriculumPage": 11,
+          "objectiveRefs": [
+            3,
+            4,
+            6
+          ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "ALT katalyzuje vratnú reakciu alanín + 2-oxoglutarát ⇌ pyruvát + glutamát; v smere syntézy alanínu teda vzniká alanín a 2-oxoglutarát (Turecký I, s. 230; Ďurfinová I, s. 82).",
+            "byAnswer": [
+              "Nie – vzniká glutamát, nie glutamín.",
+              "Nie – alanín a glutamát sú na opačných stranách reakcie.",
+              "Nie – oxalacetát a glutamát tvorí AST, nie ALT.",
+              "Áno – z pyruvátu a glutamátu vzniká alanín a 2-oxoglutarát."
+            ],
+            "sources": []
+          }
+        }
+      },
+      {
+        "question": "Glutamátdehydrogenáza:",
+        "answers": [
+          "katalyzuje oxidačnú deamináciu glutamátu za uvoľnenia amoniaku",
+          "má koenzým pyridoxalfosfát",
+          "je enzýmom 2. kroku nepriamej deaminácie aminokyselín",
+          "má koenzým NAD"
+        ],
+        "correct": [
+          0,
+          2,
+          3
+        ],
+        "source": {
+          "file": "Biochémia 1 otázky.pdf",
+          "sequence": 625,
+          "questionNumber": 625,
+          "page": 81,
+          "endPage": 82,
+          "answerLabels": [
+            "a",
+            "b",
+            "c",
+            "d"
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              0,
+              2,
+              3
+            ],
+            "refs": [
+              "Turecký I, s. 226"
+            ],
+            "confidence": "high"
+          }
+        },
+        "curriculum": {
+          "week": 10,
+          "relatedWeeks": [],
+          "candidateWeeks": [],
+          "topicGroup": "w10_enzymy_aminokyseliny",
+          "reason": "Otázka skúša dekarboxylácie, transaminácie, deaminácie aminokyselín alebo enzýmy ALT/AST.",
+          "curriculumFile": "VL_-_Ty__z__denne___programy__ZS__2026-2027.pdf",
+          "curriculumPage": 11,
+          "objectiveRefs": [
+            3,
+            4,
+            6
+          ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Mitochondriová glutamátdehydrogenáza s koenzýmom NAD⁺ oxidačne deaminuje glutamát za uvoľnenia NH₃ – druhý krok nepriamej deaminácie (Turecký I, s. 226).",
+            "byAnswer": [
+              "Áno – oxidačne deaminuje glutamát za uvoľnenia amoniaku.",
+              "Nie – PLP je koenzým transamináz, nie GDH.",
+              "Áno – je enzýmom druhého kroku nepriamej deaminácie.",
+              "Áno – koenzýmom GDH je NAD⁺."
+            ],
+            "sources": []
+          }
+        }
+      },
+      {
+        "question": "Pre reakciu oxidačnej deaminácie glutamátu je potrebné:",
+        "answers": [
+          "enzým, ktorého koenzýmom je FAD",
+          "enzým, ktorého koenzýmom je NAD resp. NADP",
+          "glutamátdehydrogenáza",
+          "nedostatok kyslíka"
+        ],
+        "correct": [
+          1,
+          2
+        ],
+        "source": {
+          "file": "Biochémia 1 otázky.pdf",
+          "sequence": 677,
+          "questionNumber": 677,
+          "page": 88,
+          "endPage": 88,
+          "answerLabels": [
+            "a",
+            "b",
+            "c",
+            "d"
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              1,
+              2
+            ],
+            "refs": [
+              "Turecký I, s. 226, 230, 239"
+            ],
+            "confidence": "high"
+          }
+        },
+        "curriculum": {
+          "week": 10,
+          "relatedWeeks": [],
+          "candidateWeeks": [],
+          "topicGroup": "w10_reakcie_aminokyseliny_zaver",
+          "reason": "Otázka skúša konkrétne reakcie a enzýmy metabolizmu aminokyselín, aminotransferázy, oxidačnú deamináciu alebo biogénne amíny.",
+          "curriculumFile": "VL_-_Ty__z__denne___programy__ZS__2026-2027.pdf",
+          "curriculumPage": 11,
+          "objectiveRefs": [
+            3,
+            4,
+            6
+          ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Oxidačnú deamináciu glutamátu katalyzuje glutamátdehydrogenáza s NAD⁺ (resp. NADP⁺); kyslík ani FAD nepotrebuje (Turecký I, s. 226, 239).",
+            "byAnswer": [
+              "Nie – GDH nemá FAD.",
+              "Áno – koenzýmom je NAD⁺, resp. NADP⁺.",
+              "Áno – reakciu katalyzuje glutamátdehydrogenáza.",
+              "Nie – nedostatok O₂ reoxidáciu NADH a tým GDH naopak spomaľuje."
+            ],
+            "sources": []
+          }
+        }
+      },
+      {
+        "question": "Pri nepriamej deaminácii aminokyselín:",
+        "answers": [
+          "v prvej časti reakcie, aminoskupina sa prenáša na oxokyselinu za vzniku amidu",
+          "aminoskupina sa sústreďuje do spoločného medziproduktu, ktorým je kyselina asparágová",
+          "aminoskupina sa sústreďuje do spoločného medziproduktu, ktorým je kyselina glutámová",
+          "koenzýmom glutamátdehydrogenázy je NAD resp. NADP"
+        ],
+        "correct": [
+          2,
+          3
+        ],
+        "source": {
+          "file": "Biochémia 1 otázky.pdf",
+          "sequence": 699,
+          "questionNumber": 699,
+          "page": 91,
+          "endPage": 91,
+          "answerLabels": [
+            "a",
+            "b",
+            "c",
+            "d"
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              2,
+              3
+            ],
+            "refs": [
+              "Turecký I, s. 226, 239"
+            ],
+            "confidence": "high"
+          }
+        },
+        "curriculum": {
+          "week": 10,
+          "relatedWeeks": [],
+          "candidateWeeks": [],
+          "topicGroup": "w10_reakcie_aminokyseliny_zaver",
+          "reason": "Otázka skúša konkrétne reakcie a enzýmy metabolizmu aminokyselín, aminotransferázy, oxidačnú deamináciu alebo biogénne amíny.",
+          "curriculumFile": "VL_-_Ty__z__denne___programy__ZS__2026-2027.pdf",
+          "curriculumPage": 11,
+          "objectiveRefs": [
+            3,
+            4,
+            6
+          ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Pri nepriamej deaminácii sa aminoskupiny transamináciou sústreďujú do glutamátu, ktorý GDH s NAD⁺ (NADP⁺) deaminuje (Turecký I, s. 226, 239).",
+            "byAnswer": [
+              "Nie – transamináciou vzniká aminokyselina, nie amid.",
+              "Nie – spoločným medziproduktom je glutamát, nie aspartát.",
+              "Áno – aminoskupiny sa sústreďujú do glutamátu.",
+              "Áno – koenzýmom GDH je NAD⁺, resp. NADP⁺."
+            ],
+            "sources": []
+          }
+        }
+      },
+      {
+        "question": "Transaminázy, ktoré majú v klinike diagnostický význam sú:",
+        "answers": [
+          "enzýmy, ktorých aktivity v krvi stúpajú pri poškodení buniek",
+          "aktivita ALT, ktorá stúpa hlavne pri poškodení pečene",
+          "aktivita AST, ktorá stúpa hlavne pri poškodení myokardu",
+          "enzýmy, ktoré majú koenzým tiamindifosfát"
+        ],
+        "correct": [
+          0,
+          1,
+          2
+        ],
+        "source": {
+          "file": "Biochémia 1 otázky.pdf",
+          "sequence": 700,
+          "questionNumber": 700,
+          "page": 91,
+          "endPage": 91,
+          "answerLabels": [
+            "a",
+            "b",
+            "c",
+            "d"
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              0,
+              1,
+              2
+            ],
+            "refs": [
+              "Ďurfinová I, s. 82–83"
+            ],
+            "confidence": "medium",
+            "reviewNote": "Možnosť c: Ďurfinová (s. 82) uvádza AST „najmä“ pri poškodení svalu a myokardu, ale (s. 83) aj zvýšenie pri väčšine pečeňových ochorení a infarkt ako historické využitie."
+          }
+        },
+        "curriculum": {
+          "week": 10,
+          "relatedWeeks": [],
+          "candidateWeeks": [],
+          "topicGroup": "w10_reakcie_aminokyseliny_zaver",
+          "reason": "Otázka skúša konkrétne reakcie a enzýmy metabolizmu aminokyselín, aminotransferázy, oxidačnú deamináciu alebo biogénne amíny.",
+          "curriculumFile": "VL_-_Ty__z__denne___programy__ZS__2026-2027.pdf",
+          "curriculumPage": 11,
+          "objectiveRefs": [
+            3,
+            4,
+            6
+          ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "ALT a AST sú bunkové enzýmy s PLP; ich aktivita v sére stúpa pri poškodení buniek – ALT najmä pri ochorení pečene, AST najmä pri poškodení svalu a myokardu (Ďurfinová I, s. 82–83). Poznámka: Možnosť c: Ďurfinová (s. 82) uvádza AST „najmä“ pri poškodení svalu a myokardu, ale (s. 83) aj zvýšenie pri väčšine pečeňových ochorení a infarkt ako historické využitie.",
+            "byAnswer": [
+              "Áno – pri poškodení buniek ich aktivita v krvi stúpa.",
+              "Áno – ALT stúpa hlavne pri poškodení pečene.",
+              "Áno – AST stúpa najmä pri poškodení svalu a myokardu.",
+              "Nie – koenzýmom transamináz je PLP."
+            ],
+            "sources": []
+          }
+        }
+      },
+      {
+        "question": "Kyselina glutámová:",
+        "answers": [
+          "oxidačnou deamináciou s koenzýmom FAD vzniká oxoglutarát, ktorý sa môže zapojiť do glukoneogenézy",
+          "je oxidačnou deamináciou premenená na 2-oxoglutarát pomocou glutamátdehydrogenázy",
+          "oxidačnou deamináciou poskytuje NH3, oxalacetát a NADH+H+",
+          "môže vzniknúť redukčnou amináciou jedného z medziproduktov Krebsovho cyklu"
+        ],
+        "correct": [
+          1,
+          3
+        ],
+        "source": {
+          "file": "Biochémia 1 otázky.pdf",
+          "sequence": 707,
+          "questionNumber": 707,
+          "page": 92,
+          "endPage": 92,
+          "answerLabels": [
+            "a",
+            "b",
+            "c",
+            "d"
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              1,
+              3
+            ],
+            "refs": [
+              "Turecký I, s. 226, 239"
+            ],
+            "confidence": "high"
+          }
+        },
+        "curriculum": {
+          "week": 10,
+          "relatedWeeks": [],
+          "candidateWeeks": [],
+          "topicGroup": "w10_reakcie_aminokyseliny_zaver",
+          "reason": "Otázka skúša konkrétne reakcie a enzýmy metabolizmu aminokyselín, aminotransferázy, oxidačnú deamináciu alebo biogénne amíny.",
+          "curriculumFile": "VL_-_Ty__z__denne___programy__ZS__2026-2027.pdf",
+          "curriculumPage": 11,
+          "objectiveRefs": [
+            3,
+            4,
+            6
+          ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "GDH (NAD⁺) oxidačne deaminuje glutamát na 2-oxoglutarát, NH₃ a NADH + H⁺; opačne redukčnou amináciou 2-oxoglutarátu (medziprodukt Krebsovho cyklu) glutamát vzniká (Turecký I, s. 226, 239).",
+            "byAnswer": [
+              "Nie – koenzýmom GDH je NAD⁺, nie FAD.",
+              "Áno – GDH ju premieňa na 2-oxoglutarát.",
+              "Nie – vzniká 2-oxoglutarát, nie oxalacetát.",
+              "Áno – vzniká redukčnou amináciou 2-oxoglutarátu."
+            ],
+            "sources": []
+          }
+        }
+      },
+      {
+        "question": "Pri nepriamej deaminácii sa aminoskupiny aminokyselín naviažu na spoločný medziprodukt:",
+        "answers": [
+          "v kyseline pyrohroznovej",
+          "v jednom z medziproduktov Krebsovho cyklu",
+          "v kyseline acetoctovej",
+          "v kyseline 2-oxoglutárovej"
+        ],
+        "correct": [
+          1,
+          3
+        ],
+        "source": {
+          "file": "Biochémia 1 otázky.pdf",
+          "sequence": 709,
+          "questionNumber": 709,
+          "page": 92,
+          "endPage": 92,
+          "answerLabels": [
+            "a",
+            "b",
+            "c",
+            "d"
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              1,
+              3
+            ],
+            "refs": [
+              "Turecký I, s. 224, 226"
+            ],
+            "confidence": "high"
+          }
+        },
+        "curriculum": {
+          "week": 10,
+          "relatedWeeks": [],
+          "candidateWeeks": [],
+          "topicGroup": "w10_reakcie_aminokyseliny_zaver",
+          "reason": "Otázka skúša konkrétne reakcie a enzýmy metabolizmu aminokyselín, aminotransferázy, oxidačnú deamináciu alebo biogénne amíny.",
+          "curriculumFile": "VL_-_Ty__z__denne___programy__ZS__2026-2027.pdf",
+          "curriculumPage": 11,
+          "objectiveRefs": [
+            3,
+            4,
+            6
+          ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Spoločným akceptorom aminoskupín je 2-oxoglutarát, medziprodukt Krebsovho cyklu (Turecký I, s. 224, 226).",
+            "byAnswer": [
+              "Nie – pyruvát nie je spoločným akceptorom.",
+              "Áno – 2-oxoglutarát je medziprodukt Krebsovho cyklu.",
+              "Nie – acetoacetát nie je akceptorom aminoskupiny.",
+              "Áno – akceptorom je kyselina 2-oxoglutárová."
+            ],
+            "sources": []
+          }
+        }
+      },
+      {
+        "question": "Oxidázy aminokyselín:",
+        "answers": [
+          "patria medzi aeróbne dehydrogenázy",
+          "katalyzujú hlavne oxidačnú deamináciu D-aminokyselín",
+          "lokalizované sú hlavne v mitochondriách pečene",
+          "lokalizované sú hlavne v peroxizómoch hepatocytov"
+        ],
+        "correct": [
+          0,
+          1,
+          3
+        ],
+        "source": {
+          "file": "Biochémia 1 otázky.pdf",
+          "sequence": 723,
+          "questionNumber": 723,
+          "page": 94,
+          "endPage": 94,
+          "answerLabels": [
+            "a",
+            "b",
+            "c",
+            "d"
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              0,
+              1,
+              3
+            ],
+            "refs": [
+              "Turecký I, s. 225",
+              "Ďurfinová I, s. 80"
+            ],
+            "confidence": "medium",
+            "reviewNote": "Možnosť a: termín „aeróbne dehydrogenázy“ učebnica priamo nepoužíva (Ďurfinová: autooxidatívne flavoproteíny); hodnotené podľa všeobecných znalostí."
+          }
+        },
+        "curriculum": {
+          "week": 10,
+          "relatedWeeks": [],
+          "candidateWeeks": [],
+          "topicGroup": "w10_reakcie_aminokyseliny_zaver",
+          "reason": "Otázka skúša konkrétne reakcie a enzýmy metabolizmu aminokyselín, aminotransferázy, oxidačnú deamináciu alebo biogénne amíny.",
+          "curriculumFile": "VL_-_Ty__z__denne___programy__ZS__2026-2027.pdf",
+          "curriculumPage": 11,
+          "objectiveRefs": [
+            3,
+            4,
+            6
+          ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Oxidázy AK sú flavoproteíny, ktoré prenášajú vodíky priamo na O₂ (aeróbne dehydrogenázy); fyziologicky deaminujú najmä D-aminokyseliny v peroxizómoch pečene a obličky (Turecký I, s. 225; Ďurfinová I, s. 80). Poznámka: Možnosť a: termín „aeróbne dehydrogenázy“ učebnica priamo nepoužíva (Ďurfinová: autooxidatívne flavoproteíny); hodnotené podľa všeobecných znalostí.",
+            "byAnswer": [
+              "Áno – redukovaný flavín reoxidujú priamo kyslíkom (aeróbne dehydrogenázy).",
+              "Áno – fyziologický význam majú najmä D-oxidázy.",
+              "Nie – sú lokalizované v peroxizómoch, nie v mitochondriách.",
+              "Áno – lokalizované sú v peroxizómoch hepatocytov."
+            ],
+            "sources": []
+          }
+        }
+      },
+      {
+        "id": "bioM-016-040",
+        "question": "Ktoré z uvedených zlúčenín sú potrebné pre nepriamu deamináciu aminokyselín:",
+        "answers": [
+          "glutamín",
+          "2-oxoglutarát",
+          "NAD⁺ ako koenzým transamináz",
+          "pyridoxalfosfát ako koenzým transamináz"
+        ],
+        "correct": [
+          1,
+          3
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Nepriama deaminácia = transaminácia na 2-oxoglutarát (koenzým pyridoxalfosfát) a následná oxidačná deaminácia glutamátu glutamátdehydrogenázou s NAD⁺; NAD⁺ nie je koenzým transamináz (Turecký I, s. 226–227).",
+            "byAnswer": [
+              "Nie – glutamín nie je súčasťou nepriamej deaminácie (vzniká až fixáciou NH₃).",
+              "Áno – 2-oxoglutarát je hlavný akceptor aminoskupiny.",
+              "Nie – NAD⁺ je koenzým glutamátdehydrogenázy, nie transamináz.",
+              "Áno – koenzýmom transamináz je pyridoxal-5'-fosfát."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "vela random zozbieranych otazok.pdf",
+          "page": 16,
+          "questionNumber": 40,
+          "textbookRefs": [
+            "Turecký I, s. 226–227 (8.2.1.1)"
+          ],
+          "keyConfidence": "high"
+        },
+        "curriculum": {
+          "week": 10
+        }
+      },
+      {
+        "id": "bioM-030-035",
+        "question": "O priamej deaminácii aminokyselín platí:",
+        "answers": [
+          "vedie k tvorbe peroxidu vodíka účinkom oxidáz aminokyselín",
+          "deaminácia serínu využíva pyridoxalfosfát ako koenzým",
+          "umožňuje vznik ATP účinkom oxidáz aminokyselín",
+          "deaminácia glutamátu využíva koenzým NAD⁺"
+        ],
+        "correct": [
+          0,
+          1,
+          3
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Priama deaminácia zahŕňa oxidázy aminokyselín (FAD/FMN, vzniká H₂O₂, bez zisku ATP), deamináciu serínu a cysteínu (pyridoxalfosfát) a deamináciu glutamátu glutamátdehydrogenázou s NAD⁺ (Turecký I, s. 225–226).",
+            "byAnswer": [
+              "Áno – vodíky z FADH₂ oxidáz prechádzajú priamo na kyslík za vzniku H₂O₂.",
+              "Áno – seríndehydratáza má koenzým pyridoxal-5'-fosfát.",
+              "Nie – obídením terminálnej oxidácie oxidázy AK ATP netvoria.",
+              "Áno – koenzýmom glutamátdehydrogenázy je NAD⁺."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "vela random zozbieranych otazok.pdf",
+          "page": 30,
+          "questionNumber": 35,
+          "textbookRefs": [
+            "Turecký I, s. 225–226 (8.2.1.1)"
+          ],
+          "keyConfidence": "high"
+        },
+        "curriculum": {
+          "week": 10
+        }
+      },
+      {
+        "id": "bioS-008-001",
+        "question": "Prvým krokom nepriamej deaminácie aminokyselín je:",
+        "answers": [
+          "transaminácia umožňujúca preniesť aminoskupinu z aminokyseliny na oxokyselinu, napr. 2-oxoglutarát",
+          "reakcia, pre priebeh ktorej je nevyhnutný pyridoxal-5-fosfát",
+          "reakcia, ktorá je nevratná",
+          "reakcia, ktorej jeden z produktov je 2-oxokyselina"
+        ],
+        "correct": [
+          0,
+          1,
+          3
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Prvým krokom nepriamej deaminácie je vratná transaminácia (PLP) – aminoskupina sa prenesie na 2-oxoglutarát a z aminokyseliny vznikne 2-oxokyselina; druhým krokom je deaminácia glutamátu GDH (Turecký I, s. 226–227).",
+            "byAnswer": [
+              "Áno – transaminácia na 2-oxoglutarát za vzniku glutamátu.",
+              "Áno – transaminázy majú koenzým pyridoxal-5′-fosfát.",
+              "Nie – transaminácie sú vratné reakcie.",
+              "Áno – z aminokyseliny vzniká príslušná 2-oxokyselina."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "test skuskovy.pdf",
+          "page": 8,
+          "questionNumber": 1,
+          "examLabel": "T-8, otázka 17",
+          "textbookRefs": [
+            "Turecký I, s. 226–227 (8.2.1.1)",
+            "Turecký I, s. 239"
+          ],
+          "keyConfidence": "high"
+        },
+        "curriculum": {
+          "week": 10
+        }
+      },
+      {
+        "id": "bioS-008-002",
+        "question": "Pre D-aminokyseliny platí:",
+        "answers": [
+          "deamináciu katalyzujú oxidázy D-aminokyselín s koenzýmom FMN",
+          "deaminácia prebieha v cytosóle bunky",
+          "deaminácia prebieha v peroxizómoch",
+          "v reakcii vzniká oxokyselina, amoniak a peroxid vodíka"
+        ],
+        "correct": [
+          2,
+          3
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "D-aminokyseliny deaminujú D-oxidázy v peroxizómoch pečene a obličky za vzniku oxokyseliny, NH₃ a FADH₂, ktorý sa reoxiduje kyslíkom na H₂O₂ (Turecký I, s. 225). ⚠ Na overenie u vyučujúceho: Turecký I je nejednotný: s. 225 uvádza pre D-oxidázy FAD, s. 48 FMN. Kľúč pri možnosti a závisí od vyučujúceho.",
+            "byAnswer": [
+              "Nie – koenzýmom D-oxidáz je podľa s. 225 FAD (FMN majú L-oxidázy).",
+              "Nie – prebieha v peroxizómoch.",
+              "Áno – v peroxizómoch pečene a obličky.",
+              "Áno – vzniká oxokyselina, amoniak a peroxid vodíka."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "test skuskovy.pdf",
+          "page": 8,
+          "questionNumber": 2,
+          "examLabel": "T-8, otázka 18",
+          "textbookRefs": [
+            "Turecký I, s. 225 (8.2.1.1)",
+            "Turecký I, s. 48"
+          ],
+          "keyConfidence": "low"
+        },
+        "curriculum": {
+          "week": 10
+        }
+      },
+      {
+        "id": "bioS-008-005",
+        "question": "Dehydrogenáza kyseliny glutámovej:",
+        "answers": [
+          "v metabolizme aminokyselín nemá význam",
+          "má koenzým NAD⁺ resp. NADP⁺",
+          "na subcelulárnej úrovni je lokalizovaná v cytosóle bunky",
+          "zúčastňuje sa nepriamej deaminácie aminokyselín"
+        ],
+        "correct": [
+          1,
+          3
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Glutamátdehydrogenáza je mitochondriový enzým s NAD⁺ alebo NADP⁺, ústredný v metabolizme dusíka; je druhým krokom nepriamej deaminácie (Turecký I, s. 16, 226, 239).",
+            "byAnswer": [
+              "Nie – má ústredný význam v metabolizme aminokyselín.",
+              "Áno – využíva NAD⁺ resp. NADP⁺.",
+              "Nie – je lokalizovaná v matrix mitochondrie.",
+              "Áno – deaminuje glutamát v druhom kroku nepriamej deaminácie."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "test skuskovy.pdf",
+          "page": 8,
+          "questionNumber": 5,
+          "examLabel": "T-8, otázka 21",
+          "textbookRefs": [
+            "Turecký I, s. 16, 226, 239"
+          ],
+          "keyConfidence": "high"
+        },
+        "curriculum": {
+          "week": 10
+        }
+      },
+      {
+        "id": "bioS-021-001",
+        "question": "Oxidačná deaminácia glutamátu:",
+        "answers": [
+          "prebieha v cytosóle bunky",
+          "je katalyzovaná mitochondriálnou glutamátdehydrogenázou",
+          "produktom reakcie je amoniak, 2-oxoglutarát a NADP⁺",
+          "je druhým stupňom nepriamej deaminácie aminokyselín"
+        ],
+        "correct": [
+          1,
+          3
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Oxidačnú deamináciu glutamátu katalyzuje mitochondriová glutamátdehydrogenáza; vzniká NH₃, 2-oxoglutarát a NAD(P)H; je druhým krokom nepriamej deaminácie (Turecký I, s. 226, 239).",
+            "byAnswer": [
+              "Nie – prebieha v mitochondriách.",
+              "Áno – mitochondriová GDH.",
+              "Nie – produktom je redukovaný NAD(P)H, nie NADP⁺.",
+              "Áno – druhý krok nepriamej deaminácie."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "test skuskovy.pdf",
+          "page": 21,
+          "questionNumber": 1,
+          "examLabel": "SK-T10 (21-22), otázka 17",
+          "textbookRefs": [
+            "Turecký I, s. 226, 239"
+          ],
+          "keyConfidence": "high"
+        },
+        "curriculum": {
+          "week": 10
+        }
+      },
+      {
+        "id": "bioS-021-004",
+        "question": "Označte nepravdivé tvrdenie o transaminázach:",
+        "answers": [
+          "katalyzujú nevratné reakcie",
+          "pri poškodení buniek ich aktivity v sére klesajú",
+          "patria medzi funkčné enzýmy krvnej plazmy",
+          "aktivita ALT stúpa v sére pri poškodení pečene"
+        ],
+        "correct": [
+          0,
+          1,
+          2
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Transaminázy katalyzujú vratné reakcie, sú bunkové (nie funkčné plazmatické) enzýmy a ich aktivita v sére pri poškodení buniek stúpa; ALT je marker poškodenia pečene (Turecký I, s. 239; Ďurfinová I, s. 82–83).",
+            "byAnswer": [
+              "Áno (nepravdivé) – reakcie sú vratné.",
+              "Áno (nepravdivé) – aktivita v sére stúpa.",
+              "Áno (nepravdivé) – sú to bunkové enzýmy.",
+              "Nie (pravdivé) – ALT stúpa pri poškodení hepatocytov."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "test skuskovy.pdf",
+          "page": 21,
+          "questionNumber": 4,
+          "examLabel": "SK-T10 (21-22), otázka 20",
+          "textbookRefs": [
+            "Turecký I, s. 239",
+            "Ďurfinová I, s. 82–83 (10.2)"
+          ],
+          "keyConfidence": "high"
+        },
+        "curriculum": {
+          "week": 10
+        }
+      },
+      {
+        "question": "Koenzýmom enzýmu, ktorý oxidačne deaminuje kyselinu glutámovú je:",
+        "answers": [
+          "NAD",
+          "NADPH+H+, ktorý po reoxidácii v dýchacom reťazci poskytuje 3 ATP",
+          "koenzým, ktorého redukovaná forma po reoxidácii v dýchacom reťazci poskytuje 2 ATP",
+          "FAD, FMN"
+        ],
+        "correct": [
+          0
+        ],
+        "source": {
+          "file": "Biochémia 1 otázky.pdf",
+          "sequence": 725,
+          "questionNumber": 725,
+          "page": 94,
+          "endPage": 94,
+          "answerLabels": [
+            "a",
+            "b",
+            "c",
+            "d"
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              0
+            ],
+            "refs": [
+              "Turecký I, s. 144, 226",
+              "Ďurfinová I, s. 102–103"
+            ],
+            "confidence": "high"
+          }
+        },
+        "curriculum": {
+          "week": 12,
+          "relatedWeeks": [
+            10
+          ],
+          "candidateWeeks": [],
+          "topicGroup": "w12_koenzymy_zaver",
+          "reason": "Otázka skúša vitamíny B-komplexu a ich koenzýmové formy pri typických reakciách metabolizmu aminokyselín.",
+          "curriculumFile": "VL_-_Ty__z__denne___programy__ZS__2026-2027.pdf",
+          "curriculumPage": 13,
+          "objectiveRefs": [
+            2
+          ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "GDH používa NAD⁺; NADH + H⁺ dáva podľa skrípt 2,5 ATP (starší prepočet 3 ATP), NADPH sa v dýchacom reťazci nevyužíva a FAD/FMN GDH nemá (Turecký I, s. 144, 226; Ďurfinová I, s. 102–103).",
+            "byAnswer": [
+              "Áno – koenzýmom GDH je NAD⁺.",
+              "Nie – NADPH + H⁺ sa v dýchacom reťazci nereoxiduje; pri deaminácii je koenzým v oxidovanej forme.",
+              "Nie – NADH dáva 2,5 ATP (starší prepočet 3 ATP); 2 ATP nie.",
+              "Nie – FAD a FMN majú oxidázy AK, nie GDH."
+            ],
+            "sources": []
+          }
+        }
+      }
+    ],
+    "collection": {
+      "id": "biochemia-extra2-topics",
+      "topic": "deam",
+      "topicTitle": "Deaminácia aminokyselín",
+      "groupedAt": "2026-12-17",
+      "topicSource": "https://medify.sk/kurz/biochemia-2/",
+      "sourceSelection": {
+        "filename": "Biochémia – 07.–12. týždeň – Navyše oproti Medify 2.json",
+        "sha256": "5f7be726fc8bdb79430e82d86a27c188150da7168ce7f803115721ce90ad2c79",
+        "positions": [
+          92,
+          93,
+          94,
+          95,
+          96,
+          98,
+          99,
+          101,
+          102,
+          104,
+          115,
+          116,
+          118,
+          123,
+          126,
+          147
+        ]
+      }
+    }
+  }
+]

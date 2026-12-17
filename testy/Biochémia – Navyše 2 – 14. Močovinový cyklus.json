@@ -1,0 +1,620 @@
+[
+  {
+    "title": "Biochémia – Navyše 2 – 14. Močovinový cyklus",
+    "year": 2,
+    "category": "Biochémia",
+    "sortOrder": 13.14,
+    "sectionLabel": "Týždeň",
+    "section": "2. zápočet – Navyše podľa tém",
+    "description": "Naše otázky navyše oproti Medify 2, rozdelené podľa tém. Každá má štyri možnosti.",
+    "selection": {
+      "comparedAt": "2026-12-16",
+      "baselineVersion": "1.19.4",
+      "comparedWith": "https://medify.sk/kurz/biochemia-2/",
+      "comparisonQuestionCount": 429,
+      "sourceQuestionCount": 361,
+      "method": "Manual semantic review of stems and all four options, ignoring option order, stylistic changes and answer-key-only differences.",
+      "sourceFiles": {
+        "Biochémia – 07. týždeň – Zápočet.json": "b4a9f32ef61037ce7a0e14d7d73d725b669e17c15d8f1bcce379754ba0c0fccd",
+        "Biochémia – 08. týždeň – Zápočet.json": "2374d2f996e1d8a2a78ccdd23a95673105eb91ed9059b2d441df2775ed84817e",
+        "Biochémia – 09. týždeň – Zápočet.json": "ed05fd3b581d3361a94e41fe2a0e0c2504866c74e5ad693ee1255707c2af1804",
+        "Biochémia – 10. týždeň – Zápočet.json": "795768d2d6e81772c13ff2e21f2c075eb8b919b6d3b25a3635f8a64c1adede27",
+        "Biochémia – 11. týždeň – Zápočet.json": "5a0db36f78ca67db50c91be6f981375a2f78adc097c78402046d1de0bbd0d399",
+        "Biochémia – 12. týždeň – Zápočet.json": "c3031ea2930fdc819f9dd8da62cb515d92fdc281e2b812863911a05da6446b99"
+      },
+      "origins": [
+        {
+          "week": 11,
+          "filename": "Biochémia – 11. týždeň – Zápočet.json",
+          "position": 6
+        },
+        {
+          "week": 11,
+          "filename": "Biochémia – 11. týždeň – Zápočet.json",
+          "position": 17
+        },
+        {
+          "week": 11,
+          "filename": "Biochémia – 11. týždeň – Zápočet.json",
+          "position": 21
+        },
+        {
+          "week": 11,
+          "filename": "Biochémia – 11. týždeň – Zápočet.json",
+          "position": 22
+        },
+        {
+          "week": 11,
+          "filename": "Biochémia – 11. týždeň – Zápočet.json",
+          "position": 26
+        },
+        {
+          "week": 11,
+          "filename": "Biochémia – 11. týždeň – Zápočet.json",
+          "position": 27
+        },
+        {
+          "week": 11,
+          "filename": "Biochémia – 11. týždeň – Zápočet.json",
+          "position": 28
+        },
+        {
+          "week": 11,
+          "filename": "Biochémia – 11. týždeň – Zápočet.json",
+          "position": 35
+        },
+        {
+          "week": 11,
+          "filename": "Biochémia – 11. týždeň – Zápočet.json",
+          "position": 38
+        }
+      ]
+    },
+    "questions": [
+      {
+        "question": "Hlavné miesto tvorby močoviny:",
+        "answers": [
+          "je oblička",
+          "je pečeň",
+          "tvorí sa v každej bunke",
+          "je pečeň so subcelulárnou lokalizáciou výlučne v cytoplazme"
+        ],
+        "correct": [
+          1
+        ],
+        "source": {
+          "file": "Biochémia 1 otázky.pdf",
+          "sequence": 679,
+          "questionNumber": 679,
+          "page": 88,
+          "endPage": 88,
+          "answerLabels": [
+            "a",
+            "b",
+            "c",
+            "d"
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              1
+            ],
+            "refs": [
+              "Turecký I, s. 231–232"
+            ],
+            "confidence": "high"
+          }
+        },
+        "curriculum": {
+          "week": 11,
+          "relatedWeeks": [],
+          "candidateWeeks": [],
+          "topicGroup": "w11_mocovinovy_cyklus",
+          "reason": "Otázka skúša reakcie, substráty, lokalizáciu alebo poruchy tvorby močoviny a toxicitu amoniaku.",
+          "curriculumFile": "VL_-_Ty__z__denne___programy__ZS__2026-2027.pdf",
+          "curriculumPage": 12,
+          "objectiveRefs": [
+            1,
+            2,
+            3
+          ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Močovina sa tvorí v pečeni; prvé dve reakcie cyklu prebiehajú v mitochondriách, ostatné v cytosóle (Turecký I, s. 231–232).",
+            "byAnswer": [
+              "Nie – oblička má neúplnú výbavu enzýmov cyklu.",
+              "Áno – hlavným miestom tvorby je pečeň.",
+              "Nie – kompletný cyklus je len v hepatocytoch.",
+              "Nie – prvé dve reakcie prebiehajú v mitochondriách."
+            ],
+            "sources": []
+          }
+        }
+      },
+      {
+        "question": "Močovina sa v krvi zvyšuje:",
+        "answers": [
+          "v období rastu",
+          "pri krvácaní do zažívacieho traktu",
+          "pri vysokých dávkach rastového hormónu",
+          "pri dlhodobom hladovaní"
+        ],
+        "correct": [
+          1,
+          3
+        ],
+        "source": {
+          "file": "Biochémia 1 otázky.pdf",
+          "sequence": 697,
+          "questionNumber": 697,
+          "page": 91,
+          "endPage": 91,
+          "answerLabels": [
+            "a",
+            "b",
+            "c",
+            "d"
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              1,
+              3
+            ],
+            "refs": [
+              "Turecký I, s. 235, 242",
+              "Ďurfinová I, s. 87"
+            ],
+            "confidence": "high"
+          }
+        },
+        "curriculum": {
+          "week": 11,
+          "relatedWeeks": [],
+          "candidateWeeks": [],
+          "topicGroup": "w11_mocovina_klinika_zaver",
+          "reason": "Otázka skúša vlastnosti močoviny, jej koncentráciu, vylučovanie alebo diagnostický význam.",
+          "curriculumFile": "VL_-_Ty__z__denne___programy__ZS__2026-2027.pdf",
+          "curriculumPage": 12,
+          "objectiveRefs": [
+            4,
+            5
+          ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Močovina v krvi stúpa pri zvýšenom prívode bielkovín (aj krvácaní do tráviaceho traktu) a pri zvýšenom katabolizme (dlhodobé hladovanie); rast a rastový hormón pôsobia anabolicky a jej syntézu znižujú (Turecký I, s. 235, 242; Ďurfinová I, s. 87).",
+            "byAnswer": [
+              "Nie – v období rastu prevažuje anabolizmus.",
+              "Áno – krvácanie do tráviaceho traktu zvyšuje močovinu.",
+              "Nie – rastový hormón syntézu močoviny znižuje.",
+              "Áno – dlhodobé hladovanie zvyšuje katabolizmus bielkovín."
+            ],
+            "sources": []
+          }
+        }
+      },
+      {
+        "question": "Pre syntézu močoviny sú potrebné substráty:",
+        "answers": [
+          "NH4+ , HCO3-",
+          "kyselina asparágová, NH3+, HCO3-",
+          "NH4+ , HCO3- , kyselina jantárová, H2O, 3 ATP",
+          "NH4+ , HCO3- , kyselina asparágová, H2O, 3 ATP"
+        ],
+        "correct": [
+          0,
+          1,
+          3
+        ],
+        "source": {
+          "file": "Biochémia 1 otázky.pdf",
+          "sequence": 711,
+          "questionNumber": 711,
+          "page": 92,
+          "endPage": 93,
+          "answerLabels": [
+            "a",
+            "b",
+            "c",
+            "d"
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              0,
+              3
+            ],
+            "refs": [
+              "Turecký I, s. 232–234"
+            ],
+            "confidence": "medium",
+            "reviewNote": "Kľúč zmenený pri možnosti b: ak platí neúplný zoznam a), musí platiť aj b) (aspartát je potrebný substrát, Turecký I, s. 232). V zdroji je „NH₃⁺“ – zrejme preklep za NH₄⁺/NH₃. Rovnako je kľúčovaná 8-možnostná verzia; overiť."
+          }
+        },
+        "curriculum": {
+          "week": 11,
+          "relatedWeeks": [],
+          "candidateWeeks": [],
+          "topicGroup": "w11_mocovinovy_cyklus",
+          "reason": "Otázka skúša reakcie, substráty, lokalizáciu alebo poruchy tvorby močoviny a toxicitu amoniaku.",
+          "curriculumFile": "VL_-_Ty__z__denne___programy__ZS__2026-2027.pdf",
+          "curriculumPage": 12,
+          "objectiveRefs": [
+            1,
+            2,
+            3
+          ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Jeden dusík močoviny pochádza z voľného NH₄⁺, druhý z aspartátu, uhlík z HCO₃⁻; CPS I spotrebuje 2 ATP a H₂O, argininosukcinátsyntetáza ďalší ATP – spolu 3 ATP (Turecký I, s. 232–234). Poznámka: Kľúč zmenený pri možnosti b: ak platí neúplný zoznam a), musí platiť aj b) (aspartát je potrebný substrát, Turecký I, s. 232). V zdroji je „NH₃⁺“ – zrejme preklep za NH₄⁺/NH₃. Rovnako je kľúčovaná 8-možnostná verzia; overiť.",
+            "byAnswer": [
+              "Áno – NH₄⁺ a HCO₃⁻ sú potrebné substráty (na karbamoylfosfát).",
+              "Áno – aspartát, amoniak a HCO₃⁻ dodávajú všetky atómy N a C močoviny.",
+              "Nie – donorom druhého dusíka je aspartát, nie kyselina jantárová.",
+              "Áno – NH₄⁺, HCO₃⁻, aspartát, H₂O a 3 ATP je úplná bilancia."
+            ],
+            "sources": []
+          }
+        }
+      },
+      {
+        "question": "Argináza:",
+        "answers": [
+          "hydrolyticky štiepi argininosukcinát na arginín a močovinu",
+          "patrí do kompletnej výbavy enzýmov cyklu tvorby močoviny v obličke",
+          "lokalizovaná je v cytoplazme hepatocytu",
+          "hydrolyticky štiepi arginín na ornitín a močovinu v cytoplazme hepatocytu"
+        ],
+        "correct": [
+          2,
+          3
+        ],
+        "source": {
+          "file": "Biochémia 1 otázky.pdf",
+          "sequence": 712,
+          "questionNumber": 712,
+          "page": 93,
+          "endPage": 93,
+          "answerLabels": [
+            "a",
+            "b",
+            "c",
+            "d"
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              2,
+              3
+            ],
+            "refs": [
+              "Turecký I, s. 232, 234"
+            ],
+            "confidence": "high"
+          }
+        },
+        "curriculum": {
+          "week": 11,
+          "relatedWeeks": [],
+          "candidateWeeks": [],
+          "topicGroup": "w11_mocovinovy_cyklus",
+          "reason": "Otázka skúša reakcie, substráty, lokalizáciu alebo poruchy tvorby močoviny a toxicitu amoniaku.",
+          "curriculumFile": "VL_-_Ty__z__denne___programy__ZS__2026-2027.pdf",
+          "curriculumPage": 12,
+          "objectiveRefs": [
+            1,
+            2,
+            3
+          ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Argináza je cytosólová hydroláza hepatocytu, ktorá štiepi arginín na ornitín a močovinu; v obličke je jej aktivita minimálna (Turecký I, s. 232, 234).",
+            "byAnswer": [
+              "Nie – substrátom je arginín, nie argininosukcinát.",
+              "Nie – v obličke je aktivita arginázy minimálna.",
+              "Áno – je v cytoplazme hepatocytu.",
+              "Áno – štiepi arginín na ornitín a močovinu v cytosóle."
+            ],
+            "sources": []
+          }
+        }
+      },
+      {
+        "question": "Močovina:",
+        "answers": [
+          "na jej tvorbu postačuje približne 25% funkčnej kapacity pečene",
+          "za deň sa jej vylúči približne 30g, čo zodpovedá 14 gramom dusíka",
+          "vylučuje sa len glomerulárnou filtráciou",
+          "na jej tvorbu postačuje približne 25% funkčnej kapacity obličky"
+        ],
+        "correct": [
+          0,
+          1
+        ],
+        "source": {
+          "file": "Biochémia 1 otázky.pdf",
+          "sequence": 721,
+          "questionNumber": 721,
+          "page": 94,
+          "endPage": 94,
+          "answerLabels": [
+            "a",
+            "b",
+            "c",
+            "d"
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              0,
+              1
+            ],
+            "refs": [
+              "Turecký I, s. 235, 240"
+            ],
+            "confidence": "high",
+            "reviewNote": "Možnosť c: Turecký uvádza spätnú resorpciu v tubuloch; „len glomerulárnou filtráciou“ používa Ďurfinová pre inulín – hodnotené ako nesprávne."
+          }
+        },
+        "curriculum": {
+          "week": 11,
+          "relatedWeeks": [],
+          "candidateWeeks": [],
+          "topicGroup": "w11_mocovina_klinika_zaver",
+          "reason": "Otázka skúša vlastnosti močoviny, jej koncentráciu, vylučovanie alebo diagnostický význam.",
+          "curriculumFile": "VL_-_Ty__z__denne___programy__ZS__2026-2027.pdf",
+          "curriculumPage": 12,
+          "objectiveRefs": [
+            4,
+            5
+          ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Na tvorbu močoviny postačuje 25 % funkčného parenchýmu pečene; denne sa vylúči asi 30 g močoviny (14 g dusíka). Po glomerulárnej filtrácii sa v tubuloch čiastočne spätne resorbuje (Turecký I, s. 235, 240).",
+            "byAnswer": [
+              "Áno – postačuje 25 % funkčnej kapacity pečene.",
+              "Áno – asi 30 g močoviny za deň zodpovedá 14 g dusíka.",
+              "Nie – po filtrácii sa v tubuloch čiastočne spätne resorbuje.",
+              "Nie – močovina sa tvorí v pečeni, nie v obličke."
+            ],
+            "sources": []
+          }
+        }
+      },
+      {
+        "question": "Stanovenie koncentrácie močoviny v sére a v moči:",
+        "answers": [
+          "informuje nás o miere katabolizmu bielkovín a funkcií obličky",
+          "zvýšené vylučovanie močom je spojené so zvýšeným katabolizmom bielkovín",
+          "zvýšená hladina v sére, znížené vylučovanie svedčí o poškodení obličiek",
+          "slúži ako najvýznamnejší parameter pre posúdenie glomerulárnej filtrácie a spätnej tubulárnej sekrécie"
+        ],
+        "correct": [
+          0,
+          1,
+          2
+        ],
+        "source": {
+          "file": "Biochémia 1 otázky.pdf",
+          "sequence": 722,
+          "questionNumber": 722,
+          "page": 94,
+          "endPage": 94,
+          "answerLabels": [
+            "a",
+            "b",
+            "c",
+            "d"
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              0,
+              1,
+              2
+            ],
+            "refs": [
+              "Ďurfinová I, s. 87–88"
+            ],
+            "confidence": "high"
+          }
+        },
+        "curriculum": {
+          "week": 11,
+          "relatedWeeks": [],
+          "candidateWeeks": [],
+          "topicGroup": "w11_mocovina_klinika_zaver",
+          "reason": "Otázka skúša vlastnosti močoviny, jej koncentráciu, vylučovanie alebo diagnostický význam.",
+          "curriculumFile": "VL_-_Ty__z__denne___programy__ZS__2026-2027.pdf",
+          "curriculumPage": 12,
+          "objectiveRefs": [
+            4,
+            5
+          ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Stanovenie močoviny v sére a moči odráža katabolizmus bielkovín (dusíková bilancia) aj funkciu obličiek; na posúdenie glomerulárnej filtrácie je citlivejší kreatinín (Ďurfinová I, s. 87–88).",
+            "byAnswer": [
+              "Áno – informuje o katabolizme bielkovín aj funkcii obličiek.",
+              "Áno – pri zvýšenom katabolizme stúpa vylučovanie močoviny.",
+              "Áno – vzostup v sére so zníženým vylučovaním svedčí o poškodení obličiek.",
+              "Nie – na posúdenie glomerulárnej filtrácie slúži kreatinín."
+            ],
+            "sources": []
+          }
+        }
+      },
+      {
+        "question": "Močovina (NH2)2CO:",
+        "answers": [
+          "je u človeka koncový produkt degradácie purínových nukleotidov",
+          "u ureotelných organizmov je koncový produkt degradácie amoniaku",
+          "vylučuje sa len glomerulárnou filtráciou",
+          "je výborným klinickým parametrom pre sledovanie funkčnej spôsobilosti obličky"
+        ],
+        "correct": [
+          1
+        ],
+        "source": {
+          "file": "Biochémia 1 otázky.pdf",
+          "sequence": 726,
+          "questionNumber": 726,
+          "page": 94,
+          "endPage": 95,
+          "answerLabels": [
+            "a",
+            "b",
+            "c",
+            "d"
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              1
+            ],
+            "refs": [
+              "Turecký I, s. 231, 235, 242"
+            ],
+            "confidence": "high"
+          }
+        },
+        "curriculum": {
+          "week": 11,
+          "relatedWeeks": [],
+          "candidateWeeks": [],
+          "topicGroup": "w11_mocovina_klinika_zaver",
+          "reason": "Otázka skúša vlastnosti močoviny, jej koncentráciu, vylučovanie alebo diagnostický význam.",
+          "curriculumFile": "VL_-_Ty__z__denne___programy__ZS__2026-2027.pdf",
+          "curriculumPage": 12,
+          "objectiveRefs": [
+            4,
+            5
+          ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Močovina je u ureotelných organizmov konečnou formou detoxikácie amoniaku; koncovým produktom purínov je kyselina močová. Po filtrácii sa čiastočne resorbuje a obličky citlivejšie odráža kreatinín (Turecký I, s. 231, 235, 242).",
+            "byAnswer": [
+              "Nie – koncovým produktom purínov je u človeka kyselina močová.",
+              "Áno – ureotelné organizmy detoxikujú amoniak na močovinu.",
+              "Nie – po filtrácii sa v tubuloch čiastočne spätne resorbuje.",
+              "Nie – na funkciu obličiek je citlivejší kreatinín."
+            ],
+            "sources": []
+          }
+        }
+      },
+      {
+        "id": "bioM-045-008",
+        "question": "Koncentrácia močoviny v sére:",
+        "answers": [
+          "stúpa pri anabolických procesoch po vyplavení kortizolu",
+          "sa zvyšuje pri dlhodobom hladovaní",
+          "je 2,5 až 8,4 mmol/l",
+          "závisí hlavne od potreby detoxikovať amoniak"
+        ],
+        "correct": [
+          1,
+          2
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Koncentrácia močoviny v plazme závisí od troch procesov: tvorby a detoxikácie amoniaku, syntézy močoviny a jej vylučovania obličkami; stúpa pri zvýšenom katabolizme bielkovín (aj dlhodobé hladovanie, glukokortikoidy). Fyziologická hodnota je 2,5–8,4 mmol/l (Turecký I, s. 235, 242; Ďurfinová I, s. 87). ⚠ Na overenie u vyučujúceho: d) „hlavne“ – Turecký uvádza tri procesy bez určenia hlavného; ak vyučujúci chápe detoxikáciu amoniaku ako hlavný faktor, je možnosť správna (Moodle kľúč ju uvádza ako správnu). Rovnaká možnosť je v 8-možnostnej otázke týždňa 11 hodnotená ako nesprávna. a) vnútorne rozporná formulácia (anabolické procesy vs. kortizol). Turecký uvádza 2,5–8,1 mmol/l, Ďurfinová 2,5–8,4 mmol/l. Kľúč zo zozbieraných Moodle testov sa líši pri možnosti d.",
+            "byAnswer": [
+              "Nie – kortizol pôsobí katabolicky; pri anabolických procesoch močovina nestúpa.",
+              "Áno – dlhodobé hladovanie zvyšuje katabolizmus bielkovín a tým močovinu.",
+              "Áno – fyziologické rozmedzie je 2,5–8,4 mmol/l.",
+              "Nie – detoxikácia amoniaku je len jeden z troch rovnocenných faktorov (tvorba NH₃, syntéza, vylučovanie obličkami)."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "vela random zozbieranych otazok.pdf",
+          "page": 45,
+          "questionNumber": 8,
+          "textbookRefs": [
+            "Turecký I, s. 235 (8.2.1.3)",
+            "Turecký I, s. 242 (8.3)",
+            "Ďurfinová I, s. 87"
+          ],
+          "keyConfidence": "low",
+          "crossCheck": "Kľúč zo zozbieraných Moodle testov sa líši pri možnosti d."
+        },
+        "curriculum": {
+          "week": 11
+        }
+      },
+      {
+        "id": "bioS-003-003",
+        "question": "Syntéza močoviny prebieha:",
+        "answers": [
+          "v pečeni, kde sa nachádzajú všetky potrebné indukovateľné enzýmy",
+          "v pečeni a obličke",
+          "v periportálnych hepatocytoch",
+          "v perivenóznych hepatocytoch"
+        ],
+        "correct": [
+          0,
+          2
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Kompletnú výbavu enzýmov cyklu tvorby močoviny má len pečeň; enzýmy sú v periportálnych hepatocytoch, ich syntéza je indukovateľná (príjem bielkovín) (Turecký I, s. 232, 235; Turecký II, s. 93). Poznámka: Rekonštrukcia z pamäti študenta, znenie mohlo byť v originálnom teste odlišné.",
+            "byAnswer": [
+              "Áno – len pečeň má všetky enzýmy cyklu.",
+              "Nie – oblička tvorí len arginín.",
+              "Áno – periportálna zóna.",
+              "Nie – perivenózne je glutamínsyntetáza."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "test skuskovy.pdf",
+          "page": 3,
+          "questionNumber": 3,
+          "examLabel": "TEST č. 11 (rekonštrukcia z pamäti)",
+          "textbookRefs": [
+            "Turecký I, s. 232, 235",
+            "Turecký II, s. 93"
+          ],
+          "keyConfidence": "medium"
+        },
+        "curriculum": {
+          "week": 11
+        }
+      }
+    ],
+    "collection": {
+      "id": "biochemia-extra2-topics",
+      "topic": "moc",
+      "topicTitle": "Močovinový cyklus",
+      "groupedAt": "2026-12-17",
+      "topicSource": "https://medify.sk/kurz/biochemia-2/",
+      "sourceSelection": {
+        "filename": "Biochémia – 07.–12. týždeň – Navyše oproti Medify 2.json",
+        "sha256": "5f7be726fc8bdb79430e82d86a27c188150da7168ce7f803115721ce90ad2c79",
+        "positions": [
+          128,
+          129,
+          131,
+          132,
+          133,
+          134,
+          135,
+          139,
+          140
+        ]
+      }
+    }
+  }
+]

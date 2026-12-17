@@ -1,0 +1,254 @@
+[
+  {
+    "title": "Biochémia – Navyše 2 – 05. Fosfolipidy a sfingolipidy",
+    "year": 2,
+    "category": "Biochémia",
+    "sortOrder": 13.05,
+    "sectionLabel": "Týždeň",
+    "section": "2. zápočet – Navyše podľa tém",
+    "description": "Naše otázky navyše oproti Medify 2, rozdelené podľa tém. Každá má štyri možnosti.",
+    "selection": {
+      "comparedAt": "2026-12-16",
+      "baselineVersion": "1.19.4",
+      "comparedWith": "https://medify.sk/kurz/biochemia-2/",
+      "comparisonQuestionCount": 429,
+      "sourceQuestionCount": 361,
+      "method": "Manual semantic review of stems and all four options, ignoring option order, stylistic changes and answer-key-only differences.",
+      "sourceFiles": {
+        "Biochémia – 07. týždeň – Zápočet.json": "b4a9f32ef61037ce7a0e14d7d73d725b669e17c15d8f1bcce379754ba0c0fccd",
+        "Biochémia – 08. týždeň – Zápočet.json": "2374d2f996e1d8a2a78ccdd23a95673105eb91ed9059b2d441df2775ed84817e",
+        "Biochémia – 09. týždeň – Zápočet.json": "ed05fd3b581d3361a94e41fe2a0e0c2504866c74e5ad693ee1255707c2af1804",
+        "Biochémia – 10. týždeň – Zápočet.json": "795768d2d6e81772c13ff2e21f2c075eb8b919b6d3b25a3635f8a64c1adede27",
+        "Biochémia – 11. týždeň – Zápočet.json": "5a0db36f78ca67db50c91be6f981375a2f78adc097c78402046d1de0bbd0d399",
+        "Biochémia – 12. týždeň – Zápočet.json": "c3031ea2930fdc819f9dd8da62cb515d92fdc281e2b812863911a05da6446b99"
+      },
+      "origins": [
+        {
+          "week": 8,
+          "filename": "Biochémia – 08. týždeň – Zápočet.json",
+          "position": 33
+        },
+        {
+          "week": 8,
+          "filename": "Biochémia – 08. týždeň – Zápočet.json",
+          "position": 40
+        },
+        {
+          "week": 8,
+          "filename": "Biochémia – 08. týždeň – Zápočet.json",
+          "position": 43
+        }
+      ]
+    },
+    "questions": [
+      {
+        "question": "Kyselina fosfatidová:",
+        "answers": [
+          "obsahuje fosfoesterovú väzbu",
+          "vzniká z dvojsýtneho alkoholu",
+          "obsahuje karboxyesterovú väzbu",
+          "vzniká z trojsýtneho alkoholu"
+        ],
+        "correct": [
+          0,
+          2,
+          3
+        ],
+        "source": {
+          "file": "Biochémia 1 otázky.pdf",
+          "sequence": 68,
+          "questionNumber": 68,
+          "page": 10,
+          "endPage": 10,
+          "answerLabels": [
+            "a",
+            "b",
+            "c",
+            "d"
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              0,
+              3
+            ],
+            "refs": [
+              "Turecký I, s. 131–132"
+            ],
+            "confidence": "high",
+            "reviewNote": "Pôvodný kľúč neoznačoval c; acylové zvyšky kyseliny fosfatidovej sú však estery karboxylových kyselín (1,2-diacylglycerol)."
+          },
+          "movedFrom": "Test – Na zaradenie.json"
+        },
+        "curriculum": {
+          "week": null,
+          "relatedWeeks": [],
+          "candidateWeeks": [
+            1,
+            8,
+            12
+          ],
+          "topicGroup": "nezaradene_chemicke_zaklady",
+          "reason": "Samostatná otázka zo štruktúrnej alebo organickej chémie; týždenný plán jej neurčuje jednoznačné miesto.",
+          "curriculumFile": "VL_-_Ty__z__denne___programy__ZS__2026-2027.pdf",
+          "curriculumPage": null,
+          "objectiveRefs": []
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Kyselina fosfatidová je 1,2-diacylglycerol-3-fosfát: dve VKK sú na glycerol viazané karboxyesterovými väzbami a fosfát fosfoesterovou väzbou; glycerol je trojsýtny alkohol (Turecký I, s. 131–132).",
+            "byAnswer": [
+              "Áno – fosfát je na C-3 glycerolu viazaný fosfoesterovou väzbou.",
+              "Nie – vzniká z glycerolu, trojsýtneho alkoholu.",
+              "Áno – VKK sú na C-1 a C-2 glycerolu viazané karboxyesterovými väzbami.",
+              "Áno – základom je trojsýtny alkohol glycerol."
+            ],
+            "sources": []
+          }
+        }
+      },
+      {
+        "question": "Medzi jednoduché lipidy nepatrí:",
+        "answers": [
+          "cholesterol",
+          "TAG",
+          "fosfolipidy",
+          "cerebrozidy"
+        ],
+        "correct": [
+          2,
+          3
+        ],
+        "source": {
+          "file": "Biochémia 1 otázky.pdf",
+          "sequence": 496,
+          "questionNumber": 496,
+          "page": 65,
+          "endPage": 65,
+          "answerLabels": [
+            "a",
+            "b",
+            "c",
+            "d"
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              2,
+              3
+            ],
+            "refs": [
+              "Turecký I, s. 130–131 (tab. 6.1)"
+            ],
+            "confidence": "high"
+          },
+          "movedFrom": "Test – Na zaradenie.json"
+        },
+        "curriculum": {
+          "week": null,
+          "relatedWeeks": [],
+          "candidateWeeks": [
+            8,
+            9
+          ],
+          "topicGroup": "nezaradene_lipidove_zaklady",
+          "reason": "Všeobecné chemické členenie lipidov, široká syntéza lipidov alebo ich trávenie nemajú v pláne jednoznačný týždeň.",
+          "curriculumFile": "VL_-_Ty__z__denne___programy__ZS__2026-2027.pdf",
+          "curriculumPage": null,
+          "objectiveRefs": []
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Jednoduché lipidy zahŕňajú voľné VKK, cholesterol a jednoduché estery (TAG, vosky, cholesterolestery); fosfolipidy a glykolipidy (cerebrozidy) sú zložené lipidy (Turecký I, s. 130–131, tab. 6.1).",
+            "byAnswer": [
+              "Nie – cholesterol je jednoduchý (nehydrolyzovateľný) lipid.",
+              "Nie – TAG sú jednoduché estery.",
+              "Áno – fosfolipidy sú zložené lipidy.",
+              "Áno – cerebrozidy sú glykolipidy, zložené lipidy."
+            ],
+            "sources": []
+          }
+        }
+      },
+      {
+        "question": "Medzi jednoduché lipidy patrí:",
+        "answers": [
+          "kyselina palmitová",
+          "kyselina fosfatidová",
+          "cholesterol",
+          "inozitolfosfatidy"
+        ],
+        "correct": [
+          0,
+          2
+        ],
+        "source": {
+          "file": "Biochémia 1 otázky.pdf",
+          "sequence": 513,
+          "questionNumber": 513,
+          "page": 67,
+          "endPage": 67,
+          "answerLabels": [
+            "a",
+            "b",
+            "c",
+            "d"
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              0,
+              2
+            ],
+            "refs": [
+              "Turecký I, s. 130–131 (tab. 6.1)"
+            ],
+            "confidence": "high"
+          },
+          "movedFrom": "Test – Na zaradenie.json"
+        },
+        "curriculum": {
+          "week": null,
+          "relatedWeeks": [],
+          "candidateWeeks": [
+            8,
+            9
+          ],
+          "topicGroup": "nezaradene_lipidove_zaklady",
+          "reason": "Všeobecné chemické členenie lipidov, široká syntéza lipidov alebo ich trávenie nemajú v pláne jednoznačný týždeň.",
+          "curriculumFile": "VL_-_Ty__z__denne___programy__ZS__2026-2027.pdf",
+          "curriculumPage": null,
+          "objectiveRefs": []
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Medzi jednoduché lipidy patria voľné VKK (napr. palmitová) a steroidy (cholesterol); kyselina fosfatidová a inozitolfosfatidy sú fosfolipidy, teda zložené lipidy (Turecký I, s. 130–131).",
+            "byAnswer": [
+              "Áno – voľné VKK (C10 a viac) sú jednoduché lipidy.",
+              "Nie – kyselina fosfatidová je glycerofosfatid.",
+              "Áno – cholesterol je nehydrolyzovateľný jednoduchý lipid.",
+              "Nie – inozitolfosfatidy sú fosfolipidy."
+            ],
+            "sources": []
+          }
+        }
+      }
+    ],
+    "collection": {
+      "id": "biochemia-extra2-topics",
+      "topic": "fosfo",
+      "topicTitle": "Fosfolipidy a sfingolipidy",
+      "groupedAt": "2026-12-17",
+      "topicSource": "https://medify.sk/kurz/biochemia-2/",
+      "sourceSelection": {
+        "filename": "Biochémia – 07.–12. týždeň – Navyše oproti Medify 2.json",
+        "sha256": "5f7be726fc8bdb79430e82d86a27c188150da7168ce7f803115721ce90ad2c79",
+        "positions": [
+          40,
+          43,
+          44
+        ]
+      }
+    }
+  }
+]

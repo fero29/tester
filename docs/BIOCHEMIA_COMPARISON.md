@@ -77,6 +77,37 @@ The test-level `selection` metadata records the comparison date, source hashes a
 | 11 | 41 | 16 | 25 |
 | 12 | 15 | 7 | 3 |
 
+## Thematic extra-question tests
+
+Release v1.19.7 also makes the same 150 questions available under **2. ročník → Biochémia → 2. zápočet – Navyše podľa tém**, in the 15 topic names and order shown on Medify. Each original selection position occurs exactly once across these topic tests. Complete question objects, answer order, keys, explanations and source metadata are unchanged. The combined 150-question selection and all weekly files remain available, with their existing personal results; the thematic tests have separate results.
+
+The table gives **positions in the original combined selection**, before shuffling, rather than positions within the smaller topic test. This mapping does not change the earlier equivalence comparison.
+
+| Topic | Questions | Original selection positions |
+| --- | ---: | --- |
+| Acetyl-CoA a ketolátky | 13 | 1–7, 10, 12–13, 25–26, 38 |
+| β-oxidácia VKK | 14 | 8–9, 11, 14–24 |
+| Syntéza VKK | 7 | 37, 39, 41–42, 45, 47, 49 |
+| Syntéza cholesterolu | 9 | 53, 62, 65, 74, 76, 85–87, 89 |
+| Fosfolipidy a sfingolipidy | 3 | 40, 43–44 |
+| Syntéza a štiepenie TAG | 6 | 31, 33–35, 46, 50 |
+| Trávenie lipidov a lipoproteíny | 27 | 27–30, 32, 36, 48, 51, 54, 57, 59, 61, 63–64, 66–67, 70–71, 73, 75, 78–79, 81–82, 84, 88, 91 |
+| Poruchy metabolizmu lipoproteínov | 12 | 52, 55–56, 58, 60, 68–69, 72, 77, 80, 83, 90 |
+| Proteinogénne aminokyseliny | 15 | 103, 105–114, 119–121, 127 |
+| Deaminácia aminokyselín | 16 | 92–96, 98–99, 101–102, 104, 115–116, 118, 123, 126, 147 |
+| Dekarboxylácia a biogénne amíny | 4 | 117, 124, 145–146 |
+| Uhlíkový skelet a neesenciálne AK | 4 | 122, 125, 130, 136 |
+| Detoxikácia amoniaku | 7 | 97, 100, 137–138, 141–143 |
+| Močovinový cyklus | 9 | 128–129, 131–135, 139–140 |
+| Vitamíny v metabolizme | 4 | 144, 148–150 |
+| **Total** | **150** | **1–150, each position once** |
+
+Topic assignment considers the stem and all four options. Boundaries follow the captured course where it has related questions: ATP-citrate lyase and energy reserves are in acetyl-CoA (K59/K76); creatine, guanidinoacetate and their renal synthesis are in proteinogenic amino acids (G04–G15); serum lipid measurement is in lipoprotein disorders (H20–H26); aspartate as a urea nitrogen donor is in carbon skeletons (G03); PLP/decarboxylase questions are in biogenic amines (E05–E08); GDH cofactors are in deamination (D26/D40); genetic urea-cycle defects are in ammonia detoxification (A17–A18).
+
+For broader local-only questions, the nearest topic was selected: urine strips (12) with ketone diagnostics, mixed thiolysis (13) with ketone utilization, mixed fasting/lipolysis (50) with TAG mobilization, renal metabolic functions (103) and arginine/NO synthesis (127) with amino-acid metabolism, and hepatic zonation (141) with ammonia handling. These assignments are organizational choices, not claims that a content-equivalent Medify question exists. Related subtopics can occur in more than one topic; a question itself is not duplicated within this partition.
+
+The new files are `Biochémia – Navyše 2 – NN. <topic>.json`. `collection.id = "biochemia-extra2-topics"` identifies them; `collection.sourceSelection` records the unchanged combined file, its SHA-256 and ordered original positions. `selection.origins` retains the corresponding weekly origins. The mapping is a dated snapshot without automatic synchronization. Working scripts and validation are in `work/medify-biochemia2/extra-topics/`, with an exact input backup under `.local/backups/medify-extra-topics-*/`.
+
 ## Exam-bank overlap
 
 The separate exam baseline contains 243 questions from weeks 7–12: 242 with eight options and one with seven. A confirmed match requires an equivalent stem and **all four options** contained in one exam question. Shared subject matter alone is insufficient. Exact normalized subsets were checked against every exam question; candidates involving paraphrases were reviewed manually. These are conservative confirmed counts, not a claim that every remaining pair is unrelated.

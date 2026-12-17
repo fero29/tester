@@ -1,0 +1,578 @@
+[
+  {
+    "title": "Biochémia – Navyše 2 – 04. Syntéza cholesterolu",
+    "year": 2,
+    "category": "Biochémia",
+    "sortOrder": 13.04,
+    "sectionLabel": "Týždeň",
+    "section": "2. zápočet – Navyše podľa tém",
+    "description": "Naše otázky navyše oproti Medify 2, rozdelené podľa tém. Každá má štyri možnosti.",
+    "selection": {
+      "comparedAt": "2026-12-16",
+      "baselineVersion": "1.19.4",
+      "comparedWith": "https://medify.sk/kurz/biochemia-2/",
+      "comparisonQuestionCount": 429,
+      "sourceQuestionCount": 361,
+      "method": "Manual semantic review of stems and all four options, ignoring option order, stylistic changes and answer-key-only differences.",
+      "sourceFiles": {
+        "Biochémia – 07. týždeň – Zápočet.json": "b4a9f32ef61037ce7a0e14d7d73d725b669e17c15d8f1bcce379754ba0c0fccd",
+        "Biochémia – 08. týždeň – Zápočet.json": "2374d2f996e1d8a2a78ccdd23a95673105eb91ed9059b2d441df2775ed84817e",
+        "Biochémia – 09. týždeň – Zápočet.json": "ed05fd3b581d3361a94e41fe2a0e0c2504866c74e5ad693ee1255707c2af1804",
+        "Biochémia – 10. týždeň – Zápočet.json": "795768d2d6e81772c13ff2e21f2c075eb8b919b6d3b25a3635f8a64c1adede27",
+        "Biochémia – 11. týždeň – Zápočet.json": "5a0db36f78ca67db50c91be6f981375a2f78adc097c78402046d1de0bbd0d399",
+        "Biochémia – 12. týždeň – Zápočet.json": "c3031ea2930fdc819f9dd8da62cb515d92fdc281e2b812863911a05da6446b99"
+      },
+      "origins": [
+        {
+          "week": 9,
+          "filename": "Biochémia – 09. týždeň – Zápočet.json",
+          "position": 6
+        },
+        {
+          "week": 9,
+          "filename": "Biochémia – 09. týždeň – Zápočet.json",
+          "position": 24
+        },
+        {
+          "week": 9,
+          "filename": "Biochémia – 09. týždeň – Zápočet.json",
+          "position": 29
+        },
+        {
+          "week": 9,
+          "filename": "Biochémia – 09. týždeň – Zápočet.json",
+          "position": 46
+        },
+        {
+          "week": 9,
+          "filename": "Biochémia – 09. týždeň – Zápočet.json",
+          "position": 49
+        },
+        {
+          "week": 9,
+          "filename": "Biochémia – 09. týždeň – Zápočet.json",
+          "position": 69
+        },
+        {
+          "week": 9,
+          "filename": "Biochémia – 09. týždeň – Zápočet.json",
+          "position": 71
+        },
+        {
+          "week": 9,
+          "filename": "Biochémia – 09. týždeň – Zápočet.json",
+          "position": 73
+        },
+        {
+          "week": 9,
+          "filename": "Biochémia – 09. týždeň – Zápočet.json",
+          "position": 76
+        }
+      ]
+    },
+    "questions": [
+      {
+        "question": "Voľný cholesterol:",
+        "answers": [
+          "je v bunkách syntetizovaný z acetyl-CoA v cytosole a hladkom ER",
+          "je zlúčenina, ktorá sa v lipoproteínových časticiach nachádza v jadre",
+          "môže byť z tela vylúčenýžlčou po premene na soli žlčových kyslín",
+          "je hlavnou lipidovou zložkou LDL častice"
+        ],
+        "correct": [
+          0,
+          2
+        ],
+        "source": {
+          "file": "Biochémia 1 otázky.pdf",
+          "sequence": 477,
+          "questionNumber": 477,
+          "page": 63,
+          "endPage": 63,
+          "answerLabels": [
+            "a",
+            "b",
+            "c",
+            "d"
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              0,
+              2
+            ],
+            "refs": [
+              "Turecký I, s. 179–180, 183 (6.5.1)",
+              "Turecký I, s. 194 (6.8.1)",
+              "Ďurfinová I, s. 63, 65"
+            ],
+            "confidence": "high"
+          }
+        },
+        "curriculum": {
+          "week": 9,
+          "relatedWeeks": [],
+          "candidateWeeks": [],
+          "topicGroup": "w09_cholesterol",
+          "reason": "Otázka skúša zdroje, syntézu, reguláciu, esterifikáciu alebo fyziologické využitie cholesterolu.",
+          "curriculumFile": "VL_-_Ty__z__denne___programy__ZS__2026-2027.pdf",
+          "curriculumPage": 10,
+          "objectiveRefs": [
+            2,
+            3
+          ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Cholesterol sa syntetizuje z acetyl-CoA v cytosole a na membránach ER (HMG-CoA-reduktáza, cyklizácia skvalénu); asi polovica sa z tela vylučuje stolicou po premene na soli žlčových kyselín. Voľný cholesterol je na povrchu lipoproteínov, v jadre sú estery cholesterolu (Turecký I, s. 179–180, 183, 194).",
+            "byAnswer": [
+              "Áno – syntéza z acetyl-CoA prebieha v cytosole a v endoplazmatickom retikule.",
+              "Nie – voľný cholesterol je v povrchovej vrstve, v jadre sú estery cholesterolu a TAG.",
+              "Áno – cholesterol sa vylučuje žlčou, asi polovica po premene na soli žlčových kyselín.",
+              "Nie – hlavnou lipidovou zložkou LDL je cholesterol prevažne vo forme esterov, nie voľný cholesterol."
+            ],
+            "sources": []
+          }
+        }
+      },
+      {
+        "question": "Z cholesterolu sa syntetizuje:",
+        "answers": [
+          "progesterón",
+          "kyseliny cholová",
+          "lanosterol",
+          "cholekalciferol"
+        ],
+        "correct": [
+          0,
+          1,
+          3
+        ],
+        "source": {
+          "file": "Biochémia 1 otázky.pdf",
+          "sequence": 500,
+          "questionNumber": 500,
+          "page": 66,
+          "endPage": 66,
+          "answerLabels": [
+            "a",
+            "b",
+            "c",
+            "d"
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              0,
+              1,
+              3
+            ],
+            "refs": [
+              "Turecký I, s. 180, 183–186 (6.5.1–6.5.3)"
+            ],
+            "confidence": "high"
+          }
+        },
+        "curriculum": {
+          "week": 9,
+          "relatedWeeks": [],
+          "candidateWeeks": [],
+          "topicGroup": "w09_cholesterol",
+          "reason": "Otázka skúša zdroje, syntézu, reguláciu, esterifikáciu alebo fyziologické využitie cholesterolu.",
+          "curriculumFile": "VL_-_Ty__z__denne___programy__ZS__2026-2027.pdf",
+          "curriculumPage": 10,
+          "objectiveRefs": [
+            2,
+            3
+          ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Z cholesterolu vznikajú steroidné hormóny (cez pregnenolón progesterón), žlčové kyseliny (kyselina cholová) a cez 7-dehydrocholesterol cholekalciferol; lanosterol je medziproduktom syntézy cholesterolu (Turecký I, s. 180, 183–186).",
+            "byAnswer": [
+              "Áno – progesterón vzniká z cholesterolu cez pregnenolón.",
+              "Áno – kyselina cholová je primárna žlčová kyselina z cholesterolu.",
+              "Nie – lanosterol je prekurzor cholesterolu, nie jeho produkt.",
+              "Áno – cholekalciferol (vitamín D₃) vzniká cez 7-dehydrocholesterol."
+            ],
+            "sources": []
+          }
+        }
+      },
+      {
+        "question": "Pre cholesterol platí:",
+        "answers": [
+          "patrí medzi jednoduché lipidy",
+          "je polárny",
+          "esterifikovaný sa nachádza v lipoproteínoch",
+          "je potrebný pre syntézu vitamínu D"
+        ],
+        "correct": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "source": {
+          "file": "Biochémia 1 otázky.pdf",
+          "sequence": 507,
+          "questionNumber": 507,
+          "page": 66,
+          "endPage": 67,
+          "answerLabels": [
+            "a",
+            "b",
+            "c",
+            "d"
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "refs": [
+              "Turecký I, s. 130 (tab. 6.1)",
+              "Turecký I, s. 186, 194, 200"
+            ],
+            "confidence": "low",
+            "reviewNote": "Možnosť b („je polárny“) je sporná: cholesterol je prevažne hydrofóbny, s jednou polárnou OH skupinou (amfipatický). Turecký (s. 194, 200) ho radí k hydrofilným povrchovým zložkám a ester označuje za „menej polárny“; kľúč b berie ako správnu – overiť zámer."
+          }
+        },
+        "curriculum": {
+          "week": 9,
+          "relatedWeeks": [],
+          "candidateWeeks": [],
+          "topicGroup": "w09_cholesterol",
+          "reason": "Otázka skúša zdroje, syntézu, reguláciu, esterifikáciu alebo fyziologické využitie cholesterolu.",
+          "curriculumFile": "VL_-_Ty__z__denne___programy__ZS__2026-2027.pdf",
+          "curriculumPage": 10,
+          "objectiveRefs": [
+            2,
+            3
+          ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Cholesterol je steroid zaradený medzi jednoduché (nehydrolyzovateľné) lipidy; vo voľnej forme je na povrchu lipoproteínov, esterifikovaný v ich jadre, a je prekurzorom vitamínu D (Turecký I, s. 130, 186, 194, 200). ⚠ Na overenie u vyučujúceho: Možnosť b („je polárny“) je sporná: cholesterol je prevažne hydrofóbny, s jednou polárnou OH skupinou (amfipatický). Turecký (s. 194, 200) ho radí k hydrofilným povrchovým zložkám a ester označuje za „menej polárny“; kľúč b berie ako správnu – overiť zámer.",
+            "byAnswer": [
+              "Áno – steroidy vrátane cholesterolu patria medzi jednoduché lipidy.",
+              "Áno – voľný cholesterol má polárnu OH skupinu, je amfipatický a v lipoproteínoch je v povrchovej hydrofilnej vrstve.",
+              "Áno – estery cholesterolu sú v jadre lipoproteínov.",
+              "Áno – z cholesterolu cez 7-dehydrocholesterol vzniká vitamín D₃."
+            ],
+            "sources": []
+          }
+        }
+      },
+      {
+        "question": "Na syntézu cholesterolu je potrebný enzým:",
+        "answers": [
+          "Acyl-CoA dehydrogenáza",
+          "Acetyl-CoA karboxyláza",
+          "HMG-CoA reduktáza",
+          "cholesterol syntáza"
+        ],
+        "correct": [
+          2
+        ],
+        "source": {
+          "file": "Biochémia 1 otázky.pdf",
+          "sequence": 542,
+          "questionNumber": 542,
+          "page": 71,
+          "endPage": 71,
+          "answerLabels": [
+            "a",
+            "b",
+            "c",
+            "d"
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              2
+            ],
+            "refs": [
+              "Turecký I, s. 179"
+            ],
+            "confidence": "high"
+          }
+        },
+        "curriculum": {
+          "week": 9,
+          "relatedWeeks": [],
+          "candidateWeeks": [],
+          "topicGroup": "w09_cholesterol",
+          "reason": "Otázka skúša zdroje, syntézu, reguláciu, esterifikáciu alebo fyziologické využitie cholesterolu.",
+          "curriculumFile": "VL_-_Ty__z__denne___programy__ZS__2026-2027.pdf",
+          "curriculumPage": 10,
+          "objectiveRefs": [
+            2,
+            3
+          ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Kľúčovým enzýmom syntézy cholesterolu je HMG-CoA-reduktáza; acetyl-CoA-karboxyláza patrí k syntéze VKK, acyl-CoA-dehydrogenáza k β-oxidácii a enzým „cholesterolsyntáza“ neexistuje (Turecký I, s. 179).",
+            "byAnswer": [
+              "Nie – acyl-CoA-dehydrogenáza je enzým β-oxidácie.",
+              "Nie – acetyl-CoA-karboxyláza je regulačný enzým syntézy VKK.",
+              "Áno – HMG-CoA-reduktáza tvorí kyselinu mevalónovú.",
+              "Nie – enzým s týmto názvom sa v syntéze cholesterolu neuvádza."
+            ],
+            "sources": []
+          }
+        }
+      },
+      {
+        "question": "Cholesterol:",
+        "answers": [
+          "východzou látkou pre jeho syntézu je acetyl-CoA",
+          "sa nachádza vo forme esterov v jadre lipoproteínových častíc",
+          "jeho odbúraním vznikajú žlčové kyseliny",
+          "jeho hladina v plazme je asi 3-5 mmol.l-1"
+        ],
+        "correct": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "source": {
+          "file": "Biochémia 1 otázky.pdf",
+          "sequence": 552,
+          "questionNumber": 552,
+          "page": 72,
+          "endPage": 72,
+          "answerLabels": [
+            "a",
+            "b",
+            "c",
+            "d"
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "refs": [
+              "Turecký I, s. 179, 182–183, 194",
+              "Seminárna (staršie vyd.), s. 87"
+            ],
+            "confidence": "medium",
+            "reviewNote": "Možnosť d je približná („asi 3–5 mmol/l“); učebnice uvádzajú 3,9–5,8 resp. 3,8–5,2 mmol/l. Kľúč ju berie ako správnu."
+          }
+        },
+        "curriculum": {
+          "week": 9,
+          "relatedWeeks": [],
+          "candidateWeeks": [],
+          "topicGroup": "w09_cholesterol",
+          "reason": "Otázka skúša zdroje, syntézu, reguláciu, esterifikáciu alebo fyziologické využitie cholesterolu.",
+          "curriculumFile": "VL_-_Ty__z__denne___programy__ZS__2026-2027.pdf",
+          "curriculumPage": 10,
+          "objectiveRefs": [
+            2,
+            3
+          ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Cholesterol sa syntetizuje z acetyl-CoA, v jadre lipoproteínov je vo forme esterov a odbúrava sa na žlčové kyseliny. Plazmatická hladina je podľa Tureckého 3,9–5,8 mmol/l, podľa praktickej časti 3,8–5,2 mmol/l (Turecký I, s. 179, 182–183, 194; Seminárna, staršie vyd., s. 87). Poznámka: Možnosť d je približná („asi 3–5 mmol/l“); učebnice uvádzajú 3,9–5,8 resp. 3,8–5,2 mmol/l. Kľúč ju berie ako správnu.",
+            "byAnswer": [
+              "Áno – všetky uhlíky cholesterolu pochádzajú z acetyl-CoA.",
+              "Áno – estery cholesterolu sú v hydrofóbnom jadre lipoproteínov.",
+              "Áno – premenou cholesterolu v pečeni vznikajú žlčové kyseliny.",
+              "Áno – hladina v plazme je približne 3,8–5,2 mmol/l."
+            ],
+            "sources": []
+          }
+        }
+      },
+      {
+        "id": "bioM-017-005",
+        "question": "Cholesterol sa z tela vylučuje hlavne ako:",
+        "answers": [
+          "esterifikovaný cholesterol",
+          "žlčové farbivá",
+          "voľný cholesterol",
+          "žlčové kyseliny"
+        ],
+        "correct": [
+          3
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Steroidné jadro sa v tele nedegraduje; cholesterol sa vylučuje žlčou – asi polovica po premene na soli žlčových kyselín, zvyšok ako neutrálne steroidy (cholesterol, koprostanol) (Turecký I, s. 183). ⚠ Na overenie u vyučujúceho: Učebnica uvádza pomer asi 1 : 1 (žlčové kyseliny : neutrálne steroidy), takže slovo „hlavne“ nie je jednoznačne podložené. Kľúč d zodpovedá Moodle a bežnému výkladu.",
+            "byAnswer": [
+              "Nie – esterifikovaný cholesterol je zásobná forma v bunkách a lipoproteínoch, nie hlavná vylučovaná forma.",
+              "Nie – žlčové farbivá (bilirubín) vznikajú z hému, nie z cholesterolu.",
+              "Nie – nezmenený cholesterol tvorí len časť vylučovaných neutrálnych steroidov.",
+              "Áno – premena na žlčové kyseliny je hlavná cesta odstránenia cholesterolu."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "vela random zozbieranych otazok.pdf",
+          "page": 17,
+          "questionNumber": 5,
+          "textbookRefs": [
+            "Turecký I, s. 183 (exkrécia cholesterolu)"
+          ],
+          "keyConfidence": "low"
+        },
+        "curriculum": {
+          "week": 9
+        }
+      },
+      {
+        "id": "bioM-025-046",
+        "question": "Premena HMG-CoA na kyselinu mevalónovú vyžaduje:",
+        "answers": [
+          "NADPH",
+          "acetyl-CoA",
+          "CTP",
+          "ATP"
+        ],
+        "correct": [
+          0
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "HMG-CoA-reduktáza redukuje HMG-CoA na kyselinu mevalónovú v dvojstupňovej redukcii pomocou NADPH/H⁺ (Turecký I, s. 179).",
+            "byAnswer": [
+              "Áno – redukcia vyžaduje 2 NADPH.",
+              "Nie – acetyl-CoA je substrát skorších krokov (tvorby HMG-CoA).",
+              "Nie – CTP sa uplatňuje pri syntéze zložených lipidov.",
+              "Nie – ATP sa spotrebúva až pri fosforylácii mevalonátu."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "vela random zozbieranych otazok.pdf",
+          "page": 25,
+          "questionNumber": 46,
+          "textbookRefs": [
+            "Turecký I, s. 179–180 (6.5.1)"
+          ],
+          "keyConfidence": "high"
+        },
+        "curriculum": {
+          "week": 9
+        }
+      },
+      {
+        "id": "bioM-032-048",
+        "question": "Zvýšená hladina cholesterolu inhibuje HMG-CoA-reduktázu pomocou:",
+        "answers": [
+          "ovplyvnenia transkripcie",
+          "fosforylácie",
+          "ovplyvnenia rýchlosti degradácie enzýmu",
+          "alosterickej inhibície"
+        ],
+        "correct": [
+          0,
+          2
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Zvýšený cholesterol znižuje syntézu HMG-CoA-reduktázy (nevzniká aktívny SREBP-2, teda neprebieha transkripcia) a urýchľuje jej degradáciu; fosforyláciou ju regulujú hormóny (glukagón, adrenalín cez PKA) (Turecký I, s. 181). Poznámka: Moodle uvádza b (fosforylácia); Turecký I, s. 181 uvádza ako mechanizmy účinku cholesterolu represiu transkripcie a zrýchlenú degradáciu. Kľúč zo zozbieraných Moodle testov sa líši pri možnostiach a, b, c.",
+            "byAnswer": [
+              "Áno – pri vysokom cholesterole nevzniká aktívny SREBP-2 a gén sa neprepisuje.",
+              "Nie – fosforylácia je hormonálna regulácia (glukagón, adrenalín), nie účinok cholesterolu.",
+              "Áno – zvýšený cholesterol urýchľuje degradáciu enzýmu a skracuje jeho polčas.",
+              "Nie – učebnica alosterickú inhibíciu cholesterolom neuvádza."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "vela random zozbieranych otazok.pdf",
+          "page": 32,
+          "questionNumber": 48,
+          "textbookRefs": [
+            "Turecký I, s. 181 (6.5.1)"
+          ],
+          "keyConfidence": "medium",
+          "crossCheck": "Kľúč zo zozbieraných Moodle testov sa líši pri možnostiach a, b, c."
+        },
+        "curriculum": {
+          "week": 9
+        }
+      },
+      {
+        "id": "bioS-009-003",
+        "question": "Pre syntézu HMG-CoA v rámci syntézy cholesterolu potrebujeme:",
+        "answers": [
+          "acetyl-CoA",
+          "HMG-CoA syntázu",
+          "NADP⁺",
+          "ATP"
+        ],
+        "correct": [
+          0,
+          1
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "HMG-CoA vzniká z acetoacetyl-CoA a acetyl-CoA účinkom HMG-CoA syntázy; NADPH sa spotrebuje až v reakcii HMG-CoA reduktázy a ATP až pri fosforyláciách mevalonátu (Turecký I, s. 179–181).",
+            "byAnswer": [
+              "Áno – acetyl-CoA je jediný substrát (cez acetoacetyl-CoA).",
+              "Áno – HMG-CoA syntáza katalyzuje vznik HMG-CoA.",
+              "Nie – NADPH (nie NADP⁺) potrebuje až HMG-CoA reduktáza.",
+              "Nie – ATP sa spotrebúva až pri fosforylácii mevalonátu."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "test skuskovy.pdf",
+          "page": 9,
+          "questionNumber": 3,
+          "examLabel": "T-8, otázka 11",
+          "textbookRefs": [
+            "Turecký I, s. 179–181 (6.5.1)"
+          ],
+          "keyConfidence": "high"
+        },
+        "curriculum": {
+          "week": 9
+        }
+      }
+    ],
+    "collection": {
+      "id": "biochemia-extra2-topics",
+      "topic": "chol",
+      "topicTitle": "Syntéza cholesterolu",
+      "groupedAt": "2026-12-17",
+      "topicSource": "https://medify.sk/kurz/biochemia-2/",
+      "sourceSelection": {
+        "filename": "Biochémia – 07.–12. týždeň – Navyše oproti Medify 2.json",
+        "sha256": "5f7be726fc8bdb79430e82d86a27c188150da7168ce7f803115721ce90ad2c79",
+        "positions": [
+          53,
+          62,
+          65,
+          74,
+          76,
+          85,
+          86,
+          87,
+          89
+        ]
+      }
+    }
+  }
+]

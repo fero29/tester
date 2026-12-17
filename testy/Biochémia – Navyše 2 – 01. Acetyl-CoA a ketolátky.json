@@ -1,0 +1,853 @@
+[
+  {
+    "title": "Biochémia – Navyše 2 – 01. Acetyl-CoA a ketolátky",
+    "year": 2,
+    "category": "Biochémia",
+    "sortOrder": 13.01,
+    "sectionLabel": "Týždeň",
+    "section": "2. zápočet – Navyše podľa tém",
+    "description": "Naše otázky navyše oproti Medify 2, rozdelené podľa tém. Každá má štyri možnosti.",
+    "selection": {
+      "comparedAt": "2026-12-16",
+      "baselineVersion": "1.19.4",
+      "comparedWith": "https://medify.sk/kurz/biochemia-2/",
+      "comparisonQuestionCount": 429,
+      "sourceQuestionCount": 361,
+      "method": "Manual semantic review of stems and all four options, ignoring option order, stylistic changes and answer-key-only differences.",
+      "sourceFiles": {
+        "Biochémia – 07. týždeň – Zápočet.json": "b4a9f32ef61037ce7a0e14d7d73d725b669e17c15d8f1bcce379754ba0c0fccd",
+        "Biochémia – 08. týždeň – Zápočet.json": "2374d2f996e1d8a2a78ccdd23a95673105eb91ed9059b2d441df2775ed84817e",
+        "Biochémia – 09. týždeň – Zápočet.json": "ed05fd3b581d3361a94e41fe2a0e0c2504866c74e5ad693ee1255707c2af1804",
+        "Biochémia – 10. týždeň – Zápočet.json": "795768d2d6e81772c13ff2e21f2c075eb8b919b6d3b25a3635f8a64c1adede27",
+        "Biochémia – 11. týždeň – Zápočet.json": "5a0db36f78ca67db50c91be6f981375a2f78adc097c78402046d1de0bbd0d399",
+        "Biochémia – 12. týždeň – Zápočet.json": "c3031ea2930fdc819f9dd8da62cb515d92fdc281e2b812863911a05da6446b99"
+      },
+      "origins": [
+        {
+          "week": 7,
+          "filename": "Biochémia – 07. týždeň – Zápočet.json",
+          "position": 2
+        },
+        {
+          "week": 7,
+          "filename": "Biochémia – 07. týždeň – Zápočet.json",
+          "position": 3
+        },
+        {
+          "week": 7,
+          "filename": "Biochémia – 07. týždeň – Zápočet.json",
+          "position": 19
+        },
+        {
+          "week": 7,
+          "filename": "Biochémia – 07. týždeň – Zápočet.json",
+          "position": 40
+        },
+        {
+          "week": 7,
+          "filename": "Biochémia – 07. týždeň – Zápočet.json",
+          "position": 44
+        },
+        {
+          "week": 7,
+          "filename": "Biochémia – 07. týždeň – Zápočet.json",
+          "position": 45
+        },
+        {
+          "week": 7,
+          "filename": "Biochémia – 07. týždeň – Zápočet.json",
+          "position": 46
+        },
+        {
+          "week": 7,
+          "filename": "Biochémia – 07. týždeň – Zápočet.json",
+          "position": 53
+        },
+        {
+          "week": 7,
+          "filename": "Biochémia – 07. týždeň – Zápočet.json",
+          "position": 59
+        },
+        {
+          "week": 7,
+          "filename": "Biochémia – 07. týždeň – Zápočet.json",
+          "position": 65
+        },
+        {
+          "week": 7,
+          "filename": "Biochémia – 07. týždeň – Zápočet.json",
+          "position": 92
+        },
+        {
+          "week": 8,
+          "filename": "Biochémia – 08. týždeň – Zápočet.json",
+          "position": 1
+        },
+        {
+          "week": 8,
+          "filename": "Biochémia – 08. týždeň – Zápočet.json",
+          "position": 31
+        }
+      ]
+    },
+    "questions": [
+      {
+        "question": "Acetyl CoA:",
+        "answers": [
+          "vzniká v aeróbnej glykolýze",
+          "vzniká ako medziprodukt v metabolizme cukrov",
+          "vzniká ako medziprodukt v metabolizme tukov",
+          "môže byťďalej oxidovaný na CO2 a H2O"
+        ],
+        "correct": [
+          1,
+          2,
+          3
+        ],
+        "source": {
+          "file": "Biochémia 1 otázky.pdf",
+          "sequence": 311,
+          "questionNumber": 311,
+          "page": 41,
+          "endPage": 41,
+          "answerLabels": [
+            "a",
+            "b",
+            "c",
+            "d"
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              1,
+              2,
+              3
+            ],
+            "refs": [
+              "Turecký I, s. 203–204"
+            ],
+            "confidence": "medium",
+            "reviewNote": "Možnosť a: ak autor chápe „aeróbnu glykolýzu“ ako celú dráhu glukóza → acetyl-CoA, mohol ju považovať za správnu; učebnica pripisuje vznik acetyl-CoA PDH komplexu po prechode pyruvátu do mitochondrie."
+          }
+        },
+        "curriculum": {
+          "week": 7,
+          "relatedWeeks": [],
+          "candidateWeeks": [],
+          "topicGroup": "w07_acetylcoa",
+          "reason": "Otázka skúša zdroje acetyl-CoA, jeho metabolické prepojenia alebo využitie.",
+          "curriculumFile": "VL_-_Ty__z__denne___programy__ZS__2026-2027.pdf",
+          "curriculumPage": 8,
+          "objectiveRefs": [
+            1
+          ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Acetyl-CoA vzniká z cukrov (oxidačnou dekarboxyláciou pyruvátu), z tukov (β-oxidácia) aj z aminokyselín a v Krebsovom cykle sa oxiduje na CO₂ a H₂O (Turecký I, s. 203–204). Poznámka: Možnosť a: ak autor chápe „aeróbnu glykolýzu“ ako celú dráhu glukóza → acetyl-CoA, mohol ju považovať za správnu; učebnica pripisuje vznik acetyl-CoA PDH komplexu po prechode pyruvátu do mitochondrie.",
+            "byAnswer": [
+              "Nie – glykolýza končí pyruvátom; acetyl-CoA vzniká až v mitochondrii pyruvátdehydrogenázovým komplexom.",
+              "Áno – vzniká oxidačnou dekarboxyláciou pyruvátu.",
+              "Áno – vzniká β-oxidáciou VKK.",
+              "Áno – v Krebsovom cykle sa oxiduje na CO₂ a H₂O."
+            ],
+            "sources": []
+          }
+        }
+      },
+      {
+        "question": "Počas dlhodobého hladovania sú zdrojom energie:",
+        "answers": [
+          "vo svale VKK",
+          "vo svale glukóza",
+          "v mozgu ketolátky a glukóza",
+          "v erytrocytoch VKK a glukóza"
+        ],
+        "correct": [
+          0,
+          2
+        ],
+        "source": {
+          "file": "Biochémia 1 otázky.pdf",
+          "sequence": 318,
+          "questionNumber": 318,
+          "page": 42,
+          "endPage": 42,
+          "answerLabels": [
+            "a",
+            "b",
+            "c",
+            "d"
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              0,
+              2
+            ],
+            "refs": [
+              "Turecký I, s. 207, 213"
+            ],
+            "confidence": "high"
+          }
+        },
+        "curriculum": {
+          "week": 7,
+          "relatedWeeks": [
+            5,
+            8
+          ],
+          "candidateWeeks": [],
+          "topicGroup": "w07_hladovanie_ketolatky",
+          "reason": "Otázka skúša využitie ketolátok a zmenu energetických substrátov pri dlhodobom hladovaní.",
+          "curriculumFile": "VL_-_Ty__z__denne___programy__ZS__2026-2027.pdf",
+          "curriculumPage": 8,
+          "objectiveRefs": [
+            2,
+            4,
+            5
+          ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Pri dlhodobom hladovaní sval využíva hlavne VKK, mozog ketolátky popri glukóze; erytrocyty bez mitochondrií využívajú len glukózu (Turecký I, s. 207, 213).",
+            "byAnswer": [
+              "Áno – kostrový sval po asi 3 dňoch hladovania oxiduje hlavne VKK.",
+              "Nie – glukóza sa šetrí pre mozog a erytrocyty; sval využíva VKK a ketolátky.",
+              "Áno – mozog pri dlhšom hladovaní kryje ketolátkami až 70 % potreby, zvyšok glukózou.",
+              "Nie – erytrocyty nemajú mitochondrie, VKK neoxidujú, využívajú len glukózu."
+            ],
+            "sources": []
+          }
+        }
+      },
+      {
+        "question": "Acetyl-CoA:",
+        "answers": [
+          "môže vznikať z glukogénnych aminokyselín",
+          "sa využíva v ketogenéze",
+          "vzniká priamo metabolizovaním ketogénnych aminokyselín",
+          "pri jeho spaľovaní v citrátovom cykle sa netvorí energia"
+        ],
+        "correct": [
+          0,
+          1,
+          2
+        ],
+        "source": {
+          "file": "Biochémia 1 otázky.pdf",
+          "sequence": 410,
+          "questionNumber": 410,
+          "page": 53,
+          "endPage": 53,
+          "answerLabels": [
+            "a",
+            "b",
+            "c",
+            "d"
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              0,
+              1,
+              2
+            ],
+            "refs": [
+              "Turecký I, s. 203–204"
+            ],
+            "confidence": "high"
+          }
+        },
+        "curriculum": {
+          "week": 7,
+          "relatedWeeks": [],
+          "candidateWeeks": [],
+          "topicGroup": "w07_acetylcoa_dalsie",
+          "reason": "Otázka skúša metabolické zdroje, transport alebo využitie acetyl-CoA, ktoré plán uvádza ako prípravu na 7. týždeň.",
+          "curriculumFile": "VL_-_Ty__z__denne___programy__ZS__2026-2027.pdf",
+          "curriculumPage": 8,
+          "objectiveRefs": [
+            1
+          ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Acetyl-CoA vzniká z glukogénnych aminokyselín cez glukózu a z ketogénnych priamo; využíva sa v ketogenéze; jeho oxidácia v Krebsovom cykle dáva 10 ATP (Turecký I, s. 203–204).",
+            "byAnswer": [
+              "Áno – glukogénne aminokyseliny cez medzitvorbu glukózy (pyruvátu).",
+              "Áno – je substrátom ketogenézy v pečeni.",
+              "Áno – ketogénne aminokyseliny sa priamo metabolizujú na acetyl-CoA.",
+              "Nie – oxidáciou 1 acetyl-CoA vzniká cez dýchací reťazec 10 ATP."
+            ],
+            "sources": []
+          }
+        }
+      },
+      {
+        "question": "Pre acetyl-CoA platí:",
+        "answers": [
+          "jeho zdrojom môže byť ketogénna aminokyselina",
+          "vzniká β-oxidáciou VKK v cytoplazme",
+          "jeho oxidáciou v Krebsovom cykle vzniká 24 ATP",
+          "do mitochondrie je transportovaný vo forme acylkarnitínu"
+        ],
+        "correct": [
+          0
+        ],
+        "source": {
+          "file": "Biochémia 1 otázky.pdf",
+          "sequence": 530,
+          "questionNumber": 530,
+          "page": 69,
+          "endPage": 69,
+          "answerLabels": [
+            "a",
+            "b",
+            "c",
+            "d"
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              0
+            ],
+            "refs": [
+              "Turecký I, s. 142, 203–204"
+            ],
+            "confidence": "high"
+          }
+        },
+        "curriculum": {
+          "week": 7,
+          "relatedWeeks": [],
+          "candidateWeeks": [],
+          "topicGroup": "w07_acetylcoa_530",
+          "reason": "Otázka skúša zdroje a energetické využitie acetyl-CoA.",
+          "curriculumFile": "VL_-_Ty__z__denne___programy__ZS__2026-2027.pdf",
+          "curriculumPage": 8,
+          "objectiveRefs": [
+            1
+          ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Acetyl-CoA vzniká aj z ketogénnych aminokyselín; β-oxidácia prebieha v mitochondriách; oxidácia 1 acetyl-CoA dáva 10 ATP (staršie 12) (Turecký I, s. 142, 203–204).",
+            "byAnswer": [
+              "Áno – ketogénne aminokyseliny sa metabolizujú priamo na acetyl-CoA.",
+              "Nie – β-oxidácia prebieha v mitochondriách.",
+              "Nie – 1 acetyl-CoA dáva 10 ATP (podľa staršej konvencie 12), nie 24.",
+              "Nie – vo forme acylkarnitínu sa do mitochondrie prenášajú acyly VKK, nie acetyl-CoA."
+            ],
+            "sources": []
+          }
+        }
+      },
+      {
+        "question": "Zníženie využívania acetyl-CoA pri diabete podmieňuje:",
+        "answers": [
+          "nedostatok inzulínu",
+          "nedostatok kyseliny oxaloctovej",
+          "zvýšená aktivita glukoneogenézy",
+          "znížená hladina glukagónu"
+        ],
+        "correct": [
+          0,
+          1,
+          2
+        ],
+        "source": {
+          "file": "Biochémia 1 otázky.pdf",
+          "sequence": 550,
+          "questionNumber": 550,
+          "page": 72,
+          "endPage": 72,
+          "answerLabels": [
+            "a",
+            "b",
+            "c",
+            "d"
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              0,
+              1
+            ],
+            "refs": [
+              "Turecký I, s. 214",
+              "Ďurfinová I, s. 58"
+            ],
+            "confidence": "medium",
+            "reviewNote": "Možnosť c: Turecký (s. 214) aj Ďurfinová (s. 58, obr. 8.3) výslovne uvádzajú, že oxalacetát je v pečeni a obličkách odčerpávaný do glukoneogenézy, čo znižuje využitie acetyl-CoA; pôvodný kľúč ju mal ako nesprávnu. Overiť u vyučujúceho.",
+            "crossCheck": "Kľúč v balíku kartičiek Anki sa líši pri možnosti c."
+          }
+        },
+        "curriculum": {
+          "week": 7,
+          "relatedWeeks": [],
+          "candidateWeeks": [],
+          "topicGroup": "w07_ketolatky_dalsie",
+          "reason": "Otázka skúša metabolizmus acetoacetyl-CoA alebo znížené využitie acetyl-CoA pri diabete, súvisiace s ketogenézou.",
+          "curriculumFile": "VL_-_Ty__z__denne___programy__ZS__2026-2027.pdf",
+          "curriculumPage": 8,
+          "objectiveRefs": [
+            3,
+            4
+          ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Pri diabete chýba inzulín a acetyl-CoA sa nevyužíva pre nedostatok oxalacetátu, ktorý je v pečeni a obličkách odčerpávaný do glukoneogenézy (Turecký I, s. 214; Ďurfinová I, s. 58). Poznámka: Možnosť c: Turecký (s. 214) aj Ďurfinová (s. 58, obr. 8.3) výslovne uvádzajú, že oxalacetát je v pečeni a obličkách odčerpávaný do glukoneogenézy, čo znižuje využitie acetyl-CoA; pôvodný kľúč ju mal ako nesprávnu. Overiť u vyučujúceho. Kľúč v balíku kartičiek Anki sa líši pri možnosti c.",
+            "byAnswer": [
+              "Áno – nedostatok inzulínu inaktivuje syntézu VKK a znižuje utilizáciu glukózy.",
+              "Áno – bez oxalacetátu sa acetyl-CoA nemôže zapojiť do Krebsovho cyklu.",
+              "Áno – zvýšená glukoneogenéza odčerpáva oxalacetát, čím obmedzuje využitie acetyl-CoA v Krebsovom cykle.",
+              "Nie – pri diabete je glukagón relatívne zvýšený."
+            ],
+            "sources": []
+          }
+        }
+      },
+      {
+        "id": "bioM-011-001",
+        "question": "Aktivita enzýmu sukcinyl-CoA-transferázy je potrebná pri:",
+        "answers": [
+          "tvorbe GTP v Krebsovom cykle",
+          "utilizácii ketolátok v pečeni",
+          "syntéze ketolátok",
+          "premene acetoacetátu na acetoacetyl-CoA"
+        ],
+        "correct": [
+          3
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Sukcinyl-CoA-transferáza (CoA-transferáza) prenáša CoA zo sukcinyl-CoA na acetoacetát, čím vzniká acetoacetyl-CoA pri ketolýze v extrahepatálnych tkanivách; pečeň tento enzým nemá (Turecký I, s. 211–212).",
+            "byAnswer": [
+              "Nie – GTP v Krebsovom cykle tvorí sukcinyl-CoA-syntetáza, nie CoA-transferáza.",
+              "Nie – pečeň CoA-transferázu nemá, preto ketolátky nedokáže utilizovať.",
+              "Nie – syntéza ketolátok ide cez HMG-CoA-syntázu a HMG-CoA-lyázu.",
+              "Áno – enzým aktivuje acetoacetát na acetoacetyl-CoA (donor CoA je sukcinyl-CoA)."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "vela random zozbieranych otazok.pdf",
+          "page": 11,
+          "questionNumber": 1,
+          "textbookRefs": [
+            "Turecký I, s. 211–212 (7.3)"
+          ],
+          "keyConfidence": "high"
+        },
+        "curriculum": {
+          "week": 7
+        }
+      },
+      {
+        "id": "bioM-015-039",
+        "question": "Acetyl-CoA:",
+        "answers": [
+          "pri jeho oxidácii v citrátovom cykle vznikajú 4 NADH",
+          "využíva sa v ketogenéze v mitochondriách pečene",
+          "môže vznikať aj z glukogénnych aminokyselín",
+          "je substrátom pre tvorbu malonyl-CoA"
+        ],
+        "correct": [
+          1,
+          2,
+          3
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Acetyl-CoA vzniká z cukrov, tukov aj z glukogénnych aminokyselín (cez pyruvát), v mitochondriách pečene sa využíva na ketogenézu a v cytosole je substrátom acetyl-CoA-karboxylázy pre malonyl-CoA; v citrátovom cykle dáva 3 NADH (Turecký I, s. 71, 203–204, 211).",
+            "byAnswer": [
+              "Nie – v citrátovom cykle vznikajú 3 NADH a 1 FADH₂.",
+              "Áno – ketolátky sa tvoria z acetyl-CoA v mitochondriách pečene.",
+              "Áno – glukogénne aminokyseliny poskytujú pyruvát, z ktorého PDH tvorí acetyl-CoA.",
+              "Áno – acetyl-CoA-karboxyláza z neho tvorí malonyl-CoA."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "vela random zozbieranych otazok.pdf",
+          "page": 15,
+          "questionNumber": 39,
+          "textbookRefs": [
+            "Turecký I, s. 71",
+            "Turecký I, s. 203–204 (7.1)",
+            "Turecký I, s. 211 (7.3)",
+            "Turecký I, s. 150"
+          ],
+          "keyConfidence": "high"
+        },
+        "curriculum": {
+          "week": 7
+        }
+      },
+      {
+        "question": "Pri hladovaní je hlavným zdrojom energie:",
+        "answers": [
+          "v pečeni glukóza",
+          "vo svale glukóza",
+          "vo svale VKK",
+          "v mozgu VKK"
+        ],
+        "correct": [
+          2
+        ],
+        "source": {
+          "file": "Biochémia 1 otázky.pdf",
+          "sequence": 300,
+          "questionNumber": 300,
+          "page": 39,
+          "endPage": 39,
+          "answerLabels": [
+            "a",
+            "b",
+            "c",
+            "d"
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              2
+            ],
+            "refs": [
+              "Turecký I, s. 207, 213"
+            ],
+            "confidence": "high"
+          },
+          "movedFrom": "Test – Na zaradenie.json"
+        },
+        "curriculum": {
+          "week": null,
+          "relatedWeeks": [],
+          "candidateWeeks": [
+            5,
+            7,
+            8
+          ],
+          "topicGroup": "nezaradene_hladovanie",
+          "reason": "Otázka porovnáva energetické substráty pri hladovaní bez jednoznačného zamerania na glykogén, ketolátky alebo lipolýzu.",
+          "curriculumFile": "VL_-_Ty__z__denne___programy__ZS__2026-2027.pdf",
+          "curriculumPage": null,
+          "objectiveRefs": []
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Pri hladovaní kostrový sval oxiduje hlavne VKK (po ~3 dňoch); mozog VKK neoxiduje (neprechádzajú hematoencefalickou bariérou), využíva glukózu a neskôr ketolátky (Turecký I, s. 207, 213).",
+            "byAnswer": [
+              "Nie – pečeň pri hladovaní glukózu tvorí a uvoľňuje, sama oxiduje VKK.",
+              "Nie – glukóza sa pri hladovaní šetrí pre mozog a erytrocyty.",
+              "Áno – kostrový sval pri hladovaní oxiduje hlavne VKK.",
+              "Nie – VKK neprechádzajú hematoencefalickou bariérou; mozog využíva glukózu a ketolátky."
+            ],
+            "sources": []
+          }
+        }
+      },
+      {
+        "question": "Pri vyšetrovaní moču diagnostickými pásikmi sa hneď po namočení odčítava hodnota:",
+        "answers": [
+          "glukózy",
+          "pH",
+          "urobilinogénu",
+          "ketolátok"
+        ],
+        "correct": [
+          1
+        ],
+        "source": {
+          "file": "Biochémia 1 otázky.pdf",
+          "sequence": 403,
+          "questionNumber": 403,
+          "page": 52,
+          "endPage": 53,
+          "answerLabels": [
+            "a",
+            "b",
+            "c",
+            "d"
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              1
+            ],
+            "refs": [
+              "Praktická a seminárna časť (staršie vyd.), s. 75–76 (8.3.2)"
+            ],
+            "confidence": "medium",
+            "reviewNote": "Overené iba v staršom vydaní praktickej časti (heptaPHAN); aktuálne vydanie Ďurfinovej nebolo pre tento údaj prečítané."
+          },
+          "movedFrom": "Test – Na zaradenie.json"
+        },
+        "curriculum": {
+          "week": null,
+          "relatedWeeks": [],
+          "candidateWeeks": [
+            6,
+            7,
+            11
+          ],
+          "topicGroup": "nezaradene_diagnosticky_pasik",
+          "reason": "Všeobecný postup vyšetrenia moču pásikom; v pláne nie je explicitne priradený k praktickému cvičeniu.",
+          "curriculumFile": "VL_-_Ty__z__denne___programy__ZS__2026-2027.pdf",
+          "curriculumPage": null,
+          "objectiveRefs": []
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Pri diagnostických prúžkoch sa pH odčíta hneď po vytiahnutí z moču, krv do 30 s, ketolátky, bilirubín, urobilinogén a bielkoviny po 1 min a glukóza po 3 min (Seminárna časť, staršie vyd., s. 76). Poznámka: Overené iba v staršom vydaní praktickej časti (heptaPHAN); aktuálne vydanie Ďurfinovej nebolo pre tento údaj prečítané.",
+            "byAnswer": [
+              "Nie – glukóza sa odčíta až po 3 minútach.",
+              "Áno – pH sa odčíta ihneď po vytiahnutí prúžku.",
+              "Nie – urobilinogén sa odčíta po 1 minúte.",
+              "Nie – ketolátky sa odčítajú po 1 minúte."
+            ],
+            "sources": []
+          }
+        }
+      },
+      {
+        "question": "Tioklastické štiepenie:",
+        "answers": [
+          "prebieha za katalýzy enzýmu betaketotiolázy",
+          "je proces, pri ktorom z ketoacylCoA vzniká aktívny acetát a acylCoA",
+          "umožňuje premenu acetoacetylCoA na dve molekuly látky vstupujúcej do KC",
+          "je v procese utilizácie ketolátok zabezpečené acetoacetylCoA – tiolázou"
+        ],
+        "correct": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "source": {
+          "file": "Biochémia 1 otázky.pdf",
+          "sequence": 432,
+          "questionNumber": 432,
+          "page": 56,
+          "endPage": 56,
+          "answerLabels": [
+            "a",
+            "b",
+            "c",
+            "d"
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "refs": [
+              "Turecký I, s. 141, 212"
+            ],
+            "confidence": "high"
+          },
+          "movedFrom": "Test – Na zaradenie.json"
+        },
+        "curriculum": {
+          "week": null,
+          "relatedWeeks": [],
+          "candidateWeeks": [
+            7,
+            8
+          ],
+          "topicGroup": "nezaradene_betaoxidacia",
+          "reason": "Podrobná aktivácia, transport, reakcie alebo energetika oxidácie mastných kyselín. Plán uvádza jej vzťah ku ketogenéze v 7. týždni, ale neurčuje jednoznačne týždeň pre tento samostatný rozsah.",
+          "curriculumFile": "VL_-_Ty__z__denne___programy__ZS__2026-2027.pdf",
+          "curriculumPage": null,
+          "objectiveRefs": []
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Tioklastické štiepenie katalyzuje β-ketotioláza: z 3-ketoacyl-CoA vzniká acetyl-CoA a kratší acyl-CoA; pri ketolýze acetoacetyl-CoA-tioláza štiepi acetoacetyl-CoA na 2 acetyl-CoA pre Krebsov cyklus (Turecký I, s. 141, 212).",
+            "byAnswer": [
+              "Áno – reakciu katalyzuje β-ketotioláza.",
+              "Áno – vzniká acetyl-CoA (aktívny acetát) a acyl-CoA.",
+              "Áno – z acetoacetyl-CoA vznikajú 2 acetyl-CoA vstupujúce do KC.",
+              "Áno – pri utilizácii ketolátok ho zabezpečuje acetoacetyl-CoA-tioláza."
+            ],
+            "sources": []
+          }
+        }
+      },
+      {
+        "id": "bioS-020-007",
+        "question": "Nález ktorého metabolitu v moči potvrdzuje, že pacient držal hladovku?",
+        "answers": [
+          "glukóza",
+          "acetón",
+          "β-hydroxybutyrát",
+          "cAMP"
+        ],
+        "correct": [
+          1,
+          2
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Pri hladovaní stúpa ketogenéza a ketolátky (acetoacetát, β-hydroxybutyrát, acetón) sa vylučujú močom (ketonúria); glukóza v moči je typická pre diabetes (Turecký I, s. 211–213).",
+            "byAnswer": [
+              "Nie – glykozúria nie je znakom hladovania.",
+              "Áno – acetón je ketolátka.",
+              "Áno – β-hydroxybutyrát je hlavná ketolátka.",
+              "Nie – cAMP nie je diagnostický ukazovateľ hladovania."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "test skuskovy.pdf",
+          "page": 20,
+          "questionNumber": 7,
+          "examLabel": "SK-T10 (21-22), otázka 15",
+          "textbookRefs": [
+            "Turecký I, s. 211–213 (7.3)"
+          ],
+          "keyConfidence": "high"
+        },
+        "curriculum": {
+          "week": 7
+        }
+      },
+      {
+        "question": "Organizmus má najväčšie zásoby energie vo forme:",
+        "answers": [
+          "glukózy",
+          "glykogénu",
+          "tukov",
+          "aminokyselín a bielkovín"
+        ],
+        "correct": [
+          2
+        ],
+        "source": {
+          "file": "Biochémia 1 otázky.pdf",
+          "sequence": 373,
+          "questionNumber": 373,
+          "page": 49,
+          "endPage": 49,
+          "answerLabels": [
+            "a",
+            "b",
+            "c",
+            "d"
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              2
+            ],
+            "refs": [
+              "Turecký I, s. 160, 205, 216"
+            ],
+            "confidence": "high"
+          }
+        },
+        "curriculum": {
+          "week": 8,
+          "relatedWeeks": [],
+          "candidateWeeks": [],
+          "topicGroup": "w08_zasobne_tuky",
+          "reason": "Otázka skúša zásobné triacylglyceroly, ich syntézu a ukladanie v tukovom tkanive.",
+          "curriculumFile": "VL_-_Ty__z__denne___programy__ZS__2026-2027.pdf",
+          "curriculumPage": 9,
+          "objectiveRefs": [
+            1,
+            2
+          ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Organizmus má oveľa väčšie zásoby energie vo forme tukov (TAG v tukovom tkanive) ako vo forme glukózy a glykogénu (Turecký I, s. 160, 205).",
+            "byAnswer": [
+              "Nie – voľnej glukózy je v organizme len málo.",
+              "Nie – zásoby glykogénu vystačia asi na 15–20 hodín hladovania.",
+              "Áno – TAG sú kvantitatívne najvýznamnejšou zásobnou látkou.",
+              "Nie – bielkoviny nie sú zásobnou formou energie; ich odbúravanie ohrozuje funkcie buniek."
+            ],
+            "sources": []
+          }
+        }
+      },
+      {
+        "id": "bioM-047-019",
+        "question": "ATP-závislá citrátlyáza je aktívna:",
+        "answers": [
+          "pod účinkom glukagónu",
+          "pod účinkom inzulínu",
+          "vo fosforylovanej forme",
+          "v defosforylovanej forme"
+        ],
+        "correct": [
+          1,
+          2
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Inzulín zvyšuje aktivitu ATP-citrátlyázy a tým ponuku acetyl-CoA v cytosole pre syntézu VKK; pri prevahe glukagónu je neaktívna (Turecký I, s. 159, 210). Na rozdiel od acetyl-CoA-karboxylázy sa ATP-citrátlyáza aktivuje fosforyláciou (kináza Akt po inzulíne). Poznámka: Možnosti c, d: Turecký I uvádza len, že inzulín zvyšuje aktivitu ATP-citrátlyázy; mechanizmus fosforylácie je zo všeobecnej literatúry (Akt). Rovnako sú kľúčované otázky týždňa 7 o ATP-citrátlyáze.",
+            "byAnswer": [
+              "Nie – pri prevahe glukagónu je ATP-citrátlyáza neaktívna.",
+              "Áno – inzulín zvyšuje aktivitu ATP-citrátlyázy.",
+              "Áno – aktívna je fosforylovaná forma (fosforylácia po pôsobení inzulínu).",
+              "Nie – defosforylovaná forma je menej aktívna (opačne ako pri acetyl-CoA-karboxyláze)."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "vela random zozbieranych otazok.pdf",
+          "page": 47,
+          "questionNumber": 19,
+          "textbookRefs": [
+            "Turecký I, s. 159",
+            "Turecký I, s. 210"
+          ],
+          "keyConfidence": "medium"
+        },
+        "curriculum": {
+          "week": 8
+        }
+      }
+    ],
+    "collection": {
+      "id": "biochemia-extra2-topics",
+      "topic": "keto",
+      "topicTitle": "Acetyl-CoA a ketolátky",
+      "groupedAt": "2026-12-17",
+      "topicSource": "https://medify.sk/kurz/biochemia-2/",
+      "sourceSelection": {
+        "filename": "Biochémia – 07.–12. týždeň – Navyše oproti Medify 2.json",
+        "sha256": "5f7be726fc8bdb79430e82d86a27c188150da7168ce7f803115721ce90ad2c79",
+        "positions": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          10,
+          12,
+          13,
+          25,
+          26,
+          38
+        ]
+      }
+    }
+  }
+]

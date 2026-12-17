@@ -1,0 +1,279 @@
+[
+  {
+    "title": "Biochémia – Navyše 2 – 12. Uhlíkový skelet a neesenciálne AK",
+    "year": 2,
+    "category": "Biochémia",
+    "sortOrder": 13.12,
+    "sectionLabel": "Týždeň",
+    "section": "2. zápočet – Navyše podľa tém",
+    "description": "Naše otázky navyše oproti Medify 2, rozdelené podľa tém. Každá má štyri možnosti.",
+    "selection": {
+      "comparedAt": "2026-12-16",
+      "baselineVersion": "1.19.4",
+      "comparedWith": "https://medify.sk/kurz/biochemia-2/",
+      "comparisonQuestionCount": 429,
+      "sourceQuestionCount": 361,
+      "method": "Manual semantic review of stems and all four options, ignoring option order, stylistic changes and answer-key-only differences.",
+      "sourceFiles": {
+        "Biochémia – 07. týždeň – Zápočet.json": "b4a9f32ef61037ce7a0e14d7d73d725b669e17c15d8f1bcce379754ba0c0fccd",
+        "Biochémia – 08. týždeň – Zápočet.json": "2374d2f996e1d8a2a78ccdd23a95673105eb91ed9059b2d441df2775ed84817e",
+        "Biochémia – 09. týždeň – Zápočet.json": "ed05fd3b581d3361a94e41fe2a0e0c2504866c74e5ad693ee1255707c2af1804",
+        "Biochémia – 10. týždeň – Zápočet.json": "795768d2d6e81772c13ff2e21f2c075eb8b919b6d3b25a3635f8a64c1adede27",
+        "Biochémia – 11. týždeň – Zápočet.json": "5a0db36f78ca67db50c91be6f981375a2f78adc097c78402046d1de0bbd0d399",
+        "Biochémia – 12. týždeň – Zápočet.json": "c3031ea2930fdc819f9dd8da62cb515d92fdc281e2b812863911a05da6446b99"
+      },
+      "origins": [
+        {
+          "week": 10,
+          "filename": "Biochémia – 10. týždeň – Zápočet.json",
+          "position": 74
+        },
+        {
+          "week": 10,
+          "filename": "Biochémia – 10. týždeň – Zápočet.json",
+          "position": 77
+        },
+        {
+          "week": 11,
+          "filename": "Biochémia – 11. týždeň – Zápočet.json",
+          "position": 18
+        },
+        {
+          "week": 11,
+          "filename": "Biochémia – 11. týždeň – Zápočet.json",
+          "position": 29
+        }
+      ]
+    },
+    "questions": [
+      {
+        "id": "bioS-020-008",
+        "question": "O neesenciálnych aminokyselinách platí:",
+        "answers": [
+          "môžeme si ich syntetizovať z medziproduktov metabolizmu glukózy",
+          "patrí k nim glycín, serín, tyrozín",
+          "patrí k nim alanín, ktorý je súčasť glukózo-alanínového cyklu",
+          "patrí k nim kyselina glutámová, ktorá je inhibičný neuromediátor CNS cicavcov"
+        ],
+        "correct": [
+          0,
+          1,
+          2
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Neesenciálne AK vznikajú z medziproduktov metabolizmu glukózy (alanín, serín, glycín…), tyrozín z fenylalanínu; alanín je súčasťou glukózo-alanínového cyklu. Glutamát je excitačný mediátor (Turecký I, s. 240). Poznámka: Možnosť b: tyrozín je podmienečne esenciálny; ako neesenciálny ho berie aj tabuľka Turecký I, s. 221.",
+            "byAnswer": [
+              "Áno – naviazaním NH₃ na oxokyseliny z metabolizmu cukrov.",
+              "Áno – tyrozín je neesenciálny (podmienečne esenciálny, vzniká z fenylalanínu).",
+              "Áno – alanín prenáša dusík zo svalu do pečene.",
+              "Nie – glutamát je excitačný neuromediátor."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "test skuskovy.pdf",
+          "page": 20,
+          "questionNumber": 8,
+          "examLabel": "SK-T10 (21-22), otázka 16",
+          "textbookRefs": [
+            "Turecký I, s. 240 (8.2.4)",
+            "Turecký I, s. 230"
+          ],
+          "keyConfidence": "medium"
+        },
+        "curriculum": {
+          "week": 10
+        }
+      },
+      {
+        "id": "bioS-021-003",
+        "question": "Valín a izoleucín:",
+        "answers": [
+          "vstupujú do metabolizmu cez sukcinyl-CoA",
+          "sú glukogénne aminokyseliny",
+          "patria medzi esenciálne aminokyseliny",
+          "sú rozvetvené aminokyseliny metabolizované prednostne v pečeni"
+        ],
+        "correct": [
+          0,
+          1,
+          2
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Valín je glukogénny, izoleucín glukogénny aj ketogénny; oba vstupujú cez propionyl-CoA a sukcinyl-CoA. Sú esenciálne rozvetvené AK metabolizované hlavne v kostrovom svale (Turecký I, s. 256–257). Poznámka: Možnosť b: izoleucín je glukogénny aj ketogénny; výrok berieme ako pravdivý. Kľúč študenta v skúškovom teste sa líši pri možnosti b.",
+            "byAnswer": [
+              "Áno – oba poskytujú sukcinyl-CoA.",
+              "Áno – oba majú glukogénnu zložku (izoleucín je aj ketogénny).",
+              "Áno – patria medzi esenciálne AK.",
+              "Nie – metabolizujú sa hlavne vo svale, v pečeni je transaminácia nízka."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "test skuskovy.pdf",
+          "page": 21,
+          "questionNumber": 3,
+          "examLabel": "SK-T10 (21-22), otázka 19",
+          "textbookRefs": [
+            "Turecký I, s. 256–257 (8.4.6)"
+          ],
+          "keyConfidence": "medium",
+          "crossCheck": "Kľúč študenta v skúškovom teste sa líši pri možnosti b."
+        },
+        "curriculum": {
+          "week": 10
+        }
+      },
+      {
+        "question": "Aminokyselina, ktorá je donorom jednej aminoskupiny v močovine:",
+        "answers": [
+          "po transaminácii za prítomnosti alanínaminotransferázy slúži ako substrát pre glukoneogenézu",
+          "po transaminácii s 2-oxoglutarátom, môže sa zapojiť do Krebsovho cyklu",
+          "je aminokyselina, ktorá tvorí väčšiu časť uhlíkovej kostry pyrimidínového jadra",
+          "je kyselina aminojantárová"
+        ],
+        "correct": [
+          1,
+          2,
+          3
+        ],
+        "source": {
+          "file": "Biochémia 1 otázky.pdf",
+          "sequence": 703,
+          "questionNumber": 703,
+          "page": 91,
+          "endPage": 91,
+          "answerLabels": [
+            "a",
+            "b",
+            "c",
+            "d"
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              1,
+              2,
+              3
+            ],
+            "refs": [
+              "Turecký I, s. 232, 251"
+            ],
+            "confidence": "medium",
+            "reviewNote": "Možnosť c: Turecký uvádza vznik karbamoylaspartátu z aspartátu; že ide o väčšiu časť uhlíkovej kostry pyrimidínu (3 zo 4 C), je zo všeobecných znalostí."
+          }
+        },
+        "curriculum": {
+          "week": 11,
+          "relatedWeeks": [],
+          "candidateWeeks": [],
+          "topicGroup": "w11_mocovinovy_cyklus",
+          "reason": "Otázka skúša reakcie, substráty, lokalizáciu alebo poruchy tvorby močoviny a toxicitu amoniaku.",
+          "curriculumFile": "VL_-_Ty__z__denne___programy__ZS__2026-2027.pdf",
+          "curriculumPage": 12,
+          "objectiveRefs": [
+            1,
+            2,
+            3
+          ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Druhý dusík močoviny dodáva aspartát (kyselina aminojantárová); transamináciou s 2-oxoglutarátom (AST) dáva oxalacetát pre Krebsov cyklus a pri syntéze pyrimidínov tvorí s karbamoylfosfátom karbamoylaspartát (Turecký I, s. 232, 251). Poznámka: Možnosť c: Turecký uvádza vznik karbamoylaspartátu z aspartátu; že ide o väčšiu časť uhlíkovej kostry pyrimidínu (3 zo 4 C), je zo všeobecných znalostí.",
+            "byAnswer": [
+              "Nie – aspartát sa transaminuje AST, nie ALT.",
+              "Áno – transamináciou vzniká oxalacetát, medziprodukt Krebsovho cyklu.",
+              "Áno – aspartát dodáva väčšinu uhlíkov pyrimidínového kruhu.",
+              "Áno – donorom je kyselina asparágová (aminojantárová)."
+            ],
+            "sources": []
+          }
+        }
+      },
+      {
+        "question": "Aminokyselina, ktorá je donorom jednej aminoskupiny v močovine:",
+        "answers": [
+          "vzniká redukčnou amináciou kyseliny oxaloctovej",
+          "vzniká transamináciou kyseliny pyrohroznovej",
+          "vzniká transamináciou kyseliny oxaloctovej, kde donorom aminoskupiny je kyselina glutámová",
+          "patrí medzi neutrálne aminokyseliny"
+        ],
+        "correct": [
+          2
+        ],
+        "source": {
+          "file": "Biochémia 1 otázky.pdf",
+          "sequence": 727,
+          "questionNumber": 727,
+          "page": 95,
+          "endPage": 95,
+          "answerLabels": [
+            "a",
+            "b",
+            "c",
+            "d"
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              2
+            ],
+            "refs": [
+              "Turecký I, s. 232"
+            ],
+            "confidence": "high"
+          }
+        },
+        "curriculum": {
+          "week": 11,
+          "relatedWeeks": [],
+          "candidateWeeks": [],
+          "topicGroup": "w11_mocovinovy_cyklus",
+          "reason": "Otázka skúša reakcie, substráty, lokalizáciu alebo poruchy tvorby močoviny a toxicitu amoniaku.",
+          "curriculumFile": "VL_-_Ty__z__denne___programy__ZS__2026-2027.pdf",
+          "curriculumPage": 12,
+          "objectiveRefs": [
+            1,
+            2,
+            3
+          ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Aspartát (donor druhého dusíka močoviny) vzniká transamináciou oxalacetátu s glutamátom aktivitou AST; je to kyslá aminokyselina (Turecký I, s. 232).",
+            "byAnswer": [
+              "Nie – aspartát vzniká transamináciou, nie redukčnou amináciou.",
+              "Nie – transamináciou pyruvátu vzniká alanín.",
+              "Áno – AST prenáša aminoskupinu z glutamátu na oxalacetát.",
+              "Nie – aspartát je kyslá (dikarboxylová) aminokyselina."
+            ],
+            "sources": []
+          }
+        }
+      }
+    ],
+    "collection": {
+      "id": "biochemia-extra2-topics",
+      "topic": "skelet",
+      "topicTitle": "Uhlíkový skelet a neesenciálne AK",
+      "groupedAt": "2026-12-17",
+      "topicSource": "https://medify.sk/kurz/biochemia-2/",
+      "sourceSelection": {
+        "filename": "Biochémia – 07.–12. týždeň – Navyše oproti Medify 2.json",
+        "sha256": "5f7be726fc8bdb79430e82d86a27c188150da7168ce7f803115721ce90ad2c79",
+        "positions": [
+          122,
+          125,
+          130,
+          136
+        ]
+      }
+    }
+  }
+]

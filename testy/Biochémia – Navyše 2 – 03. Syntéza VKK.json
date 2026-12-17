@@ -1,0 +1,437 @@
+[
+  {
+    "title": "Biochémia – Navyše 2 – 03. Syntéza VKK",
+    "year": 2,
+    "category": "Biochémia",
+    "sortOrder": 13.03,
+    "sectionLabel": "Týždeň",
+    "section": "2. zápočet – Navyše podľa tém",
+    "description": "Naše otázky navyše oproti Medify 2, rozdelené podľa tém. Každá má štyri možnosti.",
+    "selection": {
+      "comparedAt": "2026-12-16",
+      "baselineVersion": "1.19.4",
+      "comparedWith": "https://medify.sk/kurz/biochemia-2/",
+      "comparisonQuestionCount": 429,
+      "sourceQuestionCount": 361,
+      "method": "Manual semantic review of stems and all four options, ignoring option order, stylistic changes and answer-key-only differences.",
+      "sourceFiles": {
+        "Biochémia – 07. týždeň – Zápočet.json": "b4a9f32ef61037ce7a0e14d7d73d725b669e17c15d8f1bcce379754ba0c0fccd",
+        "Biochémia – 08. týždeň – Zápočet.json": "2374d2f996e1d8a2a78ccdd23a95673105eb91ed9059b2d441df2775ed84817e",
+        "Biochémia – 09. týždeň – Zápočet.json": "ed05fd3b581d3361a94e41fe2a0e0c2504866c74e5ad693ee1255707c2af1804",
+        "Biochémia – 10. týždeň – Zápočet.json": "795768d2d6e81772c13ff2e21f2c075eb8b919b6d3b25a3635f8a64c1adede27",
+        "Biochémia – 11. týždeň – Zápočet.json": "5a0db36f78ca67db50c91be6f981375a2f78adc097c78402046d1de0bbd0d399",
+        "Biochémia – 12. týždeň – Zápočet.json": "c3031ea2930fdc819f9dd8da62cb515d92fdc281e2b812863911a05da6446b99"
+      },
+      "origins": [
+        {
+          "week": 8,
+          "filename": "Biochémia – 08. týždeň – Zápočet.json",
+          "position": 29
+        },
+        {
+          "week": 8,
+          "filename": "Biochémia – 08. týždeň – Zápočet.json",
+          "position": 32
+        },
+        {
+          "week": 8,
+          "filename": "Biochémia – 08. týždeň – Zápočet.json",
+          "position": 36
+        },
+        {
+          "week": 8,
+          "filename": "Biochémia – 08. týždeň – Zápočet.json",
+          "position": 37
+        },
+        {
+          "week": 8,
+          "filename": "Biochémia – 08. týždeň – Zápočet.json",
+          "position": 51
+        },
+        {
+          "week": 8,
+          "filename": "Biochémia – 08. týždeň – Zápočet.json",
+          "position": 53
+        },
+        {
+          "week": 8,
+          "filename": "Biochémia – 08. týždeň – Zápočet.json",
+          "position": 55
+        }
+      ]
+    },
+    "questions": [
+      {
+        "id": "bioM-041-026",
+        "question": "Alosterickým aktivátorom acetyl-CoA karboxylázy je:",
+        "answers": [
+          "citrát",
+          "acetyl-CoA",
+          "inzulín",
+          "biotín"
+        ],
+        "correct": [
+          0
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Alosterickým aktivátorom acetyl-CoA-karboxylázy je citrát (a izocitrát); inzulín ju aktivuje defosforyláciou, nie alostericky (Turecký I, s. 158).",
+            "byAnswer": [
+              "Áno – citrát (a izocitrát) alostericky aktivuje acetyl-CoA-karboxylázu.",
+              "Nie – acetyl-CoA je substrát reakcie, nie alosterický aktivátor.",
+              "Nie – inzulín pôsobí kovalentnou modifikáciou (defosforyláciou) a indukciou enzýmu.",
+              "Nie – biotín je koenzým (prostetická skupina) karboxylázy."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "vela random zozbieranych otazok.pdf",
+          "page": 41,
+          "questionNumber": 26,
+          "textbookRefs": [
+            "Turecký I, s. 158–159"
+          ],
+          "keyConfidence": "high"
+        },
+        "curriculum": {
+          "week": 8
+        }
+      },
+      {
+        "question": "Kyselina linolová:",
+        "answers": [
+          "obsahuje 16 atómov uhlíka",
+          "obsahuje 3 násobné väzby",
+          "obsahuje 18 atómov uhlíka",
+          "patrí medzi nenasýtené karboxylové kyseliny"
+        ],
+        "correct": [
+          2,
+          3
+        ],
+        "source": {
+          "file": "Biochémia 1 otázky.pdf",
+          "sequence": 59,
+          "questionNumber": 59,
+          "page": 8,
+          "endPage": 8,
+          "answerLabels": [
+            "a",
+            "b",
+            "c",
+            "d"
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              2,
+              3
+            ],
+            "refs": [
+              "Turecký I, s. 131–132 (tab. 6.2)",
+              "Turecký I, s. 156"
+            ],
+            "confidence": "high"
+          },
+          "movedFrom": "Test – Na zaradenie.json"
+        },
+        "curriculum": {
+          "week": null,
+          "relatedWeeks": [],
+          "candidateWeeks": [
+            1,
+            8,
+            12
+          ],
+          "topicGroup": "nezaradene_chemicke_zaklady",
+          "reason": "Samostatná otázka zo štruktúrnej alebo organickej chémie; týždenný plán jej neurčuje jednoznačné miesto.",
+          "curriculumFile": "VL_-_Ty__z__denne___programy__ZS__2026-2027.pdf",
+          "curriculumPage": null,
+          "objectiveRefs": []
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Kyselina linolová je nenasýtená VKK 18:2 – 18 uhlíkov a dve dvojité väzby; pre človeka esenciálna (Turecký I, s. 131–132, 156).",
+            "byAnswer": [
+              "Nie – má 18 uhlíkov (16 má kyselina palmitová).",
+              "Nie – má 2 dvojité väzby (18:2); tri má kyselina linolénová.",
+              "Áno – 18 atómov uhlíka (18:2).",
+              "Áno – je nenasýtená (polyénová) karboxylová kyselina."
+            ],
+            "sources": []
+          }
+        }
+      },
+      {
+        "question": "Syntéza malonyl CoA:",
+        "answers": [
+          "vyžaduje ako substráty acetyl-CoA a biotín",
+          "prebieha v cytosole bunky",
+          "je regulačné miesto degradácie karboxylových kyselín",
+          "vyžaduje ako koenzým vitamín B12"
+        ],
+        "correct": [
+          0,
+          1
+        ],
+        "source": {
+          "file": "Biochémia 1 otázky.pdf",
+          "sequence": 425,
+          "questionNumber": 425,
+          "page": 55,
+          "endPage": 56,
+          "answerLabels": [
+            "a",
+            "b",
+            "c",
+            "d"
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              0,
+              1
+            ],
+            "refs": [
+              "Turecký I, s. 150–151, 158"
+            ],
+            "confidence": "low",
+            "reviewNote": "Možnosť a: biotín nie je substrát, ale kovalentne viazaný koenzým; kľúč ju uznáva zrejme vo voľnom zmysle. Na overenie, či má zostať správna."
+          },
+          "movedFrom": "Test – Na zaradenie.json"
+        },
+        "curriculum": {
+          "week": null,
+          "relatedWeeks": [],
+          "candidateWeeks": [
+            7,
+            8
+          ],
+          "topicGroup": "nezaradene_synteza_mk",
+          "reason": "Otázka skúša syntézu mastných kyselín a jej enzýmy; 8. týždeň výslovne uvádza syntézu TAG, nie samostatný rozsah syntézy mastných kyselín.",
+          "curriculumFile": "VL_-_Ty__z__denne___programy__ZS__2026-2027.pdf",
+          "curriculumPage": null,
+          "objectiveRefs": []
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Malonyl-CoA vzniká v cytosole karboxyláciou acetyl-CoA (substráty acetyl-CoA, HCO₃⁻, ATP) biotín-dependentnou acetyl-CoA-karboxylázou; je regulačným miestom syntézy VKK (Turecký I, s. 150–151, 158). ⚠ Na overenie u vyučujúceho: Možnosť a: biotín nie je substrát, ale kovalentne viazaný koenzým; kľúč ju uznáva zrejme vo voľnom zmysle. Na overenie, či má zostať správna.",
+            "byAnswer": [
+              "Áno – podľa kľúča; presne: substrátmi sú acetyl-CoA, HCO₃⁻ a ATP, biotín je koenzým.",
+              "Áno – syntéza VKK aj malonyl-CoA prebieha v cytosole.",
+              "Nie – je regulačným miestom syntézy VKK; malonyl-CoA síce inhibuje CAT I, ale nejde o reguláciu degradácie na tomto kroku.",
+              "Nie – koenzýmom je biotín, nie B12."
+            ],
+            "sources": []
+          }
+        }
+      },
+      {
+        "question": "Porovnaním β-oxidácie a syntézy VKK možno konštatovať:",
+        "answers": [
+          "obidva procesy sú lokalizované v tom istom kompartmente",
+          "líšia sa typom koenzýmu - β-oxidácia využíva NAD a FAD, syntéza VKK využíva NADPH2",
+          "regulačným enzýmom pre oba procesy je β-ketotioláza",
+          "obidva procesy sú aktivované inzulínom"
+        ],
+        "correct": [
+          1
+        ],
+        "source": {
+          "file": "Biochémia 1 otázky.pdf",
+          "sequence": 436,
+          "questionNumber": 436,
+          "page": 57,
+          "endPage": 57,
+          "answerLabels": [
+            "a",
+            "b",
+            "c",
+            "d"
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              1
+            ],
+            "refs": [
+              "Turecký I, s. 144, 149 (tab. 6.3)"
+            ],
+            "confidence": "high"
+          },
+          "movedFrom": "Test – Na zaradenie.json"
+        },
+        "curriculum": {
+          "week": null,
+          "relatedWeeks": [],
+          "candidateWeeks": [
+            7,
+            8
+          ],
+          "topicGroup": "nezaradene_synteza_mk",
+          "reason": "Otázka skúša syntézu mastných kyselín a jej enzýmy; 8. týždeň výslovne uvádza syntézu TAG, nie samostatný rozsah syntézy mastných kyselín.",
+          "curriculumFile": "VL_-_Ty__z__denne___programy__ZS__2026-2027.pdf",
+          "curriculumPage": null,
+          "objectiveRefs": []
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "β-oxidácia prebieha v mitochondriách s FAD a NAD⁺, syntéza VKK v cytosole s NADPH; regulačným enzýmom syntézy je acetyl-CoA-karboxyláza, β-oxidácie CAT I; inzulín syntézu aktivuje a β-oxidáciu tlmí (Turecký I, s. 144, 149).",
+            "byAnswer": [
+              "Nie – β-oxidácia je v mitochondriách, syntéza v cytosole.",
+              "Áno – β-oxidácia FAD a NAD⁺, syntéza NADPH + H⁺.",
+              "Nie – regulačné sú CAT I a acetyl-CoA-karboxyláza, nie β-ketotioláza.",
+              "Nie – inzulín aktivuje syntézu VKK, β-oxidáciu tlmí."
+            ],
+            "sources": []
+          }
+        }
+      },
+      {
+        "id": "bioS-001-003",
+        "question": "Ktorý enzým nie je súčasťou syntézy VKK:",
+        "answers": [
+          "enoyl-CoA hydratáza",
+          "acyl-CoA dehydrogenáza",
+          "tioesteráza",
+          "ketoacylsyntáza"
+        ],
+        "correct": [
+          0,
+          1
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Syntáza VKK obsahuje ketoacylsyntázu, ketoacylreduktázu, dehydratázu, enoylreduktázu a tioesterázu; enoyl-CoA hydratáza a acyl-CoA dehydrogenáza sú enzýmy β-oxidácie (Turecký I, s. 142–143, 152–154). Kľúč študenta v skúškovom teste sa líši pri možnosti c.",
+            "byAnswer": [
+              "Áno (nie je súčasťou) – enzým β-oxidácie.",
+              "Áno (nie je súčasťou) – enzým β-oxidácie.",
+              "Nie – tioesteráza uvoľňuje palmitát zo syntázy.",
+              "Nie – β-ketoacylsyntáza katalyzuje kondenzáciu."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "test skuskovy.pdf",
+          "page": 1,
+          "questionNumber": 3,
+          "examLabel": "TEST č. 11 (rekonštrukcia z pamäti)",
+          "textbookRefs": [
+            "Turecký I, s. 142–143",
+            "Turecký I, s. 152–154"
+          ],
+          "keyConfidence": "high",
+          "crossCheck": "Kľúč študenta v skúškovom teste sa líši pri možnosti c."
+        },
+        "curriculum": {
+          "week": 8
+        }
+      },
+      {
+        "id": "bioS-009-005",
+        "question": "Ktorý výrok o syntéze vyšších karboxylových kyselín je nesprávny:",
+        "answers": [
+          "obsahuje fosfopanteteín",
+          "využíva acetyl-CoA ako substrát na predlžovanie reťazca",
+          "nachádza sa v mitochondriách",
+          "je inhibovaná cAMP-dependentnou fosforyláciou"
+        ],
+        "correct": [
+          2
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Syntéza VKK de novo prebieha v cytosóle na syntáze VKK s 4-fosfopanteteínom (ACP); acetyl-CoA je primer, reťazec sa predlžuje o zvyšky z malonyl-CoA. Acetyl-CoA-karboxylázu inhibuje fosforylácia proteínkinázou A (Turecký I, s. 150–159). ⚠ Na overenie u vyučujúceho: Možnosť b: pri syntéze de novo predlžuje reťazec malonyl-CoA (z acetyl-CoA), acetyl-CoA je len primer; mitochondriová elongácia (s. 155) však acetyl-CoA priamo využíva a prebieha v mitochondriách – b aj c sú tak sporné.",
+            "byAnswer": [
+              "Nie – výrok je správny: ACP syntázy obsahuje 4-fosfopanteteín.",
+              "Nie – výrok berieme ako správny: všetky C₂ jednotky pochádzajú z acetyl-CoA (priamo predlžuje malonyl-CoA vzniknutý z acetyl-CoA).",
+              "Áno – výrok je nesprávny: syntéza de novo prebieha v cytosóle.",
+              "Nie – výrok je správny: cAMP → PKA fosforyluje a inhibuje acetyl-CoA-karboxylázu."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "test skuskovy.pdf",
+          "page": 9,
+          "questionNumber": 5,
+          "examLabel": "T-8, otázka 13",
+          "textbookRefs": [
+            "Turecký I, s. 150–155 (6.2.2)",
+            "Turecký I, s. 159"
+          ],
+          "keyConfidence": "low"
+        },
+        "curriculum": {
+          "week": 8
+        }
+      },
+      {
+        "id": "bioS-020-004",
+        "question": "Acetyl-CoA karboxylázová reakcia vyžaduje:",
+        "answers": [
+          "acetyl-CoA",
+          "biotín",
+          "ATP",
+          "pyridoxal-5-fosfát"
+        ],
+        "correct": [
+          0,
+          1,
+          2
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Acetyl-CoA-karboxyláza karboxyluje acetyl-CoA (HCO₃⁻) na malonyl-CoA za spotreby ATP; koenzýmom je biotín (Turecký I, s. 150–151).",
+            "byAnswer": [
+              "Áno – substrát.",
+              "Áno – koenzým karboxylácie.",
+              "Áno – reakcia spotrebúva ATP.",
+              "Nie – PLP je koenzým transamináz a dekarboxyláz aminokyselín."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "test skuskovy.pdf",
+          "page": 20,
+          "questionNumber": 4,
+          "examLabel": "SK-T10 (21-22), otázka 12",
+          "textbookRefs": [
+            "Turecký I, s. 150–151"
+          ],
+          "keyConfidence": "high"
+        },
+        "curriculum": {
+          "week": 8
+        }
+      }
+    ],
+    "collection": {
+      "id": "biochemia-extra2-topics",
+      "topic": "syn",
+      "topicTitle": "Syntéza VKK",
+      "groupedAt": "2026-12-17",
+      "topicSource": "https://medify.sk/kurz/biochemia-2/",
+      "sourceSelection": {
+        "filename": "Biochémia – 07.–12. týždeň – Navyše oproti Medify 2.json",
+        "sha256": "5f7be726fc8bdb79430e82d86a27c188150da7168ce7f803115721ce90ad2c79",
+        "positions": [
+          37,
+          39,
+          41,
+          42,
+          45,
+          47,
+          49
+        ]
+      }
+    }
+  }
+]

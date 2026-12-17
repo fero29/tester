@@ -1,0 +1,426 @@
+[
+  {
+    "title": "Biochémia – Navyše 2 – 13. Detoxikácia amoniaku",
+    "year": 2,
+    "category": "Biochémia",
+    "sortOrder": 13.13,
+    "sectionLabel": "Týždeň",
+    "section": "2. zápočet – Navyše podľa tém",
+    "description": "Naše otázky navyše oproti Medify 2, rozdelené podľa tém. Každá má štyri možnosti.",
+    "selection": {
+      "comparedAt": "2026-12-16",
+      "baselineVersion": "1.19.4",
+      "comparedWith": "https://medify.sk/kurz/biochemia-2/",
+      "comparisonQuestionCount": 429,
+      "sourceQuestionCount": 361,
+      "method": "Manual semantic review of stems and all four options, ignoring option order, stylistic changes and answer-key-only differences.",
+      "sourceFiles": {
+        "Biochémia – 07. týždeň – Zápočet.json": "b4a9f32ef61037ce7a0e14d7d73d725b669e17c15d8f1bcce379754ba0c0fccd",
+        "Biochémia – 08. týždeň – Zápočet.json": "2374d2f996e1d8a2a78ccdd23a95673105eb91ed9059b2d441df2775ed84817e",
+        "Biochémia – 09. týždeň – Zápočet.json": "ed05fd3b581d3361a94e41fe2a0e0c2504866c74e5ad693ee1255707c2af1804",
+        "Biochémia – 10. týždeň – Zápočet.json": "795768d2d6e81772c13ff2e21f2c075eb8b919b6d3b25a3635f8a64c1adede27",
+        "Biochémia – 11. týždeň – Zápočet.json": "5a0db36f78ca67db50c91be6f981375a2f78adc097c78402046d1de0bbd0d399",
+        "Biochémia – 12. týždeň – Zápočet.json": "c3031ea2930fdc819f9dd8da62cb515d92fdc281e2b812863911a05da6446b99"
+      },
+      "origins": [
+        {
+          "week": 10,
+          "filename": "Biochémia – 10. týždeň – Zápočet.json",
+          "position": 39
+        },
+        {
+          "week": 10,
+          "filename": "Biochémia – 10. týždeň – Zápočet.json",
+          "position": 46
+        },
+        {
+          "week": 11,
+          "filename": "Biochémia – 11. týždeň – Zápočet.json",
+          "position": 33
+        },
+        {
+          "week": 11,
+          "filename": "Biochémia – 11. týždeň – Zápočet.json",
+          "position": 34
+        },
+        {
+          "week": 11,
+          "filename": "Biochémia – 11. týždeň – Zápočet.json",
+          "position": 39
+        },
+        {
+          "week": 11,
+          "filename": "Biochémia – 11. týždeň – Zápočet.json",
+          "position": 40
+        },
+        {
+          "week": 11,
+          "filename": "Biochémia – 11. týždeň – Zápočet.json",
+          "position": 41
+        }
+      ]
+    },
+    "questions": [
+      {
+        "question": "Amoniak:",
+        "answers": [
+          "v krvi je transportovaný prostredníctvom glutamínu resp. alanínu",
+          "zažívací trakt je jeho dôležitým zdrojom",
+          "v hrubom čreve vzniká z močoviny ureázou",
+          "v zažívacom trakte sa ho vytvorí približne 23 molov za deň"
+        ],
+        "correct": [
+          0,
+          1,
+          2
+        ],
+        "source": {
+          "file": "Biochémia 1 otázky.pdf",
+          "sequence": 706,
+          "questionNumber": 706,
+          "page": 92,
+          "endPage": 92,
+          "answerLabels": [
+            "a",
+            "b",
+            "c",
+            "d"
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              0,
+              1,
+              2
+            ],
+            "refs": [
+              "Turecký I, s. 229–232",
+              "Ďurfinová I, s. 84"
+            ],
+            "confidence": "high"
+          }
+        },
+        "curriculum": {
+          "week": 10,
+          "relatedWeeks": [
+            11
+          ],
+          "candidateWeeks": [],
+          "topicGroup": "w10_glutamin_amoniak_zaver",
+          "reason": "Otázka skúša tvorbu amoniaku, jeho fixáciu alebo transport prostredníctvom glutamínu.",
+          "curriculumFile": "VL_-_Ty__z__denne___programy__ZS__2026-2027.pdf",
+          "curriculumPage": 11,
+          "objectiveRefs": [
+            4,
+            5
+          ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Amoniak sa v krvi prenáša ako glutamín a alanín; dôležitým zdrojom je tráviaci trakt (ureáza črevných baktérií), kde vzniká asi 0,23 mol (4 g) za deň (Turecký I, s. 229–232).",
+            "byAnswer": [
+              "Áno – transportnými formami sú glutamín a alanín.",
+              "Áno – tráviaci trakt je dôležitým zdrojom amoniaku.",
+              "Áno – v hrubom čreve ho z močoviny tvorí bakteriálna ureáza.",
+              "Nie – vytvorí sa asi 0,23 molu, nie 23 molov za deň."
+            ],
+            "sources": []
+          }
+        }
+      },
+      {
+        "question": "Amoniak:",
+        "answers": [
+          "tvorí sa deamináciou aminokyselín, deamináciou nukleotidov a nukleozidov",
+          "detoxikovaný je väzbou na alanín za vzniku amidu",
+          "s 2-oxoglutarátom tvorí amid kyseliny glutámovej enzýmom glutaminázou",
+          "viazaný môže byť na kyselinu glutámovú za vzniku glutamínu v reakcii vyžadujúcej ATP"
+        ],
+        "correct": [
+          0,
+          3
+        ],
+        "source": {
+          "file": "Biochémia 1 otázky.pdf",
+          "sequence": 720,
+          "questionNumber": 720,
+          "page": 94,
+          "endPage": 94,
+          "answerLabels": [
+            "a",
+            "b",
+            "c",
+            "d"
+          ],
+          "keyCheck": {
+            "previousCorrect": [
+              0,
+              3
+            ],
+            "refs": [
+              "Turecký I, s. 229"
+            ],
+            "confidence": "high"
+          }
+        },
+        "curriculum": {
+          "week": 10,
+          "relatedWeeks": [
+            11
+          ],
+          "candidateWeeks": [],
+          "topicGroup": "w10_glutamin_amoniak_zaver",
+          "reason": "Otázka skúša tvorbu amoniaku, jeho fixáciu alebo transport prostredníctvom glutamínu.",
+          "curriculumFile": "VL_-_Ty__z__denne___programy__ZS__2026-2027.pdf",
+          "curriculumPage": 11,
+          "objectiveRefs": [
+            4,
+            5
+          ]
+        },
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Amoniak vzniká deamináciou AK, nukleotidov a nukleozidov a v tkanivách sa za spotreby ATP viaže glutamínsyntetázou na glutamát za vzniku glutamínu (Turecký I, s. 229).",
+            "byAnswer": [
+              "Áno – vzniká deamináciou AK aj nukleotidov a nukleozidov.",
+              "Nie – amid vzniká väzbou na glutamát; alanín nie je amid.",
+              "Nie – glutamín vzniká z glutamátu glutamínsyntetázou; glutamináza ho štiepi.",
+              "Áno – glutamínsyntetáza viaže NH₃ na glutamát za spotreby ATP."
+            ],
+            "sources": []
+          }
+        }
+      },
+      {
+        "id": "bioM-014-024",
+        "question": "Glutamín:",
+        "answers": [
+          "je to netoxická transportná forma amoniaku v organizme",
+          "jeho tvorba je katalyzovaná glutamínsyntetázou",
+          "je donorom aminoskupiny pre syntézu neesenciálnych aminokyselín",
+          "v pečeni je štiepený glutaminázou"
+        ],
+        "correct": [
+          0,
+          1,
+          3
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Glutamín vzniká z glutamátu a NH₃ glutamínsyntetázou (ATP) a je hlavnou netoxickou transportnou formou amoniaku do pečene, kde ho štiepi glutamináza; aminoskupinu pre neesenciálne aminokyseliny dodáva transamináciou glutamát (Turecký I, s. 229, 232, 238). Poznámka: Možnosť c: učebnica uvádza transamináciu z glutamátu; glutamín je donorom amidového dusíka (napr. pri syntéze asparagínu), čo by sa dalo vyložiť aj ako „áno“.",
+            "byAnswer": [
+              "Áno – je hlavnou transportnou formou amoniaku z extrahepatálnych tkanív.",
+              "Áno – tvorí ho glutamínsyntetáza za spotreby ATP.",
+              "Nie – aminoskupinu pre neesenciálne aminokyseliny dodáva transamináciou glutamát, nie glutamín.",
+              "Áno – v periportálnych hepatocytoch sa z glutamínu uvoľňuje amoniak glutaminázou."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "vela random zozbieranych otazok.pdf",
+          "page": 14,
+          "questionNumber": 24,
+          "textbookRefs": [
+            "Turecký I, s. 229 (8.2.1.2)",
+            "Turecký I, s. 232",
+            "Turecký I, s. 238 (tab. 8.3)"
+          ],
+          "keyConfidence": "medium"
+        },
+        "curriculum": {
+          "week": 11
+        }
+      },
+      {
+        "id": "bioM-031-046",
+        "question": "O amoniaku možno povedať:",
+        "answers": [
+          "využíva sa čiastočne na syntézu neesenciálnych aminokyselín prostredníctvom glutamátu",
+          "zažívací trakt je jeho dôležitým zdrojom",
+          "v krvi je transportovaný prostredníctvom glutamínu, resp. alanínu",
+          "tvorí sa deamináciou aminokyselín, nukleotidov a nukleozidov"
+        ],
+        "correct": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Amoniak vzniká deamináciou aminokyselín, nukleotidov a nukleozidov a vo veľkom množstve aj v tráviacom trakte (ureáza baktérií, deaminázy); krvou sa prenáša ako glutamín a alanín a cez glutamát sa využíva na syntézu neesenciálnych aminokyselín (Turecký I, s. 229, 232, 238).",
+            "byAnswer": [
+              "Áno – redukčnou amináciou vzniká glutamát, ktorý dodáva aminoskupiny transamináciou.",
+              "Áno – v zažívacom trakte vzniká asi 0,23 mol amoniaku denne.",
+              "Áno – glutamín a alanín sú jeho hlavné transportné formy.",
+              "Áno – uvoľňuje sa deamináciou aminokyselín aj purínových nukleotidov a nukleozidov."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "vela random zozbieranych otazok.pdf",
+          "page": 31,
+          "questionNumber": 46,
+          "textbookRefs": [
+            "Turecký I, s. 229 (8.2.1.2)",
+            "Turecký I, s. 232 (8.2.1.3)",
+            "Turecký I, s. 238 (8.2.4)"
+          ],
+          "keyConfidence": "high"
+        },
+        "curriculum": {
+          "week": 11
+        }
+      },
+      {
+        "id": "bioS-007-006",
+        "question": "V rámci pečeňového acinu je v periportálnej zóne vyššia aktivita:",
+        "answers": [
+          "glutaminázy",
+          "β-hydroxy-β-metylglutaryl-CoA syntázy pre syntézu cholesterolu",
+          "acetyl-CoA karboxylázy",
+          "glukóza-6-fosfatázy"
+        ],
+        "correct": [
+          0,
+          1,
+          3
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "V periportálnych hepatocytoch prevláda oxidačný metabolizmus, glukoneogenéza (glukóza-6-fosfatáza), ureogenéza a syntéza cholesterolu; lipogenéza (acetyl-CoA karboxyláza) a ketogenéza sú perivenózne (Turecký II, s. 92–93). Poznámka: Možnosť a: glutamináza nie je v texte zonality výslovne uvedená; odvodené zo spojenia s periportálnou ureogenézou. Kľúč študenta v skúškovom teste sa líši pri možnosti b.",
+            "byAnswer": [
+              "Áno – glutamináza dodáva NH₃ pre periportálnu ureogenézu.",
+              "Áno – syntéza cholesterolu je predominantne periportálna.",
+              "Nie – lipogenéza (ACC) je perivenózna.",
+              "Áno – glukóza-6-fosfatáza je periportálne."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "test skuskovy.pdf",
+          "page": 7,
+          "questionNumber": 6,
+          "examLabel": "T-8, otázka 38",
+          "textbookRefs": [
+            "Turecký II, s. 92–93 (2.7.1)"
+          ],
+          "keyConfidence": "medium",
+          "crossCheck": "Kľúč študenta v skúškovom teste sa líši pri možnosti b."
+        },
+        "curriculum": {
+          "week": 11
+        }
+      },
+      {
+        "id": "bioS-008-004",
+        "question": "O amoniaku platí:",
+        "answers": [
+          "je pre organizmus toxický v nanomolárnych koncentráciách",
+          "je transportovaný z periférnych tkanív do pečene prostredníctvom glutamátu",
+          "u ureotelných organizmov je vylučovaný vo forme močoviny",
+          "pri acidóze je obličkou vylučovaný ako amóniový katión"
+        ],
+        "correct": [
+          2,
+          3
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Amoniak je toxický v milimolárnych koncentráciách (fyziologicky do ~55 µmol/l); z periférie sa transportuje hlavne ako glutamín a alanín, u človeka sa vylučuje ako močovina a pri acidóze oblička vylučuje NH₄⁺ (Turecký I, s. 230, 240).",
+            "byAnswer": [
+              "Nie – toxický je v milimolárnych koncentráciách.",
+              "Nie – transportnou formou je glutamín (a alanín), nie glutamát.",
+              "Áno – človek je ureotelný organizmus.",
+              "Áno – pri acidóze sa zvyšuje vylučovanie NH₄⁺ obličkou (glutamináza)."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "test skuskovy.pdf",
+          "page": 8,
+          "questionNumber": 4,
+          "examLabel": "T-8, otázka 20",
+          "textbookRefs": [
+            "Turecký I, s. 230",
+            "Turecký I, s. 240 (8.3)",
+            "Turecký I, s. 106 (obličky)"
+          ],
+          "keyConfidence": "high"
+        },
+        "curriculum": {
+          "week": 11
+        }
+      },
+      {
+        "id": "bioS-021-005",
+        "question": "Genetické poruchy enzýmov cyklu tvorby močoviny:",
+        "answers": [
+          "vedú ku zvýšenej koncentrácii amoniaku v krvi",
+          "sa prejavujú príznakmi spojenými s hypoamonémiou",
+          "prejavujú sa už u novorodencov",
+          "v staršom veku sa prejavujú ako dôsledok acidózy"
+        ],
+        "correct": [
+          0,
+          2
+        ],
+        "learning": {
+          "status": "reviewed",
+          "explanation": {
+            "summary": "Poruchy enzýmov cyklu močoviny vedú k hyperamonémii, encefalopatii a alkalóze; ťažké formy sa prejavujú už u novorodencov (Turecký I, s. 240–241).",
+            "byAnswer": [
+              "Áno – hyperamonémia.",
+              "Nie – hladina amoniaku stúpa.",
+              "Áno – edém mozgu u novorodencov.",
+              "Nie – charakteristická je alkalóza."
+            ],
+            "sources": []
+          }
+        },
+        "source": {
+          "file": "test skuskovy.pdf",
+          "page": 21,
+          "questionNumber": 5,
+          "examLabel": "SK-T10 (21-22), otázka 21",
+          "textbookRefs": [
+            "Turecký I, s. 240–241 (8.3, 8.3.1)"
+          ],
+          "keyConfidence": "high"
+        },
+        "curriculum": {
+          "week": 11
+        }
+      }
+    ],
+    "collection": {
+      "id": "biochemia-extra2-topics",
+      "topic": "amon",
+      "topicTitle": "Detoxikácia amoniaku",
+      "groupedAt": "2026-12-17",
+      "topicSource": "https://medify.sk/kurz/biochemia-2/",
+      "sourceSelection": {
+        "filename": "Biochémia – 07.–12. týždeň – Navyše oproti Medify 2.json",
+        "sha256": "5f7be726fc8bdb79430e82d86a27c188150da7168ce7f803115721ce90ad2c79",
+        "positions": [
+          97,
+          100,
+          137,
+          138,
+          141,
+          142,
+          143
+        ]
+      }
+    }
+  }
+]
